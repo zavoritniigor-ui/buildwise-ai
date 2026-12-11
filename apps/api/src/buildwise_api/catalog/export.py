@@ -255,7 +255,7 @@ def _materials(materials: schema.AreaMaterials) -> Json:
             if answer.buildups is not None:
                 picked: list[Json] = [b for b in answer.buildups]
                 one["buildups"] = picked
-            if answer.items:
+            if answer.items is not None:
                 chosen: list[Json] = [i for i in answer.items]
                 one["items"] = chosen
             if answer.note is not None:

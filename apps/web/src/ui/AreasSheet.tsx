@@ -315,35 +315,39 @@ function AreaDetails({
               {sized.length > 1 && <PurchaseLines title={t.areaTotalTitle} lines={total} />}
             </>
           )}
-          <h3>{t.itemsTitle}</h3>
-          <p className="muted small">{t.itemCountIntro}</p>
-          <ul className="purchase-lines">
-            {items.map((item) => (
-              <li key={item.id} className="purchase-line">
-                <span className="purchase-name">{d(item.name)}</span>
-                <span className="muted small">{d(item.summary)}</span>
-                <label className="item-count">
-                  <input
-                    type="number"
-                    min={0}
-                    step={item.measure === "length" ? 0.1 : 1}
-                    inputMode="decimal"
-                    value={(counts[item.id] ?? 0) > 0 ? counts[item.id] : ""}
-                    aria-label={t.itemCountLabel(d(item.name))}
-                    onChange={(e) => {
-                      const amount = Number(e.target.value);
-                      setCounts((all) => ({
-                        ...all,
-                        [item.id]: Number.isFinite(amount) && amount > 0 ? amount : 0,
-                      }));
-                    }}
-                  />
-                  <span>{item.measure === "length" ? t.units.m : t.units.pcs}</span>
-                </label>
-                <StoreLinks query={item.search} label={t.findIn(d(item.name))} />
-              </li>
-            ))}
-          </ul>
+          {items.length > 0 && (
+            <>
+              <h3>{t.itemsTitle}</h3>
+              <p className="muted small">{t.itemCountIntro}</p>
+              <ul className="purchase-lines">
+                {items.map((item) => (
+                  <li key={item.id} className="purchase-line">
+                    <span className="purchase-name">{d(item.name)}</span>
+                    <span className="muted small">{d(item.summary)}</span>
+                    <label className="item-count">
+                      <input
+                        type="number"
+                        min={0}
+                        step={item.measure === "length" ? 0.1 : 1}
+                        inputMode="decimal"
+                        value={(counts[item.id] ?? 0) > 0 ? counts[item.id] : ""}
+                        aria-label={t.itemCountLabel(d(item.name))}
+                        onChange={(e) => {
+                          const amount = Number(e.target.value);
+                          setCounts((all) => ({
+                            ...all,
+                            [item.id]: Number.isFinite(amount) && amount > 0 ? amount : 0,
+                          }));
+                        }}
+                      />
+                      <span>{item.measure === "length" ? t.units.m : t.units.pcs}</span>
+                    </label>
+                    <StoreLinks query={item.search} label={t.findIn(d(item.name))} />
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
           {counted.length > 0 && (
             <section className="item-list">
               <h3>{t.itemListTitle}</h3>

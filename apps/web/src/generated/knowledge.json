@@ -645,10 +645,7 @@
       "attributes": [
         {
           "key": "allowed_subfloors",
-          "value": [
-            "plywood",
-            "osb"
-          ],
+          "value": ["plywood", "osb"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -658,9 +655,7 @@
         },
         {
           "key": "allowed_subfloor_edges",
-          "value": [
-            "tongue_and_groove"
-          ],
+          "value": ["tongue_and_groove"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -669,11 +664,7 @@
         },
         {
           "key": "allowed_joist_types",
-          "value": [
-            "dimensional_lumber",
-            "engineered_i_joist",
-            "open_web_truss"
-          ],
+          "value": ["dimensional_lumber", "engineered_i_joist", "open_web_truss"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -703,10 +694,7 @@
         },
         {
           "key": "allowed_tile_materials",
-          "value": [
-            "ceramic",
-            "porcelain"
-          ],
+          "value": ["ceramic", "porcelain"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -726,10 +714,7 @@
         },
         {
           "key": "allowed_uncoupling_membranes",
-          "value": [
-            "ditra",
-            "ditra_xl"
-          ],
+          "value": ["ditra", "ditra_xl"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -738,11 +723,7 @@
         },
         {
           "key": "allowed_membrane_bonding_mortars",
-          "value": [
-            "schluter_all_set",
-            "schluter_fast_set",
-            "modified_thinset"
-          ],
+          "value": ["schluter_all_set", "schluter_fast_set", "modified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -752,12 +733,7 @@
         },
         {
           "key": "allowed_tile_setting_mortars",
-          "value": [
-            "schluter_set",
-            "schluter_all_set",
-            "schluter_fast_set",
-            "unmodified_thinset"
-          ],
+          "value": ["schluter_set", "schluter_all_set", "schluter_fast_set", "unmodified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -900,10 +876,7 @@
       "attributes": [
         {
           "key": "allowed_subfloors",
-          "value": [
-            "plywood",
-            "osb"
-          ],
+          "value": ["plywood", "osb"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -913,9 +886,7 @@
         },
         {
           "key": "allowed_subfloor_edges",
-          "value": [
-            "tongue_and_groove"
-          ],
+          "value": ["tongue_and_groove"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -924,11 +895,7 @@
         },
         {
           "key": "allowed_joist_types",
-          "value": [
-            "dimensional_lumber",
-            "engineered_i_joist",
-            "open_web_truss"
-          ],
+          "value": ["dimensional_lumber", "engineered_i_joist", "open_web_truss"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -958,10 +925,7 @@
         },
         {
           "key": "allowed_tile_materials",
-          "value": [
-            "ceramic",
-            "porcelain"
-          ],
+          "value": ["ceramic", "porcelain"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -981,10 +945,7 @@
         },
         {
           "key": "allowed_uncoupling_membranes",
-          "value": [
-            "ditra",
-            "ditra_xl"
-          ],
+          "value": ["ditra", "ditra_xl"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -993,11 +954,7 @@
         },
         {
           "key": "allowed_membrane_bonding_mortars",
-          "value": [
-            "schluter_all_set",
-            "schluter_fast_set",
-            "modified_thinset"
-          ],
+          "value": ["schluter_all_set", "schluter_fast_set", "modified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1007,12 +964,7 @@
         },
         {
           "key": "allowed_tile_setting_mortars",
-          "value": [
-            "schluter_set",
-            "schluter_all_set",
-            "schluter_fast_set",
-            "unmodified_thinset"
-          ],
+          "value": ["schluter_set", "schluter_all_set", "schluter_fast_set", "unmodified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1155,10 +1107,7 @@
       "attributes": [
         {
           "key": "allowed_subfloors",
-          "value": [
-            "plywood",
-            "osb"
-          ],
+          "value": ["plywood", "osb"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1168,9 +1117,7 @@
         },
         {
           "key": "allowed_subfloor_edges",
-          "value": [
-            "tongue_and_groove"
-          ],
+          "value": ["tongue_and_groove"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1179,11 +1126,7 @@
         },
         {
           "key": "allowed_joist_types",
-          "value": [
-            "dimensional_lumber",
-            "engineered_i_joist",
-            "open_web_truss"
-          ],
+          "value": ["dimensional_lumber", "engineered_i_joist", "open_web_truss"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1225,10 +1168,7 @@
         },
         {
           "key": "allowed_tile_materials",
-          "value": [
-            "ceramic",
-            "porcelain"
-          ],
+          "value": ["ceramic", "porcelain"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1248,10 +1188,7 @@
         },
         {
           "key": "allowed_uncoupling_membranes",
-          "value": [
-            "ditra",
-            "ditra_xl"
-          ],
+          "value": ["ditra", "ditra_xl"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1260,11 +1197,7 @@
         },
         {
           "key": "allowed_membrane_bonding_mortars",
-          "value": [
-            "schluter_all_set",
-            "schluter_fast_set",
-            "modified_thinset"
-          ],
+          "value": ["schluter_all_set", "schluter_fast_set", "modified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1274,12 +1207,7 @@
         },
         {
           "key": "allowed_tile_setting_mortars",
-          "value": [
-            "schluter_set",
-            "schluter_all_set",
-            "schluter_fast_set",
-            "unmodified_thinset"
-          ],
+          "value": ["schluter_set", "schluter_all_set", "schluter_fast_set", "unmodified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1434,10 +1362,7 @@
       "attributes": [
         {
           "key": "allowed_subfloors",
-          "value": [
-            "plywood",
-            "osb"
-          ],
+          "value": ["plywood", "osb"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1447,9 +1372,7 @@
         },
         {
           "key": "allowed_subfloor_edges",
-          "value": [
-            "tongue_and_groove"
-          ],
+          "value": ["tongue_and_groove"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1458,11 +1381,7 @@
         },
         {
           "key": "allowed_joist_types",
-          "value": [
-            "dimensional_lumber",
-            "engineered_i_joist",
-            "open_web_truss"
-          ],
+          "value": ["dimensional_lumber", "engineered_i_joist", "open_web_truss"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1493,10 +1412,7 @@
         },
         {
           "key": "allowed_tile_materials",
-          "value": [
-            "ceramic",
-            "porcelain"
-          ],
+          "value": ["ceramic", "porcelain"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1516,9 +1432,7 @@
         },
         {
           "key": "allowed_uncoupling_membranes",
-          "value": [
-            "ditra_xl"
-          ],
+          "value": ["ditra_xl"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1527,11 +1441,7 @@
         },
         {
           "key": "allowed_membrane_bonding_mortars",
-          "value": [
-            "schluter_all_set",
-            "schluter_fast_set",
-            "modified_thinset"
-          ],
+          "value": ["schluter_all_set", "schluter_fast_set", "modified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1541,12 +1451,7 @@
         },
         {
           "key": "allowed_tile_setting_mortars",
-          "value": [
-            "schluter_set",
-            "schluter_all_set",
-            "schluter_fast_set",
-            "unmodified_thinset"
-          ],
+          "value": ["schluter_set", "schluter_all_set", "schluter_fast_set", "unmodified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1689,10 +1594,7 @@
       "attributes": [
         {
           "key": "allowed_subfloors",
-          "value": [
-            "plywood",
-            "osb"
-          ],
+          "value": ["plywood", "osb"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1702,9 +1604,7 @@
         },
         {
           "key": "allowed_subfloor_edges",
-          "value": [
-            "tongue_and_groove"
-          ],
+          "value": ["tongue_and_groove"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1713,11 +1613,7 @@
         },
         {
           "key": "allowed_joist_types",
-          "value": [
-            "dimensional_lumber",
-            "engineered_i_joist",
-            "open_web_truss"
-          ],
+          "value": ["dimensional_lumber", "engineered_i_joist", "open_web_truss"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1758,9 +1654,7 @@
         },
         {
           "key": "allowed_tile_materials",
-          "value": [
-            "natural_stone"
-          ],
+          "value": ["natural_stone"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1780,10 +1674,7 @@
         },
         {
           "key": "allowed_uncoupling_membranes",
-          "value": [
-            "ditra",
-            "ditra_xl"
-          ],
+          "value": ["ditra", "ditra_xl"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1792,11 +1683,7 @@
         },
         {
           "key": "allowed_membrane_bonding_mortars",
-          "value": [
-            "schluter_all_set",
-            "schluter_fast_set",
-            "modified_thinset"
-          ],
+          "value": ["schluter_all_set", "schluter_fast_set", "modified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1806,12 +1693,7 @@
         },
         {
           "key": "allowed_tile_setting_mortars",
-          "value": [
-            "schluter_set",
-            "schluter_all_set",
-            "schluter_fast_set",
-            "unmodified_thinset"
-          ],
+          "value": ["schluter_set", "schluter_all_set", "schluter_fast_set", "unmodified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "ditra-handbook",
@@ -1966,10 +1848,7 @@
       "attributes": [
         {
           "key": "allowed_subfloors",
-          "value": [
-            "plywood",
-            "osb"
-          ],
+          "value": ["plywood", "osb"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-handbook",
@@ -1978,9 +1857,7 @@
         },
         {
           "key": "allowed_subfloor_edges",
-          "value": [
-            "tongue_and_groove"
-          ],
+          "value": ["tongue_and_groove"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-handbook",
@@ -1989,9 +1866,7 @@
         },
         {
           "key": "allowed_joist_types",
-          "value": [
-            "dimensional_lumber"
-          ],
+          "value": ["dimensional_lumber"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-handbook",
@@ -2016,13 +1891,7 @@
         },
         {
           "key": "allowed_floor_waterproofing",
-          "value": [
-            "kerdi",
-            "ditra",
-            "ditra_xl",
-            "ditra_heat",
-            "ditra_heat_duo"
-          ],
+          "value": ["kerdi", "ditra", "ditra_xl", "ditra_heat", "ditra_heat_duo"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-handbook",
@@ -2053,9 +1922,7 @@
         },
         {
           "key": "reduced_subfloor_countries",
-          "value": [
-            "CA"
-          ],
+          "value": ["CA"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-handbook",
@@ -2248,11 +2115,7 @@
       "attributes": [
         {
           "key": "allowed_subfloors",
-          "value": [
-            "plywood",
-            "osb",
-            "concrete"
-          ],
+          "value": ["plywood", "osb", "concrete"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-handbook",
@@ -2277,13 +2140,7 @@
         },
         {
           "key": "allowed_floor_waterproofing",
-          "value": [
-            "kerdi",
-            "ditra",
-            "ditra_xl",
-            "ditra_heat",
-            "ditra_heat_duo"
-          ],
+          "value": ["kerdi", "ditra", "ditra_xl", "ditra_heat", "ditra_heat_duo"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-handbook",
@@ -2353,12 +2210,7 @@
       "attributes": [
         {
           "key": "allowed_applications",
-          "value": [
-            "interior_wet_area_wall",
-            "shower_wall",
-            "shower_ceiling",
-            "bathtub_surround"
-          ],
+          "value": ["interior_wet_area_wall", "shower_wall", "shower_ceiling", "bathtub_surround"],
           "status": "ai_extracted",
           "source": {
             "document": "kerdi-board-tds",
@@ -2368,12 +2220,7 @@
         },
         {
           "key": "compatible_bonding_mortars",
-          "value": [
-            "schluter_set",
-            "schluter_all_set",
-            "schluter_fast_set",
-            "unmodified_thinset"
-          ],
+          "value": ["schluter_set", "schluter_all_set", "schluter_fast_set", "unmodified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "kerdi-board-tds",
@@ -2467,11 +2314,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded",
-                "framing_406_oc"
-              ],
+              "value": ["fully_embedded", "spot_bonded", "framing_406_oc"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2490,9 +2333,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded"
-              ],
+              "value": ["fully_embedded"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2511,10 +2352,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded"
-              ],
+              "value": ["fully_embedded", "spot_bonded"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2533,11 +2371,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded",
-                "framing_406_oc"
-              ],
+              "value": ["fully_embedded", "spot_bonded", "framing_406_oc"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2556,9 +2390,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded"
-              ],
+              "value": ["fully_embedded"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2577,10 +2409,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded"
-              ],
+              "value": ["fully_embedded", "spot_bonded"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2599,11 +2428,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded",
-                "framing_406_oc"
-              ],
+              "value": ["fully_embedded", "spot_bonded", "framing_406_oc"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2622,11 +2447,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded",
-                "framing_406_oc"
-              ],
+              "value": ["fully_embedded", "spot_bonded", "framing_406_oc"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2645,12 +2466,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded",
-                "framing_406_oc",
-                "framing_610_oc"
-              ],
+              "value": ["fully_embedded", "spot_bonded", "framing_406_oc", "framing_610_oc"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2669,12 +2485,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded",
-                "framing_406_oc",
-                "framing_610_oc"
-              ],
+              "value": ["fully_embedded", "spot_bonded", "framing_406_oc", "framing_610_oc"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2744,11 +2555,7 @@
           "attributes": [
             {
               "key": "allowed_mountings",
-              "value": [
-                "fully_embedded",
-                "spot_bonded",
-                "framing_406_oc"
-              ],
+              "value": ["fully_embedded", "spot_bonded", "framing_406_oc"],
               "status": "ai_extracted",
               "source": {
                 "document": "kerdi-board-tds",
@@ -2769,9 +2576,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_drain"
-          ],
+          "value": ["kerdi_drain"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2780,11 +2585,7 @@
         },
         {
           "key": "compatible_shower_bases",
-          "value": [
-            "kerdi_shower_t",
-            "kerdi_shower_ts",
-            "kerdi_shower_tt"
-          ],
+          "value": ["kerdi_shower_t", "kerdi_shower_ts", "kerdi_shower_tt"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2794,9 +2595,7 @@
         },
         {
           "key": "allowed_pipe_connections",
-          "value": [
-            "vertical"
-          ],
+          "value": ["vertical"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2806,9 +2605,7 @@
         },
         {
           "key": "allowed_waste_pipe_sizes",
-          "value": [
-            "nps_2"
-          ],
+          "value": ["nps_2"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2853,9 +2650,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_drain"
-          ],
+          "value": ["kerdi_drain"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2864,11 +2659,7 @@
         },
         {
           "key": "compatible_shower_bases",
-          "value": [
-            "kerdi_shower_t",
-            "kerdi_shower_ts",
-            "kerdi_shower_tt"
-          ],
+          "value": ["kerdi_shower_t", "kerdi_shower_ts", "kerdi_shower_tt"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2877,9 +2668,7 @@
         },
         {
           "key": "allowed_pipe_connections",
-          "value": [
-            "vertical"
-          ],
+          "value": ["vertical"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2889,10 +2678,7 @@
         },
         {
           "key": "allowed_waste_pipe_sizes",
-          "value": [
-            "nps_2",
-            "nps_3"
-          ],
+          "value": ["nps_2", "nps_3"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2952,9 +2738,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_drain"
-          ],
+          "value": ["kerdi_drain"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2979,9 +2763,7 @@
         },
         {
           "key": "allowed_pipe_connections",
-          "value": [
-            "horizontal"
-          ],
+          "value": ["horizontal"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -2991,9 +2773,7 @@
         },
         {
           "key": "allowed_waste_pipe_sizes",
-          "value": [
-            "nps_2"
-          ],
+          "value": ["nps_2"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3044,9 +2824,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_line"
-          ],
+          "value": ["kerdi_line"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3055,10 +2833,7 @@
         },
         {
           "key": "compatible_shower_bases",
-          "value": [
-            "kerdi_shower_lt",
-            "kerdi_shower_lts"
-          ],
+          "value": ["kerdi_shower_lt", "kerdi_shower_lts"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3068,9 +2843,7 @@
         },
         {
           "key": "allowed_pipe_connections",
-          "value": [
-            "vertical"
-          ],
+          "value": ["vertical"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3080,9 +2853,7 @@
         },
         {
           "key": "allowed_waste_pipe_sizes",
-          "value": [
-            "nps_2"
-          ],
+          "value": ["nps_2"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3226,9 +2997,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_line"
-          ],
+          "value": ["kerdi_line"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3237,10 +3006,7 @@
         },
         {
           "key": "compatible_shower_bases",
-          "value": [
-            "kerdi_shower_lt",
-            "kerdi_shower_lts"
-          ],
+          "value": ["kerdi_shower_lt", "kerdi_shower_lts"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3250,9 +3016,7 @@
         },
         {
           "key": "allowed_pipe_connections",
-          "value": [
-            "vertical"
-          ],
+          "value": ["vertical"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3262,9 +3026,7 @@
         },
         {
           "key": "allowed_waste_pipe_sizes",
-          "value": [
-            "nps_2"
-          ],
+          "value": ["nps_2"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3407,9 +3169,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_drain"
-          ],
+          "value": ["kerdi_drain"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3509,9 +3269,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_drain"
-          ],
+          "value": ["kerdi_drain"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3575,9 +3333,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_drain"
-          ],
+          "value": ["kerdi_drain"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3687,9 +3443,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_line"
-          ],
+          "value": ["kerdi_line"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3771,9 +3525,7 @@
       "attributes": [
         {
           "key": "compatible_drain_systems",
-          "value": [
-            "kerdi_line"
-          ],
+          "value": ["kerdi_line"],
           "status": "ai_extracted",
           "source": {
             "document": "shower-data-sheet",
@@ -3975,12 +3727,7 @@
         },
         {
           "key": "compatible_bonding_mortars",
-          "value": [
-            "schluter_set",
-            "schluter_all_set",
-            "schluter_fast_set",
-            "unmodified_thinset"
-          ],
+          "value": ["schluter_set", "schluter_all_set", "schluter_fast_set", "unmodified_thinset"],
           "status": "ai_extracted",
           "source": {
             "document": "kerdi-tds",
@@ -4374,9 +4121,7 @@
             },
             "preview": {
               "verdict": "unknown",
-              "missing": [
-                "underlayment_thickness_mm"
-              ]
+              "missing": ["underlayment_thickness_mm"]
             }
           }
         },
@@ -4616,11 +4361,8 @@
           "answers": [
             {
               "label": "The floor",
-              "buildups": [
-                "wet-floor-wood",
-                "wet-floor-cement-board",
-                "wet-floor-mapeguard"
-              ]
+              "buildups": ["wet-floor-wood", "wet-floor-cement-board", "wet-floor-mapeguard"],
+              "items": []
             },
             {
               "label": "The shower",
@@ -4629,14 +4371,28 @@
                 "tiled-wet-wall",
                 "tiled-wall-cement-board",
                 "tiled-wall-mapeguard"
-              ]
+              ],
+              "items": ["shower_glass_panel", "shower_valve", "rain_shower_head", "linear_drain"]
             },
             {
               "label": "Walls and ceiling outside the shower",
-              "buildups": [
-                "painted-moisture-wall",
-                "painted-moisture-ceiling"
+              "buildups": ["painted-moisture-wall", "painted-moisture-ceiling"],
+              "items": ["bathroom_mirror", "towel_bar", "bathroom_exhaust_fan"]
+            },
+            {
+              "label": "The fixtures and vanity",
+              "buildups": [],
+              "items": [
+                "bathroom_vanity",
+                "vanity_top",
+                "bathroom_faucet",
+                "bathroom_mirror",
+                "toilet",
+                "towel_bar"
               ]
+            },
+            {
+              "label": "The whole bathroom"
             }
           ]
         }
@@ -4645,68 +4401,49 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "who",
           "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
-          "sources": [
-            "rbq-own-house",
-            "caa-licences"
-          ],
+          "sources": ["rbq-own-house", "caa-licences"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.",
-          "sources": [
-            "qc-plumbing-2020"
-          ],
+          "sources": ["qc-plumbing-2020"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
-          "sources": [
-            "rbq-electricity-2026",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-electricity-2026", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         }
@@ -4742,18 +4479,29 @@
           "answers": [
             {
               "label": "The floor",
-              "buildups": [
-                "tiled-floor-wood",
-                "dry-floor-wood"
-              ]
+              "buildups": ["tiled-floor-wood", "dry-floor-wood"],
+              "items": []
             },
             {
               "label": "Walls and ceiling",
-              "buildups": [
-                "painted-wall",
-                "painted-moisture-wall",
-                "painted-ceiling"
+              "buildups": ["painted-wall", "painted-moisture-wall", "painted-ceiling"],
+              "items": []
+            },
+            {
+              "label": "Cabinets, counter and sink",
+              "buildups": [],
+              "items": [
+                "base_cabinet",
+                "wall_cabinet",
+                "countertop",
+                "cabinet_pull",
+                "kitchen_sink",
+                "kitchen_faucet",
+                "range_hood"
               ]
+            },
+            {
+              "label": "The whole kitchen"
             }
           ]
         }
@@ -4762,76 +4510,55 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "who",
           "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
-          "sources": [
-            "rbq-own-house",
-            "caa-licences"
-          ],
+          "sources": ["rbq-own-house", "caa-licences"],
           "status": "ai_extracted"
         },
         {
           "kind": "who",
           "text": "Gas appliances and piping must be installed by a contractor holding the right licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.",
-          "sources": [
-            "qc-plumbing-2020"
-          ],
+          "sources": ["qc-plumbing-2020"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
-          "sources": [
-            "rbq-electricity-2026",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-electricity-2026", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         }
@@ -4844,11 +4571,7 @@
       "owner": "partly",
       "module": "living",
       "materials": {
-        "buildups": [
-          "dry-floor-wood",
-          "painted-wall",
-          "painted-ceiling"
-        ],
+        "buildups": ["dry-floor-wood", "painted-wall", "painted-ceiling"],
         "items": [
           "interior_door",
           "door_lever",
@@ -4862,16 +4585,21 @@
           "answers": [
             {
               "label": "The floor",
-              "buildups": [
-                "dry-floor-wood"
-              ]
+              "buildups": ["dry-floor-wood"],
+              "items": ["baseboard"]
             },
             {
               "label": "Walls and ceiling",
-              "buildups": [
-                "painted-wall",
-                "painted-ceiling"
-              ]
+              "buildups": ["painted-wall", "painted-ceiling"],
+              "items": []
+            },
+            {
+              "label": "Doors and trim",
+              "buildups": [],
+              "items": ["interior_door", "door_lever", "door_casing", "baseboard"]
+            },
+            {
+              "label": "The whole room"
             }
           ]
         }
@@ -4880,52 +4608,37 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "who",
           "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
-          "sources": [
-            "rbq-own-house",
-            "caa-licences"
-          ],
+          "sources": ["rbq-own-house", "caa-licences"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
-          "sources": [
-            "rbq-electricity-2026",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-electricity-2026", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         }
@@ -4937,11 +4650,7 @@
       "summary": "Foundation wall and slab insulation, framing, finishes and drainage.",
       "owner": "partly",
       "materials": {
-        "buildups": [
-          "basement-wall-foam",
-          "basement-floor-dimpled",
-          "painted-ceiling"
-        ],
+        "buildups": ["basement-wall-foam", "basement-floor-dimpled", "painted-ceiling"],
         "items": [
           "rigid_foam_board",
           "mineral_wool_batt",
@@ -4966,19 +4675,11 @@
           "answers": [
             {
               "label": "No, it stays dry",
-              "buildups": [
-                "basement-wall-foam",
-                "basement-floor-dimpled",
-                "painted-ceiling"
-              ]
+              "buildups": ["basement-wall-foam", "basement-floor-dimpled", "painted-ceiling"]
             },
             {
               "label": "Yes, damp or water",
-              "buildups": [
-                "basement-wall-foam",
-                "basement-floor-dimpled",
-                "painted-ceiling"
-              ],
+              "buildups": ["basement-wall-foam", "basement-floor-dimpled", "painted-ceiling"],
               "note": "Find and fix where the water comes from before you finish the basement: the slope of the ground, the gutters and downspouts, cracks in the wall, the sump pump. A finished wall hides water damage until it is costly to repair."
             }
           ]
@@ -4988,101 +4689,74 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "who",
           "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
-          "sources": [
-            "rbq-own-house",
-            "caa-licences"
-          ],
+          "sources": ["rbq-own-house", "caa-licences"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.",
-          "sources": [
-            "rbq-part11"
-          ],
+          "sources": ["rbq-part11"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.",
-          "sources": [
-            "qc-plumbing-2020"
-          ],
+          "sources": ["qc-plumbing-2020"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
-          "sources": [
-            "rbq-electricity-2026",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-electricity-2026", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         },
         {
           "kind": "grant",
           "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         },
         {
           "kind": "grant",
           "text": "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         },
         {
           "kind": "grant",
           "text": "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         }
       ]
@@ -5093,10 +4767,7 @@
       "summary": "Attic insulation and ventilation, the roof deck, roofing and flashing.",
       "owner": "yes",
       "materials": {
-        "buildups": [
-          "attic-floor-loose-fill",
-          "asphalt-roof"
-        ],
+        "buildups": ["attic-floor-loose-fill", "asphalt-roof"],
         "items": [
           "loose_fill_insulation",
           "rafter_vent",
@@ -5115,9 +4786,7 @@
           "answers": [
             {
               "label": "The attic insulation",
-              "buildups": [
-                "attic-floor-loose-fill"
-              ],
+              "buildups": ["attic-floor-loose-fill"],
               "items": [
                 "loose_fill_insulation",
                 "rafter_vent",
@@ -5127,9 +4796,7 @@
             },
             {
               "label": "The roof covering",
-              "buildups": [
-                "asphalt-roof"
-              ],
+              "buildups": ["asphalt-roof"],
               "items": [
                 "roof_vent",
                 "roofing_underlayment",
@@ -5143,10 +4810,7 @@
             },
             {
               "label": "Both",
-              "buildups": [
-                "attic-floor-loose-fill",
-                "asphalt-roof"
-              ]
+              "buildups": ["attic-floor-loose-fill", "asphalt-roof"]
             }
           ]
         }
@@ -5155,76 +4819,57 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.",
-          "sources": [
-            "rbq-part11"
-          ],
+          "sources": ["rbq-part11"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         },
         {
           "kind": "grant",
           "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         },
         {
           "kind": "grant",
           "text": "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         },
         {
           "kind": "grant",
           "text": "Rénoclimat range for attic or roof insulation: $50 to $1,500.",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         }
       ]
@@ -5235,9 +4880,7 @@
       "summary": "Wall insulation, the air barrier, the rainscreen, cladding and flashing.",
       "owner": "yes",
       "materials": {
-        "buildups": [
-          "exterior-wall-rainscreen"
-        ],
+        "buildups": ["exterior-wall-rainscreen"],
         "items": [
           "exterior_insulation_board",
           "housewrap",
@@ -5285,67 +4928,50 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.",
-          "sources": [
-            "rbq-part11"
-          ],
+          "sources": ["rbq-part11"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         },
         {
           "kind": "grant",
           "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         },
         {
           "kind": "grant",
           "text": "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         },
         {
           "kind": "grant",
           "text": "Rénoclimat range for exterior wall insulation: $450 to $3,750.",
-          "sources": [
-            "renoclimat-insulation"
-          ],
+          "sources": ["renoclimat-insulation"],
           "status": "ai_extracted"
         }
       ]
@@ -5356,9 +4982,7 @@
       "summary": "Replacing windows and exterior doors, their installation and trim.",
       "owner": "yes",
       "materials": {
-        "buildups": [
-          "window-install"
-        ],
+        "buildups": ["window-install"],
         "items": [
           "window",
           "window_sill",
@@ -5378,9 +5002,7 @@
           "answers": [
             {
               "label": "A window",
-              "buildups": [
-                "window-install"
-              ],
+              "buildups": ["window-install"],
               "items": [
                 "window",
                 "window_sill",
@@ -5407,12 +5029,7 @@
             {
               "label": "An interior door",
               "buildups": [],
-              "items": [
-                "interior_door",
-                "door_lever",
-                "door_casing",
-                "shims"
-              ]
+              "items": ["interior_door", "door_lever", "door_casing", "shims"]
             }
           ]
         }
@@ -5421,42 +5038,31 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.",
-          "sources": [
-            "rbq-part11"
-          ],
+          "sources": ["rbq-part11"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         }
@@ -5468,11 +5074,7 @@
       "summary": "Subfloor levelling, underlayment and floor coverings in any room.",
       "owner": "yes",
       "materials": {
-        "buildups": [
-          "dry-floor-wood",
-          "tiled-floor-wood",
-          "wet-floor-wood"
-        ],
+        "buildups": ["dry-floor-wood", "tiled-floor-wood", "wet-floor-wood"],
         "items": [
           "baseboard",
           "quarter_round",
@@ -5485,17 +5087,12 @@
           "answers": [
             {
               "label": "Yes, it gets wet",
-              "buildups": [
-                "wet-floor-wood"
-              ],
+              "buildups": ["wet-floor-wood"],
               "note": "A wet floor needs a waterproofed build-up; the bathroom planner offers more of them."
             },
             {
               "label": "No, it stays dry",
-              "buildups": [
-                "dry-floor-wood",
-                "tiled-floor-wood"
-              ]
+              "buildups": ["dry-floor-wood", "tiled-floor-wood"]
             }
           ]
         }
@@ -5504,34 +5101,25 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         }
@@ -5560,35 +5148,25 @@
         {
           "kind": "who",
           "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
-          "sources": [
-            "rbq-own-house",
-            "caa-licences"
-          ],
+          "sources": ["rbq-own-house", "caa-licences"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
-          "sources": [
-            "rbq-electricity-2026",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-electricity-2026", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         }
@@ -5661,34 +5239,25 @@
         {
           "kind": "who",
           "text": "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.",
-          "sources": [
-            "rbq-own-house",
-            "caa-licences"
-          ],
+          "sources": ["rbq-own-house", "caa-licences"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.",
-          "sources": [
-            "qc-plumbing-2020"
-          ],
+          "sources": ["qc-plumbing-2020"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         }
@@ -5716,76 +5285,55 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "who",
           "text": "Refrigerant is sold only to holders of the environmental qualification attestation, so charging, line sets and repairs of a heat pump go to a qualified technician.",
-          "sources": [
-            "qc-halocarbons"
-          ],
+          "sources": ["qc-halocarbons"],
           "status": "ai_extracted"
         },
         {
           "kind": "who",
           "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
-          "sources": [
-            "rbq-own-house",
-            "caa-licences"
-          ],
+          "sources": ["rbq-own-house", "caa-licences"],
           "status": "ai_extracted"
         },
         {
           "kind": "who",
           "text": "Gas appliances and piping must be installed by a contractor holding the right licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
-          "sources": [
-            "rbq-electricity-2026",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-electricity-2026", "rbq-transition-2026"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.",
-          "sources": [
-            "qc-halocarbons"
-          ],
+          "sources": ["qc-halocarbons"],
           "status": "ai_extracted"
         },
         {
           "kind": "hazard",
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
-          "sources": [
-            "qc-asbestos"
-          ],
+          "sources": ["qc-asbestos"],
           "status": "ai_extracted",
           "builtBefore": 1990
         }
@@ -5797,9 +5345,7 @@
       "summary": "Porches, balconies, exterior steps, guards and concrete repairs.",
       "owner": "yes",
       "materials": {
-        "buildups": [
-          "wood-deck"
-        ],
+        "buildups": ["wood-deck"],
         "items": [
           "pressure_treated_lumber",
           "deck_board",
@@ -5816,9 +5362,7 @@
           "answers": [
             {
               "label": "A deck",
-              "buildups": [
-                "wood-deck"
-              ],
+              "buildups": ["wood-deck"],
               "items": [
                 "pressure_treated_lumber",
                 "deck_board",
@@ -5832,9 +5376,7 @@
             {
               "label": "Concrete steps",
               "buildups": [],
-              "items": [
-                "concrete_repair_mortar"
-              ]
+              "items": ["concrete_repair_mortar"]
             }
           ]
         }
@@ -5843,26 +5385,19 @@
         {
           "kind": "who",
           "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
-          "sources": [
-            "rbq-own-house"
-          ],
+          "sources": ["rbq-own-house"],
           "status": "ai_extracted"
         },
         {
           "kind": "permit",
           "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
-          "sources": [
-            "mtl-interior"
-          ],
+          "sources": ["mtl-interior"],
           "status": "ai_extracted"
         },
         {
           "kind": "code",
           "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
-          "sources": [
-            "rbq-building-2025",
-            "rbq-transition-2026"
-          ],
+          "sources": ["rbq-building-2025", "rbq-transition-2026"],
           "status": "ai_extracted"
         }
       ]
@@ -5873,10 +5408,7 @@
       "id": "9.32.3.7.(4)",
       "document": "qc-building-2020",
       "page": 1072,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "A bathroom fan exhausts at least 25 L/s.",
       "status": "ai_extracted",
@@ -5887,10 +5419,7 @@
       "id": "9.32.3.7.(6)",
       "document": "qc-building-2020",
       "page": 1072,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "The fan has a manual switch in the room it serves.",
       "status": "ai_extracted"
@@ -5899,10 +5428,7 @@
       "id": "Table 9.32.3.10.-B",
       "document": "qc-building-2020",
       "page": 1074,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "A bathroom fan is no louder than 3.5 sones.",
       "status": "ai_extracted",
@@ -5913,303 +5439,52 @@
       "id": "Table 9.32.3.11.-A",
       "document": "qc-building-2020",
       "page": 1075,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "The duct is short enough for its diameter and the fan's pressure.",
       "status": "ai_extracted",
       "table": {
-        "columns": [
-          7.0,
-          15.0,
-          25.0,
-          35.0,
-          50.0,
-          75.0,
-          100.0
-        ],
+        "columns": [7.0, 15.0, 25.0, 35.0, 50.0, 75.0, 100.0],
         "rows": {
           "25": {
-            "75": [
-              6.0,
-              1.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0
-            ],
-            "100": [
-              25.0,
-              6.0,
-              2.0,
-              1.0,
-              0.0,
-              0.0,
-              0.0
-            ],
-            "125": [
-              60.0,
-              17.0,
-              6.0,
-              3.0,
-              1.0,
-              0.0,
-              0.0
-            ],
-            "150": [
-              60.0,
-              42.0,
-              16.0,
-              8.0,
-              4.0,
-              2.0,
-              1.0
-            ],
-            "175": [
-              60.0,
-              60.0,
-              34.0,
-              18.0,
-              9.0,
-              4.0,
-              2.0
-            ],
-            "200": [
-              60.0,
-              60.0,
-              60.0,
-              35.0,
-              18.0,
-              8.0,
-              5.0
-            ]
+            "75": [6.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+            "100": [25.0, 6.0, 2.0, 1.0, 0.0, 0.0, 0.0],
+            "125": [60.0, 17.0, 6.0, 3.0, 1.0, 0.0, 0.0],
+            "150": [60.0, 42.0, 16.0, 8.0, 4.0, 2.0, 1.0],
+            "175": [60.0, 60.0, 34.0, 18.0, 9.0, 4.0, 2.0],
+            "200": [60.0, 60.0, 60.0, 35.0, 18.0, 8.0, 5.0]
           },
           "50": {
-            "75": [
-              16.0,
-              4.0,
-              1.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0
-            ],
-            "100": [
-              60.0,
-              16.0,
-              6.0,
-              3.0,
-              1.0,
-              0.0,
-              0.0
-            ],
-            "125": [
-              60.0,
-              47.0,
-              18.0,
-              9.0,
-              5.0,
-              2.0,
-              1.0
-            ],
-            "150": [
-              60.0,
-              60.0,
-              44.0,
-              23.0,
-              12.0,
-              5.0,
-              3.0
-            ],
-            "175": [
-              60.0,
-              60.0,
-              60.0,
-              49.0,
-              25.0,
-              12.0,
-              7.0
-            ],
-            "200": [
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              48.0,
-              22.0,
-              13.0
-            ]
+            "75": [16.0, 4.0, 1.0, 0.0, 0.0, 0.0, 0.0],
+            "100": [60.0, 16.0, 6.0, 3.0, 1.0, 0.0, 0.0],
+            "125": [60.0, 47.0, 18.0, 9.0, 5.0, 2.0, 1.0],
+            "150": [60.0, 60.0, 44.0, 23.0, 12.0, 5.0, 3.0],
+            "175": [60.0, 60.0, 60.0, 49.0, 25.0, 12.0, 7.0],
+            "200": [60.0, 60.0, 60.0, 60.0, 48.0, 22.0, 13.0]
           },
           "62.5": {
-            "75": [
-              22.0,
-              5.0,
-              2.0,
-              1.0,
-              0.0,
-              0.0,
-              0.0
-            ],
-            "100": [
-              60.0,
-              21.0,
-              8.0,
-              4.0,
-              2.0,
-              1.0,
-              0.0
-            ],
-            "125": [
-              60.0,
-              60.0,
-              24.0,
-              12.0,
-              6.0,
-              3.0,
-              1.0
-            ],
-            "150": [
-              60.0,
-              60.0,
-              58.0,
-              31.0,
-              15.0,
-              7.0,
-              4.0
-            ],
-            "175": [
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              33.0,
-              15.0,
-              9.0
-            ],
-            "200": [
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              29.0,
-              17.0
-            ]
+            "75": [22.0, 5.0, 2.0, 1.0, 0.0, 0.0, 0.0],
+            "100": [60.0, 21.0, 8.0, 4.0, 2.0, 1.0, 0.0],
+            "125": [60.0, 60.0, 24.0, 12.0, 6.0, 3.0, 1.0],
+            "150": [60.0, 60.0, 58.0, 31.0, 15.0, 7.0, 4.0],
+            "175": [60.0, 60.0, 60.0, 60.0, 33.0, 15.0, 9.0],
+            "200": [60.0, 60.0, 60.0, 60.0, 60.0, 29.0, 17.0]
           },
           "100": {
-            "75": [
-              38.0,
-              9.0,
-              3.0,
-              1.0,
-              0.0,
-              0.0,
-              0.0
-            ],
-            "100": [
-              60.0,
-              36.0,
-              14.0,
-              7.0,
-              3.0,
-              1.0,
-              1.0
-            ],
-            "125": [
-              60.0,
-              60.0,
-              41.0,
-              22.0,
-              11.0,
-              5.0,
-              3.0
-            ],
-            "150": [
-              60.0,
-              60.0,
-              60.0,
-              53.0,
-              27.0,
-              12.0,
-              7.0
-            ],
-            "175": [
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              57.0,
-              27.0,
-              15.0
-            ],
-            "200": [
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              51.0,
-              30.0
-            ]
+            "75": [38.0, 9.0, 3.0, 1.0, 0.0, 0.0, 0.0],
+            "100": [60.0, 36.0, 14.0, 7.0, 3.0, 1.0, 1.0],
+            "125": [60.0, 60.0, 41.0, 22.0, 11.0, 5.0, 3.0],
+            "150": [60.0, 60.0, 60.0, 53.0, 27.0, 12.0, 7.0],
+            "175": [60.0, 60.0, 60.0, 60.0, 57.0, 27.0, 15.0],
+            "200": [60.0, 60.0, 60.0, 60.0, 60.0, 51.0, 30.0]
           },
           "150": {
-            "75": [
-              59.0,
-              14.0,
-              5.0,
-              2.0,
-              1.0,
-              0.0,
-              0.0
-            ],
-            "100": [
-              60.0,
-              57.0,
-              22.0,
-              11.0,
-              6.0,
-              2.0,
-              1.0
-            ],
-            "125": [
-              60.0,
-              60.0,
-              60.0,
-              34.0,
-              17.0,
-              8.0,
-              4.0
-            ],
-            "150": [
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              42.0,
-              20.0,
-              11.0
-            ],
-            "175": [
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              42.0,
-              24.0
-            ],
-            "200": [
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              60.0,
-              46.0
-            ]
+            "75": [59.0, 14.0, 5.0, 2.0, 1.0, 0.0, 0.0],
+            "100": [60.0, 57.0, 22.0, 11.0, 6.0, 2.0, 1.0],
+            "125": [60.0, 60.0, 60.0, 34.0, 17.0, 8.0, 4.0],
+            "150": [60.0, 60.0, 60.0, 60.0, 42.0, 20.0, 11.0],
+            "175": [60.0, 60.0, 60.0, 60.0, 60.0, 42.0, 24.0],
+            "200": [60.0, 60.0, 60.0, 60.0, 60.0, 60.0, 46.0]
           }
         }
       }
@@ -6218,10 +5493,7 @@
       "id": "9.32.3.11.(2)",
       "document": "qc-building-2020",
       "page": 1075,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "The duct ends outdoors, not in the attic or another closed space.",
       "status": "ai_extracted"
@@ -6230,10 +5502,7 @@
       "id": "9.32.3.11.(3)",
       "document": "qc-building-2020",
       "page": 1075,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "A duct through unheated space is insulated to at least RSI 0.74.",
       "status": "ai_extracted",
@@ -6244,10 +5513,7 @@
       "id": "9.32.3.13.(4)",
       "document": "qc-building-2020",
       "page": 1077,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "The outlet is at least 1.8 m from any air intake.",
       "status": "ai_extracted",
@@ -6258,10 +5524,7 @@
       "id": "9.32.3.13.(5)",
       "document": "qc-building-2020",
       "page": 1077,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "The outlet is not in a vented soffit.",
       "status": "ai_extracted"
@@ -6270,10 +5533,7 @@
       "id": "9.32.3.13.(8)",
       "document": "qc-building-2020",
       "page": 1078,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "The outlet is at least 100 mm above the ground.",
       "status": "ai_extracted",
@@ -6284,10 +5544,7 @@
       "id": "9.32.3.13.(11)",
       "document": "qc-building-2020",
       "page": 1078,
-      "areas": [
-        "bathroom",
-        "heating-ventilation"
-      ],
+      "areas": ["bathroom", "heating-ventilation"],
       "check": "ventilation",
       "text": "The outlet has a backdraft damper.",
       "status": "ai_extracted"
@@ -6296,10 +5553,7 @@
       "id": "9.34.2.1.(1)",
       "document": "qc-building-2020",
       "page": 1089,
-      "areas": [
-        "bathroom",
-        "electrical"
-      ],
+      "areas": ["bathroom", "electrical"],
       "check": "lighting",
       "text": "Every entrance has an outdoor light switched from inside.",
       "status": "ai_extracted"
@@ -6308,10 +5562,7 @@
       "id": "9.34.2.2.(1)",
       "document": "qc-building-2020",
       "page": 1089,
-      "areas": [
-        "bathroom",
-        "electrical"
-      ],
+      "areas": ["bathroom", "electrical"],
       "check": "lighting",
       "text": "Every room has a light fixture controlled by a wall switch.",
       "status": "ai_extracted"
@@ -6320,10 +5571,7 @@
       "id": "Table 2.3.4.5",
       "document": "qc-plumbing-2020",
       "page": 112,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "Horizontal pipes are supported often enough for their material.",
       "status": "ai_extracted"
@@ -6332,10 +5580,7 @@
       "id": "2.4.8.1.(1)",
       "document": "qc-plumbing-2020",
       "page": 124,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "Drains of NPS 3 or less fall at least 1 in 50.",
       "status": "ai_extracted"
@@ -6344,10 +5589,7 @@
       "id": "Table 2.4.9.3",
       "document": "qc-plumbing-2020",
       "page": 125,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "Each fixture drains through a pipe at least as large as the table asks.",
       "status": "ai_extracted",
@@ -6362,10 +5604,7 @@
       "id": "2.5.2.1.(1)(b)",
       "document": "qc-plumbing-2020",
       "page": 131,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A wet-vented stack serves no more than 2 toilets.",
       "status": "ai_extracted"
@@ -6374,10 +5613,7 @@
       "id": "2.5.2.1.(1)(d)",
       "document": "qc-plumbing-2020",
       "page": 131,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "Toilets join a wet-vented stack below every other fixture.",
       "status": "ai_extracted"
@@ -6386,10 +5622,7 @@
       "id": "2.5.6.3.(1)(a)",
       "document": "qc-plumbing-2020",
       "page": 134,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A trap arm is at least twice as long as the trap is wide.",
       "status": "ai_extracted"
@@ -6398,10 +5631,7 @@
       "id": "2.5.6.3.(1)(b)",
       "document": "qc-plumbing-2020",
       "page": 134,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A trap arm falls no more than its own diameter.",
       "status": "ai_extracted"
@@ -6410,10 +5640,7 @@
       "id": "2.5.6.3.(1)(c)",
       "document": "qc-plumbing-2020",
       "page": 134,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A trap arm turns no more than 135 degrees in all.",
       "status": "ai_extracted"
@@ -6422,10 +5649,7 @@
       "id": "2.5.6.3.(2)",
       "document": "qc-plumbing-2020",
       "page": 134,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A toilet's trap arm turns no more than 225 degrees in all.",
       "status": "ai_extracted"
@@ -6434,10 +5658,7 @@
       "id": "2.5.6.3.(3)",
       "document": "qc-plumbing-2020",
       "page": 134,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A toilet's vent is no more than 1 m down and 3 m across from it.",
       "status": "ai_extracted"
@@ -6446,10 +5667,7 @@
       "id": "Table 2.5.6.3",
       "document": "qc-plumbing-2020",
       "page": 135,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A trap arm is no longer than the table allows for its size.",
       "status": "ai_extracted",
@@ -6466,10 +5684,7 @@
       "id": "2.5.6.4.(1)",
       "document": "qc-plumbing-2020",
       "page": 135,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A separate vent rises above the fixture's flood level rim.",
       "status": "ai_extracted"
@@ -6478,10 +5693,7 @@
       "id": "Table 2.5.8.1.-A",
       "document": "qc-plumbing-2020",
       "page": 137,
-      "areas": [
-        "bathroom",
-        "plumbing"
-      ],
+      "areas": ["bathroom", "plumbing"],
       "check": "plumbing",
       "text": "A wet vent carries no more fixture units than its size allows.",
       "status": "ai_extracted",
@@ -8621,17 +7833,9 @@
   ],
   "surfaceBuildups": {
     "bathroom": {
-      "ceiling": [
-        "painted-moisture-ceiling"
-      ],
-      "floor": [
-        "wet-floor-wood",
-        "wet-floor-cement-board",
-        "wet-floor-mapeguard"
-      ],
-      "shower": [
-        "curbless-shower-floor"
-      ],
+      "ceiling": ["painted-moisture-ceiling"],
+      "floor": ["wet-floor-wood", "wet-floor-cement-board", "wet-floor-mapeguard"],
+      "shower": ["curbless-shower-floor"],
       "walls": [
         "tiled-wet-wall",
         "tiled-wall-cement-board",
@@ -8640,36 +7844,20 @@
       ]
     },
     "bedroom": {
-      "floor": [
-        "dry-floor-wood"
-      ],
-      "walls": [
-        "painted-wall"
-      ]
+      "floor": ["dry-floor-wood"],
+      "walls": ["painted-wall"]
     },
     "hallway": {
-      "floor": [
-        "dry-floor-wood"
-      ],
-      "walls": [
-        "painted-wall"
-      ]
+      "floor": ["dry-floor-wood"],
+      "walls": ["painted-wall"]
     },
     "kitchen": {
-      "floor": [
-        "tiled-floor-wood"
-      ],
-      "walls": [
-        "painted-wall"
-      ]
+      "floor": ["tiled-floor-wood"],
+      "walls": ["painted-wall"]
     },
     "living": {
-      "floor": [
-        "dry-floor-wood"
-      ],
-      "walls": [
-        "painted-wall"
-      ]
+      "floor": ["dry-floor-wood"],
+      "walls": ["painted-wall"]
     }
   },
   "items": [
@@ -10496,6 +9684,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Меблева ручка",
+      "Cabinets, counter and sink": "Шафи, стільницю й мийку",
       "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Шафи, стільниці, фартух, мийка, витяжка і підлога.",
       "Canada": "Канада",
       "Canada only; 19 mm is still recommended.": "Лише в Канаді; рекомендовано все ж 19 мм.",
@@ -10565,6 +9754,7 @@
       "Dimpled membrane, dimples down, seams taped": "Профільована мембрана, шипами вниз, шви проклеєні",
       "Door casing": "Лиштва",
       "Door lever": "Дверна ручка",
+      "Doors and trim": "Двері та лиштви",
       "Drain body material": "Матеріал корпусу трапа",
       "Drain placement": "Розташування трапа",
       "Drain system": "Тип трапа",
@@ -10959,6 +10149,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Повітропровід виходить назовні, а не на горище чи в інший закритий простір.",
       "The duct is short enough for its diameter and the fan's pressure.": "Повітропровід досить короткий для свого діаметра й тиску вентилятора.",
       "The fan has a manual switch in the room it serves.": "Вентилятор має ручний вимикач у кімнаті, яку обслуговує.",
+      "The fixtures and vanity": "Сантехнічні прилади й тумбу",
       "The floor": "Підлогу",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пінопластова опора каналу в комплекті виставляє висоту трапа під піддони LT і LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можна клеїти лише на дозволену виробником основу.",
@@ -10983,6 +10174,9 @@
       "The subfloor must be plywood, OSB or concrete.": "Основа має бути з фанери, OSB або бетону.",
       "The thinner subfloor option is allowed in Canada only.": "Варіант із тоншою основою дозволено лише в Канаді.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Піддон розрахований на один тип трапа: T, TS і TT — на точковий KERDI-DRAIN, LT і LTS — на лінійний KERDI-LINE.",
+      "The whole bathroom": "Всю ванну кімнату",
+      "The whole kitchen": "Всю кухню",
+      "The whole room": "Всю кімнату",
       "Thickness": "Товщина",
       "Thin tray with a KERDI-DRAIN point drain": "Тонкий піддон із точковим трапом KERDI-DRAIN",
       "Thin-set mortar": "Клейовий розчин",
@@ -11198,6 +10392,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Мебельная ручка",
+      "Cabinets, counter and sink": "Шкафы, столешницу и мойку",
       "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Шкафы, столешницы, фартук, мойка, вытяжка и пол.",
       "Canada": "Канада",
       "Canada only; 19 mm is still recommended.": "Только в Канаде; рекомендуется всё же 19 мм.",
@@ -11267,6 +10462,7 @@
       "Dimpled membrane, dimples down, seams taped": "Профилированная мембрана, шипами вниз, швы проклеены",
       "Door casing": "Наличник",
       "Door lever": "Дверная ручка",
+      "Doors and trim": "Двери и наличники",
       "Drain body material": "Материал корпуса трапа",
       "Drain placement": "Расположение трапа",
       "Drain system": "Тип трапа",
@@ -11661,6 +10857,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Воздуховод выходит наружу, а не на чердак или в другое закрытое пространство.",
       "The duct is short enough for its diameter and the fan's pressure.": "Воздуховод достаточно короткий для своего диаметра и давления вентилятора.",
       "The fan has a manual switch in the room it serves.": "У вентилятора есть ручной выключатель в комнате, которую он обслуживает.",
+      "The fixtures and vanity": "Сантехнику и тумбу",
       "The floor": "Пол",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пенопластовая опора канала в комплекте выставляет высоту трапа под поддоны LT и LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можно клеить только на допустимое производителем основание.",
@@ -11685,6 +10882,9 @@
       "The subfloor must be plywood, OSB or concrete.": "Основание должно быть из фанеры, OSB или бетона.",
       "The thinner subfloor option is allowed in Canada only.": "Вариант с более тонким основанием разрешён только в Канаде.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Поддон рассчитан на один тип трапа: T, TS и TT — на точечный KERDI-DRAIN, LT и LTS — на линейный KERDI-LINE.",
+      "The whole bathroom": "Всю ванную",
+      "The whole kitchen": "Всю кухню",
+      "The whole room": "Всю комнату",
       "Thickness": "Толщина",
       "Thin tray with a KERDI-DRAIN point drain": "Тонкий поддон с точечным трапом KERDI-DRAIN",
       "Thin-set mortar": "Плиточный клей",
@@ -11900,6 +11100,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Poignée d'armoire",
+      "Cabinets, counter and sink": "Les armoires, le comptoir et l'évier",
       "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Armoires, comptoirs, dosseret, évier, hotte et revêtement de sol.",
       "Canada": "Canada",
       "Canada only; 19 mm is still recommended.": "Au Canada seulement; 19 mm reste recommandé.",
@@ -11969,6 +11170,7 @@
       "Dimpled membrane, dimples down, seams taped": "Membrane à crampons, crampons vers le bas, joints rubanés",
       "Door casing": "Moulure de porte",
       "Door lever": "Poignée de porte",
+      "Doors and trim": "Les portes et les moulures",
       "Drain body material": "Matériau du corps du drain",
       "Drain placement": "Position du drain",
       "Drain system": "Type de drain",
@@ -12363,6 +11565,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Le conduit débouche à l'extérieur, pas dans l'entretoit ni un autre espace fermé.",
       "The duct is short enough for its diameter and the fan's pressure.": "Le conduit est assez court pour son diamètre et la pression du ventilateur.",
       "The fan has a manual switch in the room it serves.": "Le ventilateur a un interrupteur manuel dans la pièce qu'il dessert.",
+      "The fixtures and vanity": "Les appareils et le meuble-lavabo",
       "The floor": "Le plancher",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Le support de canal en mousse inclus règle la hauteur du drain pour les receveurs LT et LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "La membrane ne peut être collée que sur un support admis par le fabricant.",
@@ -12387,6 +11590,9 @@
       "The subfloor must be plywood, OSB or concrete.": "Le sous-plancher doit être en contreplaqué, en OSB ou en béton.",
       "The thinner subfloor option is allowed in Canada only.": "L'option de sous-plancher plus mince n'est permise qu'au Canada.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Le receveur est conçu pour un seul type de drain : T, TS et TT reçoivent le drain ponctuel KERDI-DRAIN, LT et LTS le drain linéaire KERDI-LINE.",
+      "The whole bathroom": "Toute la salle de bain",
+      "The whole kitchen": "Toute la cuisine",
+      "The whole room": "Toute la pièce",
       "Thickness": "Épaisseur",
       "Thin tray with a KERDI-DRAIN point drain": "Receveur mince avec drain ponctuel KERDI-DRAIN",
       "Thin-set mortar": "Mortier-colle",

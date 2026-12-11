@@ -155,7 +155,7 @@ def test_an_answer_may_pick_items_but_not_nothing() -> None:
     AreaMaterials.model_validate({"items": ["i", "j"], "choice": pipes})
     with pytest.raises(ValidationError, match="items the area lacks"):
         AreaMaterials.model_validate({"items": ["i"], "choice": pipes})
-    empty = choice({"label": "A"}, {"label": "B", "items": ["i"]})
+    empty = choice({"label": "A", "buildups": [], "items": []}, {"label": "B", "items": ["i"]})
     with pytest.raises(ValidationError, match="neither"):
         AreaMaterials.model_validate({"items": ["i"], "choice": empty})
 
@@ -169,9 +169,23 @@ def test_an_answer_may_keep_no_build_ups() -> None:
     )
     assert materials.choice is not None
     assert [a.buildups for a in materials.choice.answers] == [["w"], []]
-    nothing = {"question": "Q?", "answers": [{"label": "A", "buildups": []}, window]}
+    nothing = {"question": "Q?", "answers": [{"label": "A", "buildups": [], "items": []}, window]}
     with pytest.raises(ValidationError, match="neither"):
         AreaMaterials.model_validate({"buildups": ["w"], "items": ["i"], "choice": nothing})
+
+
+def test_an_answer_may_keep_no_items_or_everything() -> None:
+    floor = {"label": "Floor", "buildups": ["f"], "items": []}
+    whole = {"label": "Whole room"}
+    question = {"question": "Q?", "answers": [floor, whole]}
+    materials = AreaMaterials.model_validate(
+        {"buildups": ["f"], "items": ["i"], "choice": question}
+    )
+    assert materials.choice is not None
+    assert [(a.buildups, a.items) for a in materials.choice.answers] == [
+        (["f"], []),
+        (None, None),
+    ]
 
 
 def test_the_snapshot_carries_each_areas_question() -> None:

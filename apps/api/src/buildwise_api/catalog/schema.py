@@ -462,17 +462,19 @@ class MaterialAnswer(_Strict):
     """One answer to an area's question, and the build-ups and items that fit it.
 
     Leaving out ``buildups`` keeps all of the area's build-ups, and ``buildups: []``
-    keeps none (a door needs no wall build-up). An empty ``items`` keeps all items."""
+    keeps none (a door needs no wall build-up). ``items`` works the same way: left
+    out, all items; ``items: []``, none (a floor alone needs no vanity). An answer
+    that leaves out both keeps everything, as for "the whole room"."""
 
     label: str
     buildups: list[str] | None = None
-    items: list[str] = []
+    items: list[str] | None = None
     note: str | None = None
     """Advice that comes with this answer, such as what to fix first."""
 
     @model_validator(mode="after")
     def _picks_something(self) -> Self:
-        if not self.buildups and not self.items:
+        if self.buildups == [] and self.items == []:
             raise ValueError(f"answer {self.label!r} picks neither build-ups nor items")
         return self
 
@@ -506,7 +508,7 @@ class AreaMaterials(_Strict):
             extra = set(answer.buildups or []) - set(self.buildups)
             if extra:
                 raise ValueError(f"answer {answer.label!r} picks build-ups the area lacks: {extra}")
-            extra = set(answer.items) - set(self.items)
+            extra = set(answer.items or []) - set(self.items)
             if extra:
                 raise ValueError(f"answer {answer.label!r} picks items the area lacks: {extra}")
         return self
