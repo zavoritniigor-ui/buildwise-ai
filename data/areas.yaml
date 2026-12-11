@@ -220,6 +220,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/deposer-des-objets-lecocentre
     retrieved_on: 2026-12-11
+  - id: ca-greener-homes
+    title: Canada Greener Homes Initiative
+    publisher: Government of Canada
+    url: https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative.html
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -262,6 +267,11 @@ shared:
     kind: waste
     text: "Leftover paint, stain, solvents and other household hazardous products go to an ecocentre too, in their original labelled containers; liquids are taken in containers of 20 litres or less."
     sources: [mtl-ecocentre]
+    status: ai_extracted
+  - &grant-federal-closed
+    kind: grant
+    text: "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026."
+    sources: [ca-greener-homes]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -582,6 +592,7 @@ areas:
         status: ai_extracted
       - *grant-air-sealing
       - *grant-renoplex
+      - *grant-federal-closed
       - *check-licence
       - *written-contract
       - *permit-street
@@ -653,6 +664,7 @@ areas:
         status: ai_extracted
         until: 2027-03-01
       - *grant-air-sealing
+      - *grant-federal-closed
       - *check-licence
       - *written-contract
       - *permit-street
@@ -715,6 +727,7 @@ areas:
         sources: [renoclimat-insulation]
         status: ai_extracted
       - *grant-air-sealing
+      - *grant-federal-closed
       - *check-licence
       - *written-contract
       - *permit-street
@@ -782,6 +795,7 @@ areas:
         status: ai_extracted
       - *grant-air-sealing
       - *grant-renoplex
+      - *grant-federal-closed
       - *check-licence
       - *written-contract
       - *permit-street
@@ -973,6 +987,7 @@ areas:
         text: "Quebec forbids oil heating in new homes, and in an existing building of up to 600 m² and three storeys an oil unit can't be replaced with another fossil-fuel unit. Qualified professionals do all work on oil heating: they take out the old system and the tank to the standards in force and declare the work online, and an undeclared job can bring a fine."
         sources: [qc-oil-heating]
         status: ai_extracted
+      - *grant-federal-closed
       - *check-licence
       - *written-contract
       - *permit-street

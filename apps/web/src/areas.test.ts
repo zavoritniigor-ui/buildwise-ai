@@ -433,3 +433,16 @@ test("every area says where renovation debris goes", () => {
     expect(debris[1]?.text, area.id).toContain("20 litres");
   }
 });
+
+test("energy areas say the federal Greener Homes grant and loan are closed", () => {
+  const withFederal = KNOWLEDGE.areas
+    .filter((area) => area.facts.some((fact) => fact.sources.includes("ca-greener-homes")))
+    .map((area) => area.id);
+  expect(withFederal).toEqual([
+    "basement",
+    "attic-roof",
+    "exterior-walls",
+    "windows-doors",
+    "heating-ventilation",
+  ]);
+});
