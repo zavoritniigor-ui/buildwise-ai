@@ -77,7 +77,11 @@ test("the same product on several surfaces is bought once, packages on the total
 });
 
 test("a build-up asks only for the measures its quantities use", () => {
-  const byId = (id: string) => KNOWLEDGE.buildups.find((b) => b.id === id)!;
+  const byId = (id: string) => {
+    const buildup = KNOWLEDGE.buildups.find((b) => b.id === id);
+    if (!buildup) throw new Error(`no build-up ${id}`);
+    return buildup;
+  };
   expect(measuresOf(byId("asphalt-roof"))).toEqual({ area: true, perimeter: false });
   expect(measuresOf(byId("basement-wall-foam"))).toEqual({ area: true, perimeter: true });
   const deck = purchaseList(byId("wood-deck"), { area: 20, perimeter: 0 });
