@@ -9,7 +9,7 @@
 # category: cabinetry | plumbing | electrical | lighting | heating |
 #           ventilation | door | window | hardware | trim | framing |
 #           insulation | membrane | roofing | cladding | decking | concrete |
-#           drainage
+#           drainage | tile
 # measure:  each (counted, the default) | length (metres, e.g. baseboard)
 # summary:  what to check before buying, in one sentence
 
@@ -237,6 +237,26 @@ items:
     measure: length
     summary: "Buy a little more than the measured length to allow for the corner cuts."
     search: "baseboard moulding"
+  - id: backsplash_tile
+    name: "Backsplash tile"
+    category: tile
+    summary: "Buy about a tenth more than the wall's area for cuts, and every box from the same lot so the colour matches."
+    search: "backsplash tile"
+  - id: tile_adhesive
+    name: "Tile adhesive (thin-set mortar)"
+    category: tile
+    summary: "Use one the tile's maker names for its size and material; large or heavy tiles need a stronger mortar."
+    search: "thinset mortar tile"
+  - id: tile_grout
+    name: "Tile grout"
+    category: tile
+    summary: "Check on the bag which joint widths it is made for before you choose the spacers."
+    search: "tile grout"
+  - id: tile_spacer
+    name: "Tile spacers"
+    category: tile
+    summary: "Pick them for the joint width the tile's maker recommends."
+    search: "tile spacers"
   - id: quarter_round
     name: "Quarter round moulding"
     category: trim

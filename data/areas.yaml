@@ -218,6 +218,10 @@ areas:
         - range_hood
         - gfci_receptacle
         - ceiling_light
+        - backsplash_tile
+        - tile_adhesive
+        - tile_grout
+        - tile_spacer
       choice:
         question: Which part of the kitchen are you redoing?
         answers:
@@ -239,6 +243,9 @@ areas:
                 kitchen_faucet,
                 range_hood,
               ]
+          - label: The backsplash
+            buildups: []
+            items: [backsplash_tile, tile_adhesive, tile_grout, tile_spacer]
           - label: The whole kitchen
     facts:
       - *who-yourself

@@ -49,6 +49,7 @@ const CATEGORY_ORDER: readonly ItemCategory[] = [
   "framing",
   "insulation",
   "membrane",
+  "tile",
   "roofing",
   "cladding",
   "decking",
