@@ -5172,7 +5172,9 @@
       "summary": "Replacing windows and exterior doors, their installation and trim.",
       "owner": "yes",
       "materials": {
-        "buildups": [],
+        "buildups": [
+          "window-install"
+        ],
         "items": [
           "window",
           "window_sill",
@@ -5180,7 +5182,12 @@
           "entry_handleset",
           "interior_door",
           "door_lever",
-          "door_casing"
+          "door_casing",
+          "window_flashing_tape",
+          "shims",
+          "low_expansion_foam",
+          "head_flashing",
+          "exterior_sealant"
         ]
       },
       "facts": [
@@ -8264,6 +8271,33 @@
           "label": "Guard and railing where the code asks for one"
         }
       ]
+    },
+    {
+      "id": "window-install",
+      "title": "Window installed in a wood-frame wall",
+      "summary": "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.",
+      "layers": [
+        {
+          "role": "structure",
+          "label": "Rough opening in the wood frame, with a sloped or flashed sill"
+        },
+        {
+          "role": "membrane",
+          "label": "Self-adhered flashing tape, sill first, then the sides, then the head"
+        },
+        {
+          "role": "structure",
+          "label": "Window set level and plumb on shims, fixed as its maker says"
+        },
+        {
+          "role": "insulation",
+          "label": "Low-expansion foam in the gap between the frame and the opening"
+        },
+        {
+          "role": "finish",
+          "label": "Head flashing under the housewrap, sealant at the trim, interior casing"
+        }
+      ]
     }
   ],
   "surfaceBuildups": {
@@ -9110,6 +9144,30 @@
       "measure": "each",
       "summary": "Sheds water over windows and doors; tuck its top under the housewrap above it.",
       "search": "window head flashing"
+    },
+    {
+      "id": "window_flashing_tape",
+      "name": "Self-adhered window flashing tape",
+      "category": "membrane",
+      "measure": "length",
+      "summary": "Lap it like shingles around the rough opening, sill first, so water runs out and never behind it.",
+      "search": "window flashing tape"
+    },
+    {
+      "id": "low_expansion_foam",
+      "name": "Low-expansion window and door foam",
+      "category": "insulation",
+      "measure": "each",
+      "summary": "Only the low-expansion kind; ordinary foam can bow the frame and jam the sash.",
+      "search": "window and door foam"
+    },
+    {
+      "id": "shims",
+      "name": "Shims",
+      "category": "framing",
+      "measure": "each",
+      "summary": "Composite shims don't rot or swell; set them at the frame's fixing points.",
+      "search": "shims"
     },
     {
       "id": "exterior_sealant",
@@ -10117,6 +10175,7 @@
       "Compatible drain systems": "Сумісні трапи",
       "Compatible shower bases": "Сумісні основи душової",
       "Compatible tile setting mortars": "Сумісні клейові розчини для плитки",
+      "Composite shims don't rot or swell; set them at the frame's fixing points.": "Композитні клини не гниють і не набухають; ставте їх у точках кріплення рами.",
       "Compressive strength": "Міцність на стиск",
       "Concrete": "Бетон",
       "Concrete form tube": "Опалубочна труба для бетонної опори",
@@ -10193,6 +10252,7 @@
       "Fibre cement siding": "Фіброцементний сайдинг",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заповни кожен отвір цвяхами, які вказав виробник опори; шурупи для терас їх не замінюють.",
       "Fix it into studs or with anchors rated for pulling loads.": "Кріпіть до стійок або дюбелями, розрахованими на навантаження на виривання.",
+      "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Спершу загерметизуйте віконний проріз стрічкою: підвіконня, потім боки, потім верх, щоб вода, яка пройде повз вікно, витікала назовні. Поставте вікно на клини, заповніть зазор піною з малим розширенням зсередини, а зверху накрийте відливом, заведеним під вітрозахисну мембрану. Де інструкція виробника вікна відрізняється, першою йде вона.",
       "Flashing over windows and doors, exterior sealant at the joints": "Відливи над вікнами й дверима, фасадний герметик у стиках",
       "Floating vinyl plank flooring": "Плаваюча вінілова підлога",
       "Flood test required": "Потрібне випробування заливанням водою",
@@ -10230,6 +10290,7 @@
       "Gypsum wallboard": "Гіпсокартон",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Підвіс не має перетискати, різати чи стирати трубу; ставте його й на кожному повороті.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Дротові з'єднані між собою датчики спрацьовують разом; комбінований датчик виявляє й чадний газ.",
+      "Head flashing under the housewrap, sealant at the trim, interior casing": "Відлив над вікном під вітрозахисною мембраною, герметик біля лиштви, внутрішнє обрамлення",
       "Heat pumps, furnaces, air exchangers and ductwork.": "Теплові насоси, печі, рекуператори й повітропроводи.",
       "Heating, ventilation and air conditioning": "Опалення, вентиляція і кондиціювання",
       "Height compensation board": "Плита для вирівнювання висоти",
@@ -10274,6 +10335,7 @@
       "Kitchen faucet": "Кухонний змішувач",
       "Kitchen sink": "Кухонна мийка",
       "Kitchen wall cabinet": "Верхня кухонна шафа",
+      "Lap it like shingles around the rough opening, sill first, so water runs out and never behind it.": "Клейте її внапуск, як черепицю, навколо прорізу, починаючи з підвіконня, щоб вода витікала назовні, а не за неї.",
       "Lap it like shingles, upper over lower, so water runs off; it stops air and water but lets vapour out.": "Клади напуском, як черепицю, верхній ряд на нижній, щоб вода стікала; вона затримує повітря й воду, але випускає пару.",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Лишай зазор між дошками, щоб стікала вода, і кріпи їх шурупами для зовнішніх робіт.",
       "Leaves an air gap behind the cladding, so water that gets behind it can drain and the wall can dry.": "Лишає повітряний зазор за облицюванням, щоб вода, яка туди потрапила, стікала, а стіна висихала.",
@@ -10287,6 +10349,8 @@
       "Living rooms and bedrooms": "Житлові кімнати й спальні",
       "Loose-fill attic insulation": "Задувний утеплювач для горища",
       "Loose-fill insulation over and between the joists": "Задувний утеплювач між балками й поверх них",
+      "Low-expansion foam in the gap between the frame and the opening": "Піна з малим розширенням у зазорі між рамою й прорізом",
+      "Low-expansion window and door foam": "Піна з малим розширенням для вікон і дверей",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -10352,6 +10416,7 @@
       "Only a licensed electrician may install or change it; plan spare spaces for future circuits.": "Встановлювати чи змінювати його може лише ліцензований електрик; передбачте вільні місця для майбутніх ліній.",
       "Only dimensional lumber is supported; it must not be ripped down.": "Підходять лише лаги з цільного пиломатеріалу; розпилювати їх уздовж не можна.",
       "Only the brief is known": "Відомий лише бриф",
+      "Only the low-expansion kind; ordinary foam can bow the frame and jam the sash.": "Лише з малим розширенням: звичайна піна може вигнути раму й заклинити стулку.",
       "Open-web floor truss": "Решітчаста ферма перекриття",
       "Order by the rough opening; a bedroom needs a window that opens wide enough to get out through.": "Замовляйте за розміром прорізу; у спальні вікно має відчинятися достатньо широко, щоб крізь нього можна було вибратися.",
       "Order it once the base cabinets are installed and level, with the cut-outs for the sink and the cooktop.": "Замовляйте після того, як нижні шафи встановлені й вирівняні, з вирізами під мийку та варильну поверхню.",
@@ -10423,6 +10488,7 @@
       "Roof vent": "Покрівельний вентиляційний вихід",
       "Roof vent flashing": "Покрівельний прохідний елемент",
       "Roofing nails": "Покрівельні цвяхи",
+      "Rough opening in the wood frame, with a sloped or flashed sill": "Віконний проріз у дерев'яному каркасі з похилим або загерметизованим низом",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Гранти Rénoclimat на утеплення вимагають енергетичної оцінки до початку робіт, і утеплити треба щонайменше 20% ділянки.",
       "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Сума Rénoclimat за утеплення горища чи даху: від 50 до 1 500 $.",
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Сума Rénoclimat за утеплення зовнішніх стін: від 450 до 3 750 $.",
@@ -10458,6 +10524,8 @@
       "Sealing tape over every seam (rolls are 1 m wide)": "Ущільнювальна стрічка на кожен шов (рулони шириною 1 м)",
       "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later.": "Герметизує напуски пароізоляції й щілини навколо коробок і труб; він лишається м'яким, тож стики згодом не розходяться.",
       "Second layer (underlayment) thickness": "Товщина другого шару (підкладки)",
+      "Self-adhered flashing tape, sill first, then the sides, then the head": "Самоклейна герметизуюча стрічка: спершу підвіконня, потім боки, потім верх",
+      "Self-adhered window flashing tape": "Самоклейна стрічка для герметизації вікон",
       "Self-adhering membrane for the eaves, valleys and around chimneys, where ice dams push water back under the shingles.": "Самоклейна мембрана для карнизів, ендов і зон навколо димарів, де крижані затори заганяють воду під черепицю.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Верх фланця на рівні чистої підлоги, центр — на монтажній відстані унітаза від стіни.",
       "Set tile with SET, ALL-SET, FAST-SET or unmodified thin-set.": "Плитку клеять на SET, ALL-SET, FAST-SET або немодифікований клейовий розчин.",
@@ -10466,6 +10534,7 @@
       "Sheds water over windows and doors; tuck its top under the housewrap above it.": "Відводить воду над вікнами й дверима; заведи його верх під вітрозахисну мембрану над ним.",
       "Sheet waterproofing membrane, seams and corners overlapped by 2 in (5 cm)": "Листова гідроізоляційна мембрана, шви й кути внапуск 5 см (2 дюйми)",
       "Sheet-applied waterproofing membrane": "Рулонна гідроізоляційна мембрана",
+      "Shims": "Монтажні клини",
       "Shortest tile side": "Найкоротша сторона плитки",
       "Shower base": "Основа душової",
       "Shower ceiling": "Стеля душової",
@@ -10608,6 +10677,8 @@
       "Where the material is used": "Де застосовується матеріал",
       "Window": "Вікно",
       "Window head flashing": "Відлив над вікном",
+      "Window installed in a wood-frame wall": "Вікно в дерев'яній каркасній стіні",
+      "Window set level and plumb on shims, fixed as its maker says": "Вікно, виставлене за рівнем і схилом на клинах і закріплене так, як каже виробник",
       "Window sill": "Підвіконня",
       "Windows and doors": "Вікна і двері",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Електропроводка підпадає під розділ V (Електрика), чинний з 26 березня 2026 року; у розрахунку навантаження тепер ураховують зарядку електромобіля.",
@@ -10769,6 +10840,7 @@
       "Compatible drain systems": "Совместимые трапы",
       "Compatible shower bases": "Совместимые основания душевой",
       "Compatible tile setting mortars": "Совместимые плиточные клеи",
+      "Composite shims don't rot or swell; set them at the frame's fixing points.": "Композитные клинья не гниют и не набухают; ставьте их в точках крепления рамы.",
       "Compressive strength": "Прочность на сжатие",
       "Concrete": "Бетон",
       "Concrete form tube": "Опалубочная труба для бетонной опоры",
@@ -10845,6 +10917,7 @@
       "Fibre cement siding": "Фиброцементный сайдинг",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заполни каждое отверстие гвоздями, которые указал производитель опоры; шурупы для террас их не заменяют.",
       "Fix it into studs or with anchors rated for pulling loads.": "Крепите к стойкам или дюбелями, рассчитанными на нагрузку на вырыв.",
+      "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Сначала загерметизируйте оконный проём лентой: подоконник, потом бока, потом верх, чтобы вода, прошедшая мимо окна, вытекала наружу. Поставьте окно на клинья, заполните зазор пеной с малым расширением изнутри, а сверху накройте отливом, заведённым под ветрозащитную мембрану. Где инструкция производителя окна отличается, первой идёт она.",
       "Flashing over windows and doors, exterior sealant at the joints": "Отливы над окнами и дверями, фасадный герметик в стыках",
       "Floating vinyl plank flooring": "Плавающий виниловый пол",
       "Flood test required": "Требуется испытание заливом водой",
@@ -10882,6 +10955,7 @@
       "Gypsum wallboard": "Гипсокартон",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Подвес не должен пережимать, резать или истирать трубу; ставьте его и на каждом повороте.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Проводные связанные между собой датчики срабатывают вместе; комбинированный датчик обнаруживает и угарный газ.",
+      "Head flashing under the housewrap, sealant at the trim, interior casing": "Отлив над окном под ветрозащитной мембраной, герметик у наличника, внутреннее обрамление",
       "Heat pumps, furnaces, air exchangers and ductwork.": "Тепловые насосы, печи, рекуператоры и воздуховоды.",
       "Heating, ventilation and air conditioning": "Отопление, вентиляция и кондиционирование",
       "Height compensation board": "Плита для выравнивания высоты",
@@ -10926,6 +11000,7 @@
       "Kitchen faucet": "Кухонный смеситель",
       "Kitchen sink": "Кухонная мойка",
       "Kitchen wall cabinet": "Верхний кухонный шкаф",
+      "Lap it like shingles around the rough opening, sill first, so water runs out and never behind it.": "Клейте её внахлёст, как черепицу, вокруг проёма, начиная с подоконника, чтобы вода вытекала наружу, а не за неё.",
       "Lap it like shingles, upper over lower, so water runs off; it stops air and water but lets vapour out.": "Клади внахлёст, как черепицу, верхний ряд на нижний, чтобы вода стекала; она задерживает воздух и воду, но выпускает пар.",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Оставляй зазор между досками, чтобы стекала вода, и крепи их шурупами для наружных работ.",
       "Leaves an air gap behind the cladding, so water that gets behind it can drain and the wall can dry.": "Оставляет воздушный зазор за облицовкой, чтобы попавшая туда вода стекала, а стена высыхала.",
@@ -10939,6 +11014,8 @@
       "Living rooms and bedrooms": "Жилые комнаты и спальни",
       "Loose-fill attic insulation": "Задувной утеплитель для чердака",
       "Loose-fill insulation over and between the joists": "Задувной утеплитель между балками и поверх них",
+      "Low-expansion foam in the gap between the frame and the opening": "Пена с малым расширением в зазоре между рамой и проёмом",
+      "Low-expansion window and door foam": "Пена с малым расширением для окон и дверей",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -11004,6 +11081,7 @@
       "Only a licensed electrician may install or change it; plan spare spaces for future circuits.": "Устанавливать или менять его может только лицензированный электрик; предусмотрите свободные места для будущих линий.",
       "Only dimensional lumber is supported; it must not be ripped down.": "Подходят только лаги из цельного пиломатериала; распиливать их вдоль нельзя.",
       "Only the brief is known": "Известен только бриф",
+      "Only the low-expansion kind; ordinary foam can bow the frame and jam the sash.": "Только с малым расширением: обычная пена может выгнуть раму и заклинить створку.",
       "Open-web floor truss": "Решётчатая ферма перекрытия",
       "Order by the rough opening; a bedroom needs a window that opens wide enough to get out through.": "Заказывайте по размеру проёма; в спальне окно должно открываться достаточно широко, чтобы через него можно было выбраться.",
       "Order it once the base cabinets are installed and level, with the cut-outs for the sink and the cooktop.": "Заказывайте после того, как нижние шкафы установлены и выровнены, с вырезами под мойку и варочную поверхность.",
@@ -11075,6 +11153,7 @@
       "Roof vent": "Кровельный вентиляционный выход",
       "Roof vent flashing": "Кровельный проходной элемент",
       "Roofing nails": "Кровельные гвозди",
+      "Rough opening in the wood frame, with a sloped or flashed sill": "Оконный проём в деревянном каркасе с наклонным или загерметизированным низом",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Гранты Rénoclimat на утепление требуют энергетической оценки до начала работ, и утеплить нужно не меньше 20% участка.",
       "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Сумма Rénoclimat за утепление чердака или крыши: от 50 до 1 500 $.",
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Сумма Rénoclimat за утепление наружных стен: от 450 до 3 750 $.",
@@ -11110,6 +11189,8 @@
       "Sealing tape over every seam (rolls are 1 m wide)": "Уплотнительная лента на каждый шов (рулоны шириной 1 м)",
       "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later.": "Герметизирует нахлёсты пароизоляции и щели вокруг коробок и труб; он остаётся мягким, поэтому стыки потом не расходятся.",
       "Second layer (underlayment) thickness": "Толщина второго слоя (подложки)",
+      "Self-adhered flashing tape, sill first, then the sides, then the head": "Самоклеящаяся герметизирующая лента: сначала подоконник, потом бока, потом верх",
+      "Self-adhered window flashing tape": "Самоклеящаяся лента для герметизации окон",
       "Self-adhering membrane for the eaves, valleys and around chimneys, where ice dams push water back under the shingles.": "Самоклеящаяся мембрана для карнизов, ендов и зон вокруг дымоходов, где ледяные заторы загоняют воду под черепицу.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Верх фланца на уровне чистого пола, центр — на монтажном расстоянии унитаза от стены.",
       "Set tile with SET, ALL-SET, FAST-SET or unmodified thin-set.": "Плитку клеят на SET, ALL-SET, FAST-SET или немодифицированный плиточный клей.",
@@ -11118,6 +11199,7 @@
       "Sheds water over windows and doors; tuck its top under the housewrap above it.": "Отводит воду над окнами и дверями; заведи его верх под ветрозащитную мембрану над ним.",
       "Sheet waterproofing membrane, seams and corners overlapped by 2 in (5 cm)": "Листовая гидроизоляционная мембрана, швы и углы внахлёст 5 см (2 дюйма)",
       "Sheet-applied waterproofing membrane": "Рулонная гидроизоляционная мембрана",
+      "Shims": "Монтажные клинья",
       "Shortest tile side": "Самая короткая сторона плитки",
       "Shower base": "Основание душевой",
       "Shower ceiling": "Потолок душевой",
@@ -11260,6 +11342,8 @@
       "Where the material is used": "Где применяется материал",
       "Window": "Окно",
       "Window head flashing": "Отлив над окном",
+      "Window installed in a wood-frame wall": "Окно в деревянной каркасной стене",
+      "Window set level and plumb on shims, fixed as its maker says": "Окно, выставленное по уровню и отвесу на клиньях и закреплённое так, как говорит производитель",
       "Window sill": "Подоконник",
       "Windows and doors": "Окна и двери",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Электропроводка подпадает под главу V (Электричество), действующую с 26 марта 2026 года; в расчёте нагрузки теперь учитывают зарядку электромобиля.",
@@ -11421,6 +11505,7 @@
       "Compatible drain systems": "Drains compatibles",
       "Compatible shower bases": "Bases de douche compatibles",
       "Compatible tile setting mortars": "Mortiers-colles compatibles",
+      "Composite shims don't rot or swell; set them at the frame's fixing points.": "Les cales composites ne pourrissent pas et ne gonflent pas; placez-les aux points de fixation du cadre.",
       "Compressive strength": "Résistance à la compression",
       "Concrete": "Béton",
       "Concrete form tube": "Tube de coffrage à béton",
@@ -11497,6 +11582,7 @@
       "Fibre cement siding": "Revêtement de fibrociment",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Remplissez chaque trou avec les clous que précise le fabricant de l'étrier; les vis à terrasse ne les remplacent pas.",
       "Fix it into studs or with anchors rated for pulling loads.": "Fixez-le dans les montants ou avec des ancrages adaptés à l'arrachement.",
+      "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Posez d'abord la membrane autour de l'ouverture brute, l'appui, puis les côtés, puis le haut, pour que l'eau qui passe la fenêtre s'écoule vers l'extérieur. Posez la fenêtre sur des cales, remplissez le jeu de mousse à faible expansion par l'intérieur et couvrez le haut d'un solin glissé sous la membrane pare-air. Les instructions du fabricant de la fenêtre priment là où elles diffèrent.",
       "Flashing over windows and doors, exterior sealant at the joints": "Solins au-dessus des fenêtres et des portes, scellant extérieur aux joints",
       "Floating vinyl plank flooring": "Plancher flottant en lattes de vinyle",
       "Flood test required": "Essai d'étanchéité par inondation requis",
@@ -11534,6 +11620,7 @@
       "Gypsum wallboard": "Panneau de gypse",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Le support ne doit pas comprimer, couper ni user le tuyau; ajoutez-en un à chaque changement de direction.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Des avertisseurs raccordés et reliés entre eux sonnent ensemble; un appareil combiné détecte aussi le monoxyde de carbone.",
+      "Head flashing under the housewrap, sealant at the trim, interior casing": "Solin de tête sous la membrane pare-air, scellant aux moulures, chambranle intérieur",
       "Heat pumps, furnaces, air exchangers and ductwork.": "Thermopompes, fournaises, échangeurs d'air et conduits.",
       "Heating, ventilation and air conditioning": "Chauffage, ventilation et climatisation",
       "Height compensation board": "Panneau de compensation de hauteur",
@@ -11578,6 +11665,7 @@
       "Kitchen faucet": "Robinet de cuisine",
       "Kitchen sink": "Évier de cuisine",
       "Kitchen wall cabinet": "Armoire de cuisine du haut",
+      "Lap it like shingles around the rough opening, sill first, so water runs out and never behind it.": "Posez-la en chevauchement comme des bardeaux autour de l'ouverture, l'appui d'abord, pour que l'eau s'écoule vers l'extérieur et jamais derrière.",
       "Lap it like shingles, upper over lower, so water runs off; it stops air and water but lets vapour out.": "Posez-la comme des bardeaux, le haut par-dessus le bas, pour que l'eau s'écoule; elle arrête l'air et l'eau mais laisse sortir la vapeur.",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Laissez un espace entre les planches pour que l'eau s'écoule, et fixez-les avec des vis pour l'extérieur.",
       "Leaves an air gap behind the cladding, so water that gets behind it can drain and the wall can dry.": "Laisse une lame d'air derrière le revêtement, pour que l'eau qui s'y glisse s'écoule et que le mur sèche.",
@@ -11591,6 +11679,8 @@
       "Living rooms and bedrooms": "Pièces habitables et chambres",
       "Loose-fill attic insulation": "Isolant en vrac pour combles",
       "Loose-fill insulation over and between the joists": "Isolant en vrac entre les solives et par-dessus",
+      "Low-expansion foam in the gap between the frame and the opening": "Mousse à faible expansion dans le jeu entre le cadre et l'ouverture",
+      "Low-expansion window and door foam": "Mousse à faible expansion pour portes et fenêtres",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -11656,6 +11746,7 @@
       "Only a licensed electrician may install or change it; plan spare spaces for future circuits.": "Seul un maître électricien peut l'installer ou le modifier; prévoyez des espaces libres pour de futurs circuits.",
       "Only dimensional lumber is supported; it must not be ripped down.": "Seul le bois de sciage convient; il ne doit pas être refendu.",
       "Only the brief is known": "Seul le mandat est connu",
+      "Only the low-expansion kind; ordinary foam can bow the frame and jam the sash.": "Uniquement à faible expansion; la mousse ordinaire peut déformer le cadre et coincer le châssis.",
       "Open-web floor truss": "Ferme de plancher à âme ajourée",
       "Order by the rough opening; a bedroom needs a window that opens wide enough to get out through.": "Commandez selon l'ouverture brute; une chambre exige une fenêtre qui s'ouvre assez grand pour en sortir.",
       "Order it once the base cabinets are installed and level, with the cut-outs for the sink and the cooktop.": "Commandez-le une fois les armoires du bas posées et de niveau, avec les découpes de l'évier et de la surface de cuisson.",
@@ -11727,6 +11818,7 @@
       "Roof vent": "Évent de toit",
       "Roof vent flashing": "Solin d'évent de toiture",
       "Roofing nails": "Clous à toiture",
+      "Rough opening in the wood frame, with a sloped or flashed sill": "Ouverture brute dans l'ossature de bois, avec un appui en pente ou protégé par une membrane",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Les subventions Rénoclimat pour l'isolation exigent une évaluation énergétique avant le début des travaux, et au moins 20 % de la section doit être isolée.",
       "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Montant Rénoclimat pour l'isolation de l'entretoit ou du toit : de 50 $ à 1 500 $.",
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Montant Rénoclimat pour l'isolation des murs extérieurs : de 450 $ à 3 750 $.",
@@ -11762,6 +11854,8 @@
       "Sealing tape over every seam (rolls are 1 m wide)": "Bande d'étanchéité sur chaque joint (rouleaux de 1 m de large)",
       "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later.": "Scelle les chevauchements du pare-vapeur et le tour des boîtes et des tuyaux; il reste souple, donc les joints ne s'ouvrent pas plus tard.",
       "Second layer (underlayment) thickness": "Épaisseur de la deuxième couche (sous-couche)",
+      "Self-adhered flashing tape, sill first, then the sides, then the head": "Membrane autocollante, l'appui d'abord, puis les côtés, puis le haut",
+      "Self-adhered window flashing tape": "Membrane autocollante pour fenêtres",
       "Self-adhering membrane for the eaves, valleys and around chimneys, where ice dams push water back under the shingles.": "Membrane autocollante pour les avant-toits, les noues et le tour des cheminées, là où les barrages de glace refoulent l'eau sous les bardeaux.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Posez-la au niveau du plancher fini, centrée à la distance de raccordement de la toilette.",
       "Set tile with SET, ALL-SET, FAST-SET or unmodified thin-set.": "Poser les carreaux avec SET, ALL-SET, FAST-SET ou un mortier-colle non modifié.",
@@ -11770,6 +11864,7 @@
       "Sheds water over windows and doors; tuck its top under the housewrap above it.": "Écarte l'eau au-dessus des fenêtres et des portes; glissez son haut sous la membrane pare-air du dessus.",
       "Sheet waterproofing membrane, seams and corners overlapped by 2 in (5 cm)": "Membrane d'étanchéité en feuille, joints et coins chevauchés de 5 cm (2 po)",
       "Sheet-applied waterproofing membrane": "Membrane d'imperméabilisation en feuille",
+      "Shims": "Cales",
       "Shortest tile side": "Plus petit côté du carreau",
       "Shower base": "Base de douche",
       "Shower ceiling": "Plafond de douche",
@@ -11912,6 +12007,8 @@
       "Where the material is used": "Où le matériau est utilisé",
       "Window": "Fenêtre",
       "Window head flashing": "Solin de tête de fenêtre",
+      "Window installed in a wood-frame wall": "Fenêtre posée dans un mur à ossature de bois",
+      "Window set level and plumb on shims, fixed as its maker says": "Fenêtre posée de niveau et d'aplomb sur des cales, fixée comme le dit son fabricant",
       "Window sill": "Tablette de fenêtre",
       "Windows and doors": "Portes et fenêtres",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Le câblage suit le chapitre V (Électricité), en vigueur depuis le 26 mars 2026; le calcul de charge compte désormais la recharge des véhicules électriques.",

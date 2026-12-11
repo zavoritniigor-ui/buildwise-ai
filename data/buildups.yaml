@@ -1529,6 +1529,24 @@ buildups:
           search: deck boards
       - role: finish
         label: Guard and railing where the code asks for one
+  - id: window-install
+    title: Window installed in a wood-frame wall
+    summary: >-
+      Flash the rough opening first, sill then sides then head, so water that gets past the window
+      drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and
+      cover its top with head flashing tucked under the housewrap. The window maker's own
+      instructions come first wherever they differ.
+    layers:
+      - role: structure
+        label: Rough opening in the wood frame, with a sloped or flashed sill
+      - role: membrane
+        label: Self-adhered flashing tape, sill first, then the sides, then the head
+      - role: structure
+        label: Window set level and plumb on shims, fixed as its maker says
+      - role: insulation
+        label: Low-expansion foam in the gap between the frame and the opening
+      - role: finish
+        label: Head flashing under the housewrap, sealant at the trim, interior casing
 surfaces:
   living:
     floor:
