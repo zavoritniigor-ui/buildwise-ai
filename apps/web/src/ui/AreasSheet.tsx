@@ -1,0 +1,144 @@
+import { useState } from "react";
+import { useI18n } from "../i18n";
+import { ROOMS, type RoomId } from "../house/model";
+import {
+  type Area,
+  type FactKind,
+  type HouseAge,
+  KNOWLEDGE,
+  appliesToHouse,
+  sourceOf,
+} from "../knowledge";
+
+const KINDS: readonly FactKind[] = ["who", "permit", "code", "hazard", "grant"];
+const AGES: readonly HouseAge[] = ["unknown", "before1990", "after1990"];
+
+const roomOf = (area: Area): RoomId | undefined =>
+  ROOMS.find((room) => room.id === area.module)?.id;
+
+/** "What are we renovating?": every part of the house, and for the chosen one
+ * who may do the work, the permit question, the code, hazards and grants. */
+export function AreasSheet({
+  onPlan,
+  onClose,
+}: {
+  /** open the 3D planner of a room */
+  onPlan: (room: RoomId) => void;
+  onClose: () => void;
+}) {
+  const { t, d } = useI18n();
+  const [chosen, setChosen] = useState<string | null>(null);
+  const [built, setBuilt] = useState<HouseAge>("unknown");
+  const area = KNOWLEDGE.areas.find((a) => a.id === chosen);
+
+  return (
+    <aside className="sheet" aria-labelledby="sheet-title">
+      <header>
+        <div>
+          <p className="sheet-kicker">{area ? t.areasButton : t.house}</p>
+          <h1 id="sheet-title">{area ? d(area.name) : t.areasButton}</h1>
+        </div>
+        <button type="button" className="icon" onClick={onClose} aria-label={t.close}>
+          ×
+        </button>
+      </header>
+
+      {!area && (
+        <>
+          <p className="muted small">{t.areasIntro}</p>
+          <ul className="area-list">
+            {KNOWLEDGE.areas.map((a) => (
+              <li key={a.id}>
+                <button type="button" onClick={() => setChosen(a.id)}>
+                  <strong>{d(a.name)}</strong>
+                  <span className={`owner owner-${a.owner}`}>{t.owner[a.owner]}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
+      {area && <AreaDetails area={area} built={built} onBuilt={setBuilt} onPlan={onPlan} />}
+
+      {area && (
+        <button type="button" className="link-button" onClick={() => setChosen(null)}>
+          ‹ {t.allAreas}
+        </button>
+      )}
+    </aside>
+  );
+}
+
+function AreaDetails({
+  area,
+  built,
+  onBuilt,
+  onPlan,
+}: {
+  area: Area;
+  built: HouseAge;
+  onBuilt: (age: HouseAge) => void;
+  onPlan: (room: RoomId) => void;
+}) {
+  const { t, d } = useI18n();
+  const room = roomOf(area);
+  const askAge = area.facts.some((fact) => fact.builtBefore !== undefined);
+  const facts = area.facts.filter((fact) => appliesToHouse(fact, built));
+  return (
+    <>
+      <p>{d(area.summary)}</p>
+      <p className={`owner owner-${area.owner}`}>{t.owner[area.owner]}</p>
+      {askAge && (
+        <label className="house-age">
+          <span>{t.builtWhen}</span>
+          <select value={built} onChange={(e) => onBuilt(e.target.value as HouseAge)}>
+            {AGES.map((age) => (
+              <option key={age} value={age}>
+                {t.houseAges[age]}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
+      {KINDS.map((kind) => {
+        const ofKind = facts.filter((fact) => fact.kind === kind);
+        if (!ofKind.length) return null;
+        return (
+          <section key={kind} className={`area-facts facts-${kind}`}>
+            <h2>{t.factKinds[kind]}</h2>
+            <ul>
+              {ofKind.map((fact) => (
+                <li key={fact.text}>
+                  {d(fact.text)}{" "}
+                  {fact.sources.map((id) => {
+                    const source = sourceOf(id);
+                    return (
+                      <a
+                        key={id}
+                        className="citation"
+                        href={source.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {source.label}
+                      </a>
+                    );
+                  })}
+                </li>
+              ))}
+            </ul>
+          </section>
+        );
+      })}
+      {room ? (
+        <button type="button" className="primary" onClick={() => onPlan(room)}>
+          {t.planIn3D}
+        </button>
+      ) : (
+        <p className="placeholder">{t.inDevelopment}</p>
+      )}
+      <p className="muted small">{t.areasNote}</p>
+    </>
+  );
+}

@@ -409,3 +409,86 @@ class ProductFile(_Strict):
 
 def load_products(data_dir: Path) -> ProductFile:
     return ProductFile.model_validate(read_yaml(data_dir / "products.yaml"))
+
+
+class Reference(_Strict):
+    """An official web page a renovation fact was read from."""
+
+    id: str
+    title: str
+    publisher: str
+    url: HttpUrl
+    retrieved_on: date
+
+
+type FactKind = Literal["who", "permit", "code", "hazard", "grant"]
+
+
+class AreaFact(_Strict):
+    """Something to know before renovating an area, with the pages it rests on.
+
+    `sources` name references in data/areas.yaml or documents in data/catalog/.
+    """
+
+    kind: FactKind
+    text: str
+    sources: list[str] = Field(min_length=1)
+    status: VerificationStatus
+    verified_by: str | None = None
+    verified_on: date | None = None
+    built_before: int | None = Field(default=None, gt=1800)
+    """Only for houses built before this year."""
+
+    @model_validator(mode="after")
+    def _review_is_complete(self) -> Self:
+        verified = self.status is VerificationStatus.HUMAN_VERIFIED
+        if verified != (self.verified_by is not None and self.verified_on is not None):
+            raise ValueError("human_verified needs verified_by and verified_on, and only then")
+        if len(set(self.sources)) != len(self.sources):
+            raise ValueError(f"fact {self.text!r} cites a source twice")
+        return self
+
+
+class Area(_Strict):
+    """A part of the house a person can choose to renovate."""
+
+    id: str = Field(pattern=r"^[a-z][a-z0-9-]*$")
+    name: str
+    summary: str
+    owner: Literal["yes", "partly", "no"]
+    """Whether the owner of a single-family house may do the work themselves."""
+    module: str | None = None
+    """The room of the 3D house whose planner covers this area."""
+    facts: list[AreaFact] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _says_who_permit_and_code(self) -> Self:
+        kinds = {fact.kind for fact in self.facts}
+        for needed in ("who", "permit", "code"):
+            if needed not in kinds:
+                raise ValueError(f"area {self.id!r} has no {needed!r} fact")
+        texts = [fact.text for fact in self.facts]
+        if len(texts) != len(set(texts)):
+            raise ValueError(f"area {self.id!r} repeats a fact")
+        return self
+
+
+class AreaFile(_Strict):
+    references: list[Reference] = Field(min_length=1)
+    shared: list[AreaFact] = []
+    """Facts several areas reuse through YAML anchors; not shown by themselves."""
+    areas: list[Area] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _unique_ids(self) -> Self:
+        for name, ids in (
+            ("reference", [r.id for r in self.references]),
+            ("area", [a.id for a in self.areas]),
+        ):
+            if len(ids) != len(set(ids)):
+                raise ValueError(f"duplicate {name} ids")
+        return self
+
+
+def load_areas(data_dir: Path) -> AreaFile:
+    return AreaFile.model_validate(read_yaml(data_dir / "areas.yaml"))

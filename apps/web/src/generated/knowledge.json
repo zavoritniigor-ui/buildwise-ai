@@ -4515,6 +4515,826 @@
       ]
     }
   ],
+  "references": {
+    "rbq-own-house": {
+      "title": "Work you can do yourself",
+      "publisher": "Régie du bâtiment du Québec",
+      "url": "https://www.rbq.gouv.qc.ca/en/you-are/citizen/renovation-work/work-you-can-do-yourself",
+      "retrievedOn": "2026-12-11"
+    },
+    "caa-licences": {
+      "title": "Rénovation : licences et certificats de compétence requis",
+      "publisher": "CAA-Québec",
+      "url": "https://www.caaquebec.com/fr/conseils/renover/renovation-licences-et-certificats-de-competence-requis",
+      "retrievedOn": "2026-12-11"
+    },
+    "rbq-building-2025": {
+      "title": "Bâtiment : mise à jour du Code de construction et du Code de sécurité",
+      "publisher": "Régie du bâtiment du Québec",
+      "url": "https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2025-04-02-communique-batiment-mise-a-jour-du-code-de-construction-et-du-code-de-securite/",
+      "retrievedOn": "2026-12-11"
+    },
+    "rbq-transition-2026": {
+      "title": "Prolongation de la période transitoire en bâtiment et en électricité",
+      "publisher": "Régie du bâtiment du Québec",
+      "url": "https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2026-08-26-prolongation-de-la-periode-transitoire-en-batiment-et-en-electricite-reglements-publies-pour-entree-en-vigueur/",
+      "retrievedOn": "2026-12-11"
+    },
+    "rbq-part11": {
+      "title": "Efficacité énergétique",
+      "publisher": "Régie du bâtiment du Québec",
+      "url": "https://www.rbq.gouv.qc.ca/domaines-dintervention/batiment/la-reglementation/chapitre-batiment-du-code-de-construction/efficacite-energetique",
+      "retrievedOn": "2026-12-11"
+    },
+    "rbq-electricity-2026": {
+      "title": "Électricité : mise à jour du Code de construction et du Code de sécurité",
+      "publisher": "Régie du bâtiment du Québec",
+      "url": "https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2026-03-12-communique-reglementation-en-electricite-mise-a-jour-du-code-de-construction-et-du-code-de-securite/",
+      "retrievedOn": "2026-12-11"
+    },
+    "mtl-interior": {
+      "title": "Renovate the interior of a building",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/how-to/renovate-interior-building",
+      "retrievedOn": "2026-12-11"
+    },
+    "qc-asbestos": {
+      "title": "Prévenir les effets de l'amiante sur la santé",
+      "publisher": "Gouvernement du Québec",
+      "url": "https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/prevenir-les-effets-amiante-sur-la-sante",
+      "retrievedOn": "2026-12-11"
+    },
+    "renoclimat-insulation": {
+      "title": "Rénoclimat : subvention pour l'isolation",
+      "publisher": "Gouvernement du Québec",
+      "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-isolation",
+      "retrievedOn": "2026-12-11"
+    },
+    "qc-halocarbons": {
+      "title": "Halocarbons, frequently asked questions",
+      "publisher": "Ministère de l'Environnement du Québec",
+      "url": "https://www.environnement.gouv.qc.ca/air/halocarbures/faq-en.htm",
+      "retrievedOn": "2026-12-11"
+    }
+  },
+  "areas": [
+    {
+      "id": "bathroom",
+      "name": "Bathroom",
+      "summary": "Tile, waterproofing, the shower, fixtures, the fan and lighting.",
+      "owner": "partly",
+      "module": "bathroom",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
+          "sources": [
+            "rbq-own-house",
+            "caa-licences"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.",
+          "sources": [
+            "qc-plumbing-2020"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
+          "sources": [
+            "rbq-electricity-2026",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "summary": "Cabinets, counters, the backsplash, the sink, the range hood and flooring.",
+      "owner": "partly",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
+          "sources": [
+            "rbq-own-house",
+            "caa-licences"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Gas appliances and piping must be installed by a contractor holding the right licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.",
+          "sources": [
+            "qc-plumbing-2020"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
+          "sources": [
+            "rbq-electricity-2026",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        }
+      ]
+    },
+    {
+      "id": "living-bedroom",
+      "name": "Living rooms and bedrooms",
+      "summary": "Walls, ceilings, flooring, trim and paint.",
+      "owner": "partly",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
+          "sources": [
+            "rbq-own-house",
+            "caa-licences"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
+          "sources": [
+            "rbq-electricity-2026",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        }
+      ]
+    },
+    {
+      "id": "basement",
+      "name": "Basement",
+      "summary": "Foundation wall and slab insulation, framing, finishes and drainage.",
+      "owner": "partly",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
+          "sources": [
+            "rbq-own-house",
+            "caa-licences"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.",
+          "sources": [
+            "rbq-part11"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.",
+          "sources": [
+            "qc-plumbing-2020"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
+          "sources": [
+            "rbq-electricity-2026",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        }
+      ]
+    },
+    {
+      "id": "attic-roof",
+      "name": "Attic and roof",
+      "summary": "Attic insulation and ventilation, the roof deck, roofing and flashing.",
+      "owner": "yes",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.",
+          "sources": [
+            "rbq-part11"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat range for attic or roof insulation: $50 to $1,500.",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        }
+      ]
+    },
+    {
+      "id": "exterior-walls",
+      "name": "Exterior walls and cladding",
+      "summary": "Wall insulation, the air barrier, the rainscreen, cladding and flashing.",
+      "owner": "yes",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.",
+          "sources": [
+            "rbq-part11"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat range for exterior wall insulation: $450 to $3,750.",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        }
+      ]
+    },
+    {
+      "id": "windows-doors",
+      "name": "Windows and doors",
+      "summary": "Replacing windows and exterior doors, their installation and trim.",
+      "owner": "yes",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.",
+          "sources": [
+            "rbq-part11"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        }
+      ]
+    },
+    {
+      "id": "floors",
+      "name": "Floors",
+      "summary": "Subfloor levelling, underlayment and floor coverings in any room.",
+      "owner": "yes",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "summary": "Circuits, outlets, lighting, the panel and smoke alarms.",
+      "owner": "no",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
+          "sources": [
+            "rbq-own-house",
+            "caa-licences"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
+          "sources": [
+            "rbq-electricity-2026",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        }
+      ]
+    },
+    {
+      "id": "plumbing",
+      "name": "Plumbing",
+      "summary": "Drain, waste and vent piping, water supply and fixtures.",
+      "owner": "yes",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.",
+          "sources": [
+            "rbq-own-house",
+            "caa-licences"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.",
+          "sources": [
+            "qc-plumbing-2020"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        }
+      ]
+    },
+    {
+      "id": "heating-ventilation",
+      "name": "Heating, ventilation and air conditioning",
+      "summary": "Heat pumps, furnaces, air exchangers and ductwork.",
+      "owner": "partly",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Refrigerant is sold only to holders of the environmental qualification attestation, so charging, line sets and repairs of a heat pump go to a qualified technician.",
+          "sources": [
+            "qc-halocarbons"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Electrical work must be done by a contractor holding the right licence, even on your own house.",
+          "sources": [
+            "rbq-own-house",
+            "caa-licences"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Gas appliances and piping must be installed by a contractor holding the right licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.",
+          "sources": [
+            "rbq-electricity-2026",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.",
+          "sources": [
+            "qc-halocarbons"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.",
+          "sources": [
+            "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        }
+      ]
+    },
+    {
+      "id": "porches-yard",
+      "name": "Porches, steps and yard",
+      "summary": "Porches, balconies, exterior steps, guards and concrete repairs.",
+      "owner": "yes",
+      "facts": [
+        {
+          "kind": "who",
+          "text": "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.",
+          "sources": [
+            "rbq-own-house"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
+          "sources": [
+            "mtl-interior"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "code",
+          "text": "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.",
+          "sources": [
+            "rbq-building-2025",
+            "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        }
+      ]
+    }
+  ],
   "buildups": [
     {
       "id": "dry-floor-wood",
@@ -7635,9 +8455,15 @@
       "Allowed uses": "Дозволене застосування",
       "Along the perimeter": "Уздовж краю",
       "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage.": "Електричному конвектору потрібен термостат на напругу мережі, розрахований на потужність конвектора.",
+      "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Азбест може бути в азбестоцементній обшивці, штукатурці, софітах, герметику вікон і старому руберойді чи гонті. Здайте їх на аналіз перед демонтажем, а якщо азбест знайдуть, не робіть цю роботу самі.",
+      "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.": "Азбест може бути в старій плитці для підлоги, її клеї, шпаклівці для швів, фактурному покритті стелі та ізоляції труб. Перед різанням чи шліфуванням здайте підозрілі матеріали на аналіз, а якщо азбест знайдуть, не робіть цю роботу самі.",
       "Attached directly to the waste line with solvent cement.": "Приєднується прямо до каналізації на клей для труб.",
+      "Attic and roof": "Горище і дах",
+      "Attic insulation and ventilation, the roof deck, roofing and flashing.": "Утеплення й вентиляція горища, настил даху, покрівля і фартухи.",
       "Base cabinets come in standard widths: plan the run around the sink and the appliances first.": "Нижні шафи бувають стандартних ширин: спершу сплануйте ряд довкола мийки й техніки.",
       "Baseboard": "Плінтус",
+      "Basement": "Підвал",
+      "Bathroom": "Ванна кімната",
       "Bathroom exhaust fan": "Витяжний вентилятор для ванної",
       "Bathroom faucet": "Змішувач для умивальника",
       "Bathroom mirror": "Дзеркало для ванної",
@@ -7664,6 +8490,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Меблева ручка",
+      "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Шафи, стільниці, фартух, мийка, витяжка і підлога.",
       "Canada": "Канада",
       "Canada only; 19 mm is still recommended.": "Лише в Канаді; рекомендовано все ж 19 мм.",
       "Canadian option applies in": "Канадський варіант діє в",
@@ -7689,6 +8516,7 @@
       "Check the smallest cabinet it fits and whether it mounts under or on top of the counter.": "Перевірте мінімальну ширину шафи під неї і чи монтується вона під стільницю чи зверху.",
       "Check the water and drain positions in the wall against the open back of the cabinet.": "Звірте розташування води й каналізації у стіні з відкритою задньою частиною тумби.",
       "Choose an insulated steel or fibreglass door with weatherstripping; measure the rough opening and choose the hand.": "Оберіть утеплені сталеві чи склопластикові двері з ущільнювачем; виміряйте проріз і оберіть бік відчинення.",
+      "Circuits, outlets, lighting, the panel and smoke alarms.": "Лінії, розетки, освітлення, щиток і димові сповіщувачі.",
       "Clips must hold the pipe without pinching or cutting it.": "Кліпса має тримати трубу, не перетискаючи й не ріжучи її.",
       "Coated glass mat water-resistant gypsum backerboard": "Вологостійка гіпсова плита з покритим склополотном",
       "Compatible drain systems": "Сумісні трапи",
@@ -7713,14 +8541,18 @@
       "Drain body material": "Матеріал корпусу трапа",
       "Drain placement": "Розташування трапа",
       "Drain system": "Тип трапа",
+      "Drain, waste and vent piping, water supply and fixtures.": "Каналізаційні й вентиляційні труби, водопостачання і прилади.",
+      "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Каналізація, вентиляційні стояки, водопостачання і прилади підпадають під розділ III (Сантехніка) Будівельного кодексу Квебеку.",
       "Drywall screws, Type W": "Шурупи для гіпсокартону, тип W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Шурупи для гіпсокартону, тип W, крок 300 мм на стелі",
       "Duct clamp": "Хомут для повітроводу",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Стики повітроводу треба герметизувати мастикою, металевою фольгованою стрічкою або герметиком виробника; тканинна армована стрічка не підходить.",
       "Duplex receptacle": "Подвійна розетка",
       "Electric baseboard heater": "Електричний конвектор",
+      "Electrical": "Електрика",
       "Electrical box": "Монтажна коробка",
       "Electrical panel": "Електричний щиток",
+      "Electrical work must be done by a contractor holding the right licence, even on your own house.": "Електромонтаж має виконувати підрядник із відповідною ліцензією, навіть у власному будинку.",
       "Engineered I-joist": "Двотаврова клеєна балка",
       "Engineered wood flooring": "Інженерна дерев'яна підлога",
       "Entry door handleset": "Ручка для вхідних дверей",
@@ -7736,6 +8568,7 @@
       "Exterior entrance light": "Зовнішній світильник біля входу",
       "Exterior entry door": "Вхідні двері",
       "Exterior wall": "Зовнішня стіна",
+      "Exterior walls and cladding": "Зовнішні стіни й фасад",
       "Fiber-cement backerboard": "Фіброцементна плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армована волокном вологостійка гіпсова плита",
       "Fix it into studs or with anchors rated for pulling loads.": "Кріпіть до стійок або дюбелями, розрахованими на навантаження на виривання.",
@@ -7745,21 +8578,26 @@
       "Floor joists": "Лаги перекриття",
       "Floor joists, up to 19.2 in (49 cm) apart under a single 3/4 in plywood layer": "Лаги підлоги з кроком до 49 см (19,2 дюйма) під одним шаром фанери 19 мм (3/4 дюйма)",
       "Floor waterproofing": "Гідроізоляція підлоги",
+      "Floors": "Підлоги",
       "Foil duct tape": "Фольгована стрічка для повітроводів",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Для стін ванної поза душовою: вологостійкий і стійкий до плісняви гіпсокартон, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Для підлог, де вертикальне підключення незручне, наприклад дерев'яна підлога, у якій не можна перенести отвір.",
       "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory.": "Для відводу умивальника й вентиляції; кодекс дозволяє для умивальника щонайменше 1¼ дюйма.",
+      "Foundation wall and slab insulation, framing, finishes and drainage.": "Утеплення стін фундаменту й плити, каркас, оздоблення і дренаж.",
       "Framing at most 406 mm on centre.": "Несучі елементи не частіше ніж через 406 мм по осях.",
       "Framing at most 488 mm on centre.": "Несучі елементи не частіше ніж через 488 мм по осях.",
       "Framing at most 610 mm on centre.": "Несучі елементи не частіше ніж через 610 мм по осях.",
       "Framing must be joists, I-joists, trusses.": "Несучі елементи: лаги, двотаврові балки або ферми.",
       "Fully embedded in thin-set mortar on an existing wall": "Повністю вклеєна в клейовий розчин на наявній стіні",
       "GFCI receptacle": "Розетка з захистом від витоку (GFCI)",
+      "Gas appliances and piping must be installed by a contractor holding the right licence.": "Газові прилади й газові труби має встановлювати підрядник із відповідною ліцензією.",
       "Grout": "Затирка",
       "Gypsum board, 12.7 mm": "Гіпсокартон, 12,7 мм",
       "Gypsum wallboard": "Гіпсокартон",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Підвіс не має перетискати, різати чи стирати трубу; ставте його й на кожному повороті.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Дротові з'єднані між собою датчики спрацьовують разом; комбінований датчик виявляє й чадний газ.",
+      "Heat pumps, furnaces, air exchangers and ductwork.": "Теплові насоси, печі, рекуператори й повітропроводи.",
+      "Heating, ventilation and air conditioning": "Опалення, вентиляція і кондиціювання",
       "Height compensation board": "Плита для вирівнювання висоти",
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальне підключення до труби збоку від трапа",
       "How the panel is mounted": "Як кріпиться плита",
@@ -7768,6 +8606,7 @@
       "Insulated flexible duct, 3 in": "Утеплений гнучкий повітровід, 3 дюйми",
       "Insulated flexible duct, 4 in": "Утеплений гнучкий повітровід, 4 дюйми",
       "Insulated flexible duct, 6 in": "Утеплений гнучкий повітровід, 6 дюймів",
+      "Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.": "Утеплення, герметичність і вікна будинку мають відповідати правилам енергоефективності частини 11 розділу I.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "З вбудованою гідроізоляцією KERDI; для пандусів до душових без порога.",
       "Interior dry or wet floor. DITRA does not replace movement joints; where a waterproof floor is needed, seams and floor/wall joints get KERDI-BAND.": "Внутрішня суха чи мокра підлога. DITRA не замінює деформаційних швів; де потрібна водонепроникна підлога, стики та примикання підлоги до стін закривають KERDI-BAND.",
       "Interior paint": "Інтер'єрна фарба",
@@ -7785,6 +8624,7 @@
       "KERDI-DRAIN kit when the pipe arrives from the side": "Комплект KERDI-DRAIN, коли труба підходить збоку",
       "KERDI-DRAIN kit with the pipe straight below": "Комплект KERDI-DRAIN, коли труба прямо знизу",
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H, коли труба підходить збоку",
+      "Kitchen": "Кухня",
       "Kitchen base cabinet": "Нижня кухонна шафа",
       "Kitchen faucet": "Кухонний змішувач",
       "Kitchen sink": "Кухонна мийка",
@@ -7795,6 +8635,7 @@
       "Linear shower drain": "Лінійний душовий трап",
       "Liquid waterproofing membrane": "Рідка гідроізоляційна мембрана",
       "Liquid waterproofing membrane, rolled on": "Рідка гідроізоляційна мембрана, наноситься валиком",
+      "Living rooms and bedrooms": "Житлові кімнати й спальні",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -7833,6 +8674,8 @@
       "Moisture- and mould-resistant gypsum board, 12.7 mm": "Вологостійкий і стійкий до плісняви гіпсокартон, 12,7 мм",
       "Moisture-resistant painted ceiling": "Вологостійка фарбована стеля",
       "Moisture-resistant painted wall": "Вологостійка фарбована стіна",
+      "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Монреаль не видає дозволів на сантехнічні, електричні й опалювальні роботи; правила Квебеку все одно діють.",
+      "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Монреаль: дозвіл не потрібен для нової підлоги, фарбування, шаф, стільниць чи заміни мийки або ванни; він потрібен, якщо переносять стіни або змінюють розмір, планування чи призначення кімнати.",
       "Mortar over the membrane": "Розчин над мембраною",
       "Mortar under the membrane": "Розчин під мембраною",
       "Mortars allowed over the membrane": "Дозволені розчини над мембраною",
@@ -7876,6 +8719,7 @@
       "Paper joint tape": "Паперова стрічка для швів",
       "Passage for halls; privacy, with a lock, for bathrooms and bedrooms.": "Без замка — для проходів; із фіксатором — для ванної та спальні.",
       "Pick one no wider than the vanity and fix it to studs or rated anchors.": "Оберіть не ширше за тумбу і кріпіть до стійок або на розраховані дюбелі.",
+      "Plumbing": "Сантехніка",
       "Plywood": "Фанера",
       "Plywood subfloor": "Фанерна основа",
       "Plywood subfloor, 16 mm tongue-and-groove": "Фанерна основа, 16 мм, шпунт-паз",
@@ -7883,6 +8727,8 @@
       "Point drain with a bonded flange": "Точковий трап з фланцем під гідроізоляцію",
       "Porcelain mosaic tile": "Мозаїка з керамограніту",
       "Porcelain tile": "Керамограніт",
+      "Porches, balconies, exterior steps, guards and concrete repairs.": "Ґанки, балкони, зовнішні сходи, огорожі й ремонт бетону.",
+      "Porches, steps and yard": "Ґанок, сходи і двір",
       "Portland cement mortar": "Цементно-піщаний розчин",
       "Portland cement mortar bed": "Цементно-піщана стяжка",
       "Prefabricated shower ramp": "Готовий пандус для душової",
@@ -7890,6 +8736,8 @@
       "Prehung interior door": "Міжкімнатні двері з коробкою",
       "ProPEX expansion ring": "Розширювальне кільце ProPEX",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Кульові вентилі на чверть оберту дають змогу перекрити окремий прилад, не вимикаючи воду в домі.",
+      "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Будівельний кодекс Квебеку, розділ I (Будівля), чинний з 17 квітня 2025 року; роботи, розпочаті до 17 жовтня 2027 року, ще можуть іти за попередньою редакцією.",
+      "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "RBQ дозволяє власнику односімейного будинку робити цю роботу без ліцензії, але CAA-Québec описує випадок сантехніки вужче; перед заміною труб уточніть у RBQ.",
       "Rain shower head": "Тропічна душова лійка",
       "Raising the tray around a drain or adaptor": "Підняття піддона навколо трапа чи перехідника",
       "Range hood": "Витяжка",
@@ -7899,9 +8747,16 @@
       "Recessed wood subfloor between the joists": "Заглиблена дерев'яна основа між лагами",
       "Recommended where flow exceeds 9.5 L/min (2.5 gpm), e.g. several shower heads or body sprays (page 6).": "Рекомендовано, коли витрата води понад 9,5 л/хв (2,5 гал/хв), наприклад кілька лійок чи бічні форсунки (с. 6).",
       "Red for hot and blue for cold water make the runs easy to trace; support it every 0.8 m when it runs horizontally.": "Червона для гарячої й синя для холодної води спрощують розведення; горизонтальну трубу кріпіть щонайменше через 0,8 м.",
+      "Refrigerant is sold only to holders of the environmental qualification attestation, so charging, line sets and repairs of a heat pump go to a qualified technician.": "Холодоагент продають лише власникам екологічного атестата кваліфікації, тож заправку, трасу й ремонт теплового насоса робить кваліфікований технік.",
+      "Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.": "Холодоагент не можна випускати в повітря, а установки понад 20 кВт щороку перевіряють на витоки.",
+      "Replacing windows and exterior doors, their installation and trim.": "Заміна вікон і зовнішніх дверей, їх монтаж і обрамлення.",
       "Required in the wet area and the drying area; floor/wall joints sealed with KERDI-BAND.": "Потрібна в мокрій зоні та зоні витирання; примикання підлоги до стін закривають KERDI-BAND.",
       "Riser clamp": "Хомут для стояка",
       "Roof vent flashing": "Покрівельний прохідний елемент",
+      "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Гранти Rénoclimat на утеплення вимагають енергетичної оцінки до початку робіт, і утеплити треба щонайменше 20% ділянки.",
+      "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Сума Rénoclimat за утеплення горища чи даху: від 50 до 1 500 $.",
+      "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Сума Rénoclimat за утеплення зовнішніх стін: від 450 до 3 750 $.",
+      "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Суми Rénoclimat: стіни підвалу від 250 до 2 500 $, обв'язка (rim joists) від 200 до 250 $ (утеплити щонайменше 80% її довжини).",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Затирка з піском, для плитки 30 × 30 см зі швом 3 мм",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
@@ -7950,6 +8805,7 @@
       "Sloped shower tray with integrated waterproofing": "Піддон з ухилом і вбудованою гідроізоляцією",
       "Smaller formats need Schluter technical services (page 21).": "Для менших форматів зверніться до технічної служби Schluter (с. 21).",
       "Smoke and CO alarm": "Датчик диму та CO",
+      "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.": "Поки що тут перевірено лише правила Монреаля для внутрішнього ремонту, а кожен округ формулює свої правила по-різному; перед зовнішніми роботами запитайте у свого округу.",
       "Spot-bonded with thin-set mortar on an existing wall": "Точково наклеєна на клейовий розчин на наявній стіні",
       "Square edge": "Прямі крайки",
       "Stainless steel 304": "Нержавна сталь 304",
@@ -7959,6 +8815,7 @@
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Стандартні решітки регулюються під покриття 3–25 мм; решітки STYLE — під 6–18 мм.",
       "Subfloor at least 16 mm.": "Основа щонайменше 16 мм.",
       "Subfloor at least 19 mm.": "Основа щонайменше 19 мм.",
+      "Subfloor levelling, underlayment and floor coverings in any room.": "Вирівнювання основи, підкладка і покриття підлоги в будь-якій кімнаті.",
       "Subfloor material": "Матеріал основи підлоги",
       "Subfloor panel edges": "Крайки плит основи",
       "Subfloor panels must be tongue-and-groove.": "Плити основи мають бути з шпунтом і пазом.",
@@ -8004,6 +8861,7 @@
       "Tile over DITRA-XL on a single-layer wood subfloor, framing at 610 mm (D-W24-XL-T)": "Плитка на DITRA-XL по одношаровій дерев'яній основі, несучі елементи через 610 мм (D-W24-XL-T)",
       "Tile over an uncoupling membrane, so the tile does not crack as the wood moves.": "Плитка на розділювальній мембрані, щоб вона не тріснула від руху дерева.",
       "Tile setting mortar": "Клейовий розчин для плитки",
+      "Tile, waterproofing, the shower, fixtures, the fan and lighting.": "Плитка, гідроізоляція, душ, сантехнічні прилади, вентилятор і освітлення.",
       "Tiled bathroom floor, DITRA on 16 mm plywood at 406 mm": "Підлога ванної з плиткою, DITRA на фанері 16 мм з лагами через 406 мм",
       "Tiled floor on wood": "Плиткова підлога на дереві",
       "Tiles at least 50 x 50 mm.": "Плитка щонайменше 50 × 50 мм.",
@@ -8027,8 +8885,11 @@
       "Vanity top with sink": "Стільниця з умивальником",
       "Vapour permeance (ASTM E96)": "Паропроникність (ASTM E96)",
       "Vapour permeance (ASTM E96, method E)": "Паропроникність (ASTM E96, метод E)",
+      "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "Вермикулітовий утеплювач на горищі може містити азбест; не чіпайте його і здайте на аналіз.",
       "Vertical connection to a waste pipe below the drain": "Вертикальне підключення до труби під трапом",
       "Wait before the water test": "Очікування перед випробуванням водою",
+      "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утеплення стін, повітрозахисний шар, вентильований зазор, облицювання і фартухи.",
+      "Walls, ceilings, flooring, trim and paint.": "Стіни, стелі, підлога, плінтуси й фарбування.",
       "Waste pipe connection": "Підключення до каналізації",
       "Waste pipe size": "Діаметр каналізаційної труби",
       "Waste pipe sizes": "Діаметри каналізаційної труби",
@@ -8044,11 +8905,14 @@
       "Where the material is used": "Де застосовується матеріал",
       "Window": "Вікно",
       "Window sill": "Підвіконня",
+      "Windows and doors": "Вікна і двері",
+      "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Електропроводка підпадає під розділ V (Електрика), чинний з 26 березня 2026 року; у розрахунку навантаження тепер ураховують зарядку електромобіля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "З піддонами T, TS чи TT навколо корпусу трапа й труби потрібна компенсаційна плита KERDI-SHOWER-CB 89 мм (с. 2).",
       "Wood floor": "Дерев'яна підлога",
       "Wood or metal studs": "Дерев'яні чи металеві стійки",
       "Wood or metal studs, 400 mm apart": "Дерев'яні чи металеві стійки, крок 400 мм",
-      "Yes": "Так"
+      "Yes": "Так",
+      "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Цю роботу можна робити самому у власному односімейному будинку; найнятий підрядник має мати ліцензію RBQ."
     },
     "ru": {
       "14/2 copper NMD90 suits 15 A lighting and receptacle circuits; heavier loads need 12/2 on a 20 A breaker.": "Медный NMD90 14/2 подходит для линий освещения и розеток на 15 А; для больших нагрузок нужен 12/2 на автомате 20 А.",
@@ -8102,9 +8966,15 @@
       "Allowed uses": "Допустимое применение",
       "Along the perimeter": "Вдоль края",
       "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage.": "Электрическому конвектору нужен термостат на сетевое напряжение, рассчитанный на мощность конвектора.",
+      "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Асбест может быть в асбестоцементной обшивке, штукатурке, софитах, герметике окон и старом рубероиде или гонте. Сдайте их на анализ перед демонтажем, а если асбест найдут, не делайте эту работу сами.",
+      "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.": "Асбест может быть в старой напольной плитке, её клее, шпаклёвке для швов, фактурном покрытии потолка и изоляции труб. Перед резкой или шлифовкой сдайте подозрительные материалы на анализ, а если асбест найдут, не делайте эту работу сами.",
       "Attached directly to the waste line with solvent cement.": "Присоединяется прямо к канализации на клей для труб.",
+      "Attic and roof": "Чердак и крыша",
+      "Attic insulation and ventilation, the roof deck, roofing and flashing.": "Утепление и вентиляция чердака, настил крыши, кровля и фартуки.",
       "Base cabinets come in standard widths: plan the run around the sink and the appliances first.": "Нижние шкафы бывают стандартной ширины: сначала спланируйте ряд вокруг мойки и техники.",
       "Baseboard": "Плинтус",
+      "Basement": "Подвал",
+      "Bathroom": "Ванная комната",
       "Bathroom exhaust fan": "Вытяжной вентилятор для ванной",
       "Bathroom faucet": "Смеситель для раковины",
       "Bathroom mirror": "Зеркало для ванной",
@@ -8131,6 +9001,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Мебельная ручка",
+      "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Шкафы, столешницы, фартук, мойка, вытяжка и пол.",
       "Canada": "Канада",
       "Canada only; 19 mm is still recommended.": "Только в Канаде; рекомендуется всё же 19 мм.",
       "Canadian option applies in": "Канадский вариант действует в",
@@ -8156,6 +9027,7 @@
       "Check the smallest cabinet it fits and whether it mounts under or on top of the counter.": "Проверьте минимальную ширину шкафа под неё и монтируется ли она под столешницу или сверху.",
       "Check the water and drain positions in the wall against the open back of the cabinet.": "Сверьте расположение воды и канализации в стене с открытой задней частью тумбы.",
       "Choose an insulated steel or fibreglass door with weatherstripping; measure the rough opening and choose the hand.": "Выберите утеплённую стальную или стеклопластиковую дверь с уплотнителем; измерьте проём и выберите сторону открывания.",
+      "Circuits, outlets, lighting, the panel and smoke alarms.": "Линии, розетки, освещение, щиток и дымовые извещатели.",
       "Clips must hold the pipe without pinching or cutting it.": "Клипса должна держать трубу, не пережимая и не режа её.",
       "Coated glass mat water-resistant gypsum backerboard": "Влагостойкая гипсовая плита с покрытым стеклохолстом",
       "Compatible drain systems": "Совместимые трапы",
@@ -8180,14 +9052,18 @@
       "Drain body material": "Материал корпуса трапа",
       "Drain placement": "Расположение трапа",
       "Drain system": "Тип трапа",
+      "Drain, waste and vent piping, water supply and fixtures.": "Канализационные и вентиляционные трубы, водоснабжение и приборы.",
+      "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Канализация, вентиляционные стояки, водоснабжение и приборы подпадают под главу III (Сантехника) Строительного кодекса Квебека.",
       "Drywall screws, Type W": "Шурупы для гипсокартона, тип W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Шурупы для гипсокартона, тип W, шаг 300 мм на потолке",
       "Duct clamp": "Хомут для воздуховода",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Стыки воздуховода нужно герметизировать мастикой, металлической фольгированной лентой или герметиком производителя; тканевая армированная лента не подходит.",
       "Duplex receptacle": "Двойная розетка",
       "Electric baseboard heater": "Электрический конвектор",
+      "Electrical": "Электрика",
       "Electrical box": "Монтажная коробка",
       "Electrical panel": "Электрический щиток",
+      "Electrical work must be done by a contractor holding the right licence, even on your own house.": "Электромонтаж должен выполнять подрядчик с соответствующей лицензией, даже в собственном доме.",
       "Engineered I-joist": "Двутавровая клеёная балка",
       "Engineered wood flooring": "Инженерная деревянная доска",
       "Entry door handleset": "Ручка для входной двери",
@@ -8203,6 +9079,7 @@
       "Exterior entrance light": "Наружный светильник у входа",
       "Exterior entry door": "Входная дверь",
       "Exterior wall": "Наружная стена",
+      "Exterior walls and cladding": "Наружные стены и фасад",
       "Fiber-cement backerboard": "Фиброцементная плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армированная волокном влагостойкая гипсовая плита",
       "Fix it into studs or with anchors rated for pulling loads.": "Крепите к стойкам или дюбелями, рассчитанными на нагрузку на вырыв.",
@@ -8212,21 +9089,26 @@
       "Floor joists": "Лаги перекрытия",
       "Floor joists, up to 19.2 in (49 cm) apart under a single 3/4 in plywood layer": "Лаги пола с шагом до 49 см (19,2 дюйма) под одним слоем фанеры 19 мм (3/4 дюйма)",
       "Floor waterproofing": "Гидроизоляция пола",
+      "Floors": "Полы",
       "Foil duct tape": "Фольгированная лента для воздуховодов",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Для стен ванной вне душевой: влагостойкий и устойчивый к плесени гипсокартон, с лентой на швах, шпаклёвкой и краской для ванных.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Для полов, где вертикальное подключение неудобно, например деревянный пол, в котором нельзя перенести отверстие.",
       "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory.": "Для отвода раковины и вентиляции; кодекс допускает для раковины не менее 1¼ дюйма.",
+      "Foundation wall and slab insulation, framing, finishes and drainage.": "Утепление стен фундамента и плиты, каркас, отделка и дренаж.",
       "Framing at most 406 mm on centre.": "Несущие элементы с шагом не более 406 мм по осям.",
       "Framing at most 488 mm on centre.": "Несущие элементы с шагом не более 488 мм по осям.",
       "Framing at most 610 mm on centre.": "Несущие элементы с шагом не более 610 мм по осям.",
       "Framing must be joists, I-joists, trusses.": "Несущие элементы: лаги, двутавровые балки или фермы.",
       "Fully embedded in thin-set mortar on an existing wall": "Полностью вклеена в плиточный клей на существующей стене",
       "GFCI receptacle": "Розетка с защитой от утечки (GFCI)",
+      "Gas appliances and piping must be installed by a contractor holding the right licence.": "Газовые приборы и газовые трубы должен устанавливать подрядчик с соответствующей лицензией.",
       "Grout": "Затирка",
       "Gypsum board, 12.7 mm": "Гипсокартон, 12,7 мм",
       "Gypsum wallboard": "Гипсокартон",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Подвес не должен пережимать, резать или истирать трубу; ставьте его и на каждом повороте.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Проводные связанные между собой датчики срабатывают вместе; комбинированный датчик обнаруживает и угарный газ.",
+      "Heat pumps, furnaces, air exchangers and ductwork.": "Тепловые насосы, печи, рекуператоры и воздуховоды.",
+      "Heating, ventilation and air conditioning": "Отопление, вентиляция и кондиционирование",
       "Height compensation board": "Плита для выравнивания высоты",
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальное подключение к трубе сбоку от трапа",
       "How the panel is mounted": "Как крепится плита",
@@ -8235,6 +9117,7 @@
       "Insulated flexible duct, 3 in": "Утеплённый гибкий воздуховод, 3 дюйма",
       "Insulated flexible duct, 4 in": "Утеплённый гибкий воздуховод, 4 дюйма",
       "Insulated flexible duct, 6 in": "Утеплённый гибкий воздуховод, 6 дюймов",
+      "Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.": "Утепление, герметичность и окна дома должны соответствовать правилам энергоэффективности части 11 главы I.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "Со встроенной гидроизоляцией KERDI; для пандусов к душевым без порога.",
       "Interior dry or wet floor. DITRA does not replace movement joints; where a waterproof floor is needed, seams and floor/wall joints get KERDI-BAND.": "Внутренний сухой или мокрый пол. DITRA не заменяет деформационных швов; где нужен водонепроницаемый пол, стыки и примыкания пола к стенам закрывают KERDI-BAND.",
       "Interior paint": "Интерьерная краска",
@@ -8252,6 +9135,7 @@
       "KERDI-DRAIN kit when the pipe arrives from the side": "Комплект KERDI-DRAIN, когда труба подходит сбоку",
       "KERDI-DRAIN kit with the pipe straight below": "Комплект KERDI-DRAIN, когда труба прямо снизу",
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H, когда труба подходит сбоку",
+      "Kitchen": "Кухня",
       "Kitchen base cabinet": "Нижний кухонный шкаф",
       "Kitchen faucet": "Кухонный смеситель",
       "Kitchen sink": "Кухонная мойка",
@@ -8262,6 +9146,7 @@
       "Linear shower drain": "Линейный душевой трап",
       "Liquid waterproofing membrane": "Жидкая гидроизоляционная мембрана",
       "Liquid waterproofing membrane, rolled on": "Жидкая гидроизоляционная мембрана, наносится валиком",
+      "Living rooms and bedrooms": "Жилые комнаты и спальни",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -8300,6 +9185,8 @@
       "Moisture- and mould-resistant gypsum board, 12.7 mm": "Влагостойкий и устойчивый к плесени гипсокартон, 12,7 мм",
       "Moisture-resistant painted ceiling": "Влагостойкий окрашенный потолок",
       "Moisture-resistant painted wall": "Влагостойкая окрашенная стена",
+      "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Монреаль не выдаёт разрешений на сантехнические, электрические и отопительные работы; правила Квебека всё равно действуют.",
+      "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Монреаль: разрешение не нужно для нового пола, покраски, шкафов, столешниц или замены раковины либо ванны; оно нужно, если переносят стены или меняют размер, планировку или назначение комнаты.",
       "Mortar over the membrane": "Клей над мембраной",
       "Mortar under the membrane": "Клей под мембраной",
       "Mortars allowed over the membrane": "Допустимые клеи над мембраной",
@@ -8343,6 +9230,7 @@
       "Paper joint tape": "Бумажная лента для швов",
       "Passage for halls; privacy, with a lock, for bathrooms and bedrooms.": "Без замка — для проходов; с фиксатором — для ванной и спальни.",
       "Pick one no wider than the vanity and fix it to studs or rated anchors.": "Выберите не шире тумбы и крепите к стойкам или на рассчитанные дюбели.",
+      "Plumbing": "Сантехника",
       "Plywood": "Фанера",
       "Plywood subfloor": "Фанерное основание",
       "Plywood subfloor, 16 mm tongue-and-groove": "Фанерное основание, 16 мм, шпунт-паз",
@@ -8350,6 +9238,8 @@
       "Point drain with a bonded flange": "Точечный трап с фланцем под гидроизоляцию",
       "Porcelain mosaic tile": "Мозаика из керамогранита",
       "Porcelain tile": "Керамогранит",
+      "Porches, balconies, exterior steps, guards and concrete repairs.": "Крыльца, балконы, наружные ступени, ограждения и ремонт бетона.",
+      "Porches, steps and yard": "Крыльцо, ступени и двор",
       "Portland cement mortar": "Цементно-песчаный раствор",
       "Portland cement mortar bed": "Цементно-песчаная стяжка",
       "Prefabricated shower ramp": "Готовый пандус для душевой",
@@ -8357,6 +9247,8 @@
       "Prehung interior door": "Межкомнатная дверь с коробкой",
       "ProPEX expansion ring": "Расширительное кольцо ProPEX",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Шаровые вентили на четверть оборота позволяют перекрыть отдельный прибор, не отключая воду в доме.",
+      "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Строительный кодекс Квебека, глава I (Здание), действует с 17 апреля 2025 года; работы, начатые до 17 октября 2027 года, ещё могут идти по прежней редакции.",
+      "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "RBQ разрешает владельцу односемейного дома делать эту работу без лицензии, но CAA-Québec описывает случай сантехники уже; перед заменой труб уточните в RBQ.",
       "Rain shower head": "Тропический душ",
       "Raising the tray around a drain or adaptor": "Подъём поддона вокруг трапа или переходника",
       "Range hood": "Вытяжка",
@@ -8366,9 +9258,16 @@
       "Recessed wood subfloor between the joists": "Углублённое деревянное основание между лагами",
       "Recommended where flow exceeds 9.5 L/min (2.5 gpm), e.g. several shower heads or body sprays (page 6).": "Рекомендуется, когда расход воды больше 9,5 л/мин (2,5 гал/мин), например несколько леек или боковые форсунки (с. 6).",
       "Red for hot and blue for cold water make the runs easy to trace; support it every 0.8 m when it runs horizontally.": "Красная для горячей и синяя для холодной воды упрощают разводку; горизонтальную трубу крепите не реже чем через 0,8 м.",
+      "Refrigerant is sold only to holders of the environmental qualification attestation, so charging, line sets and repairs of a heat pump go to a qualified technician.": "Хладагент продают только владельцам экологического аттестата квалификации, поэтому заправку, трассу и ремонт теплового насоса делает квалифицированный техник.",
+      "Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.": "Хладагент нельзя выпускать в воздух, а установки мощнее 20 кВт ежегодно проверяют на утечки.",
+      "Replacing windows and exterior doors, their installation and trim.": "Замена окон и наружных дверей, их монтаж и обрамление.",
       "Required in the wet area and the drying area; floor/wall joints sealed with KERDI-BAND.": "Нужна в мокрой зоне и зоне вытирания; примыкания пола к стенам закрывают KERDI-BAND.",
       "Riser clamp": "Хомут для стояка",
       "Roof vent flashing": "Кровельный проходной элемент",
+      "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Гранты Rénoclimat на утепление требуют энергетической оценки до начала работ, и утеплить нужно не меньше 20% участка.",
+      "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Сумма Rénoclimat за утепление чердака или крыши: от 50 до 1 500 $.",
+      "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Сумма Rénoclimat за утепление наружных стен: от 450 до 3 750 $.",
+      "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Суммы Rénoclimat: стены подвала от 250 до 2 500 $, обвязка (rim joists) от 200 до 250 $ (утеплить не меньше 80% её длины).",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Затирка с песком, для плитки 30 × 30 см со швом 3 мм",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
@@ -8417,6 +9316,7 @@
       "Sloped shower tray with integrated waterproofing": "Поддон с уклоном и встроенной гидроизоляцией",
       "Smaller formats need Schluter technical services (page 21).": "Для меньших форматов обратитесь в техническую службу Schluter (с. 21).",
       "Smoke and CO alarm": "Датчик дыма и CO",
+      "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.": "Пока здесь проверены только правила Монреаля для внутреннего ремонта, а каждый округ формулирует свои правила по-разному; перед наружными работами спросите в своём округе.",
       "Spot-bonded with thin-set mortar on an existing wall": "Точечно наклеена на плиточный клей на существующей стене",
       "Square edge": "Прямые кромки",
       "Stainless steel 304": "Нержавеющая сталь 304",
@@ -8426,6 +9326,7 @@
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Стандартные решётки регулируются под покрытие 3–25 мм; решётки STYLE — под 6–18 мм.",
       "Subfloor at least 16 mm.": "Основание не менее 16 мм.",
       "Subfloor at least 19 mm.": "Основание не менее 19 мм.",
+      "Subfloor levelling, underlayment and floor coverings in any room.": "Выравнивание основания, подложка и покрытие пола в любой комнате.",
       "Subfloor material": "Материал основания пола",
       "Subfloor panel edges": "Кромки плит основания",
       "Subfloor panels must be tongue-and-groove.": "Плиты основания должны быть со шпунтом и пазом.",
@@ -8471,6 +9372,7 @@
       "Tile over DITRA-XL on a single-layer wood subfloor, framing at 610 mm (D-W24-XL-T)": "Плитка на DITRA-XL по однослойному деревянному основанию, несущие элементы через 610 мм (D-W24-XL-T)",
       "Tile over an uncoupling membrane, so the tile does not crack as the wood moves.": "Плитка на разделительной мембране, чтобы она не треснула от движения дерева.",
       "Tile setting mortar": "Плиточный клей",
+      "Tile, waterproofing, the shower, fixtures, the fan and lighting.": "Плитка, гидроизоляция, душ, сантехнические приборы, вентилятор и освещение.",
       "Tiled bathroom floor, DITRA on 16 mm plywood at 406 mm": "Пол ванной с плиткой, DITRA на фанере 16 мм с лагами через 406 мм",
       "Tiled floor on wood": "Плиточный пол на дереве",
       "Tiles at least 50 x 50 mm.": "Плитка не менее 50 × 50 мм.",
@@ -8494,8 +9396,11 @@
       "Vanity top with sink": "Столешница с раковиной",
       "Vapour permeance (ASTM E96)": "Паропроницаемость (ASTM E96)",
       "Vapour permeance (ASTM E96, method E)": "Паропроницаемость (ASTM E96, метод E)",
+      "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "Вермикулитовый утеплитель на чердаке может содержать асбест; не трогайте его и сдайте на анализ.",
       "Vertical connection to a waste pipe below the drain": "Вертикальное подключение к трубе под трапом",
       "Wait before the water test": "Ожидание перед испытанием водой",
+      "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утепление стен, ветрозащита, вентилируемый зазор, облицовка и фартуки.",
+      "Walls, ceilings, flooring, trim and paint.": "Стены, потолки, пол, плинтусы и покраска.",
       "Waste pipe connection": "Подключение к канализации",
       "Waste pipe size": "Диаметр канализационной трубы",
       "Waste pipe sizes": "Диаметры канализационной трубы",
@@ -8511,11 +9416,14 @@
       "Where the material is used": "Где применяется материал",
       "Window": "Окно",
       "Window sill": "Подоконник",
+      "Windows and doors": "Окна и двери",
+      "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Электропроводка подпадает под главу V (Электричество), действующую с 26 марта 2026 года; в расчёте нагрузки теперь учитывают зарядку электромобиля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "С поддонами T, TS или TT вокруг корпуса трапа и трубы нужна компенсационная плита KERDI-SHOWER-CB 89 мм (с. 2).",
       "Wood floor": "Деревянный пол",
       "Wood or metal studs": "Деревянные или металлические стойки",
       "Wood or metal studs, 400 mm apart": "Деревянные или металлические стойки, шаг 400 мм",
-      "Yes": "Да"
+      "Yes": "Да",
+      "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Эту работу можно делать самому в собственном односемейном доме; нанятый подрядчик должен иметь лицензию RBQ."
     },
     "fr": {
       "14/2 copper NMD90 suits 15 A lighting and receptacle circuits; heavier loads need 12/2 on a 20 A breaker.": "Le NMD90 14/2 en cuivre convient aux circuits d'éclairage et de prises de 15 A; les charges plus fortes exigent du 12/2 sur un disjoncteur de 20 A.",
@@ -8569,9 +9477,15 @@
       "Allowed uses": "Usages admis",
       "Along the perimeter": "En périphérie",
       "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage.": "Une plinthe électrique exige un thermostat à tension de secteur adapté à la puissance de la plinthe.",
+      "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans le parement d'amiante-ciment, le stuc, les soffites, le calfeutrage des fenêtres et les anciens feutres ou bardeaux de toiture. Faites-les analyser avant de les enlever, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
+      "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans les anciennes tuiles de plancher, leurs adhésifs, le composé à joints, le crépi de plafond et l'isolant des tuyaux. Faites analyser les matériaux suspects avant de couper ou de poncer, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
       "Attached directly to the waste line with solvent cement.": "Raccordé directement à la conduite d'évacuation avec de la colle à solvant.",
+      "Attic and roof": "Entretoit et toiture",
+      "Attic insulation and ventilation, the roof deck, roofing and flashing.": "Isolation et ventilation de l'entretoit, platelage, couverture et solins.",
       "Base cabinets come in standard widths: plan the run around the sink and the appliances first.": "Les armoires du bas ont des largeurs standard : planifiez d'abord la rangée autour de l'évier et des électroménagers.",
       "Baseboard": "Plinthe de bois",
+      "Basement": "Sous-sol",
+      "Bathroom": "Salle de bain",
       "Bathroom exhaust fan": "Ventilateur de salle de bain",
       "Bathroom faucet": "Robinet de lavabo",
       "Bathroom mirror": "Miroir de salle de bain",
@@ -8598,6 +9512,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Poignée d'armoire",
+      "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Armoires, comptoirs, dosseret, évier, hotte et revêtement de sol.",
       "Canada": "Canada",
       "Canada only; 19 mm is still recommended.": "Au Canada seulement; 19 mm reste recommandé.",
       "Canadian option applies in": "Option canadienne applicable au",
@@ -8623,6 +9538,7 @@
       "Check the smallest cabinet it fits and whether it mounts under or on top of the counter.": "Vérifiez la plus petite armoire qui le reçoit et s'il s'installe sous le comptoir ou par-dessus.",
       "Check the water and drain positions in the wall against the open back of the cabinet.": "Comparez l'emplacement de l'eau et du drain dans le mur avec le dos ouvert du meuble.",
       "Choose an insulated steel or fibreglass door with weatherstripping; measure the rough opening and choose the hand.": "Choisissez une porte isolée en acier ou en fibre de verre avec coupe-froid; mesurez l'ouverture brute et choisissez le sens.",
+      "Circuits, outlets, lighting, the panel and smoke alarms.": "Circuits, prises, éclairage, panneau et avertisseurs de fumée.",
       "Clips must hold the pipe without pinching or cutting it.": "L'attache doit tenir le tuyau sans le pincer ni le couper.",
       "Coated glass mat water-resistant gypsum backerboard": "Panneau de gypse hydrofuge à mat de verre enduit",
       "Compatible drain systems": "Drains compatibles",
@@ -8647,14 +9563,18 @@
       "Drain body material": "Matériau du corps du drain",
       "Drain placement": "Position du drain",
       "Drain system": "Type de drain",
+      "Drain, waste and vent piping, water supply and fixtures.": "Tuyauterie de drainage et de ventilation, alimentation en eau et appareils.",
+      "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Les drains, les évents, l'alimentation en eau et les appareils suivent le chapitre III (Plomberie) du Code de construction du Québec.",
       "Drywall screws, Type W": "Vis à gypse, type W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Vis à gypse, type W, aux 300 mm au plafond",
       "Duct clamp": "Collier de serrage pour conduit",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Les joints des conduits doivent être scellés avec du mastic, du ruban métallique ou le scellant du fabricant; le ruban en toile ne convient pas.",
       "Duplex receptacle": "Prise de courant double",
       "Electric baseboard heater": "Plinthe électrique",
+      "Electrical": "Électricité",
       "Electrical box": "Boîte électrique",
       "Electrical panel": "Panneau électrique",
+      "Electrical work must be done by a contractor holding the right licence, even on your own house.": "Les travaux d'électricité doivent être faits par un entrepreneur qui détient la bonne licence, même dans votre propre maison.",
       "Engineered I-joist": "Poutrelle en I",
       "Engineered wood flooring": "Plancher en bois d'ingénierie",
       "Entry door handleset": "Poignée de porte d'entrée",
@@ -8670,6 +9590,7 @@
       "Exterior entrance light": "Luminaire extérieur d’entrée",
       "Exterior entry door": "Porte d'entrée",
       "Exterior wall": "Mur extérieur",
+      "Exterior walls and cladding": "Murs extérieurs et revêtement",
       "Fiber-cement backerboard": "Panneau de fibrociment",
       "Fiber-reinforced water-resistant gypsum backerboard": "Panneau de gypse hydrofuge renforcé de fibres",
       "Fix it into studs or with anchors rated for pulling loads.": "Fixez-le dans les montants ou avec des ancrages adaptés à l'arrachement.",
@@ -8679,21 +9600,26 @@
       "Floor joists": "Solives de plancher",
       "Floor joists, up to 19.2 in (49 cm) apart under a single 3/4 in plywood layer": "Solives de plancher espacées d'au plus 49 cm (19,2 po) sous un seul contreplaqué de 19 mm (3/4 po)",
       "Floor waterproofing": "Imperméabilisation du plancher",
+      "Floors": "Planchers",
       "Foil duct tape": "Ruban d’aluminium pour conduits",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Pour les murs de salle de bain hors de la douche : panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Pour les planchers où un raccord vertical est peu pratique, p. ex. un plancher de bois où l'on ne peut pas déplacer l'ouverture.",
       "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory.": "Pour le drain du lavabo et l'évent; le code permet au moins 1-1/4 po pour un lavabo.",
+      "Foundation wall and slab insulation, framing, finishes and drainage.": "Isolation des murs de fondation et de la dalle, ossature, finition et drainage.",
       "Framing at most 406 mm on centre.": "Ossature à 406 mm c/c au plus.",
       "Framing at most 488 mm on centre.": "Ossature à 488 mm c/c au plus.",
       "Framing at most 610 mm on centre.": "Ossature à 610 mm c/c au plus.",
       "Framing must be joists, I-joists, trusses.": "L'ossature doit être en solives, poutrelles en I ou fermes.",
       "Fully embedded in thin-set mortar on an existing wall": "Entièrement noyé dans le mortier-colle sur un mur existant",
       "GFCI receptacle": "Prise DDFT",
+      "Gas appliances and piping must be installed by a contractor holding the right licence.": "Les appareils et la tuyauterie au gaz doivent être installés par un entrepreneur qui détient la bonne licence.",
       "Grout": "Coulis",
       "Gypsum board, 12.7 mm": "Panneau de gypse, 12,7 mm",
       "Gypsum wallboard": "Panneau de gypse",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Le support ne doit pas comprimer, couper ni user le tuyau; ajoutez-en un à chaque changement de direction.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Des avertisseurs raccordés et reliés entre eux sonnent ensemble; un appareil combiné détecte aussi le monoxyde de carbone.",
+      "Heat pumps, furnaces, air exchangers and ductwork.": "Thermopompes, fournaises, échangeurs d'air et conduits.",
+      "Heating, ventilation and air conditioning": "Chauffage, ventilation et climatisation",
       "Height compensation board": "Panneau de compensation de hauteur",
       "Horizontal connection to a waste pipe beside the drain": "Raccord horizontal à un tuyau situé à côté du drain",
       "How the panel is mounted": "Mode de pose du panneau",
@@ -8702,6 +9628,7 @@
       "Insulated flexible duct, 3 in": "Conduit flexible isolé, 3 po",
       "Insulated flexible duct, 4 in": "Conduit flexible isolé, 4 po",
       "Insulated flexible duct, 6 in": "Conduit flexible isolé, 6 po",
+      "Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.": "L'isolation, l'étanchéité à l'air et les fenêtres d'une maison doivent respecter les règles d'efficacité énergétique de la partie 11 du chapitre I.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "Imperméabilisation KERDI intégrée; sert à construire des rampes d'accès aux douches sans seuil.",
       "Interior dry or wet floor. DITRA does not replace movement joints; where a waterproof floor is needed, seams and floor/wall joints get KERDI-BAND.": "Plancher intérieur sec ou humide. DITRA ne remplace pas les joints de mouvement; si le plancher doit être étanche, les joints et les jonctions plancher/mur reçoivent KERDI-BAND.",
       "Interior paint": "Peinture d'intérieur",
@@ -8719,6 +9646,7 @@
       "KERDI-DRAIN kit when the pipe arrives from the side": "Ensemble KERDI-DRAIN quand le tuyau arrive de côté",
       "KERDI-DRAIN kit with the pipe straight below": "Ensemble KERDI-DRAIN avec le tuyau juste en dessous",
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H quand le tuyau arrive de côté",
+      "Kitchen": "Cuisine",
       "Kitchen base cabinet": "Armoire de cuisine du bas",
       "Kitchen faucet": "Robinet de cuisine",
       "Kitchen sink": "Évier de cuisine",
@@ -8729,6 +9657,7 @@
       "Linear shower drain": "Drain de douche linéaire",
       "Liquid waterproofing membrane": "Membrane d'étanchéité liquide",
       "Liquid waterproofing membrane, rolled on": "Membrane d'étanchéité liquide, appliquée au rouleau",
+      "Living rooms and bedrooms": "Pièces habitables et chambres",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -8767,6 +9696,8 @@
       "Moisture- and mould-resistant gypsum board, 12.7 mm": "Panneau de gypse résistant à l'humidité et à la moisissure, 12,7 mm",
       "Moisture-resistant painted ceiling": "Plafond peint résistant à l'humidité",
       "Moisture-resistant painted wall": "Mur peint résistant à l'humidité",
+      "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Montréal ne délivre aucun permis pour les travaux de plomberie, d'électricité ou de chauffage; les règles du Québec s'appliquent quand même.",
+      "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Montréal : aucun permis pour un nouveau revêtement de sol, la peinture, les armoires, les comptoirs ou le remplacement d'un évier ou d'une baignoire; il en faut un si des murs bougent ou si une pièce change de taille, d'aménagement ou d'usage.",
       "Mortar over the membrane": "Mortier sur la membrane",
       "Mortar under the membrane": "Mortier sous la membrane",
       "Mortars allowed over the membrane": "Mortiers admis sur la membrane",
@@ -8810,6 +9741,7 @@
       "Paper joint tape": "Ruban à joints en papier",
       "Passage for halls; privacy, with a lock, for bathrooms and bedrooms.": "Passage pour les corridors; intimité, avec verrou, pour les salles de bain et les chambres.",
       "Pick one no wider than the vanity and fix it to studs or rated anchors.": "Choisissez-le pas plus large que le meuble et fixez-le aux montants ou avec des ancrages adaptés.",
+      "Plumbing": "Plomberie",
       "Plywood": "Contreplaqué",
       "Plywood subfloor": "Sous-plancher en contreplaqué",
       "Plywood subfloor, 16 mm tongue-and-groove": "Sous-plancher en contreplaqué, 16 mm, bouveté",
@@ -8817,6 +9749,8 @@
       "Point drain with a bonded flange": "Drain ponctuel avec bride d'adhérence",
       "Porcelain mosaic tile": "Mosaïque de porcelaine",
       "Porcelain tile": "Carreau de porcelaine",
+      "Porches, balconies, exterior steps, guards and concrete repairs.": "Galeries, balcons, escaliers extérieurs, garde-corps et réparations de béton.",
+      "Porches, steps and yard": "Galerie, escaliers et terrain",
       "Portland cement mortar": "Mortier de ciment Portland",
       "Portland cement mortar bed": "Lit de mortier de ciment Portland",
       "Prefabricated shower ramp": "Rampe de douche préfabriquée",
@@ -8824,6 +9758,8 @@
       "Prehung interior door": "Porte intérieure prémontée",
       "ProPEX expansion ring": "Bague d’expansion ProPEX",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Un robinet quart de tour permet de fermer chaque appareil sans couper l'eau de la maison.",
+      "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Code de construction du Québec, chapitre I (Bâtiment), en vigueur depuis le 17 avril 2025; les travaux commencés avant le 17 octobre 2027 peuvent encore suivre la version précédente.",
+      "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "La RBQ permet au propriétaire d'une maison unifamiliale de faire ces travaux sans licence, mais CAA-Québec décrit le cas de la plomberie de façon plus restreinte; vérifiez auprès de la RBQ avant de modifier la tuyauterie.",
       "Rain shower head": "Pomme de douche pluie",
       "Raising the tray around a drain or adaptor": "Rehausse du receveur autour d'un drain ou d'un adaptateur",
       "Range hood": "Hotte de cuisinière",
@@ -8833,9 +9769,16 @@
       "Recessed wood subfloor between the joists": "Sous-plancher de bois abaissé entre les solives",
       "Recommended where flow exceeds 9.5 L/min (2.5 gpm), e.g. several shower heads or body sprays (page 6).": "Recommandé si le débit dépasse 9,5 L/min (2,5 gal/min), p. ex. plusieurs pommeaux ou jets de corps (p. 6).",
       "Red for hot and blue for cold water make the runs easy to trace; support it every 0.8 m when it runs horizontally.": "Rouge pour l'eau chaude et bleu pour l'eau froide facilitent le repérage; supportez-le aux 0,8 m à l'horizontale.",
+      "Refrigerant is sold only to holders of the environmental qualification attestation, so charging, line sets and repairs of a heat pump go to a qualified technician.": "Les frigorigènes ne sont vendus qu'aux titulaires de l'attestation de qualification environnementale; la charge, les conduites et les réparations d'une thermopompe reviennent donc à un technicien qualifié.",
+      "Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.": "Il est interdit de rejeter du frigorigène dans l'air, et les appareils de plus de 20 kW doivent subir un test d'étanchéité chaque année.",
+      "Replacing windows and exterior doors, their installation and trim.": "Remplacement des fenêtres et des portes extérieures, leur installation et leurs moulures.",
       "Required in the wet area and the drying area; floor/wall joints sealed with KERDI-BAND.": "Requise dans la zone mouillée et la zone de séchage; jonctions plancher/mur scellées avec KERDI-BAND.",
       "Riser clamp": "Collier de colonne",
       "Roof vent flashing": "Solin d'évent de toiture",
+      "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Les subventions Rénoclimat pour l'isolation exigent une évaluation énergétique avant le début des travaux, et au moins 20 % de la section doit être isolée.",
+      "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Montant Rénoclimat pour l'isolation de l'entretoit ou du toit : de 50 $ à 1 500 $.",
+      "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Montant Rénoclimat pour l'isolation des murs extérieurs : de 450 $ à 3 750 $.",
+      "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Montants Rénoclimat : murs du sous-sol de 250 $ à 2 500 $, solives de rive de 200 $ à 250 $ (au moins 80 % isolées).",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Coulis avec sable, pour carreaux de 12 x 12 po et joints de 1/8 po",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
@@ -8884,6 +9827,7 @@
       "Sloped shower tray with integrated waterproofing": "Receveur en pente avec imperméabilisation intégrée",
       "Smaller formats need Schluter technical services (page 21).": "Les formats plus petits exigent l'avis du service technique de Schluter (p. 21).",
       "Smoke and CO alarm": "Avertisseur de fumée et de CO",
+      "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.": "Pour l'instant, seules les règles de Montréal pour la rénovation intérieure sont vérifiées ici, et chaque arrondissement formule ses règles à sa façon; renseignez-vous auprès de votre arrondissement avant des travaux extérieurs.",
       "Spot-bonded with thin-set mortar on an existing wall": "Collé par points au mortier-colle sur un mur existant",
       "Square edge": "Rive droite",
       "Stainless steel 304": "Acier inoxydable 304",
@@ -8893,6 +9837,7 @@
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Les grilles standard s'ajustent aux revêtements de 3 à 25 mm; les grilles STYLE de 6 à 18 mm.",
       "Subfloor at least 16 mm.": "Sous-plancher d'au moins 16 mm.",
       "Subfloor at least 19 mm.": "Sous-plancher d'au moins 19 mm.",
+      "Subfloor levelling, underlayment and floor coverings in any room.": "Nivellement du sous-plancher, sous-couche et revêtements de sol dans toute pièce.",
       "Subfloor material": "Matériau du sous-plancher",
       "Subfloor panel edges": "Rives des panneaux de sous-plancher",
       "Subfloor panels must be tongue-and-groove.": "Les panneaux de sous-plancher doivent être bouvetés.",
@@ -8938,6 +9883,7 @@
       "Tile over DITRA-XL on a single-layer wood subfloor, framing at 610 mm (D-W24-XL-T)": "Carreaux sur DITRA-XL, sous-plancher de bois à simple couche, ossature à 610 mm (D-W24-XL-T)",
       "Tile over an uncoupling membrane, so the tile does not crack as the wood moves.": "Carreau sur membrane de désolidarisation, pour qu'il ne fissure pas quand le bois bouge.",
       "Tile setting mortar": "Mortier-colle",
+      "Tile, waterproofing, the shower, fixtures, the fan and lighting.": "Carrelage, étanchéité, douche, appareils sanitaires, ventilateur et éclairage.",
       "Tiled bathroom floor, DITRA on 16 mm plywood at 406 mm": "Plancher de salle de bain carrelé, DITRA sur contreplaqué de 16 mm, solives à 406 mm",
       "Tiled floor on wood": "Plancher carrelé sur bois",
       "Tiles at least 50 x 50 mm.": "Carreaux d'au moins 50 × 50 mm.",
@@ -8961,8 +9907,11 @@
       "Vanity top with sink": "Dessus de meuble avec lavabo",
       "Vapour permeance (ASTM E96)": "Perméance à la vapeur d'eau (ASTM E96)",
       "Vapour permeance (ASTM E96, method E)": "Perméance à la vapeur d'eau (ASTM E96, méthode E)",
+      "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "La vermiculite dans l'entretoit peut contenir de l'amiante; n'y touchez pas et faites-la analyser.",
       "Vertical connection to a waste pipe below the drain": "Raccord vertical à un tuyau sous le drain",
       "Wait before the water test": "Délai avant l'essai d'étanchéité",
+      "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Isolation des murs, pare-air, lame d'air, revêtement et solins.",
+      "Walls, ceilings, flooring, trim and paint.": "Murs, plafonds, revêtements de sol, moulures et peinture.",
       "Waste pipe connection": "Raccord à l'évacuation",
       "Waste pipe size": "Diamètre du tuyau d'évacuation",
       "Waste pipe sizes": "Diamètres de tuyau d'évacuation",
@@ -8978,11 +9927,14 @@
       "Where the material is used": "Où le matériau est utilisé",
       "Window": "Fenêtre",
       "Window sill": "Tablette de fenêtre",
+      "Windows and doors": "Portes et fenêtres",
+      "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Le câblage suit le chapitre V (Électricité), en vigueur depuis le 26 mars 2026; le calcul de charge compte désormais la recharge des véhicules électriques.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "Avec les receveurs T, TS ou TT, le panneau de compensation KERDI-SHOWER-CB de 89 mm est requis autour du corps du drain et du tuyau (p. 2).",
       "Wood floor": "Plancher de bois",
       "Wood or metal studs": "Montants de bois ou de métal",
       "Wood or metal studs, 400 mm apart": "Montants de bois ou de métal aux 400 mm",
-      "Yes": "Oui"
+      "Yes": "Oui",
+      "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Vous pouvez faire ces travaux vous-même dans votre propre maison unifamiliale; l'entrepreneur que vous engagez doit détenir une licence de la RBQ."
     }
   }
 }

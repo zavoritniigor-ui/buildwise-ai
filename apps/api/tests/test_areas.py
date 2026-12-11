@@ -1,0 +1,110 @@
+"""The parts of a house a person can renovate, and the facts shown for each."""
+
+from pathlib import Path
+
+import pytest
+from pydantic import ValidationError
+
+from buildwise_api.catalog.export import snapshot
+from buildwise_api.catalog.schema import AreaFile, load_areas, load_catalog_files
+from buildwise_api.db.models import VerificationStatus
+
+DATA = Path(__file__).resolve().parents[3] / "data"
+
+
+def test_every_fact_cites_a_known_page() -> None:
+    areas = load_areas(DATA)
+    documents = {d.id for c in load_catalog_files(DATA).values() for d in c.documents}
+    known = {r.id for r in areas.references} | documents
+    for area in areas.areas:
+        for fact in area.facts:
+            assert set(fact.sources) <= known, (area.id, fact.text)
+
+
+def test_every_reference_is_cited() -> None:
+    areas = load_areas(DATA)
+    cited = {s for area in areas.areas for fact in area.facts for s in fact.sources}
+    assert sorted(r.id for r in areas.references if r.id not in cited) == []
+
+
+def test_the_house_is_covered() -> None:
+    ids = [area.id for area in load_areas(DATA).areas]
+    assert len(ids) == 12
+    assert ids[0] == "bathroom"
+
+
+def test_only_the_bathroom_has_a_planner_so_far() -> None:
+    assert {a.id: a.module for a in load_areas(DATA).areas if a.module} == {"bathroom": "bathroom"}
+
+
+def test_electrical_work_is_never_offered_as_diy() -> None:
+    electrical = next(a for a in load_areas(DATA).areas if a.id == "electrical")
+    assert electrical.owner == "no"
+
+
+def test_asbestos_warnings_are_for_older_houses() -> None:
+    for area in load_areas(DATA).areas:
+        for fact in area.facts:
+            if "asbestos" in fact.text.lower() and fact.kind == "hazard":
+                assert fact.built_before == 1990, fact.text
+
+
+def test_no_fact_claims_a_person_checked_it_yet() -> None:
+    """Facts were gathered by an AI from the cited pages; a person has not reviewed them."""
+    statuses = {f.status for a in load_areas(DATA).areas for f in a.facts}
+    assert statuses == {VerificationStatus.AI_EXTRACTED}
+
+
+def test_the_snapshot_carries_areas_and_their_pages() -> None:
+    snap = snapshot(DATA)
+    assert isinstance(snap, dict)
+    areas = snap["areas"]
+    references = snap["references"]
+    assert isinstance(areas, list) and isinstance(references, dict)
+    assert len(areas) == 12
+    assert "rbq-own-house" in references
+
+
+def _file(**area: object) -> dict[str, object]:
+    fact = {"kind": "who", "text": "t", "sources": ["r"], "status": "ai_extracted"}
+    return {
+        "references": [
+            {
+                "id": "r",
+                "title": "T",
+                "publisher": "P",
+                "url": "https://example.com/",
+                "retrieved_on": "2026-12-11",
+            }
+        ],
+        "areas": [
+            {
+                "id": "a",
+                "name": "A",
+                "summary": "S",
+                "owner": "yes",
+                "facts": [
+                    fact,
+                    {**fact, "kind": "permit", "text": "p"},
+                    {**fact, "kind": "code", "text": "c"},
+                ],
+            }
+            | area
+        ],
+    }
+
+
+def test_the_schema_accepts_a_minimal_area() -> None:
+    AreaFile.model_validate(_file())
+
+
+def test_an_area_must_say_who_may_do_the_work() -> None:
+    no_who = [{"kind": "permit", "text": "p", "sources": ["r"], "status": "ai_extracted"}]
+    with pytest.raises(ValidationError, match="no 'who' fact"):
+        AreaFile.model_validate(_file(facts=no_who))
+
+
+def test_a_verified_fact_names_who_checked_it() -> None:
+    fact = {"kind": "who", "text": "t", "sources": ["r"], "status": "human_verified"}
+    with pytest.raises(ValidationError, match="verified_by"):
+        AreaFile.model_validate(_file(facts=[fact]))

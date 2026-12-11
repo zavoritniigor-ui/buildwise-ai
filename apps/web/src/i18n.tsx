@@ -134,6 +134,28 @@ const en = {
   storesNote: "Each button opens the store's own search; price and stock are shown there.",
   nextStep: "Layers and materials per square metre will appear here in the next step.",
   dataNote: "Manufacturer facts are still awaiting review by a person.",
+  areasButton: "What are we renovating?",
+  areasIntro:
+    "Choose a part of the house to see who may do the work, the permit question in Montreal and the rules that apply.",
+  allAreas: "All parts of the house",
+  builtWhen: "When was the house built?",
+  houseAges: { unknown: "Not sure", before1990: "Before 1990", after1990: "1990 or later" },
+  owner: {
+    yes: "You may do it yourself",
+    partly: "Some of it needs a licensed contractor",
+    no: "Licensed contractor only",
+  },
+  factKinds: {
+    who: "Who does the work",
+    permit: "Permit",
+    code: "Building code",
+    hazard: "Before you start",
+    grant: "Grants",
+  },
+  planIn3D: "Plan it in 3D",
+  inDevelopment: "The material planner for this part of the house is in development.",
+  areasNote:
+    "Gathered from the linked official pages and not yet checked by a person; check the source before relying on it.",
 };
 
 export type Messages = typeof en;
@@ -254,6 +276,28 @@ const uk: Messages = {
   storesNote: "Кожна кнопка відкриває пошук самого магазину; ціну й наявність видно там.",
   nextStep: "Наступним кроком тут з'являться шари та матеріали на 1 м².",
   dataNote: "Дані виробників ще чекають перевірки людиною.",
+  areasButton: "Що ремонтуємо?",
+  areasIntro:
+    "Оберіть частину будинку, щоб побачити, хто може робити роботу, чи потрібен дозвіл у Монреалі і які правила діють.",
+  allAreas: "Усі частини будинку",
+  builtWhen: "Коли збудовано будинок?",
+  houseAges: { unknown: "Не знаю", before1990: "До 1990 року", after1990: "1990 рік або пізніше" },
+  owner: {
+    yes: "Можна зробити самому",
+    partly: "Частину робіт виконує ліцензований підрядник",
+    no: "Лише ліцензований підрядник",
+  },
+  factKinds: {
+    who: "Хто виконує роботу",
+    permit: "Дозвіл",
+    code: "Будівельні норми",
+    hazard: "Перед початком",
+    grant: "Гранти",
+  },
+  planIn3D: "Планувати в 3D",
+  inDevelopment: "Підбір матеріалів для цієї частини будинку ще в розробці.",
+  areasNote:
+    "Зібрано з офіційних сторінок за посиланнями й ще не перевірено людиною; перш ніж покладатися, звірте з джерелом.",
 };
 
 const ru: Messages = {
@@ -376,6 +420,28 @@ const ru: Messages = {
   storesNote: "Каждая кнопка открывает поиск самого магазина; цену и наличие видно там.",
   nextStep: "Следующим шагом здесь появятся слои и материалы на 1 м².",
   dataNote: "Данные производителей ещё ждут проверки человеком.",
+  areasButton: "Что ремонтируем?",
+  areasIntro:
+    "Выберите часть дома, чтобы увидеть, кто может делать работу, нужно ли разрешение в Монреале и какие правила действуют.",
+  allAreas: "Все части дома",
+  builtWhen: "Когда построен дом?",
+  houseAges: { unknown: "Не знаю", before1990: "До 1990 года", after1990: "1990 год или позже" },
+  owner: {
+    yes: "Можно сделать самому",
+    partly: "Часть работ выполняет лицензированный подрядчик",
+    no: "Только лицензированный подрядчик",
+  },
+  factKinds: {
+    who: "Кто выполняет работу",
+    permit: "Разрешение",
+    code: "Строительные нормы",
+    hazard: "Перед началом",
+    grant: "Гранты",
+  },
+  planIn3D: "Планировать в 3D",
+  inDevelopment: "Подбор материалов для этой части дома ещё в разработке.",
+  areasNote:
+    "Собрано с официальных страниц по ссылкам и ещё не проверено человеком; прежде чем полагаться, сверьте с источником.",
 };
 
 const fr: Messages = {
@@ -502,6 +568,28 @@ const fr: Messages = {
     "Chaque bouton ouvre la recherche du magasin; le prix et la disponibilité y sont affichés.",
   nextStep: "Les couches et les matériaux au mètre carré s'afficheront ici à la prochaine étape.",
   dataNote: "Les données des fabricants attendent encore une vérification humaine.",
+  areasButton: "Qu'est-ce qu'on rénove?",
+  areasIntro:
+    "Choisissez une partie de la maison pour voir qui peut faire les travaux, la question du permis à Montréal et les règles qui s'appliquent.",
+  allAreas: "Toutes les parties de la maison",
+  builtWhen: "Quand la maison a-t-elle été construite?",
+  houseAges: { unknown: "Je ne sais pas", before1990: "Avant 1990", after1990: "En 1990 ou après" },
+  owner: {
+    yes: "Vous pouvez le faire vous-même",
+    partly: "Une partie exige un entrepreneur titulaire de licence",
+    no: "Entrepreneur titulaire de licence seulement",
+  },
+  factKinds: {
+    who: "Qui fait les travaux",
+    permit: "Permis",
+    code: "Code de construction",
+    hazard: "Avant de commencer",
+    grant: "Subventions",
+  },
+  planIn3D: "Planifier en 3D",
+  inDevelopment: "Le choix des matériaux pour cette partie de la maison est en développement.",
+  areasNote:
+    "Tiré des pages officielles en lien et pas encore vérifié par une personne; vérifiez la source avant de vous y fier.",
 };
 
 export const MESSAGES: Record<Language, Messages> = { en, uk, ru, fr };
