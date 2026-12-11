@@ -19,6 +19,15 @@ test("the shopping list copies as one line per material", () => {
   );
 });
 
+test("the shopping list copies in feet when the person works in feet", () => {
+  expect(purchaseText(deck(), MESSAGES.en, (s) => s, "en", true)).toBe(
+    [
+      "- Pressure-treated joists, 400 mm apart, in joist hangers: 180.45 ft, estimate",
+      "- Deck boards, screwed to every joist with a small gap between boards: 236.81 ft²",
+    ].join("\n"),
+  );
+});
+
 test("the copied list is in the person's language", () => {
   const text = purchaseText(deck(), MESSAGES.uk, (s) => translateData(s, "uk"), "uk");
   expect(text).toContain("Терасна дошка");

@@ -131,6 +131,7 @@ export function AreasSheet({
                       <PurchaseLineRow
                         key={`${line.quantity.search}-${line.quantity.unit}`}
                         line={line}
+                        feet={feet}
                       />
                     ))}
                     {plan.counted.map(([item, amount]) => (
@@ -147,6 +148,7 @@ export function AreasSheet({
                       <PurchaseLineRow
                         key={`${line.quantity.search}-${line.quantity.unit}`}
                         line={line}
+                        feet={feet}
                       />
                     ))}
                     {total.counted.map(([item, amount]) => (
@@ -372,7 +374,9 @@ function AreaDetails({
                   </li>
                 ))}
               </ul>
-              {sized.length > 1 && <PurchaseLines title={t.areaTotalTitle} lines={total} />}
+              {sized.length > 1 && (
+                <PurchaseLines title={t.areaTotalTitle} lines={total} feet={feet} />
+              )}
             </>
           )}
           {items.length > 0 && (
@@ -430,7 +434,7 @@ function AreaDetails({
           {sized.length > 0 && counted.length > 0 && (
             <CopyTextButton
               label={t.copyEverything}
-              text={`${purchaseText(total, t, d, language)}\n${itemsText(counted, t, d, language, feet)}`}
+              text={`${purchaseText(total, t, d, language, feet)}\n${itemsText(counted, t, d, language, feet)}`}
             />
           )}
         </section>
