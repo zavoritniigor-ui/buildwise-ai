@@ -423,9 +423,9 @@ def snapshot(data_dir: Path) -> Json:
     known_sources = {r.id for r in areas.references} | documents.keys()
     for area in areas.areas:
         for fact in area.facts:
-            for cited in fact.sources:
-                if cited not in known_sources:
-                    raise ValueError(f"area {area.id!r} cites unknown source {cited!r}")
+            for source_id in fact.sources:
+                if source_id not in known_sources:
+                    raise ValueError(f"area {area.id!r} cites unknown source {source_id!r}")
 
     return {
         "documents": documents,
