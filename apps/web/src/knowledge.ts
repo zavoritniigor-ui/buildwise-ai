@@ -231,8 +231,14 @@ export interface Area {
   /** the room of the 3D house whose planner covers the area */
   module?: string;
   /** the build-ups and items a renovation of the area takes, by id */
-  materials?: { buildups: string[]; items: string[] };
+  materials?: { buildups: string[]; items: string[]; choice?: MaterialChoice };
   facts: AreaFact[];
+}
+
+/** A question that picks, from an area's build-ups, the ones that fit the job. */
+export interface MaterialChoice {
+  question: string;
+  answers: { label: string; buildups: string[]; note?: string }[];
 }
 
 /** An official web page a fact was read from. */
@@ -471,6 +477,11 @@ export function checkedPages(check: CheckKind, knowledge: Knowledge = KNOWLEDGE)
 /** The requirements the app checks for a part of the house. */
 export function requirementsFor(area: string, knowledge: Knowledge = KNOWLEDGE): Requirement[] {
   return knowledge.requirements.filter((r) => r.areas.includes(area));
+}
+
+/** The build-ups that fit an answer to the area's question, or all of them before any answer. */
+export function fittingBuildups(buildups: readonly Buildup[], answer?: { buildups: string[] }) {
+  return answer ? buildups.filter((b) => answer.buildups.includes(b.id)) : [...buildups];
 }
 
 /** The build-ups and items a renovation of an area takes, in the data's order. */

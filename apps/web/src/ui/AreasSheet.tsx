@@ -12,6 +12,7 @@ import {
   KNOWLEDGE,
   appliesToHouse,
   areaMaterials,
+  fittingBuildups,
   citationUrl,
   requirementsFor,
   sourceOf,
@@ -98,8 +99,12 @@ function AreaDetails({
   const facts = area.facts.filter((fact) => appliesToHouse(fact, built));
   const checks = requirementsFor(area.id);
   const materials = areaMaterials(area);
+  const choice = area.materials?.choice;
+  const [answered, setAnswered] = useState<number | null>(null);
+  const answer = answered === null ? undefined : choice?.answers[answered];
+  const buildups = fittingBuildups(materials.buildups, answer);
   const [measures, setMeasures] = useState<Record<string, Measure>>({});
-  const sized = materials.buildups.filter((buildup) => isMeasured(measures[buildup.id]));
+  const sized = buildups.filter((buildup) => isMeasured(measures[buildup.id]));
   const total = mergePurchases(
     sized.map((buildup) => purchaseList(buildup, measures[buildup.id] ?? NO_MEASURE)),
   );
@@ -155,8 +160,25 @@ function AreaDetails({
           {materials.buildups.length > 0 && (
             <>
               <h3>{t.buildupsTitle}</h3>
+              {choice && (
+                <fieldset className="material-choice">
+                  <legend>{d(choice.question)}</legend>
+                  {choice.answers.map((option, index) => (
+                    <label key={option.label}>
+                      <input
+                        type="radio"
+                        name={`choice-${area.id}`}
+                        checked={answered === index}
+                        onChange={() => setAnswered(index)}
+                      />
+                      {d(option.label)}
+                    </label>
+                  ))}
+                  {answer?.note && <p className="choice-note">{d(answer.note)}</p>}
+                </fieldset>
+              )}
               <ul className="area-buildups">
-                {materials.buildups.map((buildup) => (
+                {buildups.map((buildup) => (
                   <li key={buildup.id}>
                     <details>
                       <summary>{d(buildup.title)}</summary>

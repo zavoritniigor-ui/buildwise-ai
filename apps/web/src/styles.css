@@ -846,3 +846,32 @@ select:focus-visible {
   padding: 4px 12px;
   cursor: pointer;
 }
+
+.material-choice {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin: 0.25rem 0 0.5rem;
+  padding: 0.4rem 0.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.material-choice legend {
+  font-weight: 600;
+  padding: 0 0.25rem;
+}
+
+.material-choice label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.choice-note {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  color: var(--text);
+}

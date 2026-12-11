@@ -458,17 +458,45 @@ class AreaFact(_Strict):
         return self
 
 
+class MaterialAnswer(_Strict):
+    """One answer to an area's question, and the build-ups that fit it."""
+
+    label: str
+    buildups: list[str] = Field(min_length=1)
+    note: str | None = None
+    """Advice that comes with this answer, such as what to fix first."""
+
+
+class MaterialChoice(_Strict):
+    """A question that picks, from an area's build-ups, the ones that fit the job."""
+
+    question: str
+    answers: list[MaterialAnswer] = Field(min_length=2)
+
+
 class AreaMaterials(_Strict):
     """What a renovation of an area takes: build-ups and items, by id."""
 
     buildups: list[str] = []
     items: list[str] = Field(min_length=1)
+    choice: MaterialChoice | None = None
 
     @model_validator(mode="after")
     def _no_repeats(self) -> Self:
         for name, ids in (("build-up", self.buildups), ("item", self.items)):
             if len(ids) != len(set(ids)):
                 raise ValueError(f"materials name a {name} twice")
+        return self
+
+    @model_validator(mode="after")
+    def _choices_pick_from_the_build_ups(self) -> Self:
+        if self.choice is None:
+            return self
+        offered = set(self.buildups)
+        for answer in self.choice.answers:
+            extra = set(answer.buildups) - offered
+            if extra:
+                raise ValueError(f"answer {answer.label!r} picks build-ups the area lacks: {extra}")
         return self
 
 
