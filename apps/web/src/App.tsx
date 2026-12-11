@@ -1,4 +1,5 @@
 import { Suspense, lazy, useState } from "react";
+import { isTexts, useSavedState } from "./saved";
 import { LANGUAGES, type Language, useI18n } from "./i18n";
 import { ROOMS, type RoomId, type SurfaceId, findRoom } from "./house/model";
 
@@ -28,10 +29,18 @@ export function App() {
   /** another panel covers the room's sheets */
   const covered = calculating || exploring;
   /** the product picked per slot, shared by every surface and list */
-  const [picks, setPicks] = useState<Record<string, string>>({});
+  const [picks, setPicks] = useSavedState<Record<string, string>>(
+    "buildwise:planner:picks",
+    {},
+    isTexts,
+  );
   const pick = (slot: string, product: string) => setPicks((p) => ({ ...p, [slot]: product }));
   /** the technology picked per "room.surface" */
-  const [choices, setChoices] = useState<Record<string, string>>({});
+  const [choices, setChoices] = useSavedState<Record<string, string>>(
+    "buildwise:planner:choices",
+    {},
+    isTexts,
+  );
 
   const selectRoom = (next: RoomId | null) => {
     setRoom(next);

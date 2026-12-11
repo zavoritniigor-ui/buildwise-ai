@@ -205,6 +205,34 @@ test("a surface offers technologies, and the room list follows the choice", asyn
   expect(screen.getByText(/7.9 L · 3 × can of 3.79 L/)).toBeDefined();
 });
 
+test("the technology and product picked in the planner are there on the next visit", async () => {
+  renderApp();
+  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  fireEvent.click(screen.getByRole("button", { name: "Walls" }));
+  fireEvent.click(
+    within(screen.getByRole("group", { name: "Technology" })).getByRole("radio", {
+      name: "Moisture-resistant painted wall",
+    }),
+  );
+  fireEvent.change(screen.getByRole("combobox", { name: "Bathroom paint" }), {
+    target: { value: "sico-evolution-867" },
+  });
+  cleanup();
+
+  renderApp();
+  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  fireEvent.click(screen.getByRole("button", { name: "Walls" }));
+  expect(
+    within(screen.getByRole("group", { name: "Technology" })).getByRole("radio", {
+      name: "Moisture-resistant painted wall",
+    }),
+  ).toHaveProperty("checked", true);
+  expect(screen.getByRole("combobox", { name: "Bathroom paint" })).toHaveProperty(
+    "value",
+    "sico-evolution-867",
+  );
+});
+
 test("the calculator offers products for each slot and follows the pick", async () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "Room calculator" }));
