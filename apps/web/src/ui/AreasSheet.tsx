@@ -3,7 +3,7 @@ import { useI18n } from "../i18n";
 import { ROOMS, type RoomId } from "../house/model";
 import { StoreLinks } from "../StoreLinks";
 import { BuildupEstimate, FEET, NO_MEASURE, isMeasured } from "./BuildupEstimate";
-import { PurchaseLines } from "./PurchaseList";
+import { PurchaseLineRow, PurchaseLines } from "./PurchaseList";
 import { ItemLine } from "./ItemLine";
 import { CopyTextButton, ShareTextButton } from "./CopyListButton";
 import { itemsText, purchaseText } from "../purchaseText";
@@ -74,7 +74,6 @@ export function AreasSheet({
   const total = houseTotal(plans);
   const feet = readSaved<Units>("buildwise:units", "metric", isUnits) === "imperial";
   const listed = new Set(plans.map((plan) => plan.area.id));
-  const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
 
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
@@ -129,15 +128,10 @@ export function AreasSheet({
                   </h3>
                   <ul className="purchase-lines">
                     {plan.lines.map((line) => (
-                      <li
+                      <PurchaseLineRow
                         key={`${line.quantity.search}-${line.quantity.unit}`}
-                        className="purchase-line"
-                      >
-                        <span className="purchase-name">{d(line.name)}</span>
-                        <span className="purchase-amount">
-                          {fmt(line.need.total)} {t.units[line.quantity.unit]}
-                        </span>
-                      </li>
+                        line={line}
+                      />
                     ))}
                     {plan.counted.map(([item, amount]) => (
                       <ItemLine key={item.id} item={item} amount={amount} picks={{}} feet={feet} />
@@ -150,15 +144,10 @@ export function AreasSheet({
                   <h3>{t.houseTotalTitle}</h3>
                   <ul className="purchase-lines">
                     {total.lines.map((line) => (
-                      <li
+                      <PurchaseLineRow
                         key={`${line.quantity.search}-${line.quantity.unit}`}
-                        className="purchase-line"
-                      >
-                        <span className="purchase-name">{d(line.name)}</span>
-                        <span className="purchase-amount">
-                          {fmt(line.need.total)} {t.units[line.quantity.unit]}
-                        </span>
-                      </li>
+                        line={line}
+                      />
                     ))}
                     {total.counted.map(([item, amount]) => (
                       <ItemLine key={item.id} item={item} amount={amount} picks={{}} feet={feet} />
