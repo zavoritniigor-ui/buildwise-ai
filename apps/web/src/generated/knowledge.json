@@ -5335,6 +5335,633 @@
       ]
     }
   ],
+  "requirements": [
+    {
+      "id": "9.32.3.7.(4)",
+      "document": "qc-building-2020",
+      "page": 1072,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "A bathroom fan exhausts at least 25 L/s.",
+      "status": "ai_extracted",
+      "value": 25.0,
+      "unit": "L/s"
+    },
+    {
+      "id": "9.32.3.7.(6)",
+      "document": "qc-building-2020",
+      "page": 1072,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "The fan has a manual switch in the room it serves.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "Table 9.32.3.10.-B",
+      "document": "qc-building-2020",
+      "page": 1074,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "A bathroom fan is no louder than 3.5 sones.",
+      "status": "ai_extracted",
+      "value": 3.5,
+      "unit": "sones"
+    },
+    {
+      "id": "Table 9.32.3.11.-A",
+      "document": "qc-building-2020",
+      "page": 1075,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "The duct is short enough for its diameter and the fan's pressure.",
+      "status": "ai_extracted",
+      "table": {
+        "columns": [
+          7.0,
+          15.0,
+          25.0,
+          35.0,
+          50.0,
+          75.0,
+          100.0
+        ],
+        "rows": {
+          "25": {
+            "75": [
+              6.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "100": [
+              25.0,
+              6.0,
+              2.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "125": [
+              60.0,
+              17.0,
+              6.0,
+              3.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "150": [
+              60.0,
+              42.0,
+              16.0,
+              8.0,
+              4.0,
+              2.0,
+              1.0
+            ],
+            "175": [
+              60.0,
+              60.0,
+              34.0,
+              18.0,
+              9.0,
+              4.0,
+              2.0
+            ],
+            "200": [
+              60.0,
+              60.0,
+              60.0,
+              35.0,
+              18.0,
+              8.0,
+              5.0
+            ]
+          },
+          "50": {
+            "75": [
+              16.0,
+              4.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "100": [
+              60.0,
+              16.0,
+              6.0,
+              3.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "125": [
+              60.0,
+              47.0,
+              18.0,
+              9.0,
+              5.0,
+              2.0,
+              1.0
+            ],
+            "150": [
+              60.0,
+              60.0,
+              44.0,
+              23.0,
+              12.0,
+              5.0,
+              3.0
+            ],
+            "175": [
+              60.0,
+              60.0,
+              60.0,
+              49.0,
+              25.0,
+              12.0,
+              7.0
+            ],
+            "200": [
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              48.0,
+              22.0,
+              13.0
+            ]
+          },
+          "62.5": {
+            "75": [
+              22.0,
+              5.0,
+              2.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "100": [
+              60.0,
+              21.0,
+              8.0,
+              4.0,
+              2.0,
+              1.0,
+              0.0
+            ],
+            "125": [
+              60.0,
+              60.0,
+              24.0,
+              12.0,
+              6.0,
+              3.0,
+              1.0
+            ],
+            "150": [
+              60.0,
+              60.0,
+              58.0,
+              31.0,
+              15.0,
+              7.0,
+              4.0
+            ],
+            "175": [
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              33.0,
+              15.0,
+              9.0
+            ],
+            "200": [
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              29.0,
+              17.0
+            ]
+          },
+          "100": {
+            "75": [
+              38.0,
+              9.0,
+              3.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "100": [
+              60.0,
+              36.0,
+              14.0,
+              7.0,
+              3.0,
+              1.0,
+              1.0
+            ],
+            "125": [
+              60.0,
+              60.0,
+              41.0,
+              22.0,
+              11.0,
+              5.0,
+              3.0
+            ],
+            "150": [
+              60.0,
+              60.0,
+              60.0,
+              53.0,
+              27.0,
+              12.0,
+              7.0
+            ],
+            "175": [
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              57.0,
+              27.0,
+              15.0
+            ],
+            "200": [
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              51.0,
+              30.0
+            ]
+          },
+          "150": {
+            "75": [
+              59.0,
+              14.0,
+              5.0,
+              2.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "100": [
+              60.0,
+              57.0,
+              22.0,
+              11.0,
+              6.0,
+              2.0,
+              1.0
+            ],
+            "125": [
+              60.0,
+              60.0,
+              60.0,
+              34.0,
+              17.0,
+              8.0,
+              4.0
+            ],
+            "150": [
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              42.0,
+              20.0,
+              11.0
+            ],
+            "175": [
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              42.0,
+              24.0
+            ],
+            "200": [
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              60.0,
+              46.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "9.32.3.11.(2)",
+      "document": "qc-building-2020",
+      "page": 1075,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "The duct ends outdoors, not in the attic or another closed space.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "9.32.3.11.(3)",
+      "document": "qc-building-2020",
+      "page": 1075,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "A duct through unheated space is insulated to at least RSI 0.74.",
+      "status": "ai_extracted",
+      "value": 0.74,
+      "unit": "RSI"
+    },
+    {
+      "id": "9.32.3.13.(4)",
+      "document": "qc-building-2020",
+      "page": 1077,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "The outlet is at least 1.8 m from any air intake.",
+      "status": "ai_extracted",
+      "value": 1.8,
+      "unit": "m"
+    },
+    {
+      "id": "9.32.3.13.(5)",
+      "document": "qc-building-2020",
+      "page": 1077,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "The outlet is not in a vented soffit.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "9.32.3.13.(8)",
+      "document": "qc-building-2020",
+      "page": 1078,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "The outlet is at least 100 mm above the ground.",
+      "status": "ai_extracted",
+      "value": 0.1,
+      "unit": "m"
+    },
+    {
+      "id": "9.32.3.13.(11)",
+      "document": "qc-building-2020",
+      "page": 1078,
+      "areas": [
+        "bathroom",
+        "heating-ventilation"
+      ],
+      "check": "ventilation",
+      "text": "The outlet has a backdraft damper.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "9.34.2.1.(1)",
+      "document": "qc-building-2020",
+      "page": 1089,
+      "areas": [
+        "bathroom",
+        "electrical"
+      ],
+      "check": "lighting",
+      "text": "Every entrance has an outdoor light switched from inside.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "9.34.2.2.(1)",
+      "document": "qc-building-2020",
+      "page": 1089,
+      "areas": [
+        "bathroom",
+        "electrical"
+      ],
+      "check": "lighting",
+      "text": "Every room has a light fixture controlled by a wall switch.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "Table 2.3.4.5",
+      "document": "qc-plumbing-2020",
+      "page": 112,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "Horizontal pipes are supported often enough for their material.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "2.4.8.1.(1)",
+      "document": "qc-plumbing-2020",
+      "page": 124,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "Drains of NPS 3 or less fall at least 1 in 50.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "Table 2.4.9.3",
+      "document": "qc-plumbing-2020",
+      "page": 125,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "Each fixture drains through a pipe at least as large as the table asks.",
+      "status": "ai_extracted",
+      "unit": "NPS",
+      "values": {
+        "lavatory": 1.25,
+        "shower": 2.0,
+        "water_closet": 3.0
+      }
+    },
+    {
+      "id": "2.5.2.1.(1)(b)",
+      "document": "qc-plumbing-2020",
+      "page": 131,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A wet-vented stack serves no more than 2 toilets.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "2.5.2.1.(1)(d)",
+      "document": "qc-plumbing-2020",
+      "page": 131,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "Toilets join a wet-vented stack below every other fixture.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "2.5.6.3.(1)(a)",
+      "document": "qc-plumbing-2020",
+      "page": 134,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A trap arm is at least twice as long as the trap is wide.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "2.5.6.3.(1)(b)",
+      "document": "qc-plumbing-2020",
+      "page": 134,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A trap arm falls no more than its own diameter.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "2.5.6.3.(1)(c)",
+      "document": "qc-plumbing-2020",
+      "page": 134,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A trap arm turns no more than 135 degrees in all.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "2.5.6.3.(2)",
+      "document": "qc-plumbing-2020",
+      "page": 134,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A toilet's trap arm turns no more than 225 degrees in all.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "2.5.6.3.(3)",
+      "document": "qc-plumbing-2020",
+      "page": 134,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A toilet's vent is no more than 1 m down and 3 m across from it.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "Table 2.5.6.3",
+      "document": "qc-plumbing-2020",
+      "page": 135,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A trap arm is no longer than the table allows for its size.",
+      "status": "ai_extracted",
+      "unit": "m",
+      "values": {
+        "1.25": 1.5,
+        "1.5": 1.8,
+        "2": 2.4,
+        "3": 3.6,
+        "4": 9.8
+      }
+    },
+    {
+      "id": "2.5.6.4.(1)",
+      "document": "qc-plumbing-2020",
+      "page": 135,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A separate vent rises above the fixture's flood level rim.",
+      "status": "ai_extracted"
+    },
+    {
+      "id": "Table 2.5.8.1.-A",
+      "document": "qc-plumbing-2020",
+      "page": 137,
+      "areas": [
+        "bathroom",
+        "plumbing"
+      ],
+      "check": "plumbing",
+      "text": "A wet vent carries no more fixture units than its size allows.",
+      "status": "ai_extracted",
+      "unit": "fixture units",
+      "values": {
+        "1.25": 1.0,
+        "1.5": 2.0,
+        "2": 5.0,
+        "3": 18.0,
+        "4": 120.0
+      }
+    }
+  ],
   "buildups": [
     {
       "id": "dry-floor-wood",
@@ -8415,10 +9042,14 @@
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Плита 25 мм — для перехідних кілець KERDI-DRAIN-A чи KERDI-LINE-A; плита 89 мм — для корпусу KERDI-DRAIN-H і труби під піддонами T, TS чи TT (с. 2).",
       "3 in (75 mm) waste pipe": "Каналізаційна труба 75 мм (3 дюйми)",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Стеля ванної з вологостійкого й стійкого до плісняви гіпсокартону, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
+      "A bathroom fan exhausts at least 25 L/s.": "Вентилятор у ванній витягує щонайменше 25 л/с.",
+      "A bathroom fan is no louder than 3.5 sones.": "Вентилятор у ванній не гучніший за 3,5 сона.",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Стеля сухої кімнати: гіпсокартон на балках чи обрешітці, зі стрічкою на швах, шпаклюванням і фарбою.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Підлога сухої кімнати на дерев'яних лагах з інженерною дошкою.",
+      "A duct through unheated space is insulated to at least RSI 0.74.": "Повітропровід у неопалюваному просторі утеплений щонайменше до RSI 0,74.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Найкраще працює витяжка з виведенням назовні; вона має бути не вужчою за варильну поверхню.",
       "A second layer (underlayment) at least 10 mm is required.": "Потрібен другий шар (підкладка) завтовшки щонайменше 10 мм.",
+      "A separate vent rises above the fixture's flood level rim.": "Окрема вентиляційна труба піднімається вище за край переливу приладу.",
       "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe.": "Для душу з витратою 9,5–20 л/хв потрібна відвідна труба щонайменше 2 дюйми.",
       "A shower or wet-area wall waterproofed behind the tile.": "Стіна душової чи вологої зони з гідроізоляцією під плиткою.",
       "A sloped tray drained to a point drain, waterproofed and tiled.": "Піддон з ухилом до точкового трапа, гідроізольований і облицьований плиткою.",
@@ -8428,8 +9059,16 @@
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Стіна душу чи мокрої зони з цементної плити, вкрита приклеєною листовою гідроізоляційною мембраною, під плитку.",
       "A tiled shower or wet-area wall of cement board painted with a liquid waterproofing membrane.": "Облицьована плиткою стіна душової чи вологої зони з цементної плити, покритої рідкою гідроізоляцією.",
       "A tiled, waterproofed floor for a bathroom over a wood subfloor.": "Облицьована плиткою гідроізольована підлога ванної на дерев'яній основі.",
+      "A toilet's trap arm turns no more than 225 degrees in all.": "Відвід унітаза загалом повертає не більше ніж на 225 градусів.",
+      "A toilet's vent is no more than 1 m down and 3 m across from it.": "Вентиляція унітаза не далі ніж 1 м униз і 3 м убік від нього.",
+      "A trap arm falls no more than its own diameter.": "Відвід сифона опускається не більше ніж на свій діаметр.",
+      "A trap arm is at least twice as long as the trap is wide.": "Відвід сифона щонайменше вдвічі довший за ширину сифона.",
+      "A trap arm is no longer than the table allows for its size.": "Відвід сифона не довший, ніж дозволяє таблиця для його розміру.",
+      "A trap arm turns no more than 135 degrees in all.": "Відвід сифона загалом повертає не більше ніж на 135 градусів.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Вертикальний стояк спирається на хомут біля основи і далі щонайменше через кожні 7,5 м.",
       "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m.": "Унітаз відводиться трубою щонайменше 3 дюйми; горизонтальну трубу кріпіть щонайменше через 1,2 м.",
+      "A wet vent carries no more fixture units than its size allows.": "Мокра вентиляція несе не більше приладових одиниць, ніж дозволяє її розмір.",
+      "A wet-vented stack serves no more than 2 toilets.": "Стояк із мокрою вентиляцією обслуговує не більше 2 унітазів.",
       "ABS cement": "Клей для ABS",
       "ABS drain pipe": "Каналізаційна труба ABS",
       "ABS elbow, 1-1/2 in": "Коліно ABS, 1½ дюйма",
@@ -8542,12 +9181,14 @@
       "Drain placement": "Розташування трапа",
       "Drain system": "Тип трапа",
       "Drain, waste and vent piping, water supply and fixtures.": "Каналізаційні й вентиляційні труби, водопостачання і прилади.",
+      "Drains of NPS 3 or less fall at least 1 in 50.": "Каналізаційні труби NPS 3 і менше мають ухил щонайменше 1 до 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Каналізація, вентиляційні стояки, водопостачання і прилади підпадають під розділ III (Сантехніка) Будівельного кодексу Квебеку.",
       "Drywall screws, Type W": "Шурупи для гіпсокартону, тип W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Шурупи для гіпсокартону, тип W, крок 300 мм на стелі",
       "Duct clamp": "Хомут для повітроводу",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Стики повітроводу треба герметизувати мастикою, металевою фольгованою стрічкою або герметиком виробника; тканинна армована стрічка не підходить.",
       "Duplex receptacle": "Подвійна розетка",
+      "Each fixture drains through a pipe at least as large as the table asks.": "Кожен прилад відводить воду трубою не меншою, ніж вимагає таблиця.",
       "Electric baseboard heater": "Електричний конвектор",
       "Electrical": "Електрика",
       "Electrical box": "Монтажна коробка",
@@ -8556,8 +9197,10 @@
       "Engineered I-joist": "Двотаврова клеєна балка",
       "Engineered wood flooring": "Інженерна дерев'яна підлога",
       "Entry door handleset": "Ручка для вхідних дверей",
+      "Every entrance has an outdoor light switched from inside.": "Біля кожного входу є зовнішній світильник із вимикачем усередині.",
       "Every entrance needs an outdoor light controlled by a wall switch inside; choose a fixture rated for wet locations.": "Кожен вхід потребує зовнішнього світильника з вимикачем усередині будинку; беріть світильник для вологих місць.",
       "Every fixture needs a trap; a lavatory takes a 1-1/4 in trap.": "Кожному приладу потрібен сифон; для умивальника — 1¼ дюйма.",
+      "Every room has a light fixture controlled by a wall switch.": "У кожній кімнаті є світильник із настінним вимикачем.",
       "Except the neo-angle KST965NA/BF, whose drain is off-center.": "Крім кутового KST965NA/BF, у якого трап зміщений від центру.",
       "Exhaust wall cap, 3 in": "Стінний ковпак для витяжки, 3 дюйми",
       "Exhaust wall cap, 4 in": "Стінний ковпак для витяжки, 4 дюйми",
@@ -8600,6 +9243,7 @@
       "Heating, ventilation and air conditioning": "Опалення, вентиляція і кондиціювання",
       "Height compensation board": "Плита для вирівнювання висоти",
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальне підключення до труби збоку від трапа",
+      "Horizontal pipes are supported often enough for their material.": "Горизонтальні труби мають опори досить часто для свого матеріалу.",
       "How the panel is mounted": "Як кріпиться плита",
       "How the waste pipe reaches the drain": "Як каналізаційна труба підходить до трапа",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "У Квебеку вентилятор має проганяти щонайменше 25 л/с (53 cfm) через свій повітровід, вмикатися вручну в цій кімнаті й бути не гучнішим за 3,5 сона (HVI); виводьте повітровід назовні, ніколи не на горище.",
@@ -8829,6 +9473,9 @@
       "The drain outlet must match how the waste pipe arrives, below (vertical) or beside (horizontal).": "Вихід трапа має відповідати тому, як підходить труба: знизу (вертикально) чи збоку (горизонтально).",
       "The drain outlet must match the waste pipe size.": "Вихід трапа має відповідати діаметру труби.",
       "The drawing legend lists joists, I-joists or trusses; the requirements text names only I-joists or floor trusses. The less restrictive reading is used.": "У підписах креслення названо лаги, двотаврові балки чи ферми, а в тексті вимог — лише двотаврові балки та ферми. Взято менш суворе прочитання.",
+      "The duct ends outdoors, not in the attic or another closed space.": "Повітропровід виходить назовні, а не на горище чи в інший закритий простір.",
+      "The duct is short enough for its diameter and the fan's pressure.": "Повітропровід досить короткий для свого діаметра й тиску вентилятора.",
+      "The fan has a manual switch in the room it serves.": "Вентилятор має ручний вимикач у кімнаті, яку обслуговує.",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пінопластова опора каналу в комплекті виставляє висоту трапа під піддони LT і LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можна клеїти лише на дозволену виробником основу.",
       "The membrane may only be used where the manufacturer allows it.": "Мембрану можна застосовувати лише там, де дозволяє виробник.",
@@ -8836,6 +9483,10 @@
       "The membrane must be DITRA-XL.": "Мембрана має бути DITRA-XL.",
       "The membrane must be acclimated within its working temperature range.": "Мембрана має бути витримана в межах робочих температур.",
       "The membrane must be bonded with a mortar the manufacturer names.": "Мембрану клеять лише на названий виробником розчин.",
+      "The outlet has a backdraft damper.": "Випуск має зворотний клапан.",
+      "The outlet is at least 1.8 m from any air intake.": "Випуск щонайменше за 1,8 м від будь-якого забору повітря.",
+      "The outlet is at least 100 mm above the ground.": "Випуск щонайменше на 100 мм вище землі.",
+      "The outlet is not in a vented soffit.": "Випуск не розташований у вентильованому софіті.",
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "Вихід повинен мати зворотний клапан, бути щонайменше на 100 мм над землею і за 1,8 м від повітрозабірників і вентильованих софітів.",
       "The panel may only be used where the manufacturer allows it.": "Плиту можна застосовувати лише там, де дозволяє виробник.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Плита має бути достатньо товстою для способу монтажу. Дозволені способи визначено з товщини кожної плити.",
@@ -8868,6 +9519,7 @@
       "Toilet": "Унітаз",
       "Toilet flange, 3 in": "Фланець для унітаза, 3 дюйми",
       "Toilet seal with closet bolts": "Ущільнення для унітаза з болтами",
+      "Toilets join a wet-vented stack below every other fixture.": "Унітази під'єднано до стояка з мокрою вентиляцією нижче за всі інші прилади.",
       "Tongue-and-groove": "Шпунт-паз",
       "Towel bar": "Тримач для рушника",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Розподільна й гідроізоляційна мембрана, рулони шириною 1 м укладені встик",
@@ -8926,10 +9578,14 @@
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Плита 25 мм — для переходных колец KERDI-DRAIN-A или KERDI-LINE-A; плита 89 мм — для корпуса KERDI-DRAIN-H и трубы под поддонами T, TS или TT (с. 2).",
       "3 in (75 mm) waste pipe": "Канализационная труба 75 мм (3 дюйма)",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Потолок ванной из влагостойкого и устойчивого к плесени гипсокартона, с лентой на швах, шпаклёвкой и краской для ванных.",
+      "A bathroom fan exhausts at least 25 L/s.": "Вентилятор в ванной вытягивает не менее 25 л/с.",
+      "A bathroom fan is no louder than 3.5 sones.": "Вентилятор в ванной не громче 3,5 сона.",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Потолок сухой комнаты: гипсокартон на балках или обрешётке, с лентой на швах, шпаклёвкой и краской.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Пол сухой комнаты на деревянных лагах с инженерной доской.",
+      "A duct through unheated space is insulated to at least RSI 0.74.": "Воздуховод в неотапливаемом пространстве утеплён не менее чем до RSI 0,74.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Лучше всего работает вытяжка с выводом наружу; она должна быть не уже варочной поверхности.",
       "A second layer (underlayment) at least 10 mm is required.": "Нужен второй слой (подложка) толщиной не менее 10 мм.",
+      "A separate vent rises above the fixture's flood level rim.": "Отдельная вентиляционная труба поднимается выше края перелива прибора.",
       "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe.": "Для душа с расходом 9,5–20 л/мин нужна отводная труба не менее 2 дюймов.",
       "A shower or wet-area wall waterproofed behind the tile.": "Стена душевой или влажной зоны с гидроизоляцией под плиткой.",
       "A sloped tray drained to a point drain, waterproofed and tiled.": "Поддон с уклоном к точечному трапу, гидроизолированный и облицованный плиткой.",
@@ -8939,8 +9595,16 @@
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Стена душа или мокрой зоны из цементной плиты, покрытая приклеенной листовой гидроизоляционной мембраной, под плитку.",
       "A tiled shower or wet-area wall of cement board painted with a liquid waterproofing membrane.": "Облицованная плиткой стена душевой или влажной зоны из цементной плиты, покрытой жидкой гидроизоляцией.",
       "A tiled, waterproofed floor for a bathroom over a wood subfloor.": "Облицованный плиткой гидроизолированный пол ванной на деревянном основании.",
+      "A toilet's trap arm turns no more than 225 degrees in all.": "Отвод унитаза в сумме поворачивает не больше чем на 225 градусов.",
+      "A toilet's vent is no more than 1 m down and 3 m across from it.": "Вентиляция унитаза не дальше 1 м вниз и 3 м в сторону от него.",
+      "A trap arm falls no more than its own diameter.": "Отвод сифона опускается не больше чем на свой диаметр.",
+      "A trap arm is at least twice as long as the trap is wide.": "Отвод сифона не менее чем вдвое длиннее ширины сифона.",
+      "A trap arm is no longer than the table allows for its size.": "Отвод сифона не длиннее, чем позволяет таблица для его размера.",
+      "A trap arm turns no more than 135 degrees in all.": "Отвод сифона в сумме поворачивает не больше чем на 135 градусов.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Вертикальный стояк опирается на хомут у основания и далее не реже чем через каждые 7,5 м.",
       "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m.": "Унитаз отводится трубой не менее 3 дюймов; горизонтальную трубу крепите не реже чем через 1,2 м.",
+      "A wet vent carries no more fixture units than its size allows.": "Мокрая вентиляция несёт не больше приборных единиц, чем позволяет её размер.",
+      "A wet-vented stack serves no more than 2 toilets.": "Стояк с мокрой вентиляцией обслуживает не больше 2 унитазов.",
       "ABS cement": "Клей для ABS",
       "ABS drain pipe": "Канализационная труба ABS",
       "ABS elbow, 1-1/2 in": "Колено ABS, 1½ дюйма",
@@ -9053,12 +9717,14 @@
       "Drain placement": "Расположение трапа",
       "Drain system": "Тип трапа",
       "Drain, waste and vent piping, water supply and fixtures.": "Канализационные и вентиляционные трубы, водоснабжение и приборы.",
+      "Drains of NPS 3 or less fall at least 1 in 50.": "Канализационные трубы NPS 3 и меньше имеют уклон не менее 1 к 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Канализация, вентиляционные стояки, водоснабжение и приборы подпадают под главу III (Сантехника) Строительного кодекса Квебека.",
       "Drywall screws, Type W": "Шурупы для гипсокартона, тип W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Шурупы для гипсокартона, тип W, шаг 300 мм на потолке",
       "Duct clamp": "Хомут для воздуховода",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Стыки воздуховода нужно герметизировать мастикой, металлической фольгированной лентой или герметиком производителя; тканевая армированная лента не подходит.",
       "Duplex receptacle": "Двойная розетка",
+      "Each fixture drains through a pipe at least as large as the table asks.": "Каждый прибор отводит воду трубой не меньше, чем требует таблица.",
       "Electric baseboard heater": "Электрический конвектор",
       "Electrical": "Электрика",
       "Electrical box": "Монтажная коробка",
@@ -9067,8 +9733,10 @@
       "Engineered I-joist": "Двутавровая клеёная балка",
       "Engineered wood flooring": "Инженерная деревянная доска",
       "Entry door handleset": "Ручка для входной двери",
+      "Every entrance has an outdoor light switched from inside.": "У каждого входа есть наружный светильник с выключателем внутри.",
       "Every entrance needs an outdoor light controlled by a wall switch inside; choose a fixture rated for wet locations.": "У каждого входа нужен наружный светильник с выключателем внутри дома; берите светильник для влажных мест.",
       "Every fixture needs a trap; a lavatory takes a 1-1/4 in trap.": "Каждому прибору нужен сифон; для раковины — 1¼ дюйма.",
+      "Every room has a light fixture controlled by a wall switch.": "В каждой комнате есть светильник с настенным выключателем.",
       "Except the neo-angle KST965NA/BF, whose drain is off-center.": "Кроме углового KST965NA/BF, у которого трап смещён от центра.",
       "Exhaust wall cap, 3 in": "Стенной колпак для вытяжки, 3 дюйма",
       "Exhaust wall cap, 4 in": "Стенной колпак для вытяжки, 4 дюйма",
@@ -9111,6 +9779,7 @@
       "Heating, ventilation and air conditioning": "Отопление, вентиляция и кондиционирование",
       "Height compensation board": "Плита для выравнивания высоты",
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальное подключение к трубе сбоку от трапа",
+      "Horizontal pipes are supported often enough for their material.": "Горизонтальные трубы имеют опоры достаточно часто для своего материала.",
       "How the panel is mounted": "Как крепится плита",
       "How the waste pipe reaches the drain": "Как канализационная труба подходит к трапу",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "В Квебеке вентилятор должен прогонять не менее 25 л/с (53 cfm) через свой воздуховод, включаться вручную в этой комнате и быть не громче 3,5 сона (HVI); выводите воздуховод наружу, никогда не на чердак.",
@@ -9340,6 +10009,9 @@
       "The drain outlet must match how the waste pipe arrives, below (vertical) or beside (horizontal).": "Выход трапа должен соответствовать тому, как подходит труба: снизу (вертикально) или сбоку (горизонтально).",
       "The drain outlet must match the waste pipe size.": "Выход трапа должен соответствовать диаметру трубы.",
       "The drawing legend lists joists, I-joists or trusses; the requirements text names only I-joists or floor trusses. The less restrictive reading is used.": "В подписях чертежа названы лаги, двутавровые балки или фермы, а в тексте требований — только двутавровые балки и фермы. Взято менее строгое прочтение.",
+      "The duct ends outdoors, not in the attic or another closed space.": "Воздуховод выходит наружу, а не на чердак или в другое закрытое пространство.",
+      "The duct is short enough for its diameter and the fan's pressure.": "Воздуховод достаточно короткий для своего диаметра и давления вентилятора.",
+      "The fan has a manual switch in the room it serves.": "У вентилятора есть ручной выключатель в комнате, которую он обслуживает.",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пенопластовая опора канала в комплекте выставляет высоту трапа под поддоны LT и LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можно клеить только на допустимое производителем основание.",
       "The membrane may only be used where the manufacturer allows it.": "Мембрану можно применять только там, где разрешает производитель.",
@@ -9347,6 +10019,10 @@
       "The membrane must be DITRA-XL.": "Мембрана должна быть DITRA-XL.",
       "The membrane must be acclimated within its working temperature range.": "Мембрана должна быть выдержана в пределах рабочих температур.",
       "The membrane must be bonded with a mortar the manufacturer names.": "Мембрану клеят только на указанный производителем клей.",
+      "The outlet has a backdraft damper.": "У выпуска есть обратный клапан.",
+      "The outlet is at least 1.8 m from any air intake.": "Выпуск не ближе 1,8 м к любому забору воздуха.",
+      "The outlet is at least 100 mm above the ground.": "Выпуск не ниже 100 мм над землёй.",
+      "The outlet is not in a vented soffit.": "Выпуск не расположен в вентилируемом софите.",
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "Выход должен иметь обратный клапан, быть не ниже 100 мм над землёй и в 1,8 м от воздухозаборников и вентилируемых софитов.",
       "The panel may only be used where the manufacturer allows it.": "Плиту можно применять только там, где разрешает производитель.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Плита должна быть достаточно толстой для способа монтажа. Допустимые способы определены по толщине каждой плиты.",
@@ -9379,6 +10055,7 @@
       "Toilet": "Унитаз",
       "Toilet flange, 3 in": "Фланец для унитаза, 3 дюйма",
       "Toilet seal with closet bolts": "Уплотнение для унитаза с болтами",
+      "Toilets join a wet-vented stack below every other fixture.": "Унитазы подключены к стояку с мокрой вентиляцией ниже всех других приборов.",
       "Tongue-and-groove": "Шпунт-паз",
       "Towel bar": "Держатель для полотенца",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Разделительная и гидроизоляционная мембрана, рулоны шириной 1 м уложены встык",
@@ -9437,10 +10114,14 @@
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Panneau de 25 mm pour les bagues d'adaptation KERDI-DRAIN-A ou KERDI-LINE-A; panneau de 89 mm pour le corps du KERDI-DRAIN-H et le tuyau sous les receveurs T, TS ou TT (p. 2).",
       "3 in (75 mm) waste pipe": "Tuyau d'évacuation de 75 mm (3 po)",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Plafond de salle de bain en panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
+      "A bathroom fan exhausts at least 25 L/s.": "Un ventilateur de salle de bain extrait au moins 25 L/s.",
+      "A bathroom fan is no louder than 3.5 sones.": "Un ventilateur de salle de bain ne dépasse pas 3,5 sones.",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Plafond de pièce sèche : panneaux de gypse sur solives ou fourrures, tirés à joints et peints.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Un plancher de pièce sèche sur solives de bois, fini en bois d'ingénierie.",
+      "A duct through unheated space is insulated to at least RSI 0.74.": "Un conduit dans un espace non chauffé est isolé à au moins RSI 0,74.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Une hotte évacuée vers l'extérieur est la plus efficace; prenez-la au moins aussi large que la surface de cuisson.",
       "A second layer (underlayment) at least 10 mm is required.": "Une deuxième couche (sous-couche) d'au moins 10 mm est requise.",
+      "A separate vent rises above the fixture's flood level rim.": "Un évent séparé monte au-dessus du niveau de débordement de l'appareil.",
       "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe.": "Une douche débitant de 9,5 à 20 L/min exige un tuyau d'évacuation d'au moins 2 po.",
       "A shower or wet-area wall waterproofed behind the tile.": "Un mur de douche ou de zone humide imperméabilisé derrière le carreau.",
       "A sloped tray drained to a point drain, waterproofed and tiled.": "Un receveur en pente vers un drain ponctuel, imperméabilisé et carrelé.",
@@ -9450,8 +10131,16 @@
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Mur de douche ou de zone humide en panneau de ciment recouvert d'une membrane d'étanchéité en feuille collée, sous carrelage.",
       "A tiled shower or wet-area wall of cement board painted with a liquid waterproofing membrane.": "Mur de douche ou de zone humide carrelé, en panneau de ciment enduit d'une membrane d'étanchéité liquide.",
       "A tiled, waterproofed floor for a bathroom over a wood subfloor.": "Un plancher de salle de bain carrelé et imperméabilisé sur sous-plancher de bois.",
+      "A toilet's trap arm turns no more than 225 degrees in all.": "Le bras de siphon d'une toilette ne tourne pas de plus de 225 degrés au total.",
+      "A toilet's vent is no more than 1 m down and 3 m across from it.": "L'évent d'une toilette est au plus à 1 m plus bas et 3 m de côté.",
+      "A trap arm falls no more than its own diameter.": "Le bras de siphon ne descend pas plus que son propre diamètre.",
+      "A trap arm is at least twice as long as the trap is wide.": "Le bras de siphon est au moins deux fois plus long que le siphon est large.",
+      "A trap arm is no longer than the table allows for its size.": "Le bras de siphon n'est pas plus long que le tableau le permet pour sa taille.",
+      "A trap arm turns no more than 135 degrees in all.": "Le bras de siphon ne tourne pas de plus de 135 degrés au total.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Une colonne verticale repose sur un collier à sa base, puis au moins aux 7,5 m.",
       "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m.": "Une toilette se draine par un tuyau d'au moins 3 po; supportez les parcours horizontaux aux 1,2 m.",
+      "A wet vent carries no more fixture units than its size allows.": "Un évent humide ne reçoit pas plus d'unités d'appareil que sa taille le permet.",
+      "A wet-vented stack serves no more than 2 toilets.": "Une colonne à ventilation humide dessert au plus 2 toilettes.",
       "ABS cement": "Colle ABS",
       "ABS drain pipe": "Tuyau d’évacuation ABS",
       "ABS elbow, 1-1/2 in": "Coude ABS, 1-1/2 po",
@@ -9564,12 +10253,14 @@
       "Drain placement": "Position du drain",
       "Drain system": "Type de drain",
       "Drain, waste and vent piping, water supply and fixtures.": "Tuyauterie de drainage et de ventilation, alimentation en eau et appareils.",
+      "Drains of NPS 3 or less fall at least 1 in 50.": "Les drains de NPS 3 ou moins ont une pente d'au moins 1 sur 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Les drains, les évents, l'alimentation en eau et les appareils suivent le chapitre III (Plomberie) du Code de construction du Québec.",
       "Drywall screws, Type W": "Vis à gypse, type W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Vis à gypse, type W, aux 300 mm au plafond",
       "Duct clamp": "Collier de serrage pour conduit",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Les joints des conduits doivent être scellés avec du mastic, du ruban métallique ou le scellant du fabricant; le ruban en toile ne convient pas.",
       "Duplex receptacle": "Prise de courant double",
+      "Each fixture drains through a pipe at least as large as the table asks.": "Chaque appareil s'évacue par un tuyau au moins aussi gros que le demande le tableau.",
       "Electric baseboard heater": "Plinthe électrique",
       "Electrical": "Électricité",
       "Electrical box": "Boîte électrique",
@@ -9578,8 +10269,10 @@
       "Engineered I-joist": "Poutrelle en I",
       "Engineered wood flooring": "Plancher en bois d'ingénierie",
       "Entry door handleset": "Poignée de porte d'entrée",
+      "Every entrance has an outdoor light switched from inside.": "Chaque entrée a un luminaire extérieur commandé de l'intérieur.",
       "Every entrance needs an outdoor light controlled by a wall switch inside; choose a fixture rated for wet locations.": "Chaque entrée doit avoir un luminaire extérieur commandé par un interrupteur à l’intérieur; choisissez un luminaire pour emplacements mouillés.",
       "Every fixture needs a trap; a lavatory takes a 1-1/4 in trap.": "Chaque appareil exige un siphon; un lavabo prend un siphon de 1-1/4 po.",
+      "Every room has a light fixture controlled by a wall switch.": "Chaque pièce a un luminaire commandé par un interrupteur mural.",
       "Except the neo-angle KST965NA/BF, whose drain is off-center.": "Sauf le receveur en angle KST965NA/BF, dont le drain est excentré.",
       "Exhaust wall cap, 3 in": "Sortie murale d’évacuation, 3 po",
       "Exhaust wall cap, 4 in": "Sortie murale d’évacuation, 4 po",
@@ -9622,6 +10315,7 @@
       "Heating, ventilation and air conditioning": "Chauffage, ventilation et climatisation",
       "Height compensation board": "Panneau de compensation de hauteur",
       "Horizontal connection to a waste pipe beside the drain": "Raccord horizontal à un tuyau situé à côté du drain",
+      "Horizontal pipes are supported often enough for their material.": "Les tuyaux horizontaux sont supportés assez souvent pour leur matériau.",
       "How the panel is mounted": "Mode de pose du panneau",
       "How the waste pipe reaches the drain": "Arrivée du tuyau d'évacuation au drain",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "Au Québec, il doit évacuer au moins 25 L/s (53 pi³/min) dans son conduit, être commandé manuellement dans la pièce et ne pas dépasser 3,5 sones (HVI); raccordez-le à l’extérieur, jamais dans l’entretoit.",
@@ -9851,6 +10545,9 @@
       "The drain outlet must match how the waste pipe arrives, below (vertical) or beside (horizontal).": "La sortie du drain doit correspondre à l'arrivée du tuyau : par-dessous (verticale) ou de côté (horizontale).",
       "The drain outlet must match the waste pipe size.": "La sortie du drain doit correspondre au diamètre du tuyau.",
       "The drawing legend lists joists, I-joists or trusses; the requirements text names only I-joists or floor trusses. The less restrictive reading is used.": "La légende du dessin indique solives, poutrelles en I ou fermes; le texte des exigences ne nomme que les poutrelles en I ou les fermes. La lecture la moins restrictive est retenue.",
+      "The duct ends outdoors, not in the attic or another closed space.": "Le conduit débouche à l'extérieur, pas dans l'entretoit ni un autre espace fermé.",
+      "The duct is short enough for its diameter and the fan's pressure.": "Le conduit est assez court pour son diamètre et la pression du ventilateur.",
+      "The fan has a manual switch in the room it serves.": "Le ventilateur a un interrupteur manuel dans la pièce qu'il dessert.",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Le support de canal en mousse inclus règle la hauteur du drain pour les receveurs LT et LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "La membrane ne peut être collée que sur un support admis par le fabricant.",
       "The membrane may only be used where the manufacturer allows it.": "La membrane ne peut être utilisée qu'aux endroits admis par le fabricant.",
@@ -9858,6 +10555,10 @@
       "The membrane must be DITRA-XL.": "La membrane doit être DITRA-XL.",
       "The membrane must be acclimated within its working temperature range.": "La membrane doit être acclimatée dans sa plage de températures de pose.",
       "The membrane must be bonded with a mortar the manufacturer names.": "La membrane doit être collée avec un mortier nommé par le fabricant.",
+      "The outlet has a backdraft damper.": "La sortie a un clapet antirefoulement.",
+      "The outlet is at least 1.8 m from any air intake.": "La sortie est à au moins 1,8 m de toute prise d'air.",
+      "The outlet is at least 100 mm above the ground.": "La sortie est à au moins 100 mm au-dessus du sol.",
+      "The outlet is not in a vented soffit.": "La sortie n'est pas dans un soffite ventilé.",
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "La sortie doit avoir un clapet antiretour, être à au moins 100 mm du sol et à 1,8 m des prises d’air et des soffites ventilés.",
       "The panel may only be used where the manufacturer allows it.": "Le panneau ne peut être utilisé qu'aux endroits admis par le fabricant.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Le panneau doit être assez épais pour son mode de pose. Les modes admis sont déduits de l'épaisseur de chaque panneau.",
@@ -9890,6 +10591,7 @@
       "Toilet": "Toilette",
       "Toilet flange, 3 in": "Bride de toilette, 3 po",
       "Toilet seal with closet bolts": "Joint de toilette avec boulons",
+      "Toilets join a wet-vented stack below every other fixture.": "Les toilettes se raccordent à la colonne à ventilation humide sous tous les autres appareils.",
       "Tongue-and-groove": "Bouveté",
       "Towel bar": "Porte-serviettes",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Membrane de désolidarisation et d'étanchéité, rouleaux de 1 m de large posés bord à bord",

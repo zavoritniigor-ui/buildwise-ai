@@ -3,7 +3,7 @@ import type { RoomId } from "../house/model";
 import { inventory, surfacePurchases } from "../inventory";
 import { RUNS, checkPlumbing } from "../plumbing";
 import { StoreLinks } from "../StoreLinks";
-import { KNOWLEDGE, type ProductPicks, citationUrl } from "../knowledge";
+import { KNOWLEDGE, type ProductPicks, checkedPages, citationUrl } from "../knowledge";
 import { ItemLine } from "./ItemLine";
 import { CodeStatus } from "./CodeStatus";
 import { BUILDING_CODE, FANS, checkLighting, checkVentilation } from "../ventilation";
@@ -93,7 +93,7 @@ export function InventorySheet({
           </p>
           <p className="muted small">
             {t.plumbingNote} {KNOWLEDGE.documents["qc-plumbing-2020"]?.title}:{" "}
-            {[112, 124, 125, 131, 134, 135, 137].map((page, i) => (
+            {checkedPages("plumbing").map((page, i) => (
               <span key={page}>
                 {i > 0 && ", "}
                 <a
@@ -114,7 +114,7 @@ export function InventorySheet({
         <CodeStatus
           breaches={checkVentilation(picks).filter((b) => rooms.includes(b.room as RoomId))}
           document={BUILDING_CODE}
-          pages={[1072, 1074, 1075, 1077, 1078]}
+          pages={checkedPages("ventilation")}
           ok={t.ventCodeOk}
           broken={t.ventCodeBreaches}
         />
@@ -122,7 +122,7 @@ export function InventorySheet({
       <CodeStatus
         breaches={checkLighting().filter((b) => rooms.includes(b.room as RoomId))}
         document={BUILDING_CODE}
-        pages={[1089]}
+        pages={checkedPages("lighting")}
         ok={t.lightCodeOk}
         broken={t.lightCodeBreaches}
       />

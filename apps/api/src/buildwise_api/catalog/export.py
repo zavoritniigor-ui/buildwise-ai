@@ -266,6 +266,36 @@ def _area(area: schema.Area) -> Json:
     }
 
 
+def _requirement(req: schema.Requirement) -> Json:
+    out: dict[str, Json] = {
+        "id": req.id,
+        "document": req.document,
+        "page": req.page,
+        "areas": [area for area in req.areas],
+        "check": req.check,
+        "text": req.text,
+        "status": req.status.value,
+    }
+    if req.value is not None:
+        out["value"] = req.value
+    if req.unit is not None:
+        out["unit"] = req.unit
+    if req.values is not None:
+        values: dict[str, Json] = {key: limit for key, limit in req.values.items()}
+        out["values"] = values
+    if req.table is not None:
+        columns: list[Json] = [column for column in req.table.columns]
+        rows: dict[str, Json] = {}
+        for row, cells in req.table.rows.items():
+            row_out: dict[str, Json] = {}
+            for key, limits in cells.items():
+                row_limits: list[Json] = [limit for limit in limits]
+                row_out[key] = row_limits
+            rows[row] = row_out
+        out["table"] = {"columns": columns, "rows": rows}
+    return out
+
+
 def _outcome(attributes: Attributes, job: dict[str, str | Decimal], rules: Sequence[Rule]) -> Json:
     result = assess(attributes, job, rules)
     return {"verdict": result.verdict.value, "missing": list(result.missing_conditions)}
@@ -276,6 +306,7 @@ def snapshot(data_dir: Path) -> Json:
     catalogs = load_catalog_files(data_dir)
 
     documents: dict[str, Json] = {}
+    document_pages: dict[str, int] = {}
     categories: dict[str, dict[str, Json]] = {}
     rules_by_category: dict[str, list[schema.Rule]] = defaultdict(list)
     rules_by_assembly: dict[str, list[schema.Rule]] = defaultdict(list)
@@ -284,6 +315,7 @@ def snapshot(data_dir: Path) -> Json:
     for catalog in catalogs.values():
         for doc in catalog.documents:
             documents[doc.id] = {"title": doc.title, "url": str(doc.url), "version": doc.version}
+            document_pages[doc.id] = doc.pages
         for category in catalog.categories:
             categories[category.slug] = {"name": category.name}
         for rule in catalog.rules:
@@ -427,6 +459,18 @@ def snapshot(data_dir: Path) -> Json:
                 if source_id not in known_sources:
                     raise ValueError(f"area {area.id!r} cites unknown source {source_id!r}")
 
+    requirements = schema.load_requirements(data_dir)
+    area_ids = {a.id for a in areas.areas}
+    for req in requirements.requirements:
+        pages = document_pages.get(req.document)
+        if pages is None:
+            raise ValueError(f"requirement {req.id!r} cites unknown document {req.document!r}")
+        if req.page > pages:
+            raise ValueError(f"requirement {req.id!r} cites page {req.page} of {pages}")
+        for area_id in req.areas:
+            if area_id not in area_ids:
+                raise ValueError(f"requirement {req.id!r} names unknown area {area_id!r}")
+
     return {
         "documents": documents,
         "conditions": dict(sorted(conditions.items())),
@@ -484,6 +528,7 @@ def snapshot(data_dir: Path) -> Json:
             for r in areas.references
         },
         "areas": [_area(a) for a in areas.areas],
+        "requirements": [_requirement(r) for r in requirements.requirements],
         "buildups": [_buildup(b) for b in buildups.buildups],
         "surfaceBuildups": {
             room: {surface: list(offered) for surface, offered in sorted(surfaces.items())}
@@ -564,6 +609,8 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
         add(_dict(area)["summary"])
         for fact in _list(_dict(area)["facts"]):
             add(_dict(fact)["text"])
+    for requirement in _list(snap["requirements"]):
+        add(_dict(requirement)["text"])
     for scenario in _list(snap["scenarios"]):
         add(_dict(scenario)["title"])
         for case in _list(_dict(scenario)["cases"]):

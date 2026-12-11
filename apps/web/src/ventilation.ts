@@ -2,8 +2,8 @@
  * Mechanical exhaust (house/ventilation.json) and lighting outlets
  * (house/fixtures.json), counted and checked against the Quebec Construction
  * Code, Chapter I Building (the National Building Code of Canada 2020 with
- * Quebec amendments). Page numbers are those of that PDF (document
- * qc-building-2020).
+ * Quebec amendments). The limits and page numbers are those of that PDF
+ * (document qc-building-2020), kept in data/requirements.yaml.
  *
  * The fan is the one the person picked (or the default); its HVI ratings come
  * from its manufacturer's data sheet (data/products.yaml).
@@ -12,7 +12,15 @@ import fixtures from "./house/fixtures.json";
 import layout from "./house/layout.json";
 import ventilation from "./house/ventilation.json";
 import type { RoomId } from "./house/model";
-import { type ItemProduct, type ProductPicks, chosenItemProduct, findItem } from "./knowledge";
+import {
+  type ItemProduct,
+  type ProductPicks,
+  chosenItemProduct,
+  cite,
+  findItem,
+  limitOf,
+  requirement,
+} from "./knowledge";
 import type { Point } from "./plumbing";
 
 export const BUILDING_CODE = "qc-building-2020";
@@ -50,62 +58,29 @@ export const FANS: readonly Fan[] = ventilation.fans.map((f) => ({
 }));
 
 /** 9.32.3.7.(4), p. 1072: a bathroom fan exhausts at least 25 L/s. */
-export const REQUIRED_FLOW = 25;
+export const REQUIRED_FLOW = limitOf("9.32.3.7.(4)");
 /** Table 9.32.3.10.-B, p. 1074: bathroom fans, rated to HVI 915. */
-export const MAX_SONES = 3.5;
+export const MAX_SONES = limitOf("Table 9.32.3.10.-B");
 /** L/s in one cfm. */
 const CFM = 0.471947;
 /** The code's own equivalence in Table 9.32.3.10.-A: 25 Pa = 0.1 in. of water. */
 const PA_PER_INCH = 250;
 
-const AIRFLOWS = [7, 15, 25, 35, 50, 75, 100] as const;
+const DUCTS = requirement("Table 9.32.3.11.-A").table;
+if (!DUCTS) throw new Error("Table 9.32.3.11.-A has no table");
+/** The table's airflow columns, L/s. */
+const AIRFLOWS = DUCTS.columns;
 /**
  * Table 9.32.3.11.-A, pp. 1075-1076: maximum length of duct, m, by the fan's
  * external static pressure (Pa), the duct diameter (mm) and the airflow column
  * (L/s, as AIRFLOWS).
  */
-const DUCT_TABLE: Record<number, Record<number, readonly number[]>> = {
-  25: {
-    75: [6, 1, 0, 0, 0, 0, 0],
-    100: [25, 6, 2, 1, 0, 0, 0],
-    125: [60, 17, 6, 3, 1, 0, 0],
-    150: [60, 42, 16, 8, 4, 2, 1],
-    175: [60, 60, 34, 18, 9, 4, 2],
-    200: [60, 60, 60, 35, 18, 8, 5],
-  },
-  50: {
-    75: [16, 4, 1, 0, 0, 0, 0],
-    100: [60, 16, 6, 3, 1, 0, 0],
-    125: [60, 47, 18, 9, 5, 2, 1],
-    150: [60, 60, 44, 23, 12, 5, 3],
-    175: [60, 60, 60, 49, 25, 12, 7],
-    200: [60, 60, 60, 60, 48, 22, 13],
-  },
-  62.5: {
-    75: [22, 5, 2, 1, 0, 0, 0],
-    100: [60, 21, 8, 4, 2, 1, 0],
-    125: [60, 60, 24, 12, 6, 3, 1],
-    150: [60, 60, 58, 31, 15, 7, 4],
-    175: [60, 60, 60, 60, 33, 15, 9],
-    200: [60, 60, 60, 60, 60, 29, 17],
-  },
-  100: {
-    75: [38, 9, 3, 1, 0, 0, 0],
-    100: [60, 36, 14, 7, 3, 1, 1],
-    125: [60, 60, 41, 22, 11, 5, 3],
-    150: [60, 60, 60, 53, 27, 12, 7],
-    175: [60, 60, 60, 60, 57, 27, 15],
-    200: [60, 60, 60, 60, 60, 51, 30],
-  },
-  150: {
-    75: [59, 14, 5, 2, 1, 0, 0],
-    100: [60, 57, 22, 11, 6, 2, 1],
-    125: [60, 60, 60, 34, 17, 8, 4],
-    150: [60, 60, 60, 60, 42, 20, 11],
-    175: [60, 60, 60, 60, 60, 42, 24],
-    200: [60, 60, 60, 60, 60, 60, 46],
-  },
-};
+const DUCT_TABLE: Record<number, Record<number, readonly number[]>> = Object.fromEntries(
+  Object.entries(DUCTS.rows).map(([pressure, cells]) => [
+    Number(pressure),
+    Object.fromEntries(Object.entries(cells).map(([d, lengths]) => [Number(d), lengths])),
+  ]),
+);
 const PRESSURES = Object.keys(DUCT_TABLE)
   .map(Number)
   .sort((a, b) => a - b);
@@ -195,8 +170,7 @@ export function checkVentilation(
     );
     if (enough.length === 0)
       push({
-        rule: "9.32.3.7.(4)",
-        page: 1072,
+        ...cite("9.32.3.7.(4)"),
         detail: `${where}: at most ${Math.max(...flows.map((r) => r.flow)).toFixed(1)} L/s, under ${REQUIRED_FLOW}`,
       });
     // Table 9.32.3.11.-A, pp. 1075-1076: the duct carries 25 L/s at the fan's pressure
@@ -204,8 +178,7 @@ export function checkVentilation(
     const fits = enough.filter((r) => ductFits(r.pressure, rate.duct, length, fan.duct.flexible));
     if (enough.length > 0 && fits.length === 0)
       push({
-        rule: "Table 9.32.3.11.-A",
-        page: 1075,
+        ...cite("Table 9.32.3.11.-A"),
         detail: `${where}: ${length.toFixed(2)} m of ${rate.duct} mm duct is too long for the fan`,
       });
     // Table 9.32.3.10.-B, p. 1074: no louder than 3.5 sones where it meets the code
@@ -213,8 +186,7 @@ export function checkVentilation(
     const quietest = Math.min(...operating.map((r) => sonesAt(ratings, r) ?? Infinity));
     if (quietest > MAX_SONES)
       push({
-        rule: "Table 9.32.3.10.-B",
-        page: 1074,
+        ...cite("Table 9.32.3.10.-B"),
         detail: `${where}: ${Number.isFinite(quietest) ? quietest : "unrated"} sones, over ${MAX_SONES}`,
       });
     // 9.32.3.7.(6), p. 1072: a manual switch in the room served
@@ -224,29 +196,30 @@ export function checkVentilation(
         p.piece === "switch" &&
         (p as { controls?: string }).controls === fan.fixture,
     );
-    if (!switched)
-      push({ rule: "9.32.3.7.(6)", page: 1072, detail: `${where}: no switch in the room` });
+    if (!switched) push({ ...cite("9.32.3.7.(6)"), detail: `${where}: no switch in the room` });
     // 9.32.3.11.(3), p. 1075: insulated to RSI 0.74 through unheated space
-    if (fan.duct.unheated && fan.duct.rsi < 0.74)
-      push({ rule: "9.32.3.11.(3)", page: 1075, detail: `${where}: duct RSI under 0.74` });
+    const minRsi = limitOf("9.32.3.11.(3)");
+    if (fan.duct.unheated && fan.duct.rsi < minRsi)
+      push({ ...cite("9.32.3.11.(3)"), detail: `${where}: duct RSI under ${minRsi}` });
     // 9.32.3.11.(2), p. 1075: the duct ends outdoors, not in an enclosed space
     const end = fan.duct.points[fan.duct.points.length - 1];
     const b = houseBounds();
     const outside =
       end !== undefined &&
       (end[0] >= b.maxX || end[0] <= b.minX || end[2] >= b.maxZ || end[2] <= b.minZ);
-    if (!outside)
-      push({ rule: "9.32.3.11.(2)", page: 1075, detail: `${where}: does not reach outdoors` });
+    if (!outside) push({ ...cite("9.32.3.11.(2)"), detail: `${where}: does not reach outdoors` });
     // 9.32.3.13.(11) and (8), p. 1078: a backdraft damper, 100 mm above the ground
     if (!fan.outlet.damper)
-      push({ rule: "9.32.3.13.(11)", page: 1078, detail: `${where}: no backdraft damper` });
-    if (end !== undefined && end[1] < 0.1)
-      push({ rule: "9.32.3.13.(8)", page: 1078, detail: `${where}: outlet under 100 mm` });
+      push({ ...cite("9.32.3.13.(11)"), detail: `${where}: no backdraft damper` });
+    const minHeight = limitOf("9.32.3.13.(8)");
+    if (end !== undefined && end[1] < minHeight)
+      push({ ...cite("9.32.3.13.(8)"), detail: `${where}: outlet under ${minHeight * 1000} mm` });
     // 9.32.3.13.(4) and (5), p. 1077: 1.8 m from intakes and vented soffits
-    if (fan.outlet.intakeDistance !== null && fan.outlet.intakeDistance < 1.8)
-      push({ rule: "9.32.3.13.(4)", page: 1077, detail: `${where}: intake within 1.8 m` });
+    const minIntake = limitOf("9.32.3.13.(4)");
+    if (fan.outlet.intakeDistance !== null && fan.outlet.intakeDistance < minIntake)
+      push({ ...cite("9.32.3.13.(4)"), detail: `${where}: intake within ${minIntake} m` });
     if (fan.outlet.soffit)
-      push({ rule: "9.32.3.13.(5)", page: 1077, detail: `${where}: outlet in a soffit` });
+      push({ ...cite("9.32.3.13.(5)"), detail: `${where}: outlet in a soffit` });
   }
   return breaches;
 }
@@ -275,8 +248,7 @@ export function checkLighting(placements: readonly Placement[] = fixtures.placem
     const switches = here.filter((p) => p.piece === "switch" && !p.controls);
     if (lights.length === 0 || switches.length === 0)
       breaches.push({
-        rule: "9.34.2.2.(1)",
-        page: 1089,
+        ...cite("9.34.2.2.(1)"),
         room: room.id,
         detail: `${room.id}: ${lights.length ? "no wall switch" : "no light fixture"}`,
       });
@@ -287,8 +259,7 @@ export function checkLighting(placements: readonly Placement[] = fixtures.placem
     const switched = light && here.some((p) => p.piece === "switch" && p.controls === light.piece);
     if (!switched)
       breaches.push({
-        rule: "9.34.2.1.(1)",
-        page: 1089,
+        ...cite("9.34.2.1.(1)"),
         room: entry.room,
         detail: `${entry.id}: ${light ? "exterior light not switched inside" : "no exterior light"}`,
       });

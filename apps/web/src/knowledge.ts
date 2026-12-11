@@ -232,10 +232,32 @@ export interface Reference {
   retrievedOn: string;
 }
 
+/** The app's check that applies a code requirement. */
+export type CheckKind = "ventilation" | "lighting" | "plumbing";
+
+/** A rule of a code that the app checks, with its page (data/requirements.yaml). */
+export interface Requirement {
+  /** the article, sentence or table as the code numbers it */
+  id: string;
+  document: string;
+  page: number;
+  /** the parts of the house it belongs to (Area ids) */
+  areas: string[];
+  check: CheckKind;
+  text: string;
+  status: Status;
+  value?: number;
+  unit?: string;
+  values?: Record<string, number>;
+  /** row key -> column key -> one limit per entry of `columns` */
+  table?: { columns: number[]; rows: Record<string, Record<string, number[]>> };
+}
+
 export interface Knowledge {
   documents: Record<string, { title: string; url: string; version: string }>;
   references: Record<string, Reference>;
   areas: Area[];
+  requirements: Requirement[];
   conditions: Record<string, Condition>;
   vocabulary: Record<string, Record<string, string>>;
   categories: Record<string, { name: string; rules: RuleSpec[] }>;
@@ -401,4 +423,41 @@ export type HouseAge = "unknown" | "before1990" | "after1990";
 /** Whether a fact applies to a house of the given age; unknown age shows every fact. */
 export function appliesToHouse(fact: AreaFact, built: HouseAge): boolean {
   return fact.builtBefore === undefined || built !== "after1990" || fact.builtBefore > 1990;
+}
+
+/** A code requirement the app checks, by its article, sentence or table. */
+export function requirement(id: string, knowledge: Knowledge = KNOWLEDGE): Requirement {
+  const found = knowledge.requirements.find((r) => r.id === id);
+  if (!found) throw new Error(`Unknown requirement ${id}`);
+  return found;
+}
+
+/** A requirement's single limit. */
+export function limitOf(id: string, knowledge: Knowledge = KNOWLEDGE): number {
+  const value = requirement(id, knowledge).value;
+  if (value === undefined) throw new Error(`Requirement ${id} has no value`);
+  return value;
+}
+
+/** A requirement's limits by key. */
+export function limitsOf(id: string, knowledge: Knowledge = KNOWLEDGE): Record<string, number> {
+  const values = requirement(id, knowledge).values;
+  if (!values) throw new Error(`Requirement ${id} has no values`);
+  return values;
+}
+
+/** The rule and page a breach of a requirement cites. */
+export function cite(id: string, knowledge: Knowledge = KNOWLEDGE): { rule: string; page: number } {
+  return { rule: id, page: requirement(id, knowledge).page };
+}
+
+/** The pages of the code a check reads, in order. */
+export function checkedPages(check: CheckKind, knowledge: Knowledge = KNOWLEDGE): number[] {
+  const pages = knowledge.requirements.filter((r) => r.check === check).map((r) => r.page);
+  return [...new Set(pages)].sort((a, b) => a - b);
+}
+
+/** The requirements the app checks for a part of the house. */
+export function requirementsFor(area: string, knowledge: Knowledge = KNOWLEDGE): Requirement[] {
+  return knowledge.requirements.filter((r) => r.areas.includes(area));
 }

@@ -492,3 +492,68 @@ class AreaFile(_Strict):
 
 def load_areas(data_dir: Path) -> AreaFile:
     return AreaFile.model_validate(read_yaml(data_dir / "areas.yaml"))
+
+
+type CheckKind = Literal["ventilation", "lighting", "plumbing"]
+
+
+class RequirementTable(_Strict):
+    """A code table: row key -> column key -> one limit per entry of `columns`."""
+
+    columns: list[float] = Field(min_length=1)
+    rows: dict[str, dict[str, list[float]]] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _rows_match_columns(self) -> Self:
+        for row, cells in self.rows.items():
+            for key, limits in cells.items():
+                if len(limits) != len(self.columns):
+                    raise ValueError(f"table row {row}/{key} has the wrong number of limits")
+        return self
+
+
+class Requirement(_Strict):
+    """A rule of a code that the app checks, with the page it is on."""
+
+    id: str = Field(min_length=1)
+    """The article, sentence or table as the code numbers it."""
+    document: str
+    page: int = Field(gt=0)
+    areas: list[str] = Field(min_length=1)
+    check: CheckKind
+    text: str
+    value: float | None = None
+    unit: str | None = None
+    values: dict[str, float] | None = None
+    table: RequirementTable | None = None
+    status: VerificationStatus
+    verified_by: str | None = None
+    verified_on: date | None = None
+
+    @model_validator(mode="after")
+    def _limits_are_consistent(self) -> Self:
+        verified = self.status is VerificationStatus.HUMAN_VERIFIED
+        if verified != (self.verified_by is not None and self.verified_on is not None):
+            raise ValueError("human_verified needs verified_by and verified_on, and only then")
+        if self.value is not None and self.values is not None:
+            raise ValueError(f"requirement {self.id!r} has both a value and values")
+        if (self.value is not None or self.values is not None) and self.unit is None:
+            raise ValueError(f"requirement {self.id!r} gives a limit without a unit")
+        if len(set(self.areas)) != len(self.areas):
+            raise ValueError(f"requirement {self.id!r} names an area twice")
+        return self
+
+
+class RequirementFile(_Strict):
+    requirements: list[Requirement] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _unique_ids(self) -> Self:
+        ids = [r.id for r in self.requirements]
+        if len(ids) != len(set(ids)):
+            raise ValueError("duplicate requirement ids")
+        return self
+
+
+def load_requirements(data_dir: Path) -> RequirementFile:
+    return RequirementFile.model_validate(read_yaml(data_dir / "requirements.yaml"))

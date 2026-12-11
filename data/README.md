@@ -17,6 +17,17 @@ cites the official page it was read from (`references`) or a code document in
 `catalog/`, as a short summary in our own words. These facts follow the same
 review as the catalogue: they stay `ai_extracted` until a person checks them.
 
+## Code requirements
+
+`requirements.yaml` lists every rule of the building and plumbing codes that
+the app checks: its article, sentence or table, the code PDF and page, the
+parts of the house it belongs to, and the limits the check uses (a value, a
+value per pipe size, or a table). The bathroom fan, lighting and plumbing
+checks in `apps/web/src/ventilation.ts` and `apps/web/src/plumbing.ts` read
+their limits and page numbers from here, and the "What are we renovating?"
+panel lists them under "What the app checks". The export refuses a page past
+the end of its document or an area that does not exist.
+
 ## Review
 
 Facts start as `ai_extracted` and have no effect on compatibility verdicts.

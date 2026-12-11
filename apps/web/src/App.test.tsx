@@ -271,3 +271,12 @@ test("the renovation panel speaks Ukrainian", () => {
   expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Підвал");
   expect(screen.getByRole("heading", { name: "Гранти" })).toBeDefined();
 });
+
+test("the bathroom lists the code rules the app checks, with their pages", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Bathroom/ }));
+  expect(screen.getByRole("heading", { name: "What the app checks" })).toBeDefined();
+  expect(screen.getByRole("link", { name: "9.32.3.7.(4), p. 1072" })).toBeDefined();
+  expect(screen.getByText("A bathroom fan exhausts at least 25 L/s.")).toBeDefined();
+});
