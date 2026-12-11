@@ -294,7 +294,7 @@ test("Hydro-Québec's LogisVert grants show where the work is", () => {
       .find((a) => a.id === id)
       ?.facts.filter((fact) => fact.kind === "grant" && fact.sources.includes("hq-logisvert"))
       .length;
-  expect(count("heating-ventilation")).toBe(2);
+  expect(count("heating-ventilation")).toBe(3);
   expect(count("attic-roof")).toBe(1);
   expect(count("kitchen")).toBe(1);
 });
@@ -341,4 +341,11 @@ test("Montreal's RénoPlex shows where its amounts apply", () => {
     .filter((area) => area.facts.some((fact) => fact.sources.includes("mtl-renoplex")))
     .map((area) => area.id);
   expect(renoplex).toEqual(["basement", "windows-doors", "plumbing", "heating-ventilation"]);
+});
+
+test("heating says the oil conversion grant has ended", () => {
+  const heating = KNOWLEDGE.areas.find((a) => a.id === "heating-ventilation");
+  const ended = heating?.facts.find((fact) => fact.sources.includes("chauffez-vert"));
+  expect(ended?.kind).toBe("grant");
+  expect(ended?.text).toContain("March 31, 2026");
 });
