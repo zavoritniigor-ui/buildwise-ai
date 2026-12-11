@@ -355,6 +355,8 @@ test("what was counted in a part of the house shows in the whole house's list", 
   const list = screen.getByRole("region", { name: "Your list for the whole house" });
   expect(within(list).getByRole("heading", { name: "Plumbing" })).toBeDefined();
   expect(within(list).getByText("2 pcs")).toBeDefined();
+  expect(screen.getByRole("button", { name: /^Plumbing.*In your list/ })).toBeDefined();
+  expect(screen.queryByRole("button", { name: /^Bathroom.*In your list/ })).toBeNull();
 });
 
 test("an interior door shows its items and no window build-up", () => {
