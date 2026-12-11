@@ -255,6 +255,11 @@ references:
     publisher: Office de la protection du consommateur
     url: https://www.opc.gouv.qc.ca/en/consumer/good-service/housing-renovation/home-renovations/renovation-work/cancelling-contract
     retrieved_on: 2026-12-11
+  - id: mtl-plumbing-sewer
+    title: Requests and authorizations for plumbing and sewer work
+    publisher: Ville de Montréal
+    url: https://montreal.ca/services/demandes-et-autorisations-pour-des-travaux-de-plomberie-et-degout
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -981,6 +986,10 @@ areas:
         sources: [rbq-own-house, caa-licences]
         status: ai_extracted
       - *permit-trades
+      - kind: permit
+        text: "In Montreal, cutting or digging to change the water or sewer connection needs a permit from the city. Before plumbing work you can ask the city to close the water valve outside, and the city repairs the public part of a broken sewer line on request; the private part is yours. The steps differ by borough."
+        sources: [mtl-plumbing-sewer]
+        status: ai_extracted
       - *code-plumbing
       - *asbestos-interior
       - *mould
