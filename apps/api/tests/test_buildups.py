@@ -158,3 +158,11 @@ def test_the_roof_and_the_outside_walls_are_built_up_in_order() -> None:
     assert any(layer.role == "insulation" for layer in attic.layers)
     wall = [layer.role for layer in by_id["exterior-wall-rainscreen"].layers]
     assert wall[0] == "structure" and wall.index("membrane") < wall.index("covering")
+
+
+def test_the_deck_leaves_its_piers_to_the_design() -> None:
+    deck = {b.id: b for b in load_buildups(DATA_DIR).buildups}["wood-deck"]
+    piers = deck.layers[0]
+    assert piers.role == "structure" and piers.quantity is None
+    joists = deck.layers[1]
+    assert joists.quantity is not None and joists.quantity.basis == "estimate"

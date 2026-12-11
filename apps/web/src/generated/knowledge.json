@@ -5498,7 +5498,9 @@
       "summary": "Porches, balconies, exterior steps, guards and concrete repairs.",
       "owner": "yes",
       "materials": {
-        "buildups": [],
+        "buildups": [
+          "wood-deck"
+        ],
         "items": [
           "pressure_treated_lumber",
           "deck_board",
@@ -8223,6 +8225,45 @@
           "label": "Flashing over windows and doors, exterior sealant at the joints"
         }
       ]
+    },
+    {
+      "id": "wood-deck",
+      "title": "Wood deck on concrete piers",
+      "summary": "Pressure-treated joists hung from a beam on concrete piers that go below the frost line, deck boards screwed across them with a gap for water, and a guard wherever the deck is high enough for the code to ask for one. The number and depth of the piers come from the design and the city's permit, so they are not counted here.",
+      "layers": [
+        {
+          "role": "structure",
+          "label": "Concrete piers poured in form tubes, below the frost line"
+        },
+        {
+          "role": "structure",
+          "label": "Pressure-treated joists, 400 mm apart, in joist hangers",
+          "quantity": {
+            "per": "area",
+            "amount": 2.5,
+            "unit": "m",
+            "waste": 0.1,
+            "basis": "estimate",
+            "search": "pressure treated 2x8"
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Deck boards, screwed to every joist with a small gap between boards",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "deck boards"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Guard and railing where the code asks for one"
+        }
+      ]
     }
   ],
   "surfaceBuildups": {
@@ -10081,6 +10122,7 @@
       "Concrete form tube": "Опалубочна труба для бетонної опори",
       "Concrete foundation wall": "Бетонна стіна фундаменту",
       "Concrete mix": "Суха бетонна суміш",
+      "Concrete piers poured in form tubes, below the frost line": "Бетонні опори, залиті в опалубкові труби, нижче глибини промерзання",
       "Concrete repair mortar": "Ремонтний розчин для бетону",
       "Concrete slab": "Бетонна плита",
       "Concrete, cured for foot traffic": "Бетон, достатньо міцний для ходіння",
@@ -10097,6 +10139,7 @@
       "Custom Building Products VersaBond Professional Thin-Set Mortar": "Custom Building Products VersaBond Professional Thin-Set Mortar",
       "Cutting it makes silica dust: cut outdoors with a blade made for it and wear a dust mask.": "Під час різання утворюється кварцовий пил: ріж надворі диском, призначеним для цього, і в респіраторі.",
       "Deck board": "Терасна дошка",
+      "Deck boards, screwed to every joist with a small gap between boards": "Терасна дошка, прикручена до кожної балки з невеликим зазором між дошками",
       "Deck screws": "Шурупи для терас",
       "Dehumidifier": "Осушувач повітря",
       "Dimensional lumber, not ripped down": "Цільний пиломатеріал, не розпиляний уздовж",
@@ -10181,6 +10224,7 @@
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Кладеться під кожну дерев'яну обв'язку на бетоні, щоб волога й повітря не проходили через стик.",
       "Grout": "Затирка",
       "Guard and railing kit": "Набір огорожі й поручня",
+      "Guard and railing where the code asks for one": "Огорожа й поручні там, де їх вимагають норми",
       "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying.": "Огорожі навколо терас і сходів мають відповідати правилам будівельних норм щодо висоти й отворів; звір набір із ними перед купівлею.",
       "Gypsum board, 12.7 mm": "Гіпсокартон, 12,7 мм",
       "Gypsum wallboard": "Гіпсокартон",
@@ -10349,6 +10393,8 @@
       "Prefabricated shower ramp": "Готовий пандус для душової",
       "Prefabricated sloped shower tray": "Готовий піддон з ухилом",
       "Prehung interior door": "Міжкімнатні двері з коробкою",
+      "Pressure-treated joists hung from a beam on concrete piers that go below the frost line, deck boards screwed across them with a gap for water, and a guard wherever the deck is high enough for the code to ask for one. The number and depth of the piers come from the design and the city's permit, so they are not counted here.": "Балки з просоченої деревини на опорній балці, що стоїть на бетонних опорах нижче глибини промерзання, терасна дошка, прикручена поперек них із зазором для води, і огорожа там, де тераса досить висока, щоб норми її вимагали. Кількість і глибина опор залежать від проєкту й дозволу міста, тому тут вони не рахуються.",
+      "Pressure-treated joists, 400 mm apart, in joist hangers": "Балки з просоченої деревини через 400 мм, у кріпленнях для балок",
       "Pressure-treated lumber": "Пиломатеріал, просочений під тиском",
       "ProPEX expansion ring": "Розширювальне кільце ProPEX",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Кульові вентилі на чверть оберту дають змогу перекрити окремий прилад, не вимикаючи воду в домі.",
@@ -10566,6 +10612,7 @@
       "Windows and doors": "Вікна і двері",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Електропроводка підпадає під розділ V (Електрика), чинний з 26 березня 2026 року; у розрахунку навантаження тепер ураховують зарядку електромобіля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "З піддонами T, TS чи TT навколо корпусу трапа й труби потрібна компенсаційна плита KERDI-SHOWER-CB 89 мм (с. 2).",
+      "Wood deck on concrete piers": "Дерев'яна тераса на бетонних опорах",
       "Wood floor": "Дерев'яна підлога",
       "Wood or metal studs": "Дерев'яні чи металеві стійки",
       "Wood or metal studs, 400 mm apart": "Дерев'яні чи металеві стійки, крок 400 мм",
@@ -10727,6 +10774,7 @@
       "Concrete form tube": "Опалубочная труба для бетонной опоры",
       "Concrete foundation wall": "Бетонная стена фундамента",
       "Concrete mix": "Сухая бетонная смесь",
+      "Concrete piers poured in form tubes, below the frost line": "Бетонные опоры, залитые в опалубочные трубы, ниже глубины промерзания",
       "Concrete repair mortar": "Ремонтный раствор для бетона",
       "Concrete slab": "Бетонная плита",
       "Concrete, cured for foot traffic": "Бетон, достаточно прочный для хождения",
@@ -10743,6 +10791,7 @@
       "Custom Building Products VersaBond Professional Thin-Set Mortar": "Custom Building Products VersaBond Professional Thin-Set Mortar",
       "Cutting it makes silica dust: cut outdoors with a blade made for it and wear a dust mask.": "При резке образуется кварцевая пыль: режь на улице диском, предназначенным для этого, и в респираторе.",
       "Deck board": "Террасная доска",
+      "Deck boards, screwed to every joist with a small gap between boards": "Террасная доска, прикрученная к каждой балке с небольшим зазором между досками",
       "Deck screws": "Шурупы для террас",
       "Dehumidifier": "Осушитель воздуха",
       "Dimensional lumber, not ripped down": "Цельный пиломатериал, не распиленный вдоль",
@@ -10827,6 +10876,7 @@
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Кладётся под каждую деревянную обвязку на бетоне, чтобы влага и воздух не проходили через стык.",
       "Grout": "Затирка",
       "Guard and railing kit": "Набор ограждения и поручня",
+      "Guard and railing where the code asks for one": "Ограждение и поручни там, где их требуют нормы",
       "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying.": "Ограждения вокруг террас и лестниц должны соответствовать правилам строительных норм по высоте и отверстиям; сверь набор с ними перед покупкой.",
       "Gypsum board, 12.7 mm": "Гипсокартон, 12,7 мм",
       "Gypsum wallboard": "Гипсокартон",
@@ -10995,6 +11045,8 @@
       "Prefabricated shower ramp": "Готовый пандус для душевой",
       "Prefabricated sloped shower tray": "Готовый поддон с уклоном",
       "Prehung interior door": "Межкомнатная дверь с коробкой",
+      "Pressure-treated joists hung from a beam on concrete piers that go below the frost line, deck boards screwed across them with a gap for water, and a guard wherever the deck is high enough for the code to ask for one. The number and depth of the piers come from the design and the city's permit, so they are not counted here.": "Балки из пропитанной древесины на опорной балке, стоящей на бетонных опорах ниже глубины промерзания, террасная доска, прикрученная поперёк них с зазором для воды, и ограждение там, где терраса достаточно высокая, чтобы нормы его требовали. Количество и глубина опор зависят от проекта и разрешения города, поэтому здесь они не считаются.",
+      "Pressure-treated joists, 400 mm apart, in joist hangers": "Балки из пропитанной древесины через 400 мм, в креплениях для балок",
       "Pressure-treated lumber": "Пиломатериал, пропитанный под давлением",
       "ProPEX expansion ring": "Расширительное кольцо ProPEX",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Шаровые вентили на четверть оборота позволяют перекрыть отдельный прибор, не отключая воду в доме.",
@@ -11212,6 +11264,7 @@
       "Windows and doors": "Окна и двери",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Электропроводка подпадает под главу V (Электричество), действующую с 26 марта 2026 года; в расчёте нагрузки теперь учитывают зарядку электромобиля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "С поддонами T, TS или TT вокруг корпуса трапа и трубы нужна компенсационная плита KERDI-SHOWER-CB 89 мм (с. 2).",
+      "Wood deck on concrete piers": "Деревянная терраса на бетонных опорах",
       "Wood floor": "Деревянный пол",
       "Wood or metal studs": "Деревянные или металлические стойки",
       "Wood or metal studs, 400 mm apart": "Деревянные или металлические стойки, шаг 400 мм",
@@ -11373,6 +11426,7 @@
       "Concrete form tube": "Tube de coffrage à béton",
       "Concrete foundation wall": "Mur de fondation en béton",
       "Concrete mix": "Mélange à béton",
+      "Concrete piers poured in form tubes, below the frost line": "Piliers de béton coulés dans des tubes de coffrage, sous la ligne de gel",
       "Concrete repair mortar": "Mortier de réparation du béton",
       "Concrete slab": "Dalle de béton",
       "Concrete, cured for foot traffic": "Béton mûri pour la circulation piétonne",
@@ -11389,6 +11443,7 @@
       "Custom Building Products VersaBond Professional Thin-Set Mortar": "Custom Building Products VersaBond Professional Thin-Set Mortar",
       "Cutting it makes silica dust: cut outdoors with a blade made for it and wear a dust mask.": "Le couper produit de la poussière de silice : coupez dehors avec une lame faite pour ça et portez un masque anti-poussière.",
       "Deck board": "Planche de terrasse",
+      "Deck boards, screwed to every joist with a small gap between boards": "Planches de terrasse vissées à chaque solive, avec un petit espace entre les planches",
       "Deck screws": "Vis à terrasse",
       "Dehumidifier": "Déshumidificateur",
       "Dimensional lumber, not ripped down": "Bois de sciage, non refendu",
@@ -11473,6 +11528,7 @@
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Se pose sous toute lisse de bois posée sur le béton, pour empêcher l'humidité et l'air de passer.",
       "Grout": "Coulis",
       "Guard and railing kit": "Trousse de garde-corps",
+      "Guard and railing where the code asks for one": "Garde-corps et main courante là où le code en exige",
       "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying.": "Les garde-corps des terrasses et des escaliers doivent respecter les règles du code sur la hauteur et les ouvertures; vérifiez la trousse avant de l'acheter.",
       "Gypsum board, 12.7 mm": "Panneau de gypse, 12,7 mm",
       "Gypsum wallboard": "Panneau de gypse",
@@ -11641,6 +11697,8 @@
       "Prefabricated shower ramp": "Rampe de douche préfabriquée",
       "Prefabricated sloped shower tray": "Receveur de douche préfabriqué en pente",
       "Prehung interior door": "Porte intérieure prémontée",
+      "Pressure-treated joists hung from a beam on concrete piers that go below the frost line, deck boards screwed across them with a gap for water, and a guard wherever the deck is high enough for the code to ask for one. The number and depth of the piers come from the design and the city's permit, so they are not counted here.": "Des solives en bois traité suspendues à une poutre sur des piliers de béton qui descendent sous la ligne de gel, des planches vissées en travers avec un espace pour l'eau, et un garde-corps partout où la terrasse est assez haute pour que le code en exige un. Le nombre et la profondeur des piliers dépendent des plans et du permis de la ville, ils ne sont donc pas comptés ici.",
+      "Pressure-treated joists, 400 mm apart, in joist hangers": "Solives en bois traité aux 400 mm, dans des étriers à solive",
       "Pressure-treated lumber": "Bois traité sous pression",
       "ProPEX expansion ring": "Bague d’expansion ProPEX",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Un robinet quart de tour permet de fermer chaque appareil sans couper l'eau de la maison.",
@@ -11858,6 +11916,7 @@
       "Windows and doors": "Portes et fenêtres",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Le câblage suit le chapitre V (Électricité), en vigueur depuis le 26 mars 2026; le calcul de charge compte désormais la recharge des véhicules électriques.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "Avec les receveurs T, TS ou TT, le panneau de compensation KERDI-SHOWER-CB de 89 mm est requis autour du corps du drain et du tuyau (p. 2).",
+      "Wood deck on concrete piers": "Terrasse en bois sur piliers de béton",
       "Wood floor": "Plancher de bois",
       "Wood or metal studs": "Montants de bois ou de métal",
       "Wood or metal studs, 400 mm apart": "Montants de bois ou de métal aux 400 mm",
