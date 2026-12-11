@@ -445,7 +445,7 @@ test("the whole house's list gathers the permits and grants of its parts", () =>
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
   const list = screen.getByRole("region", { name: "Your list for the whole house" });
   expect(
-    within(list).getByRole("heading", { name: "Permits and grants for your list" }),
+    within(list).getByRole("heading", { name: "Permits, hazards and grants for your list" }),
   ).toBeDefined();
   expect(within(list).getByRole("heading", { name: "Grants" })).toBeDefined();
   expect(within(list).getAllByText(/^Basement, Attic and roof:/).length).toBeGreaterThan(0);

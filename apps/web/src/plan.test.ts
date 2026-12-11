@@ -1,7 +1,15 @@
 import { afterEach, expect, test } from "vitest";
 import { MESSAGES } from "./i18n";
 import { KNOWLEDGE } from "./knowledge";
-import { clearHouse, houseFacts, housePlan, houseText, houseTotal, savedKey } from "./plan";
+import {
+  clearHouse,
+  HOUSE_BEFORE,
+  houseFacts,
+  housePlan,
+  houseText,
+  houseTotal,
+  savedKey,
+} from "./plan";
 
 afterEach(() => {
   localStorage.clear();
@@ -103,10 +111,12 @@ test("the house list's text ends with the permits and grants given", () => {
   const plans = housePlan();
   const facts = houseFacts(plans, ["permit", "grant"]);
   const text = houseText(plans, MESSAGES.en, (s) => s, "en", false, facts);
-  const at = text.indexOf("Permits and grants for your list:");
+  const at = text.indexOf("Permits, hazards and grants for your list:");
   expect(at).toBeGreaterThan(text.indexOf("All together:"));
   expect(text.slice(at)).toContain("\nGrants:\n- Basement, Attic and roof: ");
-  expect(houseText(plans, MESSAGES.en, (s) => s, "en")).not.toContain("Permits and grants");
+  expect(houseText(plans, MESSAGES.en, (s) => s, "en")).not.toContain(
+    "Permits, hazards and grants",
+  );
 });
 
 test("the house list's text marks what is already bought", () => {
@@ -126,4 +136,24 @@ test("the house list leaves out a grant that has ended", () => {
   const after = houseFacts(plans, ["grant"], "unknown", "2027-06-01");
   expect(before.length - after.length).toBe(1);
   expect(after.every(({ fact }) => fact.until === undefined)).toBe(true);
+});
+
+test("the house list's text gives permits, then hazards, then grants", () => {
+  localStorage.setItem(savedKey("basement", "counts"), JSON.stringify({ smoke_co_alarm: 2 }));
+  const plans = housePlan();
+  const text = houseText(
+    plans,
+    MESSAGES.en,
+    (s) => s,
+    "en",
+    false,
+    houseFacts(plans, HOUSE_BEFORE),
+  );
+  const permits = text.indexOf("\nPermit:\n");
+  const hazards = text.indexOf("\nBefore you start:\n");
+  const grants = text.indexOf("\nGrants:\n");
+  expect(permits).toBeGreaterThan(0);
+  expect(hazards).toBeGreaterThan(permits);
+  expect(grants).toBeGreaterThan(hazards);
+  expect(text.slice(hazards)).toContain("Radon");
 });

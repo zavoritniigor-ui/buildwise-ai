@@ -110,6 +110,10 @@ export interface HouseFact {
   areas: Area[];
 }
 
+/** What the whole house's list reminds a person to settle before buying: permits,
+ * hazards to deal with first, and grants. */
+export const HOUSE_BEFORE: readonly FactKind[] = ["permit", "hazard", "grant"];
+
 /**
  * The facts of the given kinds for the parts of the house in the list, in the
  * data's order; a fact several parts share shows once, naming each part.
@@ -133,7 +137,7 @@ export function houseFacts(
   return [...byText.values()];
 }
 
-/** The whole house's list as text, one block per part of the house, then the permits and grants given. */
+/** The whole house's list as text, one block per part of the house, then the permits, hazards and grants given. */
 export function houseText(
   plans: readonly AreaPlan[],
   t: Messages,
@@ -143,7 +147,10 @@ export function houseText(
   facts: readonly HouseFact[] = [],
   bought: ReadonlySet<string> = new Set(),
 ): string {
-  const kinds = [...new Set(facts.map(({ fact }) => fact.kind))];
+  const given = new Set(facts.map(({ fact }) => fact.kind));
+  const kinds = [...HOUSE_BEFORE.filter((kind) => given.has(kind)), ...given].filter(
+    (kind, at, all) => all.indexOf(kind) === at,
+  );
   const before = facts.length
     ? [
         [
