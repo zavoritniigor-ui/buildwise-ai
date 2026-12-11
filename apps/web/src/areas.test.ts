@@ -298,3 +298,10 @@ test("Hydro-Québec's LogisVert grants show where the work is", () => {
   expect(count("attic-roof")).toBe(1);
   expect(count("kitchen")).toBe(1);
 });
+
+test("windows and doors show Rénoclimat's grant per opening", () => {
+  const area = KNOWLEDGE.areas.find((a) => a.id === "windows-doors");
+  const grants = area?.facts.filter((fact) => fact.kind === "grant") ?? [];
+  expect(grants.map((fact) => fact.sources)).toEqual([["renoclimat-doors-windows"]]);
+  expect(grants[0]?.text).toContain("$150 per rough opening");
+});
