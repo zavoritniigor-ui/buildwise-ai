@@ -78,6 +78,19 @@ export function clearHouse(knowledge: Knowledge = KNOWLEDGE): void {
   }
 }
 
+/** Everything the house needs, with the same material or item added up across its parts. */
+export function houseTotal(plans: readonly AreaPlan[]): Omit<AreaPlan, "area"> {
+  const counted = new Map<string, readonly [Item, number]>();
+  for (const [item, amount] of plans.flatMap((plan) => plan.counted)) {
+    const before = counted.get(item.id)?.[1] ?? 0;
+    counted.set(item.id, [item, before + amount] as const);
+  }
+  return {
+    lines: mergePurchases(plans.map((plan) => plan.lines)),
+    counted: [...counted.values()],
+  };
+}
+
 /** The whole house's list as text, one block per part of the house. */
 export function houseText(
   plans: readonly AreaPlan[],
@@ -86,13 +99,14 @@ export function houseText(
   language: string,
   feet = false,
 ): string {
-  return plans
-    .map((plan) =>
-      [
-        `${d(plan.area.name)}:`,
-        ...(plan.lines.length ? [purchaseText(plan.lines, t, d, language)] : []),
-        ...(plan.counted.length ? [itemsText(plan.counted, t, d, language, feet)] : []),
-      ].join("\n"),
-    )
-    .join("\n\n");
+  const block = (title: string, plan: Omit<AreaPlan, "area">) =>
+    [
+      `${title}:`,
+      ...(plan.lines.length ? [purchaseText(plan.lines, t, d, language)] : []),
+      ...(plan.counted.length ? [itemsText(plan.counted, t, d, language, feet)] : []),
+    ].join("\n");
+  return [
+    ...plans.map((plan) => block(d(plan.area.name), plan)),
+    ...(plans.length > 1 ? [block(t.houseTotalTitle, houseTotal(plans))] : []),
+  ].join("\n\n");
 }

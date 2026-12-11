@@ -16,7 +16,7 @@ import {
   readSaved,
   useSavedState,
 } from "../saved";
-import { clearHouse, housePlan, houseText, savedKey } from "../plan";
+import { clearHouse, housePlan, houseText, houseTotal, savedKey } from "../plan";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
   type Area,
@@ -71,6 +71,7 @@ export function AreasSheet({
   const area = KNOWLEDGE.areas.find((a) => a.id === chosen);
   const hits = searchAreas(query, d);
   const plans = area ? [] : housePlan();
+  const total = houseTotal(plans);
   const feet = readSaved<Units>("buildwise:units", "metric", isUnits) === "imperial";
   const listed = new Set(plans.map((plan) => plan.area.id));
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
@@ -144,6 +145,27 @@ export function AreasSheet({
                   </ul>
                 </div>
               ))}
+              {plans.length > 1 && (
+                <div className="house-total">
+                  <h3>{t.houseTotalTitle}</h3>
+                  <ul className="purchase-lines">
+                    {total.lines.map((line) => (
+                      <li
+                        key={`${line.quantity.search}-${line.quantity.unit}`}
+                        className="purchase-line"
+                      >
+                        <span className="purchase-name">{d(line.name)}</span>
+                        <span className="purchase-amount">
+                          {fmt(line.need.total)} {t.units[line.quantity.unit]}
+                        </span>
+                      </li>
+                    ))}
+                    {total.counted.map(([item, amount]) => (
+                      <ItemLine key={item.id} item={item} amount={amount} picks={{}} feet={feet} />
+                    ))}
+                  </ul>
+                </div>
+              )}
               <CopyTextButton
                 label={t.copyHouseList}
                 text={houseText(plans, t, d, language, feet)}
