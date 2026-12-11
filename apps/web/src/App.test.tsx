@@ -458,6 +458,23 @@ test("a part of the house says when its official pages were read", () => {
   expect(screen.getByText("Official pages read on December 11, 2026.")).toBeDefined();
 });
 
+test("a size can be typed in feet and is kept in metres", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Porches, steps and yard/ }));
+  fireEvent.click(screen.getByRole("radio", { name: "Feet" }));
+  const deck = screen.getByText("Wood deck on concrete piers").closest("details");
+  if (!deck) throw new Error("no deck build-up");
+  const feet = { name: "Area, ft²", hidden: true };
+  fireEvent.change(within(deck).getByRole("spinbutton", feet), { target: { value: "215.28" } });
+  fireEvent.click(screen.getByRole("radio", { name: "Metres" }));
+  expect(within(deck).getByRole("spinbutton", { name: "Area, m²", hidden: true })).toHaveProperty(
+    "value",
+    "20",
+  );
+  expect(localStorage.getItem("buildwise:units")).toBeNull();
+});
+
 test("redoing only the kitchen floor lists no cabinets", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

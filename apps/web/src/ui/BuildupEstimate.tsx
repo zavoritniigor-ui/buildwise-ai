@@ -2,8 +2,12 @@ import { useI18n } from "../i18n";
 import type { Buildup } from "../knowledge";
 import { type Measure, measuresOf } from "../quantities";
 import { PurchaseList } from "./PurchaseList";
+import type { Units } from "../saved";
 
 export const NO_MEASURE: Measure = { area: 0, perimeter: 0 };
+
+/** Feet per metre, and square feet per square metre. */
+const FEET: Record<keyof Measure, number> = { area: 10.7639, perimeter: 3.28084 };
 
 export const isMeasured = (measure: Measure | undefined): measure is Measure =>
   measure !== undefined && (measure.area > 0 || measure.perimeter > 0);
@@ -13,38 +17,47 @@ export function BuildupEstimate({
   buildup,
   measure,
   onMeasure,
+  units = "metric",
 }: {
   buildup: Buildup;
   measure: Measure;
   onMeasure: (measure: Measure) => void;
+  /** the sizes are always kept in metres; feet are only typed and shown */
+  units?: Units;
 }) {
   const { t } = useI18n();
   const asks = measuresOf(buildup);
   if (!asks.area && !asks.perimeter) return null;
 
-  const field = (key: keyof Measure, label: string) => (
-    <label className="calc-field">
-      <span>{label}</span>
-      <input
-        type="number"
-        min={0}
-        step={0.5}
-        value={measure[key] || ""}
-        placeholder="0"
-        onChange={(e) => {
-          const value = Number(e.target.value);
-          if (Number.isFinite(value) && value >= 0) onMeasure({ ...measure, [key]: value });
-        }}
-      />
-    </label>
-  );
+  const field = (key: keyof Measure, label: string) => {
+    const factor = units === "imperial" ? FEET[key] : 1;
+    const shown = Number((measure[key] * factor).toFixed(2));
+    return (
+      <label className="calc-field">
+        <span>{label}</span>
+        <input
+          type="number"
+          min={0}
+          step={units === "imperial" ? 1 : 0.5}
+          value={shown || ""}
+          placeholder="0"
+          onChange={(e) => {
+            const value = Number(e.target.value);
+            if (Number.isFinite(value) && value >= 0)
+              onMeasure({ ...measure, [key]: value / factor });
+          }}
+        />
+      </label>
+    );
+  };
+  const feet = units === "imperial";
 
   return (
     <div className="buildup-estimate">
       <p className="muted small">{t.estimateIntro}</p>
       <div className="calc-grid">
-        {asks.area && field("area", t.estimateArea)}
-        {asks.perimeter && field("perimeter", t.estimatePerimeter)}
+        {asks.area && field("area", feet ? t.estimateAreaFt : t.estimateArea)}
+        {asks.perimeter && field("perimeter", feet ? t.estimatePerimeterFt : t.estimatePerimeter)}
       </div>
       {isMeasured(measure) && <PurchaseList buildup={buildup} measure={measure} />}
     </div>

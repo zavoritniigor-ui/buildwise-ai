@@ -7,7 +7,7 @@ import { PurchaseLines } from "./PurchaseList";
 import { ItemLine } from "./ItemLine";
 import { CopyTextButton, ShareTextButton } from "./CopyListButton";
 import { itemsText, purchaseText } from "../purchaseText";
-import { isAmounts, isAnswer, isMeasures, useSavedState } from "../saved";
+import { type Units, isAmounts, isAnswer, isMeasures, isUnits, useSavedState } from "../saved";
 import { clearHouse, housePlan, houseText, savedKey } from "../plan";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
@@ -214,6 +214,7 @@ function AreaDetails({
     {},
     isAmounts,
   );
+  const [units, setUnits] = useSavedState<Units>("buildwise:units", "metric", isUnits);
   const entered =
     answered !== null ||
     Object.values(measures).some(isMeasured) ||
@@ -296,6 +297,20 @@ function AreaDetails({
           {buildups.length > 0 && (
             <>
               <h3>{t.buildupsTitle}</h3>
+              <fieldset className="material-choice units-choice">
+                <legend>{t.unitsLabel}</legend>
+                {(["metric", "imperial"] as const).map((option) => (
+                  <label key={option}>
+                    <input
+                      type="radio"
+                      name={`units-${area.id}`}
+                      checked={units === option}
+                      onChange={() => setUnits(option)}
+                    />
+                    {t.unitsNames[option]}
+                  </label>
+                ))}
+              </fieldset>
               <ul className="area-buildups">
                 {buildups.map((buildup) => (
                   <li key={buildup.id}>
@@ -312,6 +327,7 @@ function AreaDetails({
                         ))}
                       </ol>
                       <BuildupEstimate
+                        units={units}
                         buildup={buildup}
                         measure={measures[buildup.id] ?? NO_MEASURE}
                         onMeasure={(measure) =>

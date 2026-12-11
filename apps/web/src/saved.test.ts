@@ -1,5 +1,5 @@
 import { afterEach, expect, test } from "vitest";
-import { isAmounts, isAnswer, isMeasures, isTexts, readSaved } from "./saved";
+import { isAmounts, isAnswer, isMeasures, isTexts, isUnits, readSaved } from "./saved";
 
 afterEach(() => {
   localStorage.clear();
@@ -30,4 +30,9 @@ test("picked ids must all be text", () => {
   expect(isTexts({ "bathroom.walls": "painted-wall" })).toBe(true);
   expect(isTexts({ "bathroom.walls": 3 })).toBe(false);
   expect(isTexts(["painted-wall"])).toBe(false);
+});
+
+test("units are metres or feet", () => {
+  expect(isUnits("imperial")).toBe(true);
+  expect(isUnits("cubits")).toBe(false);
 });
