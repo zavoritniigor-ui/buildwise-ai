@@ -297,7 +297,9 @@ test("the roof works out its shingles from the slope's area", () => {
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
   fireEvent.click(screen.getByRole("button", { name: /^Attic and roof/ }));
   expect(screen.queryByRole("region", { name: "Shopping list", hidden: true })).toBeNull();
-  const area = screen.getAllByRole("spinbutton", { name: "Area, m²", hidden: true })[1];
+  const roof = screen.getByText("Asphalt shingle roof").closest("details");
+  if (!roof) throw new Error("no roof build-up");
+  const area = within(roof).getByRole("spinbutton", { name: "Area, m²", hidden: true });
   fireEvent.change(area, { target: { value: "100" } });
   const list = screen.getByRole("region", { name: "Shopping list", hidden: true });
   const shingles = within(list)
