@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 291. Checked: 0.
+To check: 292. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -393,6 +393,14 @@ Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/salle-de-presse/les-
 | --- | --- |
 | Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version. | areas.yaml |
 | Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging. | areas.yaml |
+
+## Rénoclimat grant to improve airtightness
+
+Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-etancheite>
+
+| Fact | Kept in |
+| --- | --- |
+| Rénoclimat pays $400 for sealing air leaks when the blower-door test after the work reaches the air changes per hour target in your evaluation report, $600 when it beats that target by 10% and $800 when it beats it by 20%. | areas.yaml |
 
 ## Rénoclimat grant to replace doors and windows
 
