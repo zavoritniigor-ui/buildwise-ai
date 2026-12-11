@@ -25,7 +25,10 @@ vi.mock("./house/HouseScene", () => ({
 
 vi.mock("./house/webgl", () => ({ supportsWebGL: () => true }));
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  localStorage.clear();
+});
 
 const renderApp = (language: Language = "en") =>
   render(
@@ -285,6 +288,24 @@ test("counting items of a part of the house makes a list", () => {
   const list = screen.getByRole("heading", { name: "Your list" }).closest("section");
   if (!list) throw new Error("no list");
   expect(within(list).getByText("2 pcs")).toBeDefined();
+});
+
+test("what was typed for a part of the house is there on the next visit, until cleared", () => {
+  const openPlumbing = () => {
+    renderApp();
+    fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+    return screen.getByRole("spinbutton", { name: "How many: Shut-off valve" });
+  };
+  fireEvent.change(openPlumbing(), { target: { value: "3" } });
+  cleanup();
+  expect(openPlumbing()).toHaveProperty("value", "3");
+  fireEvent.click(screen.getByRole("button", { name: "Clear what I entered here" }));
+  expect(screen.getByRole("spinbutton", { name: "How many: Shut-off valve" })).toHaveProperty(
+    "value",
+    "",
+  );
+  expect(screen.queryByRole("heading", { name: "Your list" })).toBeNull();
 });
 
 test("a search that finds nothing says so", () => {
