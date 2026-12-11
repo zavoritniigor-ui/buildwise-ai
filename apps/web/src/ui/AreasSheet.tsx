@@ -8,7 +8,7 @@ import { ItemLine } from "./ItemLine";
 import { CopyTextButton } from "./CopyListButton";
 import { itemsText, purchaseText } from "../purchaseText";
 import { isAmounts, isAnswer, isMeasures, useSavedState } from "../saved";
-import { housePlan, houseText, savedKey } from "../plan";
+import { clearHouse, housePlan, houseText, savedKey } from "../plan";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
   type Area,
@@ -47,6 +47,8 @@ export function AreasSheet({
   const [chosen, setChosen] = useState<string | null>(null);
   const [built, setBuilt] = useState<HouseAge>("unknown");
   const [query, setQuery] = useState("");
+  const [, setCleared] = useState(0);
+  const [confirming, setConfirming] = useState(false);
   const area = KNOWLEDGE.areas.find((a) => a.id === chosen);
   const hits = searchAreas(query, d);
   const plans = area ? [] : housePlan();
@@ -115,6 +117,32 @@ export function AreasSheet({
                 </div>
               ))}
               <CopyTextButton label={t.copyHouseList} text={houseText(plans, t, d, language)} />
+              {confirming ? (
+                <p className="clear-house">
+                  <button
+                    type="button"
+                    className="link-button"
+                    onClick={() => {
+                      clearHouse();
+                      setConfirming(false);
+                      setCleared((n) => n + 1);
+                    }}
+                  >
+                    {t.clearHouseConfirm}
+                  </button>
+                  <button
+                    type="button"
+                    className="link-button"
+                    onClick={() => setConfirming(false)}
+                  >
+                    {t.keepHouse}
+                  </button>
+                </p>
+              ) : (
+                <button type="button" className="link-button" onClick={() => setConfirming(true)}>
+                  {t.clearHouse}
+                </button>
+              )}
             </section>
           )}
         </>

@@ -359,6 +359,19 @@ test("what was counted in a part of the house shows in the whole house's list", 
   expect(screen.queryByRole("button", { name: /^Bathroom.*In your list/ })).toBeNull();
 });
 
+test("the whole house's list is cleared only after a second press", () => {
+  localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: "Clear the whole list" }));
+  fireEvent.click(screen.getByRole("button", { name: "Keep it" }));
+  expect(screen.getByRole("region", { name: "Your list for the whole house" })).toBeDefined();
+  fireEvent.click(screen.getByRole("button", { name: "Clear the whole list" }));
+  fireEvent.click(screen.getByRole("button", { name: "Yes, clear every part of the house" }));
+  expect(screen.queryByRole("region", { name: "Your list for the whole house" })).toBeNull();
+  expect(localStorage.getItem("buildwise:area:plumbing:counts")).toBeNull();
+});
+
 test("an interior door shows its items and no window build-up", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

@@ -1,6 +1,6 @@
 import { afterEach, expect, test } from "vitest";
 import { MESSAGES } from "./i18n";
-import { housePlan, houseText, savedKey } from "./plan";
+import { clearHouse, housePlan, houseText, savedKey } from "./plan";
 
 afterEach(() => {
   localStorage.clear();
@@ -27,4 +27,14 @@ test("an answer leaves out the counts it doesn't keep", () => {
   localStorage.setItem(savedKey("plumbing", "counts"), JSON.stringify({ shutoff_valve: 2 }));
   localStorage.setItem(savedKey("plumbing", "answer"), JSON.stringify(1));
   expect(housePlan()).toEqual([]);
+});
+
+test("clearing the house forgets every part of the house, and nothing else", () => {
+  localStorage.setItem(savedKey("plumbing", "counts"), JSON.stringify({ shutoff_valve: 2 }));
+  localStorage.setItem(savedKey("plumbing", "answer"), JSON.stringify(1));
+  localStorage.setItem("buildwise:language", JSON.stringify("uk"));
+  clearHouse();
+  expect(housePlan()).toEqual([]);
+  expect(localStorage.length).toBe(1);
+  expect(localStorage.getItem("buildwise:language")).not.toBeNull();
 });

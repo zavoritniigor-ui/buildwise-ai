@@ -914,3 +914,9 @@ select:focus-visible {
   font-size: 0.85rem;
   color: var(--text);
 }
+
+.clear-house {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
