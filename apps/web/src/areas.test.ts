@@ -149,3 +149,18 @@ test("a door needs no wall build-up, and a window keeps its own", () => {
   expect(fittingItems(items, entryDoor).map((i) => i.id)).toContain("entry_handleset");
   expect(fittingItems(items, entryDoor).map((i) => i.id)).not.toContain("window");
 });
+
+test("the floors take what finishes and levels them, whether wet or dry", () => {
+  const floors = KNOWLEDGE.areas.find((area) => area.id === "floors");
+  if (!floors) throw new Error("no floors");
+  const items = areaMaterials(floors).items.map((item) => item.id);
+  expect(items).toEqual(
+    expect.arrayContaining([
+      "quarter_round",
+      "floor_transition",
+      "floor_underlayment",
+      "self_levelling_compound",
+    ]),
+  );
+  expect(searchAreas("underlayment", english).map((hit) => hit.area.id)).toContain("floors");
+});

@@ -479,6 +479,10 @@ areas:
         - wet-floor-wood
       items:
         - baseboard
+        - quarter_round
+        - floor_transition
+        - floor_underlayment
+        - self_levelling_compound
       choice:
         question: Will this floor get wet, as in a bathroom, an entry or a laundry room?
         answers:
