@@ -117,6 +117,9 @@ export function AreasSheet({
                 </div>
               ))}
               <CopyTextButton label={t.copyHouseList} text={houseText(plans, t, d, language)} />
+              <button type="button" className="link-button" onClick={() => window.print()}>
+                {t.printHouseList}
+              </button>
               {confirming ? (
                 <p className="clear-house">
                   <button
