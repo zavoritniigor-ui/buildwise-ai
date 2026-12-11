@@ -405,3 +405,10 @@ test("electrical shows the home charging station grant", () => {
     "qc-ev-charger-install",
   ]);
 });
+
+test("heating and ventilation forbids once-through water cooling in Montreal", () => {
+  const hvac = KNOWLEDGE.areas.find((a) => a.id === "heating-ventilation");
+  const water = hvac?.facts.find((fact) => fact.sources.includes("mtl-water-use"));
+  expect(water?.kind).toBe("code");
+  expect(water?.text).toContain("recirculation loop");
+});

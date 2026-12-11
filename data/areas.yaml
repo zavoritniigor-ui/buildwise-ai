@@ -205,6 +205,11 @@ references:
     publisher: Gouvernement du Québec
     url: https://www.quebec.ca/transport-electrique/aide-financiere-recharge/borne-domicile/travaux-installation-borne
     retrieved_on: 2026-12-11
+  - id: mtl-water-use
+    title: Rules on the use of drinking water
+    publisher: Ville de Montréal
+    url: https://montreal.ca/articles/reglementation-sur-lusage-de-leau-ce-que-vous-devez-savoir-16578
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -882,6 +887,10 @@ areas:
       - kind: code
         text: Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.
         sources: [qc-halocarbons]
+        status: ai_extracted
+      - kind: code
+        text: "In Montreal, since January 1, 2018, an air conditioner or refrigeration unit may not be cooled with drinking water unless it has a recirculation loop: a unit that runs city water through once and down the drain is not allowed."
+        sources: [mtl-water-use]
         status: ai_extracted
       - *asbestos-interior
       - kind: grant
