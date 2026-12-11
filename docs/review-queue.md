@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 274. Checked: 0.
+To check: 279. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -207,7 +207,54 @@ Ville de Montréal, <https://montreal.ca/en/how-to/renovate-interior-building>
 | --- | --- |
 | Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply. | areas.yaml |
 | Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use. | areas.yaml |
-| So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting. | areas.yaml |
+
+## Renovate a flat roof or a low sloped roof
+
+Ville de Montréal, <https://montreal.ca/en/how-to/renovate-flat-roof-or-low-sloped-roof>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: repairing or maintaining a roof, such as replacing shingles, needs no permit. Replacing the covering of a flat or low-sloped roof does, and it must be white or reflective (solar reflectance index of at least 66, some boroughs ask 78) or a green roof. A sloped roof's covering needs a permit in historic districts and in some boroughs, so ask yours. | areas.yaml |
+
+## Renovate a sloped roof
+
+Ville de Montréal, <https://montreal.ca/en/how-to/renovate-sloped-roof>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: repairing or maintaining a roof, such as replacing shingles, needs no permit. Replacing the covering of a flat or low-sloped roof does, and it must be white or reflective (solar reflectance index of at least 66, some boroughs ask 78) or a green roof. A sloped roof's covering needs a permit in historic districts and in some boroughs, so ask yours. | areas.yaml |
+
+## Repair or replacing your exterior siding
+
+Ville de Montréal, <https://montreal.ca/en/how-to/repair-or-replacing-your-exterior-siding>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: repairing siding with identical materials, colour, texture and form needs no permit; replacing all or part of a wall's siding does. In a historic sector a repair may need one too, and each borough sets its own limits, so ask your borough's permit counter. | areas.yaml |
+
+## Building or replacing a terrace, balcony, veranda or stoop
+
+Ville de Montréal, <https://montreal.ca/en/how-to/building-or-replacing-terrace-balcony-veranda-or-stoop>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: building, extending, altering or replacing a terrace, balcony, veranda or stoop needs a permit; repairing one usually doesn't, but tell the permit counter before buying materials that differ from the old ones. Each borough sets the distance from the property line, the railing height and the materials. | areas.yaml |
+
+## Add doors and windows or replacing them with models that have different dimensions
+
+Ville de Montréal, <https://montreal.ca/en/how-to/add-doors-and-windows-or-replacing-them-models-have-different-dimensions>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter. | areas.yaml |
+
+## Replace doors and windows with models that have the same dimensions
+
+Ville de Montréal, <https://montreal.ca/en/how-to/replace-doors-and-windows-models-have-same-dimensions>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter. | areas.yaml |
 
 ## Prévenir les effets de l'amiante sur la santé
 

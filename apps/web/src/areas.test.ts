@@ -258,3 +258,18 @@ test("the basement and plumbing say where Montreal wants check valves against se
     expect(valves?.sources).toEqual(["mtl-backflow-valves"]);
   }
 });
+
+test("outside work says what Montreal's own page on that work asks", () => {
+  const pages: Record<string, string[]> = {
+    "exterior-walls": ["mtl-siding"],
+    "windows-doors": ["mtl-windows-new", "mtl-windows-same"],
+    "attic-roof": ["mtl-roof-flat", "mtl-roof-sloped"],
+    "porches-yard": ["mtl-terrace"],
+  };
+  for (const [id, sources] of Object.entries(pages)) {
+    const area = KNOWLEDGE.areas.find((a) => a.id === id);
+    const permits = area?.facts.filter((fact) => fact.kind === "permit") ?? [];
+    expect(permits.map((fact) => fact.sources)).toContainEqual(sources);
+    expect(permits.every((fact) => !fact.text.startsWith("So far only"))).toBe(true);
+  }
+});

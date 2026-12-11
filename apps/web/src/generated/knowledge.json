@@ -4605,6 +4605,42 @@
       "publisher": "Ville de Montréal",
       "url": "https://montreal.ca/en/articles/backflow-stop-valve-key-to-preventing-sewer-back-and-flooding-27249",
       "retrievedOn": "2026-12-11"
+    },
+    "mtl-siding": {
+      "title": "Repair or replacing your exterior siding",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/how-to/repair-or-replacing-your-exterior-siding",
+      "retrievedOn": "2026-12-11"
+    },
+    "mtl-windows-same": {
+      "title": "Replace doors and windows with models that have the same dimensions",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/how-to/replace-doors-and-windows-models-have-same-dimensions",
+      "retrievedOn": "2026-12-11"
+    },
+    "mtl-windows-new": {
+      "title": "Add doors and windows or replacing them with models that have different dimensions",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/how-to/add-doors-and-windows-or-replacing-them-models-have-different-dimensions",
+      "retrievedOn": "2026-12-11"
+    },
+    "mtl-roof-sloped": {
+      "title": "Renovate a sloped roof",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/how-to/renovate-sloped-roof",
+      "retrievedOn": "2026-12-11"
+    },
+    "mtl-roof-flat": {
+      "title": "Renovate a flat roof or a low sloped roof",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/how-to/renovate-flat-roof-or-low-sloped-roof",
+      "retrievedOn": "2026-12-11"
+    },
+    "mtl-terrace": {
+      "title": "Building or replacing a terrace, balcony, veranda or stoop",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/how-to/building-or-replacing-terrace-balcony-veranda-or-stoop",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -5308,9 +5344,10 @@
         },
         {
           "kind": "permit",
-          "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
+          "text": "Montreal: repairing or maintaining a roof, such as replacing shingles, needs no permit. Replacing the covering of a flat or low-sloped roof does, and it must be white or reflective (solar reflectance index of at least 66, some boroughs ask 78) or a green roof. A sloped roof's covering needs a permit in historic districts and in some boroughs, so ask yours.",
           "sources": [
-            "mtl-interior"
+            "mtl-roof-flat",
+            "mtl-roof-sloped"
           ],
           "status": "ai_extracted"
         },
@@ -5438,9 +5475,9 @@
         },
         {
           "kind": "permit",
-          "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
+          "text": "Montreal: repairing siding with identical materials, colour, texture and form needs no permit; replacing all or part of a wall's siding does. In a historic sector a repair may need one too, and each borough sets its own limits, so ask your borough's permit counter.",
           "sources": [
-            "mtl-interior"
+            "mtl-siding"
           ],
           "status": "ai_extracted"
         },
@@ -5574,9 +5611,10 @@
         },
         {
           "kind": "permit",
-          "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
+          "text": "Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter.",
           "sources": [
-            "mtl-interior"
+            "mtl-windows-new",
+            "mtl-windows-same"
           ],
           "status": "ai_extracted"
         },
@@ -6028,9 +6066,9 @@
         },
         {
           "kind": "permit",
-          "text": "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.",
+          "text": "Montreal: building, extending, altering or replacing a terrace, balcony, veranda or stoop needs a permit; repairing one usually doesn't, but tell the permit counter before buying materials that differ from the old ones. Each borough sets the distance from the property line, the railing height and the materials.",
           "sources": [
-            "mtl-interior"
+            "mtl-terrace"
           ],
           "status": "ai_extracted"
         },
@@ -10986,7 +11024,11 @@
       "Moisture-resistant painted wall": "Вологостійка фарбована стіна",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Монреаль не видає дозволів на сантехнічні, електричні й опалювальні роботи; правила Квебеку все одно діють.",
       "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Регламент Монреаля 11-010 про зворотний потік каналізації вимагає зворотного клапана на каналізаційній лінії в нових будівлях. У будинку, який уже затоплювало або де був зворотний потік каналізації, поставте зворотний клапан на злив кожного приладу чи групи приладів у підвалі (унітаз, раковина, душ, пральна машина, трап) і на приямок дренажного насоса, а двічі на рік перевіряйте, що вони працюють і не забиті. Порадити й встановити їх може сантехнічний підрядник, член CMMTQ.",
+      "Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter.": "Монреаль: щоб додати двері чи вікно або замінити їх іншим розміром, потрібен дозвіл. За загальним правилом міста дозвіл потрібен і для заміни тим самим розміром, хоча деякі райони звільняють від нього, якщо колір і вигляд збігаються; в історичних зонах є додаткові правила. Запитайте у віконці дозволів свого району.",
+      "Montreal: building, extending, altering or replacing a terrace, balcony, veranda or stoop needs a permit; repairing one usually doesn't, but tell the permit counter before buying materials that differ from the old ones. Each borough sets the distance from the property line, the railing height and the materials.": "Монреаль: щоб збудувати, розширити, змінити чи замінити терасу, балкон, веранду або ґанок, потрібен дозвіл; ремонт зазвичай не потребує, але повідомте віконце дозволів, перш ніж купувати матеріали, відмінні від старих. Відстань до межі ділянки, висоту поручнів і матеріали встановлює кожен район.",
       "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Монреаль: дозвіл не потрібен для нової підлоги, фарбування, шаф, стільниць чи заміни мийки або ванни; він потрібен, якщо переносять стіни або змінюють розмір, планування чи призначення кімнати.",
+      "Montreal: repairing or maintaining a roof, such as replacing shingles, needs no permit. Replacing the covering of a flat or low-sloped roof does, and it must be white or reflective (solar reflectance index of at least 66, some boroughs ask 78) or a green roof. A sloped roof's covering needs a permit in historic districts and in some boroughs, so ask yours.": "Монреаль: ремонт чи догляд за дахом, як-от заміна окремих гонтів, не потребує дозволу. Заміна покриття плаского чи малопохилого даху потребує, і покриття має бути білим або світловідбивним (індекс сонячного відбиття щонайменше 66, у деяких районах 78) чи зеленим дахом. Для покриття похилого даху дозвіл потрібен в історичних кварталах і в деяких районах, тож запитайте у своєму.",
+      "Montreal: repairing siding with identical materials, colour, texture and form needs no permit; replacing all or part of a wall's siding does. In a historic sector a repair may need one too, and each borough sets its own limits, so ask your borough's permit counter.": "Монреаль: ремонт обшивки з ідентичними матеріалами, кольором, фактурою й формою не потребує дозволу; заміна всієї чи частини обшивки стіни потребує. В історичному секторі дозвіл може знадобитися й для ремонту, а кожен район має власні межі, тож запитайте у віконці дозволів свого району.",
       "Mortar over the membrane": "Розчин над мембраною",
       "Mortar under the membrane": "Розчин під мембраною",
       "Mortars allowed over the membrane": "Дозволені розчини над мембраною",
@@ -11153,7 +11195,6 @@
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Малі житлові будівлі, як-от будинок, мають відповідати правилам енергоефективності частини 11 розділу I.",
       "Smaller formats need Schluter technical services (page 21).": "Для менших форматів зверніться до технічної служби Schluter (с. 21).",
       "Smoke and CO alarm": "Датчик диму та CO",
-      "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.": "Поки що тут перевірено лише правила Монреаля для внутрішнього ремонту, а кожен округ формулює свої правила по-різному; перед зовнішніми роботами запитайте у свого округу.",
       "Spot-bonded with thin-set mortar on an existing wall": "Точково наклеєна на клейовий розчин на наявній стіні",
       "Spray foam kit for rim joists": "Набір напилюваної піни для обв'язки перекриття",
       "Square edge": "Прямі крайки",
@@ -11706,7 +11747,11 @@
       "Moisture-resistant painted wall": "Влагостойкая окрашенная стена",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Монреаль не выдаёт разрешений на сантехнические, электрические и отопительные работы; правила Квебека всё равно действуют.",
       "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Регламент Монреаля 11-010 об обратном потоке канализации требует обратного клапана на канализационной линии в новых зданиях. В доме, который уже затапливало или где был обратный поток канализации, поставьте обратный клапан на слив каждого прибора или группы приборов в подвале (унитаз, раковина, душ, стиральная машина, трап) и на приямок дренажного насоса, а дважды в год проверяйте, что они работают и не забиты. Посоветовать и установить их может сантехнический подрядчик, член CMMTQ.",
+      "Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter.": "Монреаль: чтобы добавить дверь или окно или заменить их другим размером, нужно разрешение. По общему правилу города разрешение нужно и для замены тем же размером, хотя некоторые районы освобождают от него, если цвет и вид совпадают; в исторических зонах есть дополнительные правила. Спросите в окне разрешений своего района.",
+      "Montreal: building, extending, altering or replacing a terrace, balcony, veranda or stoop needs a permit; repairing one usually doesn't, but tell the permit counter before buying materials that differ from the old ones. Each borough sets the distance from the property line, the railing height and the materials.": "Монреаль: чтобы построить, расширить, изменить или заменить террасу, балкон, веранду или крыльцо, нужно разрешение; ремонт обычно не требует, но сообщите в окно разрешений, прежде чем покупать материалы, отличные от старых. Расстояние до границы участка, высоту перил и материалы устанавливает каждый район.",
       "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Монреаль: разрешение не нужно для нового пола, покраски, шкафов, столешниц или замены раковины либо ванны; оно нужно, если переносят стены или меняют размер, планировку или назначение комнаты.",
+      "Montreal: repairing or maintaining a roof, such as replacing shingles, needs no permit. Replacing the covering of a flat or low-sloped roof does, and it must be white or reflective (solar reflectance index of at least 66, some boroughs ask 78) or a green roof. A sloped roof's covering needs a permit in historic districts and in some boroughs, so ask yours.": "Монреаль: ремонт или уход за крышей, например замена отдельных гонтов, не требует разрешения. Замена покрытия плоской или малоуклонной крыши требует, и покрытие должно быть белым или светоотражающим (индекс солнечного отражения не менее 66, в некоторых районах 78) или зелёной крышей. Для покрытия скатной крыши разрешение нужно в исторических кварталах и в некоторых районах, так что спросите в своём.",
+      "Montreal: repairing siding with identical materials, colour, texture and form needs no permit; replacing all or part of a wall's siding does. In a historic sector a repair may need one too, and each borough sets its own limits, so ask your borough's permit counter.": "Монреаль: ремонт обшивки с идентичными материалами, цветом, фактурой и формой не требует разрешения; замена всей или части обшивки стены требует. В историческом секторе разрешение может понадобиться и для ремонта, а у каждого района свои пределы, так что спросите в окне разрешений своего района.",
       "Mortar over the membrane": "Клей над мембраной",
       "Mortar under the membrane": "Клей под мембраной",
       "Mortars allowed over the membrane": "Допустимые клеи над мембраной",
@@ -11873,7 +11918,6 @@
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Малые жилые здания, например дом, должны соответствовать правилам энергоэффективности части 11 главы I.",
       "Smaller formats need Schluter technical services (page 21).": "Для меньших форматов обратитесь в техническую службу Schluter (с. 21).",
       "Smoke and CO alarm": "Датчик дыма и CO",
-      "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.": "Пока здесь проверены только правила Монреаля для внутреннего ремонта, а каждый округ формулирует свои правила по-разному; перед наружными работами спросите в своём округе.",
       "Spot-bonded with thin-set mortar on an existing wall": "Точечно наклеена на плиточный клей на существующей стене",
       "Spray foam kit for rim joists": "Набор напыляемой пены для обвязки перекрытия",
       "Square edge": "Прямые кромки",
@@ -12426,7 +12470,11 @@
       "Moisture-resistant painted wall": "Mur peint résistant à l'humidité",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Montréal ne délivre aucun permis pour les travaux de plomberie, d'électricité ou de chauffage; les règles du Québec s'appliquent quand même.",
       "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Le règlement 11-010 de Montréal sur les refoulements d'égout exige un clapet antiretour sur la conduite d'égout des nouveaux bâtiments. Dans une maison déjà inondée ou qui a subi un refoulement, posez un clapet antiretour sur le drain de chaque appareil ou groupe d'appareils du sous-sol (toilette, lavabo, douche, laveuse, drain de plancher) et sur la fosse de retenue, et vérifiez deux fois par année qu'ils fonctionnent et ne sont pas obstrués. Un entrepreneur en plomberie membre de la CMMTQ peut vous conseiller et les installer.",
+      "Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter.": "Montréal : ajouter une porte ou une fenêtre, ou la remplacer par un modèle de dimensions différentes, demande un permis. La règle générale de la Ville en demande un aussi pour un remplacement aux mêmes dimensions, mais certains arrondissements l'exemptent si la couleur et l'apparence sont identiques; les secteurs patrimoniaux ajoutent des règles. Renseignez-vous au comptoir des permis de votre arrondissement.",
+      "Montreal: building, extending, altering or replacing a terrace, balcony, veranda or stoop needs a permit; repairing one usually doesn't, but tell the permit counter before buying materials that differ from the old ones. Each borough sets the distance from the property line, the railing height and the materials.": "Montréal : construire, agrandir, modifier ou remplacer une terrasse, un balcon, une véranda ou un perron demande un permis; une réparation n'en demande généralement pas, mais avisez le comptoir des permis avant d'acheter des matériaux différents des anciens. Chaque arrondissement fixe la distance de la limite de propriété, la hauteur du garde-corps et les matériaux.",
       "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Montréal : aucun permis pour un nouveau revêtement de sol, la peinture, les armoires, les comptoirs ou le remplacement d'un évier ou d'une baignoire; il en faut un si des murs bougent ou si une pièce change de taille, d'aménagement ou d'usage.",
+      "Montreal: repairing or maintaining a roof, such as replacing shingles, needs no permit. Replacing the covering of a flat or low-sloped roof does, and it must be white or reflective (solar reflectance index of at least 66, some boroughs ask 78) or a green roof. A sloped roof's covering needs a permit in historic districts and in some boroughs, so ask yours.": "Montréal : réparer ou entretenir un toit, par exemple remplacer des bardeaux, ne demande pas de permis. Remplacer le revêtement d'un toit plat ou à faible pente en demande un, et il doit être blanc ou réfléchissant (indice de réflectance solaire d'au moins 66, certains arrondissements exigent 78) ou être un toit vert. Le revêtement d'un toit en pente demande un permis dans les secteurs patrimoniaux et dans certains arrondissements; renseignez-vous auprès du vôtre.",
+      "Montreal: repairing siding with identical materials, colour, texture and form needs no permit; replacing all or part of a wall's siding does. In a historic sector a repair may need one too, and each borough sets its own limits, so ask your borough's permit counter.": "Montréal : réparer un revêtement avec des matériaux, une couleur, une texture et une forme identiques ne demande pas de permis; remplacer tout ou partie du revêtement d'un mur en demande un. Dans un secteur patrimonial, une réparation peut aussi en demander un, et chaque arrondissement fixe ses propres limites; renseignez-vous au comptoir des permis de votre arrondissement.",
       "Mortar over the membrane": "Mortier sur la membrane",
       "Mortar under the membrane": "Mortier sous la membrane",
       "Mortars allowed over the membrane": "Mortiers admis sur la membrane",
@@ -12593,7 +12641,6 @@
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Les petits bâtiments d'habitation, comme une maison, doivent respecter les règles d'efficacité énergétique de la partie 11 du chapitre I.",
       "Smaller formats need Schluter technical services (page 21).": "Les formats plus petits exigent l'avis du service technique de Schluter (p. 21).",
       "Smoke and CO alarm": "Avertisseur de fumée et de CO",
-      "So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.": "Pour l'instant, seules les règles de Montréal pour la rénovation intérieure sont vérifiées ici, et chaque arrondissement formule ses règles à sa façon; renseignez-vous auprès de votre arrondissement avant des travaux extérieurs.",
       "Spot-bonded with thin-set mortar on an existing wall": "Collé par points au mortier-colle sur un mur existant",
       "Spray foam kit for rim joists": "Trousse de mousse giclée pour solives de rive",
       "Square edge": "Rive droite",
