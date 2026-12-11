@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 268. Checked: 0.
+To check: 269. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -294,6 +294,7 @@ Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-
 
 | Fact | Kept in |
 | --- | --- |
+| For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count. | areas.yaml |
 | Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated. | areas.yaml |
 | Rénoclimat range for attic or roof insulation: $50 to $1,500. | areas.yaml |
 | Rénoclimat range for exterior wall insulation: $450 to $3,750. | areas.yaml |
