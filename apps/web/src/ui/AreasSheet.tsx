@@ -1,12 +1,14 @@
 import { useState } from "react";
 import { useI18n } from "../i18n";
 import { ROOMS, type RoomId } from "../house/model";
+import { StoreLinks } from "../StoreLinks";
 import {
   type Area,
   type FactKind,
   type HouseAge,
   KNOWLEDGE,
   appliesToHouse,
+  areaMaterials,
   citationUrl,
   requirementsFor,
   sourceOf,
@@ -19,8 +21,9 @@ const roomOf = (area: Area): RoomId | undefined =>
   ROOMS.find((room) => room.id === area.module)?.id;
 
 /** "What are we renovating?": every part of the house, and for the chosen one
- * who may do the work, the permit question, the code, hazards, grants and the
- * code rules the app checks. */
+ * who may do the work, the permit question, the code, hazards, grants, what
+ * the work takes (build-ups and items, with retailer searches) and the code
+ * rules the app checks. */
 export function AreasSheet({
   onPlan,
   onClose,
@@ -89,6 +92,7 @@ function AreaDetails({
   const askAge = area.facts.some((fact) => fact.builtBefore !== undefined);
   const facts = area.facts.filter((fact) => appliesToHouse(fact, built));
   const checks = requirementsFor(area.id);
+  const materials = areaMaterials(area);
   return (
     <>
       <p>{d(area.summary)}</p>
@@ -135,6 +139,45 @@ function AreaDetails({
           </section>
         );
       })}
+      {materials.items.length > 0 && (
+        <section className="area-materials">
+          <h2>{t.needTitle}</h2>
+          {materials.buildups.length > 0 && (
+            <>
+              <h3>{t.buildupsTitle}</h3>
+              <ul className="area-buildups">
+                {materials.buildups.map((buildup) => (
+                  <li key={buildup.id}>
+                    <details>
+                      <summary>{d(buildup.title)}</summary>
+                      <p className="muted small">{d(buildup.summary)}</p>
+                      <ol className="area-layers">
+                        {[...buildup.layers].reverse().map((layer, index) => (
+                          <li key={index}>
+                            <span className="layer-role">{t.roles[layer.role]}</span>{" "}
+                            {d(layer.label)}
+                            {layer.material && <> · {d(layer.material)}</>}
+                          </li>
+                        ))}
+                      </ol>
+                    </details>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          <h3>{t.itemsTitle}</h3>
+          <ul className="purchase-lines">
+            {materials.items.map((item) => (
+              <li key={item.id} className="purchase-line">
+                <span className="purchase-name">{d(item.name)}</span>
+                <span className="muted small">{d(item.summary)}</span>
+                <StoreLinks query={item.search} label={t.findIn(d(item.name))} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {checks.length > 0 && (
         <section className="area-facts facts-checks">
           <h2>{t.checksTitle}</h2>

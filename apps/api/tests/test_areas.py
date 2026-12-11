@@ -6,7 +6,14 @@ import pytest
 from pydantic import ValidationError
 
 from buildwise_api.catalog.export import snapshot
-from buildwise_api.catalog.schema import AreaFile, load_areas, load_catalog_files
+from buildwise_api.catalog.schema import (
+    AreaFile,
+    AreaMaterials,
+    load_areas,
+    load_buildups,
+    load_catalog_files,
+    load_items,
+)
 from buildwise_api.db.models import VerificationStatus
 
 DATA = Path(__file__).resolve().parents[3] / "data"
@@ -33,8 +40,28 @@ def test_the_house_is_covered() -> None:
     assert ids[0] == "bathroom"
 
 
-def test_only_the_bathroom_has_a_planner_so_far() -> None:
-    assert {a.id: a.module for a in load_areas(DATA).areas if a.module} == {"bathroom": "bathroom"}
+def test_the_rooms_of_the_3d_house_have_planners() -> None:
+    assert {a.id: a.module for a in load_areas(DATA).areas if a.module} == {
+        "bathroom": "bathroom",
+        "kitchen": "kitchen",
+        "living-bedroom": "living",
+    }
+
+
+def test_materials_name_known_buildups_and_items() -> None:
+    buildups = {b.id for b in load_buildups(DATA).buildups}
+    items = {i.id for i in load_items(DATA).items}
+    with_materials = [a for a in load_areas(DATA).areas if a.materials]
+    assert len(with_materials) == 8
+    for area in with_materials:
+        assert area.materials is not None
+        assert set(area.materials.buildups) <= buildups, area.id
+        assert set(area.materials.items) <= items, area.id
+
+
+def test_materials_never_repeat() -> None:
+    with pytest.raises(ValidationError, match="twice"):
+        AreaMaterials.model_validate({"items": ["toilet", "toilet"]})
 
 
 def test_electrical_work_is_never_offered_as_diy() -> None:

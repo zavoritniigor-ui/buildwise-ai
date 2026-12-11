@@ -9,6 +9,9 @@
 #
 # `module` names the room of the 3D house whose planner covers the area; areas
 # without one are listed with their rules while their planner is built.
+# `materials` picks, from data/buildups.yaml and data/items.yaml, the
+# build-ups (layer by layer) and the items a renovation of the area takes; the
+# app lists them with links to the retailers' own searches.
 # `built_before` limits a fact to houses built before that year.
 
 references:
@@ -139,6 +142,31 @@ areas:
     summary: Tile, waterproofing, the shower, fixtures, the fan and lighting.
     owner: partly
     module: bathroom
+    materials:
+      buildups:
+        - wet-floor-wood
+        - wet-floor-cement-board
+        - wet-floor-mapeguard
+        - tiled-wet-wall
+        - tiled-wall-cement-board
+        - tiled-wall-mapeguard
+        - painted-moisture-wall
+        - curbless-shower-floor
+        - painted-moisture-ceiling
+      items:
+        - bathroom_vanity
+        - vanity_top
+        - bathroom_faucet
+        - bathroom_mirror
+        - toilet
+        - shower_glass_panel
+        - shower_valve
+        - rain_shower_head
+        - linear_drain
+        - towel_bar
+        - bathroom_exhaust_fan
+        - gfci_receptacle
+        - ceiling_light
     facts:
       - *who-yourself
       - *who-electrical
@@ -153,6 +181,20 @@ areas:
     name: Kitchen
     summary: Cabinets, counters, the backsplash, the sink, the range hood and flooring.
     owner: partly
+    module: kitchen
+    materials:
+      buildups:
+        [tiled-floor-wood, dry-floor-wood, painted-wall, painted-moisture-wall, painted-ceiling]
+      items:
+        - base_cabinet
+        - wall_cabinet
+        - countertop
+        - cabinet_pull
+        - kitchen_sink
+        - kitchen_faucet
+        - range_hood
+        - gfci_receptacle
+        - ceiling_light
     facts:
       - *who-yourself
       - *who-electrical
@@ -168,6 +210,19 @@ areas:
     name: Living rooms and bedrooms
     summary: Walls, ceilings, flooring, trim and paint.
     owner: partly
+    module: living
+    materials:
+      buildups:
+        - dry-floor-wood
+        - painted-wall
+        - painted-ceiling
+      items:
+        - interior_door
+        - door_lever
+        - door_casing
+        - baseboard
+        - ceiling_light
+        - smoke_co_alarm
     facts:
       - *who-yourself
       - *who-electrical
@@ -237,6 +292,9 @@ areas:
     name: Windows and doors
     summary: Replacing windows and exterior doors, their installation and trim.
     owner: "yes"
+    materials:
+      items:
+        [window, window_sill, entry_door, entry_handleset, interior_door, door_lever, door_casing]
     facts:
       - *who-yourself
       - *permit-exterior
@@ -248,6 +306,13 @@ areas:
     name: Floors
     summary: Subfloor levelling, underlayment and floor coverings in any room.
     owner: "yes"
+    materials:
+      buildups:
+        - dry-floor-wood
+        - tiled-floor-wood
+        - wet-floor-wood
+      items:
+        - baseboard
     facts:
       - *who-yourself
       - *permit-interior
@@ -258,6 +323,17 @@ areas:
     name: Electrical
     summary: Circuits, outlets, lighting, the panel and smoke alarms.
     owner: "no"
+    materials:
+      items:
+        - electrical_panel
+        - electrical_box
+        - nmd90_cable
+        - duplex_receptacle
+        - gfci_receptacle
+        - light_switch
+        - ceiling_light
+        - exterior_light
+        - smoke_co_alarm
     facts:
       - *who-electrical
       - *permit-trades
@@ -268,6 +344,19 @@ areas:
     name: Plumbing
     summary: Drain, waste and vent piping, water supply and fixtures.
     owner: "yes"
+    materials:
+      items:
+        - pex_pipe_3_4
+        - pex_pipe_1_2
+        - pex_tee
+        - pex_crimp_ring
+        - shutoff_valve
+        - abs_pipe_3
+        - abs_pipe_2
+        - abs_pipe_1_1_2
+        - abs_sanitary_tee
+        - p_trap
+        - abs_cement
     facts:
       - kind: who
         text: RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.
@@ -281,6 +370,16 @@ areas:
     name: Heating, ventilation and air conditioning
     summary: Heat pumps, furnaces, air exchangers and ductwork.
     owner: partly
+    materials:
+      items:
+        - thermostat
+        - baseboard_heater
+        - bathroom_exhaust_fan
+        - range_hood
+        - insulated_flex_duct_4
+        - exhaust_wall_cap_4
+        - foil_duct_tape
+        - duct_clamp
     facts:
       - *who-yourself
       - kind: who

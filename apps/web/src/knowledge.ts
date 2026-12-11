@@ -221,6 +221,8 @@ export interface Area {
   owner: "yes" | "partly" | "no";
   /** the room of the 3D house whose planner covers the area */
   module?: string;
+  /** the build-ups and items a renovation of the area takes, by id */
+  materials?: { buildups: string[]; items: string[] };
   facts: AreaFact[];
 }
 
@@ -460,4 +462,24 @@ export function checkedPages(check: CheckKind, knowledge: Knowledge = KNOWLEDGE)
 /** The requirements the app checks for a part of the house. */
 export function requirementsFor(area: string, knowledge: Knowledge = KNOWLEDGE): Requirement[] {
   return knowledge.requirements.filter((r) => r.areas.includes(area));
+}
+
+/** The build-ups and items a renovation of an area takes, in the data's order. */
+export function areaMaterials(
+  area: Area,
+  knowledge: Knowledge = KNOWLEDGE,
+): { buildups: Buildup[]; items: Item[] } {
+  const materials = area.materials ?? { buildups: [], items: [] };
+  return {
+    buildups: materials.buildups.map((id) => {
+      const found = knowledge.buildups.find((b) => b.id === id);
+      if (!found) throw new Error(`Unknown build-up ${id}`);
+      return found;
+    }),
+    items: materials.items.map((id) => {
+      const found = findItem(id, knowledge);
+      if (!found) throw new Error(`Unknown item ${id}`);
+      return found;
+    }),
+  };
 }
