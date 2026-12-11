@@ -230,7 +230,15 @@ areas:
           - label: Cabinets, counter and sink
             buildups: []
             items:
-              [base_cabinet, wall_cabinet, countertop, cabinet_pull, kitchen_sink, kitchen_faucet, range_hood]
+              [
+                base_cabinet,
+                wall_cabinet,
+                countertop,
+                cabinet_pull,
+                kitchen_sink,
+                kitchen_faucet,
+                range_hood,
+              ]
           - label: The whole kitchen
     facts:
       - *who-yourself
