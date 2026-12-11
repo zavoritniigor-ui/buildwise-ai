@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 280. Checked: 0.
+To check: 282. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -199,6 +199,14 @@ Ville de Montréal, <https://montreal.ca/en/articles/backflow-stop-valve-key-to-
 | --- | --- |
 | Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them. | areas.yaml |
 
+## Install a fence or plant a hedge
+
+Ville de Montréal, <https://montreal.ca/en/how-to/install-fence-or-plant-hedge>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: whether a fence or hedge needs a permit depends on the borough. Many boroughs keep a front-yard fence to about 0.9 m and a side or back fence to about 2 m, set it back from the sidewalk and ban barbed wire; ask your borough's permit counter. A dispute over the line between two lots is not the city's to settle. | areas.yaml |
+
 ## Renovate the interior of a building
 
 Ville de Montréal, <https://montreal.ca/en/how-to/renovate-interior-building>
@@ -207,6 +215,14 @@ Ville de Montréal, <https://montreal.ca/en/how-to/renovate-interior-building>
 | --- | --- |
 | Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply. | areas.yaml |
 | Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use. | areas.yaml |
+
+## Create or change the landscaping of your yard
+
+Ville de Montréal, <https://montreal.ca/en/how-to/create-or-change-landscaping-your-yard>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: planting needs no permit in most cases, but the front, side and back yards must keep grass or plants. Changing a driveway, building a pool, or cutting down or trimming more than half of a tree needs a permit. | areas.yaml |
 
 ## Build or replace an outdoor staircase
 

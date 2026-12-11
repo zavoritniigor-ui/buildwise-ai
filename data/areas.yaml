@@ -125,6 +125,17 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/en/how-to/build-or-replace-outdoor-staircase
     retrieved_on: 2026-12-11
+  - id: mtl-fence-hedge
+    title: Install a fence or plant a hedge
+    publisher: Ville de Montréal
+    url: https://montreal.ca/en/how-to/install-fence-or-plant-hedge
+    retrieved_on: 2026-12-11
+  - id: mtl-landscaping
+    title: Create or change the landscaping of your yard
+    publisher: Ville de Montréal
+    url: https://montreal.ca/en/how-to/create-or-change-landscaping-your-yard
+    retrieved_on: 2026-12-11
+
 # Texts that several areas share are written once here and reused by anchor.
 shared:
   - &backflow-valves
@@ -771,6 +782,14 @@ areas:
       - kind: permit
         text: "Montreal: building, changing or replacing an outdoor staircase or one of its parts needs a permit; repairing it, such as a step, doesn't. In general a staircase stands at least 1.2 m from the property line, its treads and risers follow the Quebec Construction Code, and a change must not make it less safe. Ask your borough's permit counter about materials and heritage rules."
         sources: [mtl-outdoor-stairs]
+        status: ai_extracted
+      - kind: permit
+        text: "Montreal: whether a fence or hedge needs a permit depends on the borough. Many boroughs keep a front-yard fence to about 0.9 m and a side or back fence to about 2 m, set it back from the sidewalk and ban barbed wire; ask your borough's permit counter. A dispute over the line between two lots is not the city's to settle."
+        sources: [mtl-fence-hedge]
+        status: ai_extracted
+      - kind: permit
+        text: "Montreal: planting needs no permit in most cases, but the front, side and back yards must keep grass or plants. Changing a driveway, building a pool, or cutting down or trimming more than half of a tree needs a permit."
+        sources: [mtl-landscaping]
         status: ai_extracted
       - *code-building
       - kind: hazard
