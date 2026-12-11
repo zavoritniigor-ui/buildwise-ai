@@ -160,6 +160,16 @@ references:
     publisher: Gouvernement du Québec
     url: https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-etancheite
     retrieved_on: 2026-12-11
+  - id: mtl-renoplex
+    title: "RénoPlex: renovation grants for buildings of 1 to 5 dwellings"
+    publisher: Ville de Montréal
+    url: https://montreal.ca/programmes/renoplex-subventions-la-renovation-des-immeubles-de-1-5-logements
+    retrieved_on: 2026-12-11
+  - id: mtl-renoplex-amounts
+    title: "RénoPlex: amounts by type of work"
+    publisher: Ville de Montréal
+    url: https://montreal.ca/articles/renoplex-montants-accordes-par-type-de-travaux-11573
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -172,6 +182,11 @@ shared:
     kind: grant
     text: "Rénoclimat pays $400 for sealing air leaks when the blower-door test after the work reaches the air changes per hour target in your evaluation report, $600 when it beats that target by 10% and $800 when it beats it by 20%."
     sources: [renoclimat-air-sealing]
+    status: ai_extracted
+  - &grant-renoplex
+    kind: grant
+    text: "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months."
+    sources: [mtl-renoplex, mtl-renoplex-amounts]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -476,6 +491,7 @@ areas:
         sources: [renoclimat-insulation]
         status: ai_extracted
       - *grant-air-sealing
+      - *grant-renoplex
 
   - id: attic-roof
     name: Attic and roof
@@ -659,6 +675,7 @@ areas:
         sources: [renoclimat-doors-windows]
         status: ai_extracted
       - *grant-air-sealing
+      - *grant-renoplex
 
   - id: floors
     name: Floors
@@ -764,6 +781,7 @@ areas:
         text: "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations."
         sources: [renoclimat-mechanical]
         status: ai_extracted
+      - *grant-renoplex
 
   - id: heating-ventilation
     name: Heating, ventilation and air conditioning
@@ -812,6 +830,7 @@ areas:
         text: "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice."
         sources: [hq-logisvert]
         status: ai_extracted
+      - *grant-renoplex
 
   - id: porches-yard
     name: Porches, steps and yard

@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 292. Checked: 0.
+To check: 294. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -242,6 +242,22 @@ Ville de Montréal, <https://montreal.ca/en/how-to/build-or-replace-outdoor-stai
 | Fact | Kept in |
 | --- | --- |
 | Montreal: building, changing or replacing an outdoor staircase or one of its parts needs a permit; repairing it, such as a step, doesn't. In general a staircase stands at least 1.2 m from the property line, its treads and risers follow the Quebec Construction Code, and a change must not make it less safe. Ask your borough's permit counter about materials and heritage rules. | areas.yaml |
+
+## RénoPlex: renovation grants for buildings of 1 to 5 dwellings
+
+Ville de Montréal, <https://montreal.ca/programmes/renoplex-subventions-la-renovation-des-immeubles-de-1-5-logements>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months. | areas.yaml |
+
+## RénoPlex: amounts by type of work
+
+Ville de Montréal, <https://montreal.ca/articles/renoplex-montants-accordes-par-type-de-travaux-11573>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months. | areas.yaml |
 
 ## Renovate a flat roof or a low sloped roof
 

@@ -4689,6 +4689,18 @@
       "publisher": "Gouvernement du Québec",
       "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-etancheite",
       "retrievedOn": "2026-12-11"
+    },
+    "mtl-renoplex": {
+      "title": "RénoPlex: renovation grants for buildings of 1 to 5 dwellings",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/programmes/renoplex-subventions-la-renovation-des-immeubles-de-1-5-logements",
+      "retrievedOn": "2026-12-11"
+    },
+    "mtl-renoplex-amounts": {
+      "title": "RénoPlex: amounts by type of work",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/articles/renoplex-montants-accordes-par-type-de-travaux-11573",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -5338,6 +5350,15 @@
             "renoclimat-air-sealing"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months.",
+          "sources": [
+            "mtl-renoplex",
+            "mtl-renoplex-amounts"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5755,6 +5776,15 @@
             "renoclimat-air-sealing"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months.",
+          "sources": [
+            "mtl-renoplex",
+            "mtl-renoplex-amounts"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6027,6 +6057,15 @@
             "renoclimat-mechanical"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months.",
+          "sources": [
+            "mtl-renoplex",
+            "mtl-renoplex-amounts"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6162,6 +6201,15 @@
           "text": "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice.",
           "sources": [
             "hq-logisvert"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months.",
+          "sources": [
+            "mtl-renoplex",
+            "mtl-renoplex-amounts"
           ],
           "status": "ai_extracted"
         }
@@ -11212,6 +11260,7 @@
       "Moisture-resistant painted ceiling": "Вологостійка фарбована стеля",
       "Moisture-resistant painted wall": "Вологостійка фарбована стіна",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Монреаль не видає дозволів на сантехнічні, електричні й опалювальні роботи; правила Квебеку все одно діють.",
+      "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months.": "Монреальська програма RénoPlex платить фіксовані суми за роботи в будинках на 1–5 помешкань, до 26 000 $ для окремого будинку й 52 000 $ для будинку на 2–5 помешкань: наприклад, 3500 $ за герметичні двері, 1000 $ на помешкання за заміну опалення на мазуті чи газі центральним електричним і 410 $ за вікно (лише для 2–5 помешкань). Дочекайтеся схвалення міста перед початком (приблизно 3–4 місяці), отримайте дозволи району, а потім завершіть роботи протягом 18 місяців.",
       "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Регламент Монреаля 11-010 про зворотний потік каналізації вимагає зворотного клапана на каналізаційній лінії в нових будівлях. У будинку, який уже затоплювало або де був зворотний потік каналізації, поставте зворотний клапан на злив кожного приладу чи групи приладів у підвалі (унітаз, раковина, душ, пральна машина, трап) і на приямок дренажного насоса, а двічі на рік перевіряйте, що вони працюють і не забиті. Порадити й встановити їх може сантехнічний підрядник, член CMMTQ.",
       "Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter.": "Монреаль: щоб додати двері чи вікно або замінити їх іншим розміром, потрібен дозвіл. За загальним правилом міста дозвіл потрібен і для заміни тим самим розміром, хоча деякі райони звільняють від нього, якщо колір і вигляд збігаються; в історичних зонах є додаткові правила. Запитайте у віконці дозволів свого району.",
       "Montreal: building, changing or replacing an outdoor staircase or one of its parts needs a permit; repairing it, such as a step, doesn't. In general a staircase stands at least 1.2 m from the property line, its treads and risers follow the Quebec Construction Code, and a change must not make it less safe. Ask your borough's permit counter about materials and heritage rules.": "Монреаль: щоб збудувати, змінити чи замінити зовнішні сходи або їхню частину, потрібен дозвіл; ремонт, як-от однієї сходинки, не потребує. Зазвичай сходи мають стояти щонайменше за 1,2 м від межі ділянки, проступи й підступенки відповідають Будівельному кодексу Квебеку, а зміна не може зробити їх менш безпечними. Про матеріали й правила для історичних зон запитайте у віконці дозволів свого району.",
@@ -11948,6 +11997,7 @@
       "Moisture-resistant painted ceiling": "Влагостойкий окрашенный потолок",
       "Moisture-resistant painted wall": "Влагостойкая окрашенная стена",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Монреаль не выдаёт разрешений на сантехнические, электрические и отопительные работы; правила Квебека всё равно действуют.",
+      "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months.": "Монреальская программа RénoPlex платит фиксированные суммы за работы в домах на 1–5 жилищ, до 26 000 $ для отдельного дома и 52 000 $ для дома на 2–5 жилищ: например, 3500 $ за герметичную дверь, 1000 $ на жилище за замену отопления на мазуте или газе центральным электрическим и 410 $ за окно (только для 2–5 жилищ). Дождитесь одобрения города перед началом (примерно 3–4 месяца), получите разрешения района, затем завершите работы в течение 18 месяцев.",
       "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Регламент Монреаля 11-010 об обратном потоке канализации требует обратного клапана на канализационной линии в новых зданиях. В доме, который уже затапливало или где был обратный поток канализации, поставьте обратный клапан на слив каждого прибора или группы приборов в подвале (унитаз, раковина, душ, стиральная машина, трап) и на приямок дренажного насоса, а дважды в год проверяйте, что они работают и не забиты. Посоветовать и установить их может сантехнический подрядчик, член CMMTQ.",
       "Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter.": "Монреаль: чтобы добавить дверь или окно или заменить их другим размером, нужно разрешение. По общему правилу города разрешение нужно и для замены тем же размером, хотя некоторые районы освобождают от него, если цвет и вид совпадают; в исторических зонах есть дополнительные правила. Спросите в окне разрешений своего района.",
       "Montreal: building, changing or replacing an outdoor staircase or one of its parts needs a permit; repairing it, such as a step, doesn't. In general a staircase stands at least 1.2 m from the property line, its treads and risers follow the Quebec Construction Code, and a change must not make it less safe. Ask your borough's permit counter about materials and heritage rules.": "Монреаль: чтобы построить, изменить или заменить наружную лестницу или её часть, нужно разрешение; ремонт, например одной ступени, не требует. Обычно лестница должна стоять не ближе 1,2 м от границы участка, проступи и подступенки соответствуют Строительному кодексу Квебека, а изменение не должно делать её менее безопасной. О материалах и правилах для исторических зон спросите в окне разрешений своего района.",
@@ -12684,6 +12734,7 @@
       "Moisture-resistant painted ceiling": "Plafond peint résistant à l'humidité",
       "Moisture-resistant painted wall": "Mur peint résistant à l'humidité",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Montréal ne délivre aucun permis pour les travaux de plomberie, d'électricité ou de chauffage; les règles du Québec s'appliquent quand même.",
+      "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months.": "RénoPlex, de la Ville de Montréal, verse des montants fixes pour des travaux sur des immeubles de 1 à 5 logements, jusqu'à 26 000 $ pour une maison unifamiliale et 52 000 $ pour un immeuble de 2 à 5 logements : par exemple 3 500 $ pour une porte étanche, 1 000 $ par logement pour remplacer un chauffage au mazout ou au gaz par un chauffage central électrique, et 410 $ par fenêtre (2 à 5 logements seulement). Attendez l'acceptation de la Ville avant de commencer (environ 3 à 4 mois), obtenez les permis de l'arrondissement, puis terminez dans les 18 mois.",
       "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Le règlement 11-010 de Montréal sur les refoulements d'égout exige un clapet antiretour sur la conduite d'égout des nouveaux bâtiments. Dans une maison déjà inondée ou qui a subi un refoulement, posez un clapet antiretour sur le drain de chaque appareil ou groupe d'appareils du sous-sol (toilette, lavabo, douche, laveuse, drain de plancher) et sur la fosse de retenue, et vérifiez deux fois par année qu'ils fonctionnent et ne sont pas obstrués. Un entrepreneur en plomberie membre de la CMMTQ peut vous conseiller et les installer.",
       "Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter.": "Montréal : ajouter une porte ou une fenêtre, ou la remplacer par un modèle de dimensions différentes, demande un permis. La règle générale de la Ville en demande un aussi pour un remplacement aux mêmes dimensions, mais certains arrondissements l'exemptent si la couleur et l'apparence sont identiques; les secteurs patrimoniaux ajoutent des règles. Renseignez-vous au comptoir des permis de votre arrondissement.",
       "Montreal: building, changing or replacing an outdoor staircase or one of its parts needs a permit; repairing it, such as a step, doesn't. In general a staircase stands at least 1.2 m from the property line, its treads and risers follow the Quebec Construction Code, and a change must not make it less safe. Ask your borough's permit counter about materials and heritage rules.": "Montréal : construire, modifier ou remplacer un escalier extérieur ou l'une de ses composantes demande un permis; le réparer, par exemple une marche, n'en demande pas. En général, un escalier est à au moins 1,2 m de la limite de propriété, ses marches et contremarches respectent le Code de construction du Québec, et une modification ne doit pas le rendre moins sécuritaire. Renseignez-vous au comptoir des permis de votre arrondissement sur les matériaux et les règles patrimoniales.",
