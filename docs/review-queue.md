@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 321. Checked: 0.
+To check: 322. Checked: 0.
 
 ## Fiche technique FT-9.9.10.1 : fenêtres et portes d'évacuation
 
@@ -544,6 +544,14 @@ Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/vous-etes/citoyen/ve
 | Fact | Kept in |
 | --- | --- |
 | Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute. | areas.yaml |
+
+## Formation sur les principaux changements au chapitre V, Électricité, du Code de construction du Québec
+
+Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/domaines-dintervention/electricite/les-formations/formations-en-ligne/formation-sur-les-principaux-changements-au-chapitre-v-electricite-du-code-de-construction-du-quebec-transcription-textuelle/>
+
+| Fact | Kept in |
+| --- | --- |
+| Quebec's electrical code now asks for tamper-resistant receptacles, with shutters, for every 15 A and 20 A receptacle in a home, and arc-fault protection on most circuits that feed receptacles, with at most ten outlets on such a circuit. Bathroom sink receptacles, kitchen counter receptacles, a fridge's own circuit and a marked sump-pump receptacle are left out of the arc-fault rule. | areas.yaml |
 
 ## Électricité : mise à jour du Code de construction et du Code de sécurité
 

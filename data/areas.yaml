@@ -290,6 +290,11 @@ references:
     publisher: Régie du bâtiment du Québec
     url: https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2013-01-11-precisions-la-temperature-de-leau-des-reservoirs-non-visee-par-la-nouvelle-reglementation/
     retrieved_on: 2026-12-11
+  - id: rbq-electrical-changes
+    title: "Formation sur les principaux changements au chapitre V, Électricité, du Code de construction du Québec"
+    publisher: Régie du bâtiment du Québec
+    url: https://www.rbq.gouv.qc.ca/domaines-dintervention/electricite/les-formations/formations-en-ligne/formation-sur-les-principaux-changements-au-chapitre-v-electricite-du-code-de-construction-du-quebec-transcription-textuelle/
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -972,6 +977,10 @@ areas:
       - *who-electrical
       - *permit-trades
       - *code-electrical
+      - kind: code
+        text: "Quebec's electrical code now asks for tamper-resistant receptacles, with shutters, for every 15 A and 20 A receptacle in a home, and arc-fault protection on most circuits that feed receptacles, with at most ten outlets on such a circuit. Bathroom sink receptacles, kitchen counter receptacles, a fridge's own circuit and a marked sump-pump receptacle are left out of the arc-fault rule."
+        sources: [rbq-electrical-changes]
+        status: ai_extracted
       - *asbestos-interior
       - *smoke-alarms
       - *co-alarms
