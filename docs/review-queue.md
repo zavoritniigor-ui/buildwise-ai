@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 279. Checked: 0.
+To check: 280. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -207,6 +207,14 @@ Ville de Montréal, <https://montreal.ca/en/how-to/renovate-interior-building>
 | --- | --- |
 | Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply. | areas.yaml |
 | Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use. | areas.yaml |
+
+## Build or replace an outdoor staircase
+
+Ville de Montréal, <https://montreal.ca/en/how-to/build-or-replace-outdoor-staircase>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal: building, changing or replacing an outdoor staircase or one of its parts needs a permit; repairing it, such as a step, doesn't. In general a staircase stands at least 1.2 m from the property line, its treads and risers follow the Quebec Construction Code, and a change must not make it less safe. Ask your borough's permit counter about materials and heritage rules. | areas.yaml |
 
 ## Renovate a flat roof or a low sloped roof
 

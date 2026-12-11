@@ -120,7 +120,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/en/how-to/building-or-replacing-terrace-balcony-veranda-or-stoop
     retrieved_on: 2026-12-11
-
+  - id: mtl-outdoor-stairs
+    title: Build or replace an outdoor staircase
+    publisher: Ville de Montréal
+    url: https://montreal.ca/en/how-to/build-or-replace-outdoor-staircase
+    retrieved_on: 2026-12-11
 # Texts that several areas share are written once here and reused by anchor.
 shared:
   - &backflow-valves
@@ -763,6 +767,10 @@ areas:
       - kind: permit
         text: "Montreal: building, extending, altering or replacing a terrace, balcony, veranda or stoop needs a permit; repairing one usually doesn't, but tell the permit counter before buying materials that differ from the old ones. Each borough sets the distance from the property line, the railing height and the materials."
         sources: [mtl-terrace]
+        status: ai_extracted
+      - kind: permit
+        text: "Montreal: building, changing or replacing an outdoor staircase or one of its parts needs a permit; repairing it, such as a step, doesn't. In general a staircase stands at least 1.2 m from the property line, its treads and risers follow the Quebec Construction Code, and a change must not make it less safe. Ask your borough's permit counter about materials and heritage rules."
+        sources: [mtl-outdoor-stairs]
         status: ai_extracted
       - *code-building
       - kind: hazard
