@@ -566,6 +566,7 @@ areas:
         text: "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months."
         sources: [hq-logisvert]
         status: ai_extracted
+        until: 2027-03-01
       - *grant-air-sealing
 
   - id: exterior-walls

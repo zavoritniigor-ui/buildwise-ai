@@ -470,6 +470,8 @@ class AreaFact(_Strict):
     verified_on: date | None = None
     built_before: int | None = Field(default=None, gt=1800)
     """Only for houses built before this year."""
+    until: date | None = None
+    """The last day the fact holds, such as a grant's end; the app stops showing it after."""
 
     @model_validator(mode="after")
     def _review_is_complete(self) -> Self:

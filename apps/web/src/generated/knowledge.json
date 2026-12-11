@@ -5521,7 +5521,8 @@
           "sources": [
             "hq-logisvert"
           ],
-          "status": "ai_extracted"
+          "status": "ai_extracted",
+          "until": "2027-03-01"
         },
         {
           "kind": "grant",

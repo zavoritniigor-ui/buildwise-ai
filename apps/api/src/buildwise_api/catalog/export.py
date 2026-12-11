@@ -276,6 +276,8 @@ def _area(area: schema.Area) -> Json:
         }
         if fact.built_before is not None:
             out["builtBefore"] = fact.built_before
+        if fact.until is not None:
+            out["until"] = fact.until.isoformat()
         facts.append(out)
     return {
         "id": area.id,

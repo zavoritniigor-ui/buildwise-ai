@@ -220,6 +220,8 @@ export interface AreaFact {
   status: Status;
   /** shown only for houses built before this year */
   builtBefore?: number;
+  /** the last day the fact holds (YYYY-MM-DD), such as a grant's end */
+  until?: string;
 }
 
 /** A part of the house a person can choose to renovate (data/areas.yaml). */
@@ -453,6 +455,17 @@ export type HouseAge = "unknown" | "before1990" | "after1990";
 /** Whether a fact applies to a house of the given age; unknown age shows every fact. */
 export function appliesToHouse(fact: AreaFact, built: HouseAge): boolean {
   return fact.builtBefore === undefined || built !== "after1990" || fact.builtBefore > 1990;
+}
+
+/** Today as YYYY-MM-DD, in the person's own time zone. */
+export function today(now: Date = new Date()): string {
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
+/** Whether a fact still holds on the given day; a fact with no end date always does. */
+export function stillHolds(fact: AreaFact, on: string = today()): boolean {
+  return fact.until === undefined || on <= fact.until;
 }
 
 /** A code requirement the app checks, by its article, sentence or table. */

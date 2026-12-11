@@ -13,6 +13,8 @@ import {
   KNOWLEDGE,
   appliesToHouse,
   areaMaterials,
+  stillHolds,
+  today,
   fittingBuildups,
   fittingItems,
 } from "./knowledge";
@@ -116,11 +118,13 @@ export function houseFacts(
   plans: readonly AreaPlan[],
   kinds: readonly FactKind[],
   built: HouseAge = "unknown",
+  on: string = today(),
 ): HouseFact[] {
   const byText = new Map<string, HouseFact>();
   for (const { area } of plans) {
     for (const fact of area.facts) {
-      if (!kinds.includes(fact.kind) || !appliesToHouse(fact, built)) continue;
+      if (!kinds.includes(fact.kind) || !appliesToHouse(fact, built) || !stillHolds(fact, on))
+        continue;
       const seen = byText.get(fact.text);
       if (seen) seen.areas.push(area);
       else byText.set(fact.text, { fact, areas: [area] });

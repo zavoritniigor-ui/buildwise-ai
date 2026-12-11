@@ -117,3 +117,13 @@ test("the house list's text marks what is already bought", () => {
   expect(text).toContain("- ✓ Shut-off valve: 2 pcs");
   expect(houseText(plans, MESSAGES.en, (s) => s, "en")).toContain("- Shut-off valve: 2 pcs");
 });
+
+test("the house list leaves out a grant that has ended", () => {
+  const roof = KNOWLEDGE.areas.find((a) => a.id === "attic-roof");
+  if (!roof) throw new Error("attic-roof");
+  const plans = [{ area: roof, lines: [], counted: [] }];
+  const before = houseFacts(plans, ["grant"], "unknown", "2026-12-11");
+  const after = houseFacts(plans, ["grant"], "unknown", "2027-06-01");
+  expect(before.length - after.length).toBe(1);
+  expect(after.every(({ fact }) => fact.until === undefined)).toBe(true);
+});

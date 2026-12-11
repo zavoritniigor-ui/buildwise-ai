@@ -3,6 +3,8 @@ import { ROOMS } from "./house/model";
 import {
   KNOWLEDGE,
   appliesToHouse,
+  stillHolds,
+  today,
   areaMaterials,
   fittingBuildups,
   fittingItems,
@@ -355,4 +357,18 @@ test("heating says oil can't be replaced with another fossil fuel", () => {
   const oil = heating?.facts.find((fact) => fact.sources.includes("qc-oil-heating"));
   expect(oil?.kind).toBe("code");
   expect(oil?.text).toContain("600 m²");
+});
+
+test("a fact with an end date stops showing after that day", () => {
+  const roof = KNOWLEDGE.areas.find((a) => a.id === "attic-roof");
+  const ending = roof?.facts.find((fact) => fact.until !== undefined);
+  expect(ending?.until).toBe("2027-03-01");
+  if (!ending) return;
+  expect(stillHolds(ending, "2026-12-11")).toBe(true);
+  expect(stillHolds(ending, "2027-03-01")).toBe(true);
+  expect(stillHolds(ending, "2027-03-02")).toBe(false);
+  expect(
+    stillHolds({ kind: "grant", text: "", sources: [], status: ending.status }, "2099-01-01"),
+  ).toBe(true);
+  expect(today(new Date(2026, 11, 1))).toBe("2026-12-01");
 });
