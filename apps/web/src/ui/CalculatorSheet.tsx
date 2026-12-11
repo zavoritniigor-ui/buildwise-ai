@@ -21,6 +21,7 @@ import { BUILDING_CODE, checkVentilation } from "../ventilation";
 import { ProductPicker } from "./ProductPicker";
 import type { PurchaseLine } from "../quantities";
 import { StoreLinks } from "../StoreLinks";
+import { CopyListButton } from "./CopyListButton";
 
 const SURFACES: readonly CalcSurface[] = ["floor", "walls", "ceiling"];
 
@@ -49,6 +50,7 @@ export function CalculatorSheet({
   const wiring = electrical(type, size);
   const piping = plumbing(type, size, picks);
   const venting = ventilationRows(type, picks);
+  const materials = surfaceMaterials(type, size, chosen, picks);
 
   const field = (key: keyof RoomSize, label: string, step: number) => (
     <label className="calc-field">
@@ -136,7 +138,8 @@ export function CalculatorSheet({
       />
 
       <h2 className="list-section">{t.surfaceMaterials}</h2>
-      <Materials lines={surfaceMaterials(type, size, chosen, picks)} />
+      <Materials lines={materials} />
+      <CopyListButton lines={materials} />
 
       <h2 className="list-section">{t.trimTitle}</h2>
       <Estimates rows={[{ item: "baseboard", amount: a.baseboard }]} picks={picks} />

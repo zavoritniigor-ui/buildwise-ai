@@ -2,16 +2,18 @@ import { useI18n } from "../i18n";
 import type { Buildup } from "../knowledge";
 import { type Measure, purchaseList } from "../quantities";
 import { StoreLinks } from "../StoreLinks";
+import { CopyListButton } from "./CopyListButton";
 
 /** Everything to buy for one surface, with the retailers' own search links. */
 export function PurchaseList({ buildup, measure }: { buildup: Buildup; measure: Measure }) {
   const { t, d, language } = useI18n();
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
+  const lines = purchaseList(buildup, measure);
   return (
     <section className="purchase" aria-label={t.purchaseTitle}>
       <h2>{t.purchaseTitle}</h2>
       <ul className="purchase-lines">
-        {purchaseList(buildup, measure).map((line) => {
+        {lines.map((line) => {
           const unit = t.units[line.quantity.unit];
           const name = d(line.name);
           return (
@@ -38,6 +40,7 @@ export function PurchaseList({ buildup, measure }: { buildup: Buildup; measure: 
           );
         })}
       </ul>
+      <CopyListButton lines={lines} />
       <p className="muted small">{t.purchaseNote}</p>
     </section>
   );

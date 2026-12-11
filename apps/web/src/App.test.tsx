@@ -307,3 +307,24 @@ test("the roof works out its shingles from the slope's area", () => {
     .closest("li");
   expect(shingles?.textContent).toContain("110 m²");
 });
+
+test("a shopping list can be copied to send to a store", async () => {
+  const writeText = vi.fn(() => Promise.resolve());
+  Object.defineProperty(navigator, "clipboard", { value: { writeText }, configurable: true });
+  try {
+    renderApp();
+    fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Porches, steps and yard/ }));
+    const deck = screen.getByText("Wood deck on concrete piers").closest("details");
+    if (!deck) throw new Error("no deck build-up");
+    const area = within(deck).getByRole("spinbutton", { name: "Area, m²", hidden: true });
+    fireEvent.change(area, { target: { value: "20" } });
+    fireEvent.click(within(deck).getByRole("button", { name: "Copy the list", hidden: true }));
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining("Deck boards"));
+    expect(
+      await within(deck).findByRole("button", { name: "List copied", hidden: true }),
+    ).toBeDefined();
+  } finally {
+    Reflect.deleteProperty(navigator, "clipboard");
+  }
+});
