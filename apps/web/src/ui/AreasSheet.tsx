@@ -73,7 +73,7 @@ function Citations({ sources }: { sources: readonly string[] }) {
     </>
   );
 }
-const AGES: readonly HouseAge[] = ["unknown", "before1990", "after1990"];
+const AGES: readonly HouseAge[] = ["unknown", "before1960", "from1960", "from1970", "after1990"];
 
 const roomOf = (area: Area): RoomId | undefined =>
   ROOMS.find((room) => room.id === area.module)?.id;

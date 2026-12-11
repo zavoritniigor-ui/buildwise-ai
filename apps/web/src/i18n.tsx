@@ -159,7 +159,13 @@ const en = {
   areasNoMatch:
     "Nothing found. Try another word, or clear the search to see every part of the house.",
   builtWhen: "When was the house built?",
-  houseAges: { unknown: "Not sure", before1990: "Before 1990", after1990: "1990 or later" },
+  houseAges: {
+    unknown: "Not sure",
+    before1960: "Before 1960",
+    from1960: "1960 to 1969",
+    from1970: "1970 to 1989",
+    after1990: "1990 or later",
+  },
   owner: {
     yes: "You may do it yourself",
     partly: "Some of it needs a licensed contractor",
@@ -356,7 +362,13 @@ const uk: Messages = {
   areasNoMatch:
     "Нічого не знайдено. Спробуйте інше слово або очистіть пошук, щоб побачити всі частини будинку.",
   builtWhen: "Коли збудовано будинок?",
-  houseAges: { unknown: "Не знаю", before1990: "До 1990 року", after1990: "1990 рік або пізніше" },
+  houseAges: {
+    unknown: "Не знаю",
+    before1960: "До 1960 року",
+    from1960: "З 1960 по 1969 рік",
+    from1970: "З 1970 по 1989 рік",
+    after1990: "1990 рік або пізніше",
+  },
   owner: {
     yes: "Можна зробити самому",
     partly: "Частину робіт виконує ліцензований підрядник",
@@ -556,7 +568,13 @@ const ru: Messages = {
   areasNoMatch:
     "Ничего не найдено. Попробуйте другое слово или очистите поиск, чтобы увидеть все части дома.",
   builtWhen: "Когда построен дом?",
-  houseAges: { unknown: "Не знаю", before1990: "До 1990 года", after1990: "1990 год или позже" },
+  houseAges: {
+    unknown: "Не знаю",
+    before1960: "До 1960 года",
+    from1960: "С 1960 по 1969 год",
+    from1970: "С 1970 по 1989 год",
+    after1990: "1990 год или позже",
+  },
   owner: {
     yes: "Можно сделать самому",
     partly: "Часть работ выполняет лицензированный подрядчик",
@@ -759,7 +777,13 @@ const fr: Messages = {
   areasNoMatch:
     "Aucun résultat. Essayez un autre mot, ou effacez la recherche pour voir toutes les parties de la maison.",
   builtWhen: "Quand la maison a-t-elle été construite?",
-  houseAges: { unknown: "Je ne sais pas", before1990: "Avant 1990", after1990: "En 1990 ou après" },
+  houseAges: {
+    unknown: "Je ne sais pas",
+    before1960: "Avant 1960",
+    from1960: "De 1960 à 1969",
+    from1970: "De 1970 à 1989",
+    after1990: "En 1990 ou après",
+  },
   owner: {
     yes: "Vous pouvez le faire vous-même",
     partly: "Une partie exige un entrepreneur titulaire de licence",
