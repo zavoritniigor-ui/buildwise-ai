@@ -154,6 +154,9 @@ const en = {
   },
   planIn3D: "Plan it in 3D",
   checksTitle: "What the app checks",
+  needTitle: "What you'll need",
+  buildupsTitle: "How the surfaces are built",
+  itemsTitle: "Items to buy",
   inDevelopment: "The material planner for this part of the house is in development.",
   areasNote:
     "Gathered from the linked official pages and not yet checked by a person; check the source before relying on it.",
@@ -297,6 +300,9 @@ const uk: Messages = {
   },
   planIn3D: "Планувати в 3D",
   checksTitle: "Що перевіряє застосунок",
+  needTitle: "Що знадобиться",
+  buildupsTitle: "З чого складаються поверхні",
+  itemsTitle: "Що купити",
   inDevelopment: "Підбір матеріалів для цієї частини будинку ще в розробці.",
   areasNote:
     "Зібрано з офіційних сторінок за посиланнями й ще не перевірено людиною; перш ніж покладатися, звірте з джерелом.",
@@ -442,6 +448,9 @@ const ru: Messages = {
   },
   planIn3D: "Планировать в 3D",
   checksTitle: "Что проверяет приложение",
+  needTitle: "Что понадобится",
+  buildupsTitle: "Из чего состоят поверхности",
+  itemsTitle: "Что купить",
   inDevelopment: "Подбор материалов для этой части дома ещё в разработке.",
   areasNote:
     "Собрано с официальных страниц по ссылкам и ещё не проверено человеком; прежде чем полагаться, сверьте с источником.",
@@ -591,6 +600,9 @@ const fr: Messages = {
   },
   planIn3D: "Planifier en 3D",
   checksTitle: "Ce que l'application vérifie",
+  needTitle: "Ce qu'il vous faut",
+  buildupsTitle: "Comment les surfaces sont construites",
+  itemsTitle: "À acheter",
   inDevelopment: "Le choix des matériaux pour cette partie de la maison est en développement.",
   areasNote:
     "Tiré des pages officielles en lien et pas encore vérifié par une personne; vérifiez la source avant de vous y fier.",

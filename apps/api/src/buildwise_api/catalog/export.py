@@ -244,6 +244,12 @@ def _buildup(buildup: schema.Buildup) -> Json:
     }
 
 
+def _materials(materials: schema.AreaMaterials) -> Json:
+    buildups: list[Json] = [b for b in materials.buildups]
+    items: list[Json] = [i for i in materials.items]
+    return {"buildups": buildups, "items": items}
+
+
 def _area(area: schema.Area) -> Json:
     facts: list[Json] = []
     for fact in area.facts:
@@ -262,6 +268,7 @@ def _area(area: schema.Area) -> Json:
         "summary": area.summary,
         "owner": area.owner,
         **({"module": area.module} if area.module is not None else {}),
+        **({"materials": _materials(area.materials)} if area.materials is not None else {}),
         "facts": facts,
     }
 
@@ -458,6 +465,16 @@ def snapshot(data_dir: Path) -> Json:
             for source_id in fact.sources:
                 if source_id not in known_sources:
                     raise ValueError(f"area {area.id!r} cites unknown source {source_id!r}")
+
+    for area in areas.areas:
+        if area.materials is None:
+            continue
+        for buildup_id in area.materials.buildups:
+            if buildup_id not in known_buildups:
+                raise ValueError(f"area {area.id!r} names unknown build-up {buildup_id!r}")
+        for item_id in area.materials.items:
+            if item_id not in known_items:
+                raise ValueError(f"area {area.id!r} names unknown item {item_id!r}")
 
     requirements = schema.load_requirements(data_dir)
     area_ids = {a.id for a in areas.areas}

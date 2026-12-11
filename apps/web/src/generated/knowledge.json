@@ -4584,6 +4584,34 @@
       "summary": "Tile, waterproofing, the shower, fixtures, the fan and lighting.",
       "owner": "partly",
       "module": "bathroom",
+      "materials": {
+        "buildups": [
+          "wet-floor-wood",
+          "wet-floor-cement-board",
+          "wet-floor-mapeguard",
+          "tiled-wet-wall",
+          "tiled-wall-cement-board",
+          "tiled-wall-mapeguard",
+          "painted-moisture-wall",
+          "curbless-shower-floor",
+          "painted-moisture-ceiling"
+        ],
+        "items": [
+          "bathroom_vanity",
+          "vanity_top",
+          "bathroom_faucet",
+          "bathroom_mirror",
+          "toilet",
+          "shower_glass_panel",
+          "shower_valve",
+          "rain_shower_head",
+          "linear_drain",
+          "towel_bar",
+          "bathroom_exhaust_fan",
+          "gfci_receptacle",
+          "ceiling_light"
+        ]
+      },
       "facts": [
         {
           "kind": "who",
@@ -4660,6 +4688,27 @@
       "name": "Kitchen",
       "summary": "Cabinets, counters, the backsplash, the sink, the range hood and flooring.",
       "owner": "partly",
+      "module": "kitchen",
+      "materials": {
+        "buildups": [
+          "tiled-floor-wood",
+          "dry-floor-wood",
+          "painted-wall",
+          "painted-moisture-wall",
+          "painted-ceiling"
+        ],
+        "items": [
+          "base_cabinet",
+          "wall_cabinet",
+          "countertop",
+          "cabinet_pull",
+          "kitchen_sink",
+          "kitchen_faucet",
+          "range_hood",
+          "gfci_receptacle",
+          "ceiling_light"
+        ]
+      },
       "facts": [
         {
           "kind": "who",
@@ -4744,6 +4793,22 @@
       "name": "Living rooms and bedrooms",
       "summary": "Walls, ceilings, flooring, trim and paint.",
       "owner": "partly",
+      "module": "living",
+      "materials": {
+        "buildups": [
+          "dry-floor-wood",
+          "painted-wall",
+          "painted-ceiling"
+        ],
+        "items": [
+          "interior_door",
+          "door_lever",
+          "door_casing",
+          "baseboard",
+          "ceiling_light",
+          "smoke_co_alarm"
+        ]
+      },
       "facts": [
         {
           "kind": "who",
@@ -5045,6 +5110,18 @@
       "name": "Windows and doors",
       "summary": "Replacing windows and exterior doors, their installation and trim.",
       "owner": "yes",
+      "materials": {
+        "buildups": [],
+        "items": [
+          "window",
+          "window_sill",
+          "entry_door",
+          "entry_handleset",
+          "interior_door",
+          "door_lever",
+          "door_casing"
+        ]
+      },
       "facts": [
         {
           "kind": "who",
@@ -5095,6 +5172,16 @@
       "name": "Floors",
       "summary": "Subfloor levelling, underlayment and floor coverings in any room.",
       "owner": "yes",
+      "materials": {
+        "buildups": [
+          "dry-floor-wood",
+          "tiled-floor-wood",
+          "wet-floor-wood"
+        ],
+        "items": [
+          "baseboard"
+        ]
+      },
       "facts": [
         {
           "kind": "who",
@@ -5137,6 +5224,20 @@
       "name": "Electrical",
       "summary": "Circuits, outlets, lighting, the panel and smoke alarms.",
       "owner": "no",
+      "materials": {
+        "buildups": [],
+        "items": [
+          "electrical_panel",
+          "electrical_box",
+          "nmd90_cable",
+          "duplex_receptacle",
+          "gfci_receptacle",
+          "light_switch",
+          "ceiling_light",
+          "exterior_light",
+          "smoke_co_alarm"
+        ]
+      },
       "facts": [
         {
           "kind": "who",
@@ -5180,6 +5281,22 @@
       "name": "Plumbing",
       "summary": "Drain, waste and vent piping, water supply and fixtures.",
       "owner": "yes",
+      "materials": {
+        "buildups": [],
+        "items": [
+          "pex_pipe_3_4",
+          "pex_pipe_1_2",
+          "pex_tee",
+          "pex_crimp_ring",
+          "shutoff_valve",
+          "abs_pipe_3",
+          "abs_pipe_2",
+          "abs_pipe_1_1_2",
+          "abs_sanitary_tee",
+          "p_trap",
+          "abs_cement"
+        ]
+      },
       "facts": [
         {
           "kind": "who",
@@ -5222,6 +5339,19 @@
       "name": "Heating, ventilation and air conditioning",
       "summary": "Heat pumps, furnaces, air exchangers and ductwork.",
       "owner": "partly",
+      "materials": {
+        "buildups": [],
+        "items": [
+          "thermostat",
+          "baseboard_heater",
+          "bathroom_exhaust_fan",
+          "range_hood",
+          "insulated_flex_duct_4",
+          "exhaust_wall_cap_4",
+          "foil_duct_tape",
+          "duct_clamp"
+        ]
+      },
       "facts": [
         {
           "kind": "who",

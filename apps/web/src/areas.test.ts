@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { ROOMS } from "./house/model";
-import { KNOWLEDGE, appliesToHouse, sourceOf } from "./knowledge";
+import { KNOWLEDGE, appliesToHouse, areaMaterials, sourceOf } from "./knowledge";
 
 test("the whole house is offered, the bathroom first", () => {
   expect(KNOWLEDGE.areas).toHaveLength(12);
@@ -30,4 +30,20 @@ test("asbestos warnings hide only for houses built in 1990 or later", () => {
   expect(appliesToHouse(warning, "unknown")).toBe(true);
   expect(appliesToHouse(warning, "before1990")).toBe(true);
   expect(appliesToHouse(warning, "after1990")).toBe(false);
+});
+
+test("every area's materials are build-ups and items of the knowledge base", () => {
+  for (const area of KNOWLEDGE.areas) {
+    const { buildups, items } = areaMaterials(area);
+    expect(buildups.length).toBe(area.materials?.buildups.length ?? 0);
+    expect(items.length).toBe(area.materials?.items.length ?? 0);
+  }
+});
+
+test("the kitchen takes cabinets, a counter, a sink and a range hood", () => {
+  const kitchen = KNOWLEDGE.areas.find((a) => a.id === "kitchen");
+  expect(kitchen?.module).toBe("kitchen");
+  const ids = kitchen ? areaMaterials(kitchen).items.map((i) => i.id) : [];
+  for (const id of ["base_cabinet", "countertop", "kitchen_sink", "range_hood"])
+    expect(ids).toContain(id);
 });

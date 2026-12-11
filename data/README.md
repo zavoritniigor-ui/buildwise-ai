@@ -17,6 +17,11 @@ cites the official page it was read from (`references`) or a code document in
 `catalog/`, as a short summary in our own words. These facts follow the same
 review as the catalogue: they stay `ai_extracted` until a person checks them.
 
+`materials` picks, for an area, the build-ups from `buildups.yaml` and the
+items from `items.yaml` its renovation takes. The panel lists them with the
+layers of each build-up and the retailers' own searches for each item, so
+choosing a part of the house brings up what to buy for it.
+
 ## Code requirements
 
 `requirements.yaml` lists every rule of the building and plumbing codes that

@@ -449,6 +449,20 @@ class AreaFact(_Strict):
         return self
 
 
+class AreaMaterials(_Strict):
+    """What a renovation of an area takes: build-ups and items, by id."""
+
+    buildups: list[str] = []
+    items: list[str] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _no_repeats(self) -> Self:
+        for name, ids in (("build-up", self.buildups), ("item", self.items)):
+            if len(ids) != len(set(ids)):
+                raise ValueError(f"materials name a {name} twice")
+        return self
+
+
 class Area(_Strict):
     """A part of the house a person can choose to renovate."""
 
@@ -459,6 +473,7 @@ class Area(_Strict):
     """Whether the owner of a single-family house may do the work themselves."""
     module: str | None = None
     """The room of the 3D house whose planner covers this area."""
+    materials: AreaMaterials | None = None
     facts: list[AreaFact] = Field(min_length=1)
 
     @model_validator(mode="after")

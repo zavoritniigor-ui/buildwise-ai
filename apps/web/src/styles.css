@@ -803,3 +803,30 @@ select:focus-visible {
   cursor: pointer;
   padding: 8px 0 0;
 }
+
+.area-materials h3 {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 0.95rem;
+}
+
+.area-buildups {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.area-buildups details {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.area-buildups summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.area-buildups .area-layers {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}

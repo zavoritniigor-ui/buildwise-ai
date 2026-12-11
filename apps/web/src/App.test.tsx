@@ -280,3 +280,14 @@ test("the bathroom lists the code rules the app checks, with their pages", () =>
   expect(screen.getByRole("link", { name: "9.32.3.7.(4), p. 1072" })).toBeDefined();
   expect(screen.getByText("A bathroom fan exhausts at least 25 L/s.")).toBeDefined();
 });
+
+test("the kitchen lists what it takes and opens its 3D planner", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Kitchen/ }));
+  expect(screen.getByRole("heading", { name: "What you'll need" })).toBeDefined();
+  expect(screen.getByText("Kitchen sink")).toBeDefined();
+  expect(screen.getByRole("list", { name: "Find Kitchen sink in stores" })).toBeDefined();
+  fireEvent.click(screen.getByRole("button", { name: "Plan it in 3D" }));
+  expect(screen.queryByRole("complementary")).toBeNull();
+});
