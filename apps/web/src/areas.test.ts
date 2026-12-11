@@ -164,3 +164,16 @@ test("the floors take what finishes and levels them, whether wet or dry", () => 
   );
   expect(searchAreas("underlayment", english).map((hit) => hit.area.id)).toContain("floors");
 });
+
+test("the attic insulation leaves out the shingles, and the roof the insulation", () => {
+  const attic = KNOWLEDGE.areas.find((a) => a.id === "attic-roof");
+  if (!attic) throw new Error("no attic");
+  const { items } = areaMaterials(attic);
+  const [insulation, roof, both] = attic.materials?.choice?.answers ?? [];
+  const ids = (answer?: { items?: string[] }) => fittingItems(items, answer).map((i) => i.id);
+  expect(ids(insulation)).toContain("loose_fill_insulation");
+  expect(ids(insulation)).not.toContain("asphalt_shingle");
+  expect(ids(roof)).toContain("asphalt_shingle");
+  expect(ids(roof)).not.toContain("loose_fill_insulation");
+  expect(ids(both)).toHaveLength(items.length);
+});

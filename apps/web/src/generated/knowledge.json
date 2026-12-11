@@ -5117,12 +5117,28 @@
               "label": "The attic insulation",
               "buildups": [
                 "attic-floor-loose-fill"
+              ],
+              "items": [
+                "loose_fill_insulation",
+                "rafter_vent",
+                "attic_hatch_weatherstrip",
+                "roof_vent"
               ]
             },
             {
               "label": "The roof covering",
               "buildups": [
                 "asphalt-roof"
+              ],
+              "items": [
+                "roof_vent",
+                "roofing_underlayment",
+                "ice_water_membrane",
+                "asphalt_shingle",
+                "drip_edge",
+                "step_flashing",
+                "roofing_nail",
+                "roof_vent_flashing"
               ]
             },
             {
