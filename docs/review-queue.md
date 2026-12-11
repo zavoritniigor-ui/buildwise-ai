@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 269. Checked: 0.
+To check: 271. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -128,6 +128,22 @@ CAA-Québec, <https://www.caaquebec.com/fr/conseils/renover/renovation-licences-
 | [6](https://assets.schluter.com/asset/570120892212/document_943vbnqrgt3ol0fc95n9ofe057/ditra-installation-handbook.pdf#page=6) | min_tile_side_mm = 50 mm | catalog/schluter-ditra-wood-floors.yaml, assembly schluter-d-w-s |
 | [6](https://assets.schluter.com/asset/570120892212/document_943vbnqrgt3ol0fc95n9ofe057/ditra-installation-handbook.pdf#page=6) | min_tile_side_mm = 50 mm | catalog/schluter-ditra-wood-floors.yaml, assembly schluter-d-w24-xl-t |
 | [6](https://assets.schluter.com/asset/570120892212/document_943vbnqrgt3ol0fc95n9ofe057/ditra-installation-handbook.pdf#page=6) | min_underlayment_thickness_mm = 10 mm | catalog/schluter-ditra-wood-floors.yaml, assembly schluter-d-w-s |
+
+## What to do before you dig
+
+Hydro-Québec, <https://hydroquebec.com/safety/power-lines/underground-lines.html>
+
+| Fact | Kept in |
+| --- | --- |
+| Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire. | areas.yaml |
+
+## Digging: five common myths to debunk
+
+Hydro-Québec, <https://hydroquebec.com/safety/digging-five-myths-debunk.html>
+
+| Fact | Kept in |
+| --- | --- |
+| Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire. | areas.yaml |
 
 ## Technical Data Sheet 12.1 Schluter-KERDI-BOARD
 
