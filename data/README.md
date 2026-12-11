@@ -40,6 +40,14 @@ A person approves a fact by comparing it with the cited page and setting
 `status: human_verified`, `verified_by` and `verified_on`. Only approved facts
 and rules reach the engine.
 
+`docs/review-queue.md` lists every fact still to check, grouped by document
+and page with a link to each page, so one page opened checks several facts. A
+test keeps it current; regenerate it after changing the data:
+
+```bash
+cd apps/api && uv run python -m buildwise_api.catalog.review ../../data ../../docs/review-queue.md
+```
+
 ## Import
 
 ```bash

@@ -6,3 +6,4 @@ apps/api
 docs/concept.md
 LICENSE
 apps/web/src/generated
+docs/review-queue.md
