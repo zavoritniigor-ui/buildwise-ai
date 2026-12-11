@@ -20,6 +20,7 @@ import {
   fittingBuildups,
   fittingItems,
   citationUrl,
+  readOn,
   requirementsFor,
   searchAreas,
   sourceOf,
@@ -184,6 +185,7 @@ function AreaDetails({
   const room = roomOf(area);
   const askAge = area.facts.some((fact) => fact.builtBefore !== undefined);
   const facts = area.facts.filter((fact) => appliesToHouse(fact, built));
+  const read = readOn(area.facts.flatMap((fact) => fact.sources));
   const checks = requirementsFor(area.id);
   const materials = areaMaterials(area);
   const choice = area.materials?.choice;
@@ -406,6 +408,13 @@ function AreaDetails({
         </button>
       ) : (
         <p className="placeholder">{t.inDevelopment}</p>
+      )}
+      {read !== undefined && (
+        <p className="muted small">
+          {t.pagesReadOn(
+            new Date(`${read}T12:00:00`).toLocaleDateString(language, { dateStyle: "long" }),
+          )}
+        </p>
       )}
       <p className="muted small">{t.areasNote}</p>
     </>
