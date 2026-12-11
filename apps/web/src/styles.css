@@ -940,7 +940,12 @@ select:focus-visible {
     background: #fff;
   }
 
-  .house-list button {
+  .house-list button:not(.house-area-link) {
     display: none;
+  }
+
+  .house-area-link {
+    color: inherit;
+    text-decoration: none;
   }
 }

@@ -98,7 +98,15 @@ export function AreasSheet({
               <p className="muted small">{t.houseListIntro}</p>
               {plans.map((plan) => (
                 <div key={plan.area.id}>
-                  <h3>{d(plan.area.name)}</h3>
+                  <h3>
+                    <button
+                      type="button"
+                      className="link-button house-area-link"
+                      onClick={() => setChosen(plan.area.id)}
+                    >
+                      {d(plan.area.name)}
+                    </button>
+                  </h3>
                   <ul className="purchase-lines">
                     {plan.lines.map((line) => (
                       <li

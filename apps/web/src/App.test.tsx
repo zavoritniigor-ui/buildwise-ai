@@ -387,6 +387,18 @@ test("what was counted in a part of the house shows in the whole house's list", 
   expect(screen.queryByRole("button", { name: /^Bathroom.*In your list/ })).toBeNull();
 });
 
+test("a part of the house in the whole house's list opens with what was counted", () => {
+  localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  const list = screen.getByRole("region", { name: "Your list for the whole house" });
+  fireEvent.click(within(list).getByRole("button", { name: "Plumbing" }));
+  expect(screen.getByRole("spinbutton", { name: "How many: Shut-off valve" })).toHaveProperty(
+    "value",
+    "2",
+  );
+});
+
 test("the whole house's list can be sent where the phone can share", () => {
   localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
   const send = { name: "Send the list" };
