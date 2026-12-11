@@ -408,6 +408,14 @@ test("the whole house's list adds up what two parts of the house share", () => {
   expect(within(list).getByText("3 pcs")).toBeDefined();
 });
 
+test("searching for a grant's name finds the parts of the house it pays for", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "LogisVert" } });
+  expect(screen.getByRole("button", { name: /^Kitchen.*Grants/ })).toBeDefined();
+  expect(screen.queryByRole("button", { name: /^Bathroom/ })).toBeNull();
+});
+
 test("the whole house's list gathers the permits and grants of its parts", () => {
   localStorage.setItem("buildwise:area:basement:counts", JSON.stringify({ smoke_co_alarm: 2 }));
   localStorage.setItem("buildwise:area:attic-roof:counts", JSON.stringify({ rafter_vent: 4 }));

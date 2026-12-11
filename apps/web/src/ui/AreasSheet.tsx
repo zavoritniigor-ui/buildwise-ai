@@ -147,11 +147,12 @@ export function AreasSheet({
           />
           {hits.length === 0 && <p className="muted small">{t.areasNoMatch}</p>}
           <ul className="area-list">
-            {hits.map(({ area: a, via }) => (
+            {hits.map(({ area: a, via, fact }) => (
               <li key={a.id}>
                 <button type="button" onClick={() => setChosen(a.id)}>
                   <strong>{d(a.name)}</strong>
                   {via !== undefined && <span className="area-via">{via}</span>}
+                  {fact !== undefined && <span className="area-via">{t.factKinds[fact]}</span>}
                   <span className={`owner owner-${a.owner}`}>{t.owner[a.owner]}</span>
                   {listed.has(a.id) && <span className="area-listed">{t.inYourList}</span>}
                 </button>
