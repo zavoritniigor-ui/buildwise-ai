@@ -239,3 +239,13 @@ test("rooms with a smoke alarm to buy say where Montreal asks for one", () => {
     ]);
   }
 });
+
+test("rooms with fuel-burning heating say when Montreal asks for a CO alarm", () => {
+  for (const id of ["living-bedroom", "basement", "electrical", "heating-ventilation"]) {
+    const area = KNOWLEDGE.areas.find((a) => a.id === id);
+    const alarm = area?.facts.find((fact) => fact.text.includes("carbon monoxide alarm"));
+    expect(alarm?.sources.map((source) => sourceOf(source).url)).toEqual([
+      "https://sim.montreal.ca/en/protecting-yourself-carbon-monoxide-poisoning-co",
+    ]);
+  }
+});
