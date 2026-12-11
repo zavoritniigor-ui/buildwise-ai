@@ -20,6 +20,7 @@ import {
 import {
   BOUGHT_KEY,
   clearHouse,
+  houseFacts,
   housePlan,
   houseText,
   houseTotal,
@@ -45,6 +46,30 @@ import {
 } from "../knowledge";
 
 const KINDS: readonly FactKind[] = ["who", "permit", "code", "hazard", "grant"];
+/** What the whole house's list reminds a person to settle before buying. */
+const BEFORE: readonly FactKind[] = ["permit", "grant"];
+
+/** Links to the pages a fact rests on. */
+function Citations({ sources }: { sources: readonly string[] }) {
+  return (
+    <>
+      {sources.map((id) => {
+        const source = sourceOf(id);
+        return (
+          <a
+            key={id}
+            className="citation"
+            href={source.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {source.label}
+          </a>
+        );
+      })}
+    </>
+  );
+}
 const AGES: readonly HouseAge[] = ["unknown", "before1990", "after1990"];
 
 const roomOf = (area: Area): RoomId | undefined =>
@@ -82,6 +107,7 @@ export function AreasSheet({
   const hits = searchAreas(query, d);
   const plans = area ? [] : housePlan();
   const total = houseTotal(plans);
+  const before = houseFacts(plans, BEFORE, built);
   const feet = readSaved<Units>("buildwise:units", "metric", isUnits) === "imperial";
   const listed = new Set(plans.map((plan) => plan.area.id));
   const [bought, setBought] = useSavedState<string[]>(BOUGHT_KEY, [], isNames);
@@ -195,6 +221,30 @@ export function AreasSheet({
                       />
                     ))}
                   </ul>
+                </div>
+              )}
+              {before.length > 0 && (
+                <div className="house-before">
+                  <h3>{t.houseBeforeTitle}</h3>
+                  {BEFORE.map((kind) => {
+                    const ofKind = before.filter(({ fact }) => fact.kind === kind);
+                    if (!ofKind.length) return null;
+                    return (
+                      <section key={kind} className={`area-facts facts-${kind}`}>
+                        <h4>{t.factKinds[kind]}</h4>
+                        <ul>
+                          {ofKind.map(({ fact, areas }) => (
+                            <li key={fact.text}>
+                              <span className="fact-areas">
+                                {areas.map((a) => d(a.name)).join(", ")}:
+                              </span>{" "}
+                              {d(fact.text)} <Citations sources={fact.sources} />
+                            </li>
+                          ))}
+                        </ul>
+                      </section>
+                    );
+                  })}
                 </div>
               )}
               <CopyTextButton
@@ -330,21 +380,7 @@ function AreaDetails({
             <ul>
               {ofKind.map((fact) => (
                 <li key={fact.text}>
-                  {d(fact.text)}{" "}
-                  {fact.sources.map((id) => {
-                    const source = sourceOf(id);
-                    return (
-                      <a
-                        key={id}
-                        className="citation"
-                        href={source.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        {source.label}
-                      </a>
-                    );
-                  })}
+                  {d(fact.text)} <Citations sources={fact.sources} />
                 </li>
               ))}
             </ul>

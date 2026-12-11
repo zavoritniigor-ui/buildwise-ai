@@ -408,6 +408,19 @@ test("the whole house's list adds up what two parts of the house share", () => {
   expect(within(list).getByText("3 pcs")).toBeDefined();
 });
 
+test("the whole house's list gathers the permits and grants of its parts", () => {
+  localStorage.setItem("buildwise:area:basement:counts", JSON.stringify({ smoke_co_alarm: 2 }));
+  localStorage.setItem("buildwise:area:attic-roof:counts", JSON.stringify({ rafter_vent: 4 }));
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  const list = screen.getByRole("region", { name: "Your list for the whole house" });
+  expect(
+    within(list).getByRole("heading", { name: "Permits and grants for your list" }),
+  ).toBeDefined();
+  expect(within(list).getByRole("heading", { name: "Grants" })).toBeDefined();
+  expect(within(list).getAllByText(/^Basement, Attic and roof:/).length).toBeGreaterThan(0);
+});
+
 test("the whole house's list says how many packages and where to find each material", () => {
   localStorage.setItem(
     "buildwise:area:porches-yard:measures",
