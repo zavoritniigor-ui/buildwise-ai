@@ -825,6 +825,10 @@ select:focus-visible {
   font-weight: 600;
 }
 
+.buildup-estimate {
+  margin-top: 0.5rem;
+}
+
 .area-buildups .area-layers {
   margin: 0.25rem 0 0;
   padding-left: 1.25rem;
