@@ -8,6 +8,7 @@ import { ItemLine } from "./ItemLine";
 import { CopyTextButton } from "./CopyListButton";
 import { itemsText, purchaseText } from "../purchaseText";
 import { isAmounts, isAnswer, isMeasures, useSavedState } from "../saved";
+import { housePlan, houseText, savedKey } from "../plan";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
   type Area,
@@ -42,12 +43,14 @@ export function AreasSheet({
   onPlan: (room: RoomId) => void;
   onClose: () => void;
 }) {
-  const { t, d } = useI18n();
+  const { t, d, language } = useI18n();
   const [chosen, setChosen] = useState<string | null>(null);
   const [built, setBuilt] = useState<HouseAge>("unknown");
   const [query, setQuery] = useState("");
   const area = KNOWLEDGE.areas.find((a) => a.id === chosen);
   const hits = searchAreas(query, d);
+  const plans = area ? [] : housePlan();
+  const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
 
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
@@ -84,6 +87,34 @@ export function AreasSheet({
               </li>
             ))}
           </ul>
+          {plans.length > 0 && (
+            <section className="house-list" aria-label={t.houseListTitle}>
+              <h2>{t.houseListTitle}</h2>
+              <p className="muted small">{t.houseListIntro}</p>
+              {plans.map((plan) => (
+                <div key={plan.area.id}>
+                  <h3>{d(plan.area.name)}</h3>
+                  <ul className="purchase-lines">
+                    {plan.lines.map((line) => (
+                      <li
+                        key={`${line.quantity.search}-${line.quantity.unit}`}
+                        className="purchase-line"
+                      >
+                        <span className="purchase-name">{d(line.name)}</span>
+                        <span className="purchase-amount">
+                          {fmt(line.need.total)} {t.units[line.quantity.unit]}
+                        </span>
+                      </li>
+                    ))}
+                    {plan.counted.map(([item, amount]) => (
+                      <ItemLine key={item.id} item={item} amount={amount} picks={{}} />
+                    ))}
+                  </ul>
+                </div>
+              ))}
+              <CopyTextButton label={t.copyHouseList} text={houseText(plans, t, d, language)} />
+            </section>
+          )}
         </>
       )}
 
@@ -118,17 +149,20 @@ function AreaDetails({
   const checks = requirementsFor(area.id);
   const materials = areaMaterials(area);
   const choice = area.materials?.choice;
-  const saved = `buildwise:area:${area.id}`;
-  const [answered, setAnswered] = useSavedState<number | null>(`${saved}:answer`, null, isAnswer);
+  const [answered, setAnswered] = useSavedState<number | null>(
+    savedKey(area.id, "answer"),
+    null,
+    isAnswer,
+  );
   const answer = answered === null ? undefined : choice?.answers[answered];
   const buildups = fittingBuildups(materials.buildups, answer);
   const [measures, setMeasures] = useSavedState<Record<string, Measure>>(
-    `${saved}:measures`,
+    savedKey(area.id, "measures"),
     {},
     isMeasures,
   );
   const [counts, setCounts] = useSavedState<Record<string, number>>(
-    `${saved}:counts`,
+    savedKey(area.id, "counts"),
     {},
     isAmounts,
   );

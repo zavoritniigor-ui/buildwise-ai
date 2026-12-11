@@ -343,6 +343,20 @@ test("the plumbing question keeps only the pipes being worked on", () => {
   expect(screen.getByRole("spinbutton", { name: "How many: P-trap, 1-1/4 in" })).toBeDefined();
 });
 
+test("what was counted in a part of the house shows in the whole house's list", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  expect(screen.queryByRole("heading", { name: "Your list for the whole house" })).toBeNull();
+  fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+  fireEvent.change(screen.getByRole("spinbutton", { name: "How many: Shut-off valve" }), {
+    target: { value: "2" },
+  });
+  fireEvent.click(screen.getByRole("button", { name: /All parts of the house/ }));
+  const list = screen.getByRole("region", { name: "Your list for the whole house" });
+  expect(within(list).getByRole("heading", { name: "Plumbing" })).toBeDefined();
+  expect(within(list).getByText("2 pcs")).toBeDefined();
+});
+
 test("a search that finds nothing says so", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
