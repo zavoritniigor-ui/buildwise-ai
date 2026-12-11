@@ -453,6 +453,22 @@ export function readOn(sources: readonly string[], knowledge: Knowledge = KNOWLE
  * hazards of older houses change (lead paint, lead water lines, asbestos). */
 export type HouseAge = "unknown" | "before1960" | "from1960" | "from1970" | "after1990";
 
+/** Every house age the question offers, in its order. */
+export const HOUSE_AGES: readonly HouseAge[] = [
+  "unknown",
+  "before1960",
+  "from1960",
+  "from1970",
+  "after1990",
+];
+
+/** Whether a saved value is one of the house ages. */
+export const isHouseAge = (value: unknown): value is HouseAge =>
+  typeof value === "string" && (HOUSE_AGES as readonly string[]).includes(value);
+
+/** Where the browser keeps the house's age between visits. */
+export const HOUSE_AGE_KEY = "buildwise:house-age";
+
 /** The first year a house of the given age may have been built. */
 const FIRST_YEAR: Record<Exclude<HouseAge, "unknown">, number> = {
   before1960: 0,

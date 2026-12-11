@@ -761,3 +761,18 @@ test("a house from the 1970s hides the lead water line warning but keeps asbesto
   expect(screen.queryAllByText(/a magnet won't stick/)).toHaveLength(0);
   expect(screen.queryAllByText(/^Asbestos may be in/).length).toBeGreaterThan(0);
 });
+
+test("the house's age is kept between visits", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+  fireEvent.change(screen.getByRole("combobox", { name: "When was the house built?" }), {
+    target: { value: "from1970" },
+  });
+  cleanup();
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+  const age = screen.getByRole("combobox", { name: "When was the house built?" });
+  expect(age instanceof HTMLSelectElement && age.value).toBe("from1970");
+});
