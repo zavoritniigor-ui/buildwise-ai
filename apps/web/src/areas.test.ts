@@ -412,3 +412,13 @@ test("heating and ventilation forbids once-through water cooling in Montreal", (
   expect(water?.kind).toBe("code");
   expect(water?.text).toContain("recirculation loop");
 });
+
+test("every area says a street container needs a permit in Montreal", () => {
+  for (const area of KNOWLEDGE.areas) {
+    const street = area.facts.filter((fact) => fact.sources.includes("mtl-renovation-steps"));
+    expect(
+      street.map((fact) => fact.kind),
+      area.id,
+    ).toEqual(["permit"]);
+  }
+});

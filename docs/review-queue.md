@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 304. Checked: 0.
+To check: 305. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -268,6 +268,14 @@ Ville de Montréal, <https://montreal.ca/articles/renoplex-montants-accordes-par
 | --- | --- |
 | Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating. | areas.yaml |
 | Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months. | areas.yaml |
+
+## What to do before, during and after renovations
+
+Ville de Montréal, <https://montreal.ca/en/articles/what-to-do-during-and-after-renovations>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there. | areas.yaml |
 
 ## Renovate a flat roof or a low sloped roof
 
