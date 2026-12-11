@@ -512,3 +512,11 @@ test("plumbing says a lead water service line must be replaced in Montreal", () 
   expect(lead?.kind).toBe("code");
   expect(lead?.text).toContain("24 months");
 });
+
+test("plumbing says how to spot a lead service line in an older building", () => {
+  const plumbing = KNOWLEDGE.areas.find((a) => a.id === "plumbing");
+  const spot = plumbing?.facts.find((fact) => fact.sources.includes("mtl-spot-lead-line"));
+  expect(spot?.kind).toBe("hazard");
+  expect(spot?.builtBefore).toBe(1970);
+  expect(spot?.text).toContain("magnet");
+});
