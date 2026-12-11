@@ -124,3 +124,16 @@ test("a search works in the person's language, whatever the case and accents", (
   ]);
   expect(searchAreas("beton", inLanguage("fr")).length).toBeGreaterThan(0);
 });
+
+test("the outside walls keep only the siding being put up", () => {
+  const walls = KNOWLEDGE.areas.find((a) => a.id === "exterior-walls");
+  if (!walls) throw new Error("no exterior walls");
+  const { items, buildups } = areaMaterials(walls);
+  const [vinyl, fibre] = walls.materials?.choice?.answers ?? [];
+  const ids = (answer?: { items?: string[] }) => fittingItems(items, answer).map((i) => i.id);
+  expect(ids(vinyl)).toContain("vinyl_siding");
+  expect(ids(vinyl)).not.toContain("fibre_cement_siding");
+  expect(ids(fibre)).toContain("fibre_cement_siding");
+  expect(ids(fibre)).toContain("housewrap");
+  expect(fittingBuildups(buildups, fibre)).toHaveLength(buildups.length);
+});

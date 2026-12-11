@@ -4856,7 +4856,25 @@
           "baseboard",
           "ceiling_light",
           "smoke_co_alarm"
-        ]
+        ],
+        "choice": {
+          "question": "What are you redoing?",
+          "answers": [
+            {
+              "label": "The floor",
+              "buildups": [
+                "dry-floor-wood"
+              ]
+            },
+            {
+              "label": "Walls and ceiling",
+              "buildups": [
+                "painted-wall",
+                "painted-ceiling"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -5214,7 +5232,40 @@
           "head_flashing",
           "exterior_sealant",
           "exterior_light"
-        ]
+        ],
+        "choice": {
+          "question": "Which siding are you putting up?",
+          "answers": [
+            {
+              "label": "Vinyl siding",
+              "buildups": [],
+              "items": [
+                "exterior_insulation_board",
+                "housewrap",
+                "housewrap_tape",
+                "furring_strip",
+                "vinyl_siding",
+                "head_flashing",
+                "exterior_sealant",
+                "exterior_light"
+              ]
+            },
+            {
+              "label": "Fibre cement siding",
+              "buildups": [],
+              "items": [
+                "exterior_insulation_board",
+                "housewrap",
+                "housewrap_tape",
+                "furring_strip",
+                "fibre_cement_siding",
+                "head_flashing",
+                "exterior_sealant",
+                "exterior_light"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -10876,6 +10927,7 @@
       "Which part of the bathroom are you redoing?": "Яку частину ванної ви переробляєте?",
       "Which part of the kitchen are you redoing?": "Яку частину кухні ви переробляєте?",
       "Which pipes are you working on?": "Які труби ви міняєте?",
+      "Which siding are you putting up?": "Яку обшивку ви ставите?",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Чи буде ця підлога намокати, як у ванній, передпокої чи пральні?",
       "Window": "Вікно",
       "Window head flashing": "Відлив над вікном",
@@ -11562,6 +11614,7 @@
       "Which part of the bathroom are you redoing?": "Какую часть ванной вы переделываете?",
       "Which part of the kitchen are you redoing?": "Какую часть кухни вы переделываете?",
       "Which pipes are you working on?": "Какие трубы вы меняете?",
+      "Which siding are you putting up?": "Какую обшивку вы ставите?",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Будет ли этот пол намокать, как в ванной, прихожей или прачечной?",
       "Window": "Окно",
       "Window head flashing": "Отлив над окном",
@@ -12248,6 +12301,7 @@
       "Which part of the bathroom are you redoing?": "Quelle partie de la salle de bain refaites-vous?",
       "Which part of the kitchen are you redoing?": "Quelle partie de la cuisine refaites-vous?",
       "Which pipes are you working on?": "Sur quels tuyaux travaillez-vous?",
+      "Which siding are you putting up?": "Quel parement posez-vous?",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Ce plancher sera-t-il mouillé, comme dans une salle de bain, une entrée ou une buanderie?",
       "Window": "Fenêtre",
       "Window head flashing": "Solin de tête de fenêtre",
