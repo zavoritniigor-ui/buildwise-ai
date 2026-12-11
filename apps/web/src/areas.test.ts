@@ -429,6 +429,7 @@ test("every area says where renovation debris goes", () => {
     expect(
       debris.map((fact) => fact.sources),
       area.id,
-    ).toEqual([["mtl-ecocentre"]]);
+    ).toEqual([["mtl-ecocentre"], ["mtl-ecocentre"]]);
+    expect(debris[1]?.text, area.id).toContain("20 litres");
   }
 });
