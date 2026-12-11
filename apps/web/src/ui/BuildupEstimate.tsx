@@ -1,14 +1,25 @@
-import { useState } from "react";
 import { useI18n } from "../i18n";
 import type { Buildup } from "../knowledge";
 import { type Measure, measuresOf } from "../quantities";
 import { PurchaseList } from "./PurchaseList";
 
+export const NO_MEASURE: Measure = { area: 0, perimeter: 0 };
+
+export const isMeasured = (measure: Measure | undefined): measure is Measure =>
+  measure !== undefined && (measure.area > 0 || measure.perimeter > 0);
+
 /** Type the size of one surface, such as a roof slope or a deck, and see what it needs. */
-export function BuildupEstimate({ buildup }: { buildup: Buildup }) {
+export function BuildupEstimate({
+  buildup,
+  measure,
+  onMeasure,
+}: {
+  buildup: Buildup;
+  measure: Measure;
+  onMeasure: (measure: Measure) => void;
+}) {
   const { t } = useI18n();
   const asks = measuresOf(buildup);
-  const [measure, setMeasure] = useState<Measure>({ area: 0, perimeter: 0 });
   if (!asks.area && !asks.perimeter) return null;
 
   const field = (key: keyof Measure, label: string) => (
@@ -22,7 +33,7 @@ export function BuildupEstimate({ buildup }: { buildup: Buildup }) {
         placeholder="0"
         onChange={(e) => {
           const value = Number(e.target.value);
-          if (Number.isFinite(value) && value >= 0) setMeasure((m) => ({ ...m, [key]: value }));
+          if (Number.isFinite(value) && value >= 0) onMeasure({ ...measure, [key]: value });
         }}
       />
     </label>
@@ -35,9 +46,7 @@ export function BuildupEstimate({ buildup }: { buildup: Buildup }) {
         {asks.area && field("area", t.estimateArea)}
         {asks.perimeter && field("perimeter", t.estimatePerimeter)}
       </div>
-      {(measure.area > 0 || measure.perimeter > 0) && (
-        <PurchaseList buildup={buildup} measure={measure} />
-      )}
+      {isMeasured(measure) && <PurchaseList buildup={buildup} measure={measure} />}
     </div>
   );
 }

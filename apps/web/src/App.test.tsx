@@ -328,3 +328,23 @@ test("a shopping list can be copied to send to a store", async () => {
     Reflect.deleteProperty(navigator, "clipboard");
   }
 });
+
+test("the attic and the roof add up to one list for the area", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Attic and roof/ }));
+  const size = (title: string, value: string) => {
+    const buildup = screen.getByText(title).closest("details");
+    if (!buildup) throw new Error(`no build-up ${title}`);
+    const area = within(buildup).getByRole("spinbutton", { name: "Area, m²", hidden: true });
+    fireEvent.change(area, { target: { value } });
+  };
+  size("Insulated attic floor", "80");
+  expect(
+    screen.queryByRole("region", { name: "Everything for this part of the house" }),
+  ).toBeNull();
+  size("Asphalt shingle roof", "100");
+  const total = screen.getByRole("region", { name: "Everything for this part of the house" });
+  expect(within(total).getByText(/Loose-fill insulation/)).toBeDefined();
+  expect(within(total).getByText(/Asphalt shingles/)).toBeDefined();
+});

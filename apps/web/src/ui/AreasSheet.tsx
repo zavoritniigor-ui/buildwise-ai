@@ -2,7 +2,9 @@ import { useState } from "react";
 import { useI18n } from "../i18n";
 import { ROOMS, type RoomId } from "../house/model";
 import { StoreLinks } from "../StoreLinks";
-import { BuildupEstimate } from "./BuildupEstimate";
+import { BuildupEstimate, NO_MEASURE, isMeasured } from "./BuildupEstimate";
+import { PurchaseLines } from "./PurchaseList";
+import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
   type Area,
   type FactKind,
@@ -66,7 +68,9 @@ export function AreasSheet({
         </>
       )}
 
-      {area && <AreaDetails area={area} built={built} onBuilt={setBuilt} onPlan={onPlan} />}
+      {area && (
+        <AreaDetails key={area.id} area={area} built={built} onBuilt={setBuilt} onPlan={onPlan} />
+      )}
 
       {area && (
         <button type="button" className="link-button" onClick={() => setChosen(null)}>
@@ -94,6 +98,11 @@ function AreaDetails({
   const facts = area.facts.filter((fact) => appliesToHouse(fact, built));
   const checks = requirementsFor(area.id);
   const materials = areaMaterials(area);
+  const [measures, setMeasures] = useState<Record<string, Measure>>({});
+  const sized = materials.buildups.filter((buildup) => isMeasured(measures[buildup.id]));
+  const total = mergePurchases(
+    sized.map((buildup) => purchaseList(buildup, measures[buildup.id] ?? NO_MEASURE)),
+  );
   return (
     <>
       <p>{d(area.summary)}</p>
@@ -161,11 +170,18 @@ function AreaDetails({
                           </li>
                         ))}
                       </ol>
-                      <BuildupEstimate buildup={buildup} />
+                      <BuildupEstimate
+                        buildup={buildup}
+                        measure={measures[buildup.id] ?? NO_MEASURE}
+                        onMeasure={(measure) =>
+                          setMeasures((all) => ({ ...all, [buildup.id]: measure }))
+                        }
+                      />
                     </details>
                   </li>
                 ))}
               </ul>
+              {sized.length > 1 && <PurchaseLines title={t.areaTotalTitle} lines={total} />}
             </>
           )}
           <h3>{t.itemsTitle}</h3>
