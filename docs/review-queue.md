@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 310. Checked: 0.
+To check: 311. Checked: 0.
 
 ## Canada Greener Homes Initiative
 
@@ -419,6 +419,14 @@ Ministère de l'Environnement du Québec, <https://www.environnement.gouv.qc.ca/
 | --- | --- |
 | Refrigerant is sold only to holders of the environmental qualification attestation, so charging, line sets and repairs of a heat pump go to a qualified technician. | areas.yaml |
 | Refrigerant may not be released to the air, and units over 20 kW need a leak test every year. | areas.yaml |
+
+## Reconnaître et éliminer les moisissures dans la maison
+
+Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-et-eliminer-les-moisissures-chez-soi>
+
+| Fact | Kept in |
+| --- | --- |
+| If you find mould, first fix the leak or moisture behind it, and dry any water damage within 24 to 48 hours. A small patch, such as on a window sill, can be wiped with an all-purpose cleaner while wearing safety glasses, rubber gloves and a dust mask; bleach isn't needed. Hire a specialised company if it covers more than 1 m², is in many places or comes back after cleaning. Throw out soaked drywall, insulation and carpet. | areas.yaml |
 
 ## Residential oil heating
 

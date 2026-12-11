@@ -472,3 +472,12 @@ test("painted areas warn about lead paint in houses built before 1990", () => {
     ["porches-yard", "hazard", 1990],
   ]);
 });
+
+test("wet areas say when mould needs a specialised company", () => {
+  const withMould = KNOWLEDGE.areas
+    .filter((area) =>
+      area.facts.some((fact) => fact.kind === "hazard" && fact.sources.includes("qc-mould")),
+    )
+    .map((area) => area.id);
+  expect(withMould).toEqual(["bathroom", "basement", "attic-roof", "plumbing"]);
+});
