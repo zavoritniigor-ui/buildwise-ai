@@ -135,6 +135,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/en/how-to/create-or-change-landscaping-your-yard
     retrieved_on: 2026-12-11
+  - id: renoclimat-mechanical
+    title: Aide financière Rénoclimat pour installer des systèmes mécaniques
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-systemes-mecaniques
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -707,6 +712,10 @@ areas:
       - *permit-trades
       - *code-plumbing
       - *asbestos-interior
+      - kind: grant
+        text: "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations."
+        sources: [renoclimat-mechanical]
+        status: ai_extracted
 
   - id: heating-ventilation
     name: Heating, ventilation and air conditioning
@@ -739,6 +748,14 @@ areas:
         sources: [qc-halocarbons]
         status: ai_extracted
       - *asbestos-interior
+      - kind: grant
+        text: "Rénoclimat pays $500 to install or replace a heat- or energy-recovery ventilator listed in section 3 of the HVI certified products directory. The aid depends on the EnerGuide rating improving between two evaluations, and a ventilator alone, without other work, may not qualify."
+        sources: [renoclimat-mechanical]
+        status: ai_extracted
+      - kind: grant
+        text: "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump."
+        sources: [renoclimat-mechanical]
+        status: ai_extracted
 
   - id: porches-yard
     name: Porches, steps and yard

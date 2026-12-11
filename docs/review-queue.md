@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 282. Checked: 0.
+To check: 285. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -394,6 +394,16 @@ Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-
 | Rénoclimat range for attic or roof insulation: $50 to $1,500. | areas.yaml |
 | Rénoclimat range for exterior wall insulation: $450 to $3,750. | areas.yaml |
 | Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated). | areas.yaml |
+
+## Aide financière Rénoclimat pour installer des systèmes mécaniques
+
+Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-systemes-mecaniques>
+
+| Fact | Kept in |
+| --- | --- |
+| Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump. | areas.yaml |
+| Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations. | areas.yaml |
+| Rénoclimat pays $500 to install or replace a heat- or energy-recovery ventilator listed in section 3 of the HVI certified products directory. The aid depends on the EnerGuide rating improving between two evaluations, and a ventilator alone, without other work, may not qualify. | areas.yaml |
 
 ## Schluter-Shower System technical data sheets
 
