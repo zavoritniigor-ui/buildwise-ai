@@ -39,3 +39,13 @@ def test_an_item_needs_a_known_category() -> None:
     item = {"id": "x", "name": "X", "category": "toy", "summary": "s", "search": "xx"}
     with pytest.raises(ValidationError):
         ItemFile.model_validate({"items": [item]})
+
+
+def test_the_building_envelope_has_items_to_buy() -> None:
+    by_category: dict[str, set[str]] = {}
+    for item in load_items(DATA_DIR).items:
+        by_category.setdefault(item.category, set()).add(item.id)
+    assert {"rigid_foam_board", "loose_fill_insulation"} <= by_category["insulation"]
+    assert {"housewrap", "poly_vapour_barrier"} <= by_category["membrane"]
+    assert "asphalt_shingle" in by_category["roofing"]
+    assert "sump_pump" in by_category["drainage"]

@@ -51,9 +51,9 @@ def test_the_rooms_of_the_3d_house_have_planners() -> None:
 def test_materials_name_known_buildups_and_items() -> None:
     buildups = {b.id for b in load_buildups(DATA).buildups}
     items = {i.id for i in load_items(DATA).items}
-    with_materials = [a for a in load_areas(DATA).areas if a.materials]
-    assert len(with_materials) == 8
-    for area in with_materials:
+    areas = load_areas(DATA).areas
+    assert all(area.materials for area in areas), "every part of the house lists materials"
+    for area in areas:
         assert area.materials is not None
         assert set(area.materials.buildups) <= buildups, area.id
         assert set(area.materials.items) <= items, area.id

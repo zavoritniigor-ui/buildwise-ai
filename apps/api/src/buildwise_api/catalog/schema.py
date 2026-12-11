@@ -289,6 +289,14 @@ ItemCategory = Literal[
     "window",
     "hardware",
     "trim",
+    "framing",
+    "insulation",
+    "membrane",
+    "roofing",
+    "cladding",
+    "decking",
+    "concrete",
+    "drainage",
 ]
 
 

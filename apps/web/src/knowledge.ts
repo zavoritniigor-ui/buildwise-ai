@@ -162,7 +162,15 @@ export type ItemCategory =
   | "door"
   | "window"
   | "hardware"
-  | "trim";
+  | "trim"
+  | "framing"
+  | "insulation"
+  | "membrane"
+  | "roofing"
+  | "cladding"
+  | "decking"
+  | "concrete"
+  | "drainage";
 
 /** Something in the house a person can click and go and buy (data/items.yaml). */
 export interface Item {

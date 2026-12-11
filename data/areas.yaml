@@ -235,6 +235,28 @@ areas:
     name: Basement
     summary: Foundation wall and slab insulation, framing, finishes and drainage.
     owner: partly
+    materials:
+      buildups:
+        - painted-wall
+        - painted-ceiling
+      items:
+        - rigid_foam_board
+        - mineral_wool_batt
+        - spray_foam_kit
+        - framing_stud
+        - sill_gasket
+        - poly_vapour_barrier
+        - acoustic_sealant
+        - dimpled_membrane
+        - sump_pump
+        - backwater_valve
+        - dehumidifier
+        - interior_door
+        - duplex_receptacle
+        - light_switch
+        - ceiling_light
+        - smoke_co_alarm
+        - baseboard_heater
     facts:
       - *who-yourself
       - *who-electrical
@@ -255,6 +277,19 @@ areas:
     name: Attic and roof
     summary: Attic insulation and ventilation, the roof deck, roofing and flashing.
     owner: "yes"
+    materials:
+      items:
+        - loose_fill_insulation
+        - rafter_vent
+        - attic_hatch_weatherstrip
+        - roof_vent
+        - roofing_underlayment
+        - ice_water_membrane
+        - asphalt_shingle
+        - drip_edge
+        - step_flashing
+        - roofing_nail
+        - roof_vent_flashing
     facts:
       - *who-yourself
       - *permit-exterior
@@ -276,6 +311,17 @@ areas:
     name: Exterior walls and cladding
     summary: Wall insulation, the air barrier, the rainscreen, cladding and flashing.
     owner: "yes"
+    materials:
+      items:
+        - exterior_insulation_board
+        - housewrap
+        - housewrap_tape
+        - furring_strip
+        - vinyl_siding
+        - fibre_cement_siding
+        - head_flashing
+        - exterior_sealant
+        - exterior_light
     facts:
       - *who-yourself
       - *permit-exterior
@@ -401,6 +447,17 @@ areas:
     name: Porches, steps and yard
     summary: Porches, balconies, exterior steps, guards and concrete repairs.
     owner: "yes"
+    materials:
+      items:
+        - pressure_treated_lumber
+        - deck_board
+        - deck_screw
+        - joist_hanger
+        - guard_railing
+        - concrete_form_tube
+        - concrete_mix
+        - concrete_repair_mortar
+        - exterior_light
     facts:
       - *who-yourself
       - *permit-exterior
