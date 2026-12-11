@@ -28,16 +28,28 @@ export function purchaseText(
 }
 
 /** Counted items as plain text: "- Shower valve: 1 pcs", "- PEX pipe: 12 m". */
+export const FEET_PER_METRE = 3.28084;
+
+/** A length kept in metres, said in metres or in feet. */
+export const lengthText = (
+  t: Messages,
+  fmt: (n: number) => string,
+  metres: number,
+  feet: boolean,
+) => (feet ? t.feet(fmt(metres * FEET_PER_METRE)) : t.metres(fmt(metres)));
+
 export function itemsText(
   counted: readonly (readonly [Item, number])[],
   t: Messages,
   d: (text: string) => string,
   language: string,
+  feet = false,
 ): string {
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
   return counted
     .map(([item, amount]) => {
-      const how = item.measure === "length" ? t.metres(fmt(amount)) : t.pieces(fmt(amount));
+      const how =
+        item.measure === "length" ? lengthText(t, fmt, amount, feet) : t.pieces(fmt(amount));
       return `- ${d(item.name)}: ${how}`;
     })
     .join("\n");

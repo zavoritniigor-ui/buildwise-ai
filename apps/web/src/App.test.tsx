@@ -480,6 +480,15 @@ test("a size can be typed in feet and is kept in metres", () => {
   expect(localStorage.getItem("buildwise:units")).toBeNull();
 });
 
+test("with feet chosen, the whole house's list says lengths in feet", () => {
+  localStorage.setItem("buildwise:area:floors:counts", JSON.stringify({ baseboard: 10 }));
+  localStorage.setItem("buildwise:units", JSON.stringify("imperial"));
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  const list = screen.getByRole("region", { name: "Your list for the whole house" });
+  expect(within(list).getByText("32.81 ft")).toBeDefined();
+});
+
 test("a length to buy can be typed in feet", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
