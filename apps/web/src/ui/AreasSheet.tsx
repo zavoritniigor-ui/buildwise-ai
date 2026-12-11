@@ -17,6 +17,7 @@ import {
   appliesToHouse,
   areaMaterials,
   fittingBuildups,
+  fittingItems,
   citationUrl,
   requirementsFor,
   searchAreas,
@@ -135,7 +136,8 @@ function AreaDetails({
     answered !== null ||
     Object.values(measures).some(isMeasured) ||
     Object.values(counts).some((n) => n > 0);
-  const counted = materials.items.flatMap((item) => {
+  const items = fittingItems(materials.items, answer);
+  const counted = items.flatMap((item) => {
     const amount = counts[item.id] ?? 0;
     return amount > 0 ? [[item, amount] as const] : [];
   });
@@ -192,26 +194,26 @@ function AreaDetails({
       {materials.items.length > 0 && (
         <section className="area-materials">
           <h2>{t.needTitle}</h2>
+          {choice && (
+            <fieldset className="material-choice">
+              <legend>{d(choice.question)}</legend>
+              {choice.answers.map((option, index) => (
+                <label key={option.label}>
+                  <input
+                    type="radio"
+                    name={`choice-${area.id}`}
+                    checked={answered === index}
+                    onChange={() => setAnswered(index)}
+                  />
+                  {d(option.label)}
+                </label>
+              ))}
+              {answer?.note && <p className="choice-note">{d(answer.note)}</p>}
+            </fieldset>
+          )}
           {materials.buildups.length > 0 && (
             <>
               <h3>{t.buildupsTitle}</h3>
-              {choice && (
-                <fieldset className="material-choice">
-                  <legend>{d(choice.question)}</legend>
-                  {choice.answers.map((option, index) => (
-                    <label key={option.label}>
-                      <input
-                        type="radio"
-                        name={`choice-${area.id}`}
-                        checked={answered === index}
-                        onChange={() => setAnswered(index)}
-                      />
-                      {d(option.label)}
-                    </label>
-                  ))}
-                  {answer?.note && <p className="choice-note">{d(answer.note)}</p>}
-                </fieldset>
-              )}
               <ul className="area-buildups">
                 {buildups.map((buildup) => (
                   <li key={buildup.id}>
@@ -244,7 +246,7 @@ function AreaDetails({
           <h3>{t.itemsTitle}</h3>
           <p className="muted small">{t.itemCountIntro}</p>
           <ul className="purchase-lines">
-            {materials.items.map((item) => (
+            {items.map((item) => (
               <li key={item.id} className="purchase-line">
                 <span className="purchase-name">{d(item.name)}</span>
                 <span className="muted small">{d(item.summary)}</span>

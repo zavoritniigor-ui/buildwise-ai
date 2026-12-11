@@ -253,6 +253,9 @@ def _materials(materials: schema.AreaMaterials) -> Json:
         for answer in materials.choice.answers:
             picked: list[Json] = [b for b in answer.buildups]
             one: dict[str, Json] = {"label": answer.label, "buildups": picked}
+            if answer.items:
+                chosen: list[Json] = [i for i in answer.items]
+                one["items"] = chosen
             if answer.note is not None:
                 one["note"] = answer.note
             answers.append(one)

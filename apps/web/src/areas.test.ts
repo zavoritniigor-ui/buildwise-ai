@@ -5,6 +5,7 @@ import {
   appliesToHouse,
   areaMaterials,
   fittingBuildups,
+  fittingItems,
   searchAreas,
   sourceOf,
 } from "./knowledge";
@@ -73,14 +74,29 @@ test("an area's question picks the build-ups that fit the job", () => {
   expect(fittingBuildups(all, roof).map((b) => b.id)).toEqual(["asphalt-roof"]);
 });
 
-test("every answer picks at least one of its area's build-ups", () => {
+test("every answer picks something, and only its area's own build-ups and items", () => {
   for (const area of KNOWLEDGE.areas) {
-    const offered = area.materials?.buildups ?? [];
+    const buildups = area.materials?.buildups ?? [];
+    const items = area.materials?.items ?? [];
     for (const answer of area.materials?.choice?.answers ?? []) {
-      expect(answer.buildups.length).toBeGreaterThan(0);
-      for (const id of answer.buildups) expect(offered).toContain(id);
+      const picked = answer.items ?? [];
+      expect(answer.buildups.length + picked.length).toBeGreaterThan(0);
+      for (const id of answer.buildups) expect(buildups).toContain(id);
+      for (const id of picked) expect(items).toContain(id);
     }
   }
+});
+
+test("the plumbing question splits the water supply from the drains", () => {
+  const plumbing = KNOWLEDGE.areas.find((a) => a.id === "plumbing");
+  if (!plumbing) throw new Error("no plumbing");
+  const { items } = areaMaterials(plumbing);
+  const [supply, drains] = plumbing.materials?.choice?.answers ?? [];
+  const ids = (answer?: { items?: string[] }) => fittingItems(items, answer).map((i) => i.id);
+  expect(ids(supply)).toContain("pex_pipe_1_2");
+  expect(ids(supply)).not.toContain("abs_pipe_3");
+  expect(ids(drains)).toContain("p_trap");
+  expect(ids(undefined)).toHaveLength(items.length);
 });
 
 const inLanguage = (language: "uk" | "fr") => (text: string) =>

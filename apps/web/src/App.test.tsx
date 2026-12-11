@@ -332,6 +332,17 @@ test("the layers and the counted items of a part of the house copy together", as
   }
 });
 
+test("the plumbing question keeps only the pipes being worked on", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+  const valve = { name: "How many: Shut-off valve" };
+  expect(screen.getByRole("spinbutton", valve)).toBeDefined();
+  fireEvent.click(screen.getByRole("radio", { name: "Drains and vents" }));
+  expect(screen.queryByRole("spinbutton", valve)).toBeNull();
+  expect(screen.getByRole("spinbutton", { name: "How many: P-trap, 1-1/4 in" })).toBeDefined();
+});
+
 test("a search that finds nothing says so", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

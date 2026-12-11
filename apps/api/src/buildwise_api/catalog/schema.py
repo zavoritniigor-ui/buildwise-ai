@@ -459,16 +459,25 @@ class AreaFact(_Strict):
 
 
 class MaterialAnswer(_Strict):
-    """One answer to an area's question, and the build-ups that fit it."""
+    """One answer to an area's question, and the build-ups and items that fit it.
+
+    An empty list keeps all of the area's build-ups (or items)."""
 
     label: str
-    buildups: list[str] = Field(min_length=1)
+    buildups: list[str] = []
+    items: list[str] = []
     note: str | None = None
     """Advice that comes with this answer, such as what to fix first."""
 
+    @model_validator(mode="after")
+    def _picks_something(self) -> Self:
+        if not self.buildups and not self.items:
+            raise ValueError(f"answer {self.label!r} picks neither build-ups nor items")
+        return self
+
 
 class MaterialChoice(_Strict):
-    """A question that picks, from an area's build-ups, the ones that fit the job."""
+    """A question that picks, from an area's build-ups and items, the ones that fit the job."""
 
     question: str
     answers: list[MaterialAnswer] = Field(min_length=2)
@@ -492,11 +501,13 @@ class AreaMaterials(_Strict):
     def _choices_pick_from_the_build_ups(self) -> Self:
         if self.choice is None:
             return self
-        offered = set(self.buildups)
         for answer in self.choice.answers:
-            extra = set(answer.buildups) - offered
+            extra = set(answer.buildups) - set(self.buildups)
             if extra:
                 raise ValueError(f"answer {answer.label!r} picks build-ups the area lacks: {extra}")
+            extra = set(answer.items) - set(self.items)
+            if extra:
+                raise ValueError(f"answer {answer.label!r} picks items the area lacks: {extra}")
         return self
 
 
