@@ -250,6 +250,11 @@ references:
     publisher: Office de la protection du consommateur
     url: https://www.opc.gouv.qc.ca/en/consumer/topic/itinerant-sale/tips
     retrieved_on: 2026-12-11
+  - id: opc-cancel-renovation
+    title: Cancelling a renovation contract
+    publisher: Office de la protection du consommateur
+    url: https://www.opc.gouv.qc.ca/en/consumer/good-service/housing-renovation/home-renovations/renovation-work/cancelling-contract
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -316,8 +321,8 @@ shared:
     status: ai_extracted
   - &door-to-door
     kind: who
-    text: "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur."
-    sources: [opc-renovation-itinerant, opc-itinerant-rules]
+    text: "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur."
+    sources: [opc-renovation-itinerant, opc-itinerant-rules, opc-cancel-renovation]
     status: ai_extracted
   - &backflow-valves
     kind: code
