@@ -263,9 +263,31 @@ def load_buildups(data_dir: Path) -> BuildupFile:
     return BuildupFile.model_validate(read_yaml(data_dir / "buildups.yaml"))
 
 
+class _UniqueKeyLoader(yaml.SafeLoader):
+    """Refuses a mapping that names the same key twice: plain YAML keeps the last one
+    silently, so a repeated translation or id would hide the first."""
+
+
+def _unique_mapping(loader: yaml.SafeLoader, node: yaml.Node) -> object:
+    if not isinstance(node, yaml.MappingNode):
+        raise yaml.constructor.ConstructorError(None, None, "expected a mapping", node.start_mark)
+    seen: set[object] = set()
+    for key_node, _ in node.value:
+        key = loader.construct_object(key_node, deep=True)
+        if key in seen:
+            raise yaml.constructor.ConstructorError(
+                None, None, f"the key {key!r} is repeated", key_node.start_mark
+            )
+        seen.add(key)
+    return loader.construct_mapping(node, deep=True)
+
+
+_UniqueKeyLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _unique_mapping)
+
+
 def read_yaml(path: Path) -> object:
     with path.open(encoding="utf-8") as handle:
-        return yaml.safe_load(handle)
+        return yaml.load(handle, Loader=_UniqueKeyLoader)  # noqa: S506 - a SafeLoader
 
 
 def load_vocabulary(data_dir: Path) -> Vocabulary:
