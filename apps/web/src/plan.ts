@@ -20,6 +20,13 @@ import { isAmounts, isAnswer, isMeasures, readSaved } from "./saved";
 export const savedKey = (area: string, what: "answer" | "measures" | "counts") =>
   `buildwise:area:${area}:${what}`;
 
+/** Where the whole house's list keeps what was already bought. */
+export const BOUGHT_KEY = "buildwise:bought";
+
+/** The name a bought material or item is kept under; the same in every part of the house. */
+export const lineKey = (line: PurchaseLine) => `line:${line.quantity.search}|${line.quantity.unit}`;
+export const itemKey = (item: Item) => `item:${item.id}`;
+
 export interface AreaPlan {
   area: Area;
   /** materials of the sized build-ups that fit the answer, merged */
@@ -76,6 +83,7 @@ export function clearHouse(knowledge: Knowledge = KNOWLEDGE): void {
       localStorage.removeItem(savedKey(area.id, what));
     }
   }
+  localStorage.removeItem(BOUGHT_KEY);
 }
 
 /** Everything the house needs, with the same material or item added up across its parts. */

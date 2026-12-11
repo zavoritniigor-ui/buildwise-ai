@@ -2,6 +2,7 @@ import { useI18n } from "../i18n";
 import type { Buildup } from "../knowledge";
 import { type Measure, type PurchaseLine, purchaseList } from "../quantities";
 import { unitShown } from "../purchaseText";
+import { BoughtTick, type Tick } from "./BoughtTick";
 import { StoreLinks } from "../StoreLinks";
 import { CopyListButton } from "./CopyListButton";
 
@@ -53,13 +54,22 @@ export function PurchaseLines({
 
 /** One line of a shopping list: the amount, its packages, whether it is an estimate,
  * and the retailers' own search links. */
-export function PurchaseLineRow({ line, feet = false }: { line: PurchaseLine; feet?: boolean }) {
+export function PurchaseLineRow({
+  line,
+  feet = false,
+  tick,
+}: {
+  line: PurchaseLine;
+  feet?: boolean;
+  /** a box to tick once it is bought, in the whole house's list */
+  tick?: Tick;
+}) {
   const { t, d, language } = useI18n();
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
   const { factor, label: unit } = unitShown(t, line.quantity.unit, feet);
   const name = d(line.name);
   return (
-    <li className="purchase-line">
+    <li className={tick?.checked ? "purchase-line is-bought" : "purchase-line"}>
       <span className="purchase-name">{name}</span>
       <span className="purchase-amount">
         {fmt(line.need.total * factor)} {unit}
@@ -77,6 +87,7 @@ export function PurchaseLineRow({ line, feet = false }: { line: PurchaseLine; fe
           <span className="basis basis-estimate"> {t.basis.estimate}</span>
         )}
       </span>
+      {tick && <BoughtTick tick={tick} name={name} />}
       <StoreLinks query={line.quantity.search} label={t.findIn(name)} />
     </li>
   );

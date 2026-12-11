@@ -58,6 +58,10 @@ export const isAnswer = (value: unknown): value is number | null =>
 export const isTexts = (value: unknown): value is Record<string, string> =>
   isRecord(value) && Object.values(value).every((text) => typeof text === "string");
 
+/** A list of names, such as what was already bought. */
+export const isNames = (value: unknown): value is string[] =>
+  Array.isArray(value) && value.every((name) => typeof name === "string");
+
 /** How the person measures: metres, or feet as many in Quebec do. */
 export type Units = "metric" | "imperial";
 

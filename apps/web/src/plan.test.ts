@@ -32,6 +32,7 @@ test("an answer leaves out the counts it doesn't keep", () => {
 test("clearing the house forgets every part of the house, and nothing else", () => {
   localStorage.setItem(savedKey("plumbing", "counts"), JSON.stringify({ shutoff_valve: 2 }));
   localStorage.setItem(savedKey("plumbing", "answer"), JSON.stringify(1));
+  localStorage.setItem("buildwise:bought", JSON.stringify(["item:shutoff_valve"]));
   localStorage.setItem("buildwise:language", JSON.stringify("uk"));
   clearHouse();
   expect(housePlan()).toEqual([]);
