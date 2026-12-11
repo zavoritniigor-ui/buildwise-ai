@@ -237,7 +237,8 @@ areas:
     owner: partly
     materials:
       buildups:
-        - painted-wall
+        - basement-wall-foam
+        - basement-floor-dimpled
         - painted-ceiling
       items:
         - rigid_foam_board

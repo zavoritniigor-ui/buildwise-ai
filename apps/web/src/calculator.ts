@@ -12,7 +12,7 @@ import { type PurchaseLine, mergePurchases, purchaseList } from "./quantities";
 import { plumbingAmounts } from "./plumbing";
 import { ventilationAmounts } from "./ventilation";
 
-export type RoomType = "dry" | "kitchen" | "bathroom";
+export type RoomType = "dry" | "kitchen" | "bathroom" | "basement";
 export type CalcSurface = "floor" | "walls" | "ceiling";
 
 export interface RoomSize {
@@ -47,6 +47,11 @@ export const ROOM_TYPES: Record<RoomType, Record<CalcSurface, readonly string[]>
       "painted-moisture-wall",
     ],
     ceiling: ["painted-moisture-ceiling"],
+  },
+  basement: {
+    floor: ["basement-floor-dimpled"],
+    walls: ["basement-wall-foam", "painted-wall"],
+    ceiling: ["painted-ceiling"],
   },
 };
 

@@ -98,6 +98,7 @@ export interface Scenario {
 export type BuildupRole =
   | "structure"
   | "substrate"
+  | "insulation"
   | "underlayment"
   | "membrane"
   | "drain"

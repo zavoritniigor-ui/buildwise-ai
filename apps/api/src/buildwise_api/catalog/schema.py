@@ -193,6 +193,7 @@ class Vocabulary(_Strict):
 BuildupRole = Literal[
     "structure",
     "substrate",
+    "insulation",
     "underlayment",
     "membrane",
     "drain",
