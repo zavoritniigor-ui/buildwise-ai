@@ -240,6 +240,16 @@ references:
     publisher: Gouvernement du Québec
     url: https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-et-eliminer-les-moisissures-chez-soi
     retrieved_on: 2026-12-11
+  - id: opc-renovation-itinerant
+    title: Doing business with a renovation contractor at home
+    publisher: Office de la protection du consommateur
+    url: https://www.opc.gouv.qc.ca/en/consumer/topic/itinerant-sale/cancelling/doing-business-renovation-contractor
+    retrieved_on: 2026-12-11
+  - id: opc-itinerant-rules
+    title: Itinerant sales, rules and prohibitions
+    publisher: Office de la protection du consommateur
+    url: https://www.opc.gouv.qc.ca/en/consumer/topic/itinerant-sale/tips
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -303,6 +313,11 @@ shared:
     kind: hazard
     text: "If you find mould, first fix the leak or moisture behind it, and dry any water damage within 24 to 48 hours. A small patch, such as on a window sill, can be wiped with an all-purpose cleaner while wearing safety glasses, rubber gloves and a dust mask; bleach isn't needed. Hire a specialised company if it covers more than 1 m², is in many places or comes back after cleaning. Throw out soaked drywall, insulation and carpet."
     sources: [qc-mould]
+    status: ai_extracted
+  - &door-to-door
+    kind: who
+    text: "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur."
+    sources: [opc-renovation-itinerant, opc-itinerant-rules]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -633,6 +648,7 @@ areas:
       - *grant-federal-closed
       - *check-licence
       - *written-contract
+      - *door-to-door
       - *permit-street
       - *debris-ecocentre
       - *hazardous-ecocentre
@@ -707,6 +723,7 @@ areas:
       - *grant-federal-closed
       - *check-licence
       - *written-contract
+      - *door-to-door
       - *permit-street
       - *debris-ecocentre
       - *hazardous-ecocentre
@@ -772,6 +789,7 @@ areas:
       - *grant-federal-closed
       - *check-licence
       - *written-contract
+      - *door-to-door
       - *permit-street
       - *debris-ecocentre
       - *hazardous-ecocentre
@@ -841,6 +859,7 @@ areas:
       - *grant-federal-closed
       - *check-licence
       - *written-contract
+      - *door-to-door
       - *permit-street
       - *debris-ecocentre
       - *hazardous-ecocentre
@@ -1034,6 +1053,7 @@ areas:
       - *grant-federal-closed
       - *check-licence
       - *written-contract
+      - *door-to-door
       - *permit-street
       - *debris-ecocentre
       - *hazardous-ecocentre
