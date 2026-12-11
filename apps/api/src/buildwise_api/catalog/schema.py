@@ -461,10 +461,11 @@ class AreaFact(_Strict):
 class MaterialAnswer(_Strict):
     """One answer to an area's question, and the build-ups and items that fit it.
 
-    An empty list keeps all of the area's build-ups (or items)."""
+    Leaving out ``buildups`` keeps all of the area's build-ups, and ``buildups: []``
+    keeps none (a door needs no wall build-up). An empty ``items`` keeps all items."""
 
     label: str
-    buildups: list[str] = []
+    buildups: list[str] | None = None
     items: list[str] = []
     note: str | None = None
     """Advice that comes with this answer, such as what to fix first."""
@@ -502,7 +503,7 @@ class AreaMaterials(_Strict):
         if self.choice is None:
             return self
         for answer in self.choice.answers:
-            extra = set(answer.buildups) - set(self.buildups)
+            extra = set(answer.buildups or []) - set(self.buildups)
             if extra:
                 raise ValueError(f"answer {answer.label!r} picks build-ups the area lacks: {extra}")
             extra = set(answer.items) - set(self.items)

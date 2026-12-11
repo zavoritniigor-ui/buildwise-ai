@@ -5238,7 +5238,6 @@
           "answers": [
             {
               "label": "Vinyl siding",
-              "buildups": [],
               "items": [
                 "exterior_insulation_board",
                 "housewrap",
@@ -5252,7 +5251,6 @@
             },
             {
               "label": "Fibre cement siding",
-              "buildups": [],
               "items": [
                 "exterior_insulation_board",
                 "housewrap",
@@ -5358,7 +5356,50 @@
           "low_expansion_foam",
           "head_flashing",
           "exterior_sealant"
-        ]
+        ],
+        "choice": {
+          "question": "What are you replacing?",
+          "answers": [
+            {
+              "label": "A window",
+              "buildups": [
+                "window-install"
+              ],
+              "items": [
+                "window",
+                "window_sill",
+                "window_flashing_tape",
+                "shims",
+                "low_expansion_foam",
+                "head_flashing",
+                "exterior_sealant"
+              ]
+            },
+            {
+              "label": "An entry door",
+              "buildups": [],
+              "items": [
+                "entry_door",
+                "entry_handleset",
+                "window_flashing_tape",
+                "shims",
+                "low_expansion_foam",
+                "head_flashing",
+                "exterior_sealant"
+              ]
+            },
+            {
+              "label": "An interior door",
+              "buildups": [],
+              "items": [
+                "interior_door",
+                "door_lever",
+                "door_casing",
+                "shims"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -5558,7 +5599,6 @@
           "answers": [
             {
               "label": "Water supply",
-              "buildups": [],
               "items": [
                 "pex_pipe_3_4",
                 "pex_pipe_1_2",
@@ -5569,7 +5609,6 @@
             },
             {
               "label": "Drains and vents",
-              "buildups": [],
               "items": [
                 "abs_pipe_3",
                 "abs_pipe_2",
@@ -5581,7 +5620,6 @@
             },
             {
               "label": "Both",
-              "buildups": [],
               "items": [
                 "pex_pipe_3_4",
                 "pex_pipe_1_2",
@@ -5752,7 +5790,34 @@
           "concrete_mix",
           "concrete_repair_mortar",
           "exterior_light"
-        ]
+        ],
+        "choice": {
+          "question": "What are you building or fixing?",
+          "answers": [
+            {
+              "label": "A deck",
+              "buildups": [
+                "wood-deck"
+              ],
+              "items": [
+                "pressure_treated_lumber",
+                "deck_board",
+                "deck_screw",
+                "joist_hanger",
+                "guard_railing",
+                "concrete_form_tube",
+                "concrete_mix"
+              ]
+            },
+            {
+              "label": "Concrete steps",
+              "buildups": [],
+              "items": [
+                "concrete_repair_mortar"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -10274,6 +10339,7 @@
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Стеля ванної з вологостійкого й стійкого до плісняви гіпсокартону, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
       "A bathroom fan exhausts at least 25 L/s.": "Вентилятор у ванній витягує щонайменше 25 л/с.",
       "A bathroom fan is no louder than 3.5 sones.": "Вентилятор у ванній не гучніший за 3,5 сона.",
+      "A deck": "Терасу",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Стеля сухої кімнати: гіпсокартон на балках чи обрешітці, зі стрічкою на швах, шпаклюванням і фарбою.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Підлога сухої кімнати на дерев'яних лагах з інженерною дошкою.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Повітропровід у неопалюваному просторі утеплений щонайменше до RSI 0,74.",
@@ -10303,6 +10369,7 @@
       "A wet floor needs a waterproofed build-up; the bathroom planner offers more of them.": "Мокрій підлозі потрібна гідроізоляція; у плануванні ванної таких варіантів більше.",
       "A wet vent carries no more fixture units than its size allows.": "Мокра вентиляція несе не більше приладових одиниць, ніж дозволяє її розмір.",
       "A wet-vented stack serves no more than 2 toilets.": "Стояк із мокрою вентиляцією обслуговує не більше 2 унітазів.",
+      "A window": "Вікно",
       "ABS cement": "Клей для ABS",
       "ABS drain pipe": "Каналізаційна труба ABS",
       "ABS elbow, 1-1/2 in": "Коліно ABS, 1½ дюйма",
@@ -10330,6 +10397,8 @@
       "Allowed uses": "Дозволене застосування",
       "Along the perimeter": "Уздовж краю",
       "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage.": "Електричному конвектору потрібен термостат на напругу мережі, розрахований на потужність конвектора.",
+      "An entry door": "Вхідні двері",
+      "An interior door": "Міжкімнатні двері",
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Через негерметичний люк багато теплого повітря йде на горище; ущільни його край і утепли кришку зверху.",
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Азбест може бути в азбестоцементній обшивці, штукатурці, герметику вікон і старому покрівельному толі, будівельному папері чи гонті. Здайте їх на аналіз перед демонтажем, а якщо азбест знайдуть, не робіть цю роботу самі.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "Азбест може бути в старій вініловій плитці для підлоги та її клеї, шпаклівці гіпсокартону, акустичній стельовій плитці та ізоляції труб. Перед різанням чи шліфуванням доручіть перевірку підозрілих матеріалів кваліфікованому підряднику або лабораторії, у разі сумніву вважайте, що в них є азбест, а якщо азбест знайдуть, не робіть цю роботу самі.",
@@ -10420,6 +10489,7 @@
       "Concrete piers poured in form tubes, below the frost line": "Бетонні опори, залиті в опалубкові труби, нижче глибини промерзання",
       "Concrete repair mortar": "Ремонтний розчин для бетону",
       "Concrete slab": "Бетонна плита",
+      "Concrete steps": "Бетонні сходи",
       "Concrete, cured for foot traffic": "Бетон, достатньо міцний для ходіння",
       "Countertop": "Стільниця",
       "Country": "Країна",
@@ -10920,7 +10990,9 @@
       "Waterproofing band": "Гідроізоляційна стрічка",
       "Waterproofing band at the floor and wall joints": "Гідроізоляційна стрічка на стиках підлоги зі стінами",
       "Waterproofing standard": "Стандарт гідроізоляції",
+      "What are you building or fixing?": "Що ви будуєте чи ремонтуєте?",
       "What are you redoing?": "Що саме ви переробляєте?",
+      "What are you replacing?": "Що ви міняєте?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Замінюючи ручки, звірте відстань між отворами (від центру до центру).",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Де відгалуження 1/2 дюйма відходить від лінії 3/4 дюйма, потрібен перехідний трійник.",
       "Where the material is used": "Де застосовується матеріал",
@@ -10961,6 +11033,7 @@
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Потолок ванной из влагостойкого и устойчивого к плесени гипсокартона, с лентой на швах, шпаклёвкой и краской для ванных.",
       "A bathroom fan exhausts at least 25 L/s.": "Вентилятор в ванной вытягивает не менее 25 л/с.",
       "A bathroom fan is no louder than 3.5 sones.": "Вентилятор в ванной не громче 3,5 сона.",
+      "A deck": "Террасу",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Потолок сухой комнаты: гипсокартон на балках или обрешётке, с лентой на швах, шпаклёвкой и краской.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Пол сухой комнаты на деревянных лагах с инженерной доской.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Воздуховод в неотапливаемом пространстве утеплён не менее чем до RSI 0,74.",
@@ -10990,6 +11063,7 @@
       "A wet floor needs a waterproofed build-up; the bathroom planner offers more of them.": "Мокрому полу нужна гидроизоляция; в планировании ванной таких вариантов больше.",
       "A wet vent carries no more fixture units than its size allows.": "Мокрая вентиляция несёт не больше приборных единиц, чем позволяет её размер.",
       "A wet-vented stack serves no more than 2 toilets.": "Стояк с мокрой вентиляцией обслуживает не больше 2 унитазов.",
+      "A window": "Окно",
       "ABS cement": "Клей для ABS",
       "ABS drain pipe": "Канализационная труба ABS",
       "ABS elbow, 1-1/2 in": "Колено ABS, 1½ дюйма",
@@ -11017,6 +11091,8 @@
       "Allowed uses": "Допустимое применение",
       "Along the perimeter": "Вдоль края",
       "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage.": "Электрическому конвектору нужен термостат на сетевое напряжение, рассчитанный на мощность конвектора.",
+      "An entry door": "Входную дверь",
+      "An interior door": "Межкомнатную дверь",
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Через негерметичный люк много тёплого воздуха уходит на чердак; уплотни его край и утепли крышку сверху.",
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Асбест может быть в асбестоцементной обшивке, штукатурке, герметике окон и старом кровельном толе, строительной бумаге или гонте. Сдайте их на анализ перед демонтажем, а если асбест найдут, не делайте эту работу сами.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "Асбест может быть в старой виниловой напольной плитке и её клее, шпаклёвке гипсокартона, акустической потолочной плитке и изоляции труб. Перед резкой или шлифовкой поручите проверку подозрительных материалов квалифицированному подрядчику или лаборатории, при сомнении считайте, что в них есть асбест, а если асбест найдут, не делайте эту работу сами.",
@@ -11107,6 +11183,7 @@
       "Concrete piers poured in form tubes, below the frost line": "Бетонные опоры, залитые в опалубочные трубы, ниже глубины промерзания",
       "Concrete repair mortar": "Ремонтный раствор для бетона",
       "Concrete slab": "Бетонная плита",
+      "Concrete steps": "Бетонные ступени",
       "Concrete, cured for foot traffic": "Бетон, достаточно прочный для хождения",
       "Countertop": "Столешница",
       "Country": "Страна",
@@ -11607,7 +11684,9 @@
       "Waterproofing band": "Гидроизоляционная лента",
       "Waterproofing band at the floor and wall joints": "Гидроизоляционная лента на стыках пола со стенами",
       "Waterproofing standard": "Стандарт гидроизоляции",
+      "What are you building or fixing?": "Что вы строите или ремонтируете?",
       "What are you redoing?": "Что именно вы переделываете?",
+      "What are you replacing?": "Что вы меняете?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Заменяя ручки, сверьте расстояние между отверстиями (от центра до центра).",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Где ответвление 1/2 дюйма отходит от линии 3/4 дюйма, нужен переходной тройник.",
       "Where the material is used": "Где применяется материал",
@@ -11648,6 +11727,7 @@
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Plafond de salle de bain en panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
       "A bathroom fan exhausts at least 25 L/s.": "Un ventilateur de salle de bain extrait au moins 25 L/s.",
       "A bathroom fan is no louder than 3.5 sones.": "Un ventilateur de salle de bain ne dépasse pas 3,5 sones.",
+      "A deck": "Une terrasse",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Plafond de pièce sèche : panneaux de gypse sur solives ou fourrures, tirés à joints et peints.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Un plancher de pièce sèche sur solives de bois, fini en bois d'ingénierie.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Un conduit dans un espace non chauffé est isolé à au moins RSI 0,74.",
@@ -11677,6 +11757,7 @@
       "A wet floor needs a waterproofed build-up; the bathroom planner offers more of them.": "Un plancher mouillé demande une imperméabilisation; le planificateur de salle de bain en propose davantage.",
       "A wet vent carries no more fixture units than its size allows.": "Un évent humide ne reçoit pas plus d'unités d'appareil que sa taille le permet.",
       "A wet-vented stack serves no more than 2 toilets.": "Une colonne à ventilation humide dessert au plus 2 toilettes.",
+      "A window": "Une fenêtre",
       "ABS cement": "Colle ABS",
       "ABS drain pipe": "Tuyau d’évacuation ABS",
       "ABS elbow, 1-1/2 in": "Coude ABS, 1-1/2 po",
@@ -11704,6 +11785,8 @@
       "Allowed uses": "Usages admis",
       "Along the perimeter": "En périphérie",
       "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage.": "Une plinthe électrique exige un thermostat à tension de secteur adapté à la puissance de la plinthe.",
+      "An entry door": "Une porte d'entrée",
+      "An interior door": "Une porte intérieure",
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Une trappe mal scellée laisse passer beaucoup d'air chaud au grenier; posez un coupe-froid sur son pourtour et isolez aussi son dessus.",
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans le parement d'amiante-ciment, le stuc, le calfeutrage des fenêtres et les anciens feutres, papiers de construction ou bardeaux de toiture. Faites-les analyser avant de les enlever, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans les anciennes tuiles de vinyle et leurs adhésifs, le remplissage des panneaux de gypse, les tuiles acoustiques de plafond et l'isolant des tuyaux. Faites vérifier les matériaux suspects par un entrepreneur qualifié ou un laboratoire avant de couper ou de poncer, traitez-les comme de l'amiante en cas de doute, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
@@ -11794,6 +11877,7 @@
       "Concrete piers poured in form tubes, below the frost line": "Piliers de béton coulés dans des tubes de coffrage, sous la ligne de gel",
       "Concrete repair mortar": "Mortier de réparation du béton",
       "Concrete slab": "Dalle de béton",
+      "Concrete steps": "Des marches en béton",
       "Concrete, cured for foot traffic": "Béton mûri pour la circulation piétonne",
       "Countertop": "Comptoir",
       "Country": "Pays",
@@ -12294,7 +12378,9 @@
       "Waterproofing band": "Bande d'imperméabilisation",
       "Waterproofing band at the floor and wall joints": "Bande d'imperméabilisation aux jonctions plancher/mur",
       "Waterproofing standard": "Norme d'imperméabilisation",
+      "What are you building or fixing?": "Que construisez-vous ou réparez-vous?",
       "What are you redoing?": "Que refaites-vous?",
+      "What are you replacing?": "Que remplacez-vous?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Pour remplacer une poignée, respectez l'entraxe des trous.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Là où une dérivation de 1/2 po quitte une ligne de 3/4 po, prenez un té de réduction.",
       "Where the material is used": "Où le matériau est utilisé",

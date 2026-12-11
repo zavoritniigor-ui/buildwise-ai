@@ -160,6 +160,20 @@ def test_an_answer_may_pick_items_but_not_nothing() -> None:
         AreaMaterials.model_validate({"items": ["i"], "choice": empty})
 
 
+def test_an_answer_may_keep_no_build_ups() -> None:
+    window = {"label": "Window", "buildups": ["w"], "items": ["i"]}
+    door = {"label": "Door", "buildups": [], "items": ["j"]}
+    question = {"question": "Q?", "answers": [window, door]}
+    materials = AreaMaterials.model_validate(
+        {"buildups": ["w"], "items": ["i", "j"], "choice": question}
+    )
+    assert materials.choice is not None
+    assert [a.buildups for a in materials.choice.answers] == [["w"], []]
+    nothing = {"question": "Q?", "answers": [{"label": "A", "buildups": []}, window]}
+    with pytest.raises(ValidationError, match="neither"):
+        AreaMaterials.model_validate({"buildups": ["w"], "items": ["i"], "choice": nothing})
+
+
 def test_the_snapshot_carries_each_areas_question() -> None:
     snap = snapshot(DATA)
     assert isinstance(snap, dict)
