@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 301. Checked: 0.
+To check: 303. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -346,13 +346,29 @@ Second printing, amended, includes the regulatory amendment of 2026-09-10, `qc-b
 | [1089](https://nrc-publications.canada.ca/eng/view/ft/?id=fbb47c66-fcda-4d5b-a045-882dfa80ab0e&dp=3&dsl=en#page=1089) | 9.34.2.1.(1): Every entrance has an outdoor light switched from inside. | requirements.yaml |
 | [1089](https://nrc-publications.canada.ca/eng/view/ft/?id=fbb47c66-fcda-4d5b-a045-882dfa80ab0e&dp=3&dsl=en#page=1089) | 9.34.2.2.(1): Every room has a light fixture controlled by a wall switch. | requirements.yaml |
 
+## Installing a home charging station
+
+Gouvernement du Québec, <https://www.quebec.ca/transport-electrique/aide-financiere-recharge/borne-domicile/travaux-installation-borne>
+
+| Fact | Kept in |
+| --- | --- |
+| Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger. | areas.yaml |
+
+## When to apply for the home charging station aid
+
+Gouvernement du Québec, <https://www.quebec.ca/transport-electrique/aide-financiere-recharge/borne-domicile/quand-demander-subvention>
+
+| Fact | Kept in |
+| --- | --- |
+| Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger. | areas.yaml |
+
 ## Financial aid for a home charging station
 
 Gouvernement du Québec, <https://www.quebec.ca/transport-electrique/aide-financiere-recharge/borne-domicile>
 
 | Fact | Kept in |
 | --- | --- |
-| Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. You must own an electric vehicle when you apply and show proof of the installation, which an electrician does. | areas.yaml |
+| Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger. | areas.yaml |
 
 ## Halocarbons, frequently asked questions
 

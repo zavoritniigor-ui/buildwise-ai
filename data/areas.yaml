@@ -195,6 +195,16 @@ references:
     publisher: Gouvernement du Québec
     url: https://www.quebec.ca/transport-electrique/aide-financiere-recharge/borne-domicile
     retrieved_on: 2026-12-11
+  - id: qc-ev-charger-when
+    title: When to apply for the home charging station aid
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/transport-electrique/aide-financiere-recharge/borne-domicile/quand-demander-subvention
+    retrieved_on: 2026-12-11
+  - id: qc-ev-charger-install
+    title: Installing a home charging station
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/transport-electrique/aide-financiere-recharge/borne-domicile/travaux-installation-borne
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -784,8 +794,8 @@ areas:
       - *check-licence
       - *written-contract
       - kind: grant
-        text: "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. You must own an electric vehicle when you apply and show proof of the installation, which an electrician does."
-        sources: [qc-ev-home-charger]
+        text: "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger."
+        sources: [qc-ev-home-charger, qc-ev-charger-when, qc-ev-charger-install]
         status: ai_extracted
 
   - id: plumbing
