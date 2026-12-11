@@ -408,6 +408,16 @@ test("the whole house's list adds up what two parts of the house share", () => {
   expect(within(list).getByText("3 pcs")).toBeDefined();
 });
 
+test("a long list of facts of one kind starts folded, and hazards never do", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Heating, ventilation/ }));
+  const grants = screen.getByRole("heading", { name: "Grants" }).closest("details");
+  expect(grants?.open).toBe(false);
+  const hazard = document.querySelector("details.facts-hazard");
+  expect(hazard instanceof HTMLDetailsElement && hazard.open).toBe(true);
+});
+
 test("searching for a grant's name finds the parts of the house it pays for", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
