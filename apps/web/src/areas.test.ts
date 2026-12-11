@@ -229,3 +229,13 @@ test("the yard warns to have buried lines located before digging", () => {
     "https://hydroquebec.com/safety/digging-five-myths-debunk.html",
   ]);
 });
+
+test("rooms with a smoke alarm to buy say where Montreal asks for one", () => {
+  for (const id of ["living-bedroom", "basement", "electrical"]) {
+    const area = KNOWLEDGE.areas.find((a) => a.id === id);
+    const alarm = area?.facts.find((fact) => fact.text.includes("smoke alarm on each floor"));
+    expect(alarm?.sources.map((source) => sourceOf(source).url)).toEqual([
+      "https://sim.montreal.ca/en/smoke-alarm-faqs-0",
+    ]);
+  }
+});

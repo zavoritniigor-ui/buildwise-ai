@@ -75,9 +75,19 @@ references:
     publisher: Hydro-Québec
     url: https://hydroquebec.com/safety/digging-five-myths-debunk.html
     retrieved_on: 2026-12-11
+  - id: sim-smoke-alarms
+    title: Smoke alarm FAQs
+    publisher: Service de sécurité incendie de Montréal
+    url: https://sim.montreal.ca/en/smoke-alarm-faqs-0
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
+  - &smoke-alarms
+    kind: code
+    text: In Montreal every home needs at least one smoke alarm on each floor, the basement included, on or near the ceiling and in the hallway outside the bedrooms; homes built after June 2015 also need one in each bedroom. The owner provides them, and in houses built before 1985 they must run on a sealed 10-year lithium battery.
+    sources: [sim-smoke-alarms]
+    status: ai_extracted
   - &who-yourself
     kind: who
     text: You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.
@@ -305,6 +315,7 @@ areas:
       - *code-building
       - *code-electrical
       - *asbestos-interior
+      - *smoke-alarms
 
   - id: basement
     name: Basement
@@ -356,6 +367,7 @@ areas:
       - *asbestos-interior
       - *grant-renoclimat
       - *grant-renoclimat-row
+      - *smoke-alarms
       - kind: grant
         text: "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated)."
         sources: [renoclimat-insulation]
@@ -574,6 +586,7 @@ areas:
       - *permit-trades
       - *code-electrical
       - *asbestos-interior
+      - *smoke-alarms
 
   - id: plumbing
     name: Plumbing
