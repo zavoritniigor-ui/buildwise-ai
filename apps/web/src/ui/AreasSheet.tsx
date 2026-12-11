@@ -15,6 +15,7 @@ import {
   fittingBuildups,
   citationUrl,
   requirementsFor,
+  searchAreas,
   sourceOf,
 } from "../knowledge";
 
@@ -39,7 +40,9 @@ export function AreasSheet({
   const { t, d } = useI18n();
   const [chosen, setChosen] = useState<string | null>(null);
   const [built, setBuilt] = useState<HouseAge>("unknown");
+  const [query, setQuery] = useState("");
   const area = KNOWLEDGE.areas.find((a) => a.id === chosen);
+  const hits = searchAreas(query, d);
 
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
@@ -56,11 +59,21 @@ export function AreasSheet({
       {!area && (
         <>
           <p className="muted small">{t.areasIntro}</p>
+          <input
+            type="search"
+            className="area-search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={t.areasSearch}
+            aria-label={t.areasSearch}
+          />
+          {hits.length === 0 && <p className="muted small">{t.areasNoMatch}</p>}
           <ul className="area-list">
-            {KNOWLEDGE.areas.map((a) => (
+            {hits.map(({ area: a, via }) => (
               <li key={a.id}>
                 <button type="button" onClick={() => setChosen(a.id)}>
                   <strong>{d(a.name)}</strong>
+                  {via !== undefined && <span className="area-via">{via}</span>}
                   <span className={`owner owner-${a.owner}`}>{t.owner[a.owner]}</span>
                 </button>
               </li>

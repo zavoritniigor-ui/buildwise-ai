@@ -503,3 +503,47 @@ export function areaMaterials(
     }),
   };
 }
+
+/** Lower case, without accents, so "Тераса", "terrasse" and "Terrasse" match alike. */
+function fold(text: string): string {
+  return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+}
+
+/** An area that matches a search, with the build-up or item that matched when
+ * the area's own name did not. */
+export interface AreaHit {
+  area: Area;
+  via?: string;
+}
+
+/** The parts of the house that a search such as "shower" or "тераса" finds:
+ * by name, summary, build-ups, items and the answers of the area's question,
+ * in the person's language and in English. Every word must match. */
+export function searchAreas(
+  query: string,
+  translate: (text: string) => string,
+  knowledge: Knowledge = KNOWLEDGE,
+): AreaHit[] {
+  const words = fold(query).split(/\s+/).filter(Boolean);
+  if (words.length === 0) return knowledge.areas.map((area) => ({ area }));
+  const matches = (texts: readonly string[]) => {
+    const folded = texts.map((text) => fold(`${translate(text)} ${text}`)).join(" ");
+    return words.every((word) => folded.includes(word));
+  };
+  const hits: AreaHit[] = [];
+  for (const area of knowledge.areas) {
+    const { buildups, items } = areaMaterials(area, knowledge);
+    const parts = [
+      ...buildups.map((buildup) => buildup.title),
+      ...items.map((item) => item.name),
+      ...(area.materials?.choice?.answers.map((answer) => answer.label) ?? []),
+    ];
+    if (!matches([area.name, area.summary, ...parts])) continue;
+    if (matches([area.name])) hits.push({ area });
+    else {
+      const via = parts.find((part) => matches([part]));
+      hits.push(via === undefined ? { area } : { area, via: translate(via) });
+    }
+  }
+  return hits;
+}
