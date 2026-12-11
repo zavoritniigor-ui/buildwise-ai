@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 317. Checked: 0.
+To check: 318. Checked: 0.
 
 ## Canada Greener Homes Initiative
 
@@ -251,6 +251,14 @@ Ville de Montréal, <https://montreal.ca/en/how-to/install-fence-or-plant-hedge>
 | Fact | Kept in |
 | --- | --- |
 | Montreal: whether a fence or hedge needs a permit depends on the borough. Many boroughs keep a front-yard fence to about 0.9 m and a side or back fence to about 2 m, set it back from the sidewalk and ban barbed wire; ask your borough's permit counter. A dispute over the line between two lots is not the city's to settle. | areas.yaml |
+
+## Get a permit to install a heat pump or air conditioning unit
+
+Ville de Montréal, <https://montreal.ca/en/how-to/get-permit-to-install-heat-pump-or-air-conditioning-unit>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal, the rules for an outdoor heat pump or air-conditioning unit depend on the borough: some require a permit, others don't but still apply their zoning bylaw. Most forbid the front yard, set a distance from the lot lines of 1 to 3 m, cap the noise at the property line, often at 50 to 55 dB, and add conditions for a roof or a balcony. Ask your borough's permit counter, or call 311, before installing; a permit request usually needs a site plan and the unit's data sheet with its noise level, and the fee runs from about $70 to over $500. | areas.yaml |
 
 ## Renovate the interior of a building
 

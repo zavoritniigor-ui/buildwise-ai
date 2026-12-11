@@ -533,3 +533,10 @@ test("plumbing says how to spot a lead service line in an older building", () =>
   expect(spot?.builtBefore).toBe(1970);
   expect(spot?.text).toContain("magnet");
 });
+
+test("heating says an outdoor heat pump follows the borough's rules in Montreal", () => {
+  const heating = KNOWLEDGE.areas.find((a) => a.id === "heating-ventilation");
+  const permit = heating?.facts.find((fact) => fact.sources.includes("mtl-heat-pump-permit"));
+  expect(permit?.kind).toBe("permit");
+  expect(permit?.text).toContain("front yard");
+});

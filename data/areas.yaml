@@ -270,6 +270,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/articles/comment-reconnaitre-une-entree-deau-en-plomb-19804
     retrieved_on: 2026-12-11
+  - id: mtl-heat-pump-permit
+    title: Get a permit to install a heat pump or air conditioning unit
+    publisher: Ville de Montréal
+    url: https://montreal.ca/en/how-to/get-permit-to-install-heat-pump-or-air-conditioning-unit
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -1047,6 +1052,10 @@ areas:
       - *who-electrical
       - *who-gas
       - *permit-trades
+      - kind: permit
+        text: "In Montreal, the rules for an outdoor heat pump or air-conditioning unit depend on the borough: some require a permit, others don't but still apply their zoning bylaw. Most forbid the front yard, set a distance from the lot lines of 1 to 3 m, cap the noise at the property line, often at 50 to 55 dB, and add conditions for a roof or a balcony. Ask your borough's permit counter, or call 311, before installing; a permit request usually needs a site plan and the unit's data sheet with its noise level, and the fee runs from about $70 to over $500."
+        sources: [mtl-heat-pump-permit]
+        status: ai_extracted
       - *code-building
       - *code-electrical
       - kind: code
