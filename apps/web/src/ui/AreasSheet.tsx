@@ -46,7 +46,7 @@ import {
   stillHolds,
 } from "../knowledge";
 
-const KINDS: readonly FactKind[] = ["who", "permit", "code", "hazard", "grant"];
+const KINDS: readonly FactKind[] = ["who", "permit", "code", "hazard", "waste", "grant"];
 /** A kind of fact with more than this many starts folded, so a long page stays short;
  * hazards always start open. */
 const FOLD_AFTER = 3;
@@ -113,7 +113,7 @@ function useUnfoldForPrint() {
 }
 
 /** "What are we renovating?": every part of the house, and for the chosen one
- * who may do the work, the permit question, the code, hazards, grants, what
+ * who may do the work, the permit question, the code, hazards, debris, grants, what
  * the work takes (build-ups and items, with retailer searches) and the code
  * rules the app checks. */
 export function AreasSheet({
