@@ -1,8 +1,9 @@
 /**
  * The plumbing rough-in (house/plumbing.json), counted from its geometry and
  * checked against the Quebec Construction Code, Chapter III Plumbing (the
- * National Plumbing Code of Canada 2020 with Quebec amendments). Page numbers
- * are those of that PDF (document qc-plumbing-2020).
+ * National Plumbing Code of Canada 2020 with Quebec amendments). The limits and
+ * page numbers are those of that PDF (document qc-plumbing-2020), kept in
+ * data/requirements.yaml.
  *
  * Counting:
  * - pipe: the developed length of every run, per pipe size;
@@ -16,6 +17,7 @@
  */
 import plumbing from "./house/plumbing.json";
 import type { RoomId } from "./house/model";
+import { cite, limitsOf } from "./knowledge";
 
 export type Point = readonly [number, number, number];
 
@@ -187,23 +189,11 @@ export const pipeRadius = (pipe: string) => PIPES[pipe]?.radius ?? 0.01;
 // ---- code checks -------------------------------------------------------------
 
 /** Minimum fixture outlet pipe, Table 2.4.9.3 (p. 125); the shower discharges 9.5 to 20 L/min. */
-const MIN_OUTLET: Record<Fixture["kind"], number> = { lavatory: 1.25, shower: 2, water_closet: 3 };
+const MIN_OUTLET = limitsOf("Table 2.4.9.3") as Record<Fixture["kind"], number>;
 /** Maximum trap arm length by trap size, Table 2.5.6.3 (p. 135). */
-const MAX_TRAP_ARM: Record<string, number> = {
-  "1.25": 1.5,
-  "1.5": 1.8,
-  "2": 2.4,
-  "3": 3.6,
-  "4": 9.8,
-};
+const MAX_TRAP_ARM = limitsOf("Table 2.5.6.3");
 /** Maximum hydraulic load on a wet vent serving one storey, Table 2.5.8.1.-A (p. 137). */
-const MAX_WET_VENT_LOAD: Record<string, number> = {
-  "1.25": 1,
-  "1.5": 2,
-  "2": 5,
-  "3": 18,
-  "4": 120,
-};
+const MAX_WET_VENT_LOAD = limitsOf("Table 2.5.8.1.-A");
 
 export interface Breach {
   rule: string;
@@ -232,8 +222,7 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
       const run_ = across(a, b);
       if (run_ > EPS && fall < run_ / 50 - EPS)
         breaches.push({
-          rule: "2.4.8.1.(1)",
-          page: 124,
+          ...cite("2.4.8.1.(1)"),
           detail: `${run.id}: slope ${(fall / run_).toFixed(4)} under 1/50`,
         });
     }
@@ -248,8 +237,7 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
     // Table 2.4.9.3, p. 125: minimum fixture outlet pipe
     if (pipeNps(run.pipe) < MIN_OUTLET[fixture.kind])
       breaches.push({
-        rule: "Table 2.4.9.3",
-        page: 125,
+        ...cite("Table 2.4.9.3"),
         detail: `${fixture.id}: ${run.pipe} smaller than NPS ${MIN_OUTLET[fixture.kind]}`,
       });
 
@@ -268,8 +256,7 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
     const max = MAX_TRAP_ARM[String(fixture.trapNps)] ?? 0;
     if (length > max + EPS)
       breaches.push({
-        rule: "Table 2.5.6.3",
-        page: 135,
+        ...cite("Table 2.5.6.3"),
         detail: `${fixture.id}: trap arm ${length.toFixed(2)} m over ${max} m`,
       });
 
@@ -277,37 +264,32 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
       // 2.5.6.3.(2) and (3), p. 134: water closets
       if (turns > 225 + EPS)
         breaches.push({
-          rule: "2.5.6.3.(2)",
-          page: 134,
+          ...cite("2.5.6.3.(2)"),
           detail: `${fixture.id}: trap arm turns ${turns.toFixed(0)}° over 225°`,
         });
       const vertical = Math.abs(first[1] - last[1]);
       const horizontal = segments(arm).reduce((sum, [a, b]) => sum + across(a, b), 0);
       if (vertical > 1 + EPS || horizontal > 3 + EPS)
         breaches.push({
-          rule: "2.5.6.3.(3)",
-          page: 134,
+          ...cite("2.5.6.3.(3)"),
           detail: `${fixture.id}: vent ${vertical.toFixed(2)} m down, ${horizontal.toFixed(2)} m across`,
         });
     } else {
       // 2.5.6.3.(1), p. 134: other traps
       if (length < 2 * fixture.trapNps * INCH - EPS)
         breaches.push({
-          rule: "2.5.6.3.(1)(a)",
-          page: 134,
+          ...cite("2.5.6.3.(1)(a)"),
           detail: `${fixture.id}: trap arm shorter than twice its size`,
         });
       const fall = first[1] - last[1];
       if (fall > pipeNps(run.pipe) * INCH + EPS)
         breaches.push({
-          rule: "2.5.6.3.(1)(b)",
-          page: 134,
+          ...cite("2.5.6.3.(1)(b)"),
           detail: `${fixture.id}: trap arm falls ${fall.toFixed(3)} m, more than its diameter`,
         });
       if (turns > 135 + EPS)
         breaches.push({
-          rule: "2.5.6.3.(1)(c)",
-          page: 134,
+          ...cite("2.5.6.3.(1)(c)"),
           detail: `${fixture.id}: trap arm turns ${turns.toFixed(0)}° over 135°`,
         });
     }
@@ -320,8 +302,7 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
       const rise = vent ? Math.max(...vent.points.map((p) => p[1])) : -Infinity;
       if (!vent || rise <= fixture.floodRim)
         breaches.push({
-          rule: "2.5.6.4.(1)",
-          page: 135,
+          ...cite("2.5.6.4.(1)"),
           detail: `${fixture.id}: vent does not rise above the flood level rim`,
         });
     }
@@ -340,12 +321,11 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
     const closets = joins.filter((j) => j.fixture.kind === "water_closet");
     const others = joins.filter((j) => j.fixture.kind !== "water_closet");
     if (closets.length > 2)
-      breaches.push({ rule: "2.5.2.1.(1)(b)", page: 131, detail: "more than 2 water closets" });
+      breaches.push({ ...cite("2.5.2.1.(1)(b)"), detail: "more than 2 water closets" });
     for (const closet of closets) {
       if (others.some((o) => o.height <= closet.height))
         breaches.push({
-          rule: "2.5.2.1.(1)(d)",
-          page: 131,
+          ...cite("2.5.2.1.(1)(d)"),
           detail: `${closet.fixture.id} is not downstream of every other fixture`,
         });
     }
@@ -357,8 +337,7 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
     const max = MAX_WET_VENT_LOAD[String(pipeNps(stack.pipe))] ?? 0;
     if (load > max)
       breaches.push({
-        rule: "Table 2.5.8.1.-A",
-        page: 137,
+        ...cite("Table 2.5.8.1.-A"),
         detail: `wet vent load ${load} fixture units over ${max}`,
       });
   }

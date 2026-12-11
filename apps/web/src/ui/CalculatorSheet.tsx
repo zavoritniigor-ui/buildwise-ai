@@ -14,7 +14,7 @@ import {
   ventilationRows,
 } from "../calculator";
 import { useI18n } from "../i18n";
-import { type ProductPicks, findItem } from "../knowledge";
+import { type ProductPicks, checkedPages, findItem } from "../knowledge";
 import { ItemLine } from "./ItemLine";
 import { CodeStatus } from "./CodeStatus";
 import { BUILDING_CODE, checkVentilation } from "../ventilation";
@@ -152,7 +152,7 @@ export function CalculatorSheet({
           <CodeStatus
             breaches={checkVentilation(picks)}
             document={BUILDING_CODE}
-            pages={[1072, 1074, 1075, 1077, 1078]}
+            pages={checkedPages("ventilation")}
             ok={t.ventCodeOk}
             broken={t.ventCodeBreaches}
           />

@@ -153,6 +153,7 @@ const en = {
     grant: "Grants",
   },
   planIn3D: "Plan it in 3D",
+  checksTitle: "What the app checks",
   inDevelopment: "The material planner for this part of the house is in development.",
   areasNote:
     "Gathered from the linked official pages and not yet checked by a person; check the source before relying on it.",
@@ -295,6 +296,7 @@ const uk: Messages = {
     grant: "Гранти",
   },
   planIn3D: "Планувати в 3D",
+  checksTitle: "Що перевіряє застосунок",
   inDevelopment: "Підбір матеріалів для цієї частини будинку ще в розробці.",
   areasNote:
     "Зібрано з офіційних сторінок за посиланнями й ще не перевірено людиною; перш ніж покладатися, звірте з джерелом.",
@@ -439,6 +441,7 @@ const ru: Messages = {
     grant: "Гранты",
   },
   planIn3D: "Планировать в 3D",
+  checksTitle: "Что проверяет приложение",
   inDevelopment: "Подбор материалов для этой части дома ещё в разработке.",
   areasNote:
     "Собрано с официальных страниц по ссылкам и ещё не проверено человеком; прежде чем полагаться, сверьте с источником.",
@@ -587,6 +590,7 @@ const fr: Messages = {
     grant: "Subventions",
   },
   planIn3D: "Planifier en 3D",
+  checksTitle: "Ce que l'application vérifie",
   inDevelopment: "Le choix des matériaux pour cette partie de la maison est en développement.",
   areasNote:
     "Tiré des pages officielles en lien et pas encore vérifié par une personne; vérifiez la source avant de vous y fier.",

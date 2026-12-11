@@ -1,0 +1,268 @@
+# What the app checks against the building and plumbing codes, one entry per
+# rule it cites. apps/web/src/ventilation.ts and apps/web/src/plumbing.ts take
+# their limits and page numbers from here, so a corrected page or value
+# changes the check itself.
+#
+# - id: the article, sentence or table as the code numbers it; the app shows
+#   it on every breach.
+# - document and page: the code PDF in data/catalog/ and its page.
+# - areas: the parts of the house (data/areas.yaml) the rule belongs to.
+# - check: the app's check that applies it.
+# - value and unit, values (by nominal pipe size, inches) or table: the
+#   limits the check uses, as the code gives them.
+#
+# Read from the code PDFs by an AI and not yet checked by a person.
+
+requirements:
+  # ---- bathroom fan: Quebec Construction Code, Chapter I Building ----------
+  - id: "9.32.3.7.(4)"
+    document: qc-building-2020
+    page: 1072
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: A bathroom fan exhausts at least 25 L/s.
+    value: 25
+    unit: L/s
+    status: ai_extracted
+  - id: "9.32.3.7.(6)"
+    document: qc-building-2020
+    page: 1072
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: The fan has a manual switch in the room it serves.
+    status: ai_extracted
+  - id: "Table 9.32.3.10.-B"
+    document: qc-building-2020
+    page: 1074
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: A bathroom fan is no louder than 3.5 sones.
+    value: 3.5
+    unit: sones
+    status: ai_extracted
+  - id: "Table 9.32.3.11.-A"
+    document: qc-building-2020
+    page: 1075
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: The duct is short enough for its diameter and the fan's pressure.
+    table:
+      # static pressure (Pa) -> duct diameter (mm) -> maximum length (m),
+      # one length per airflow column (L/s)
+      columns: [7, 15, 25, 35, 50, 75, 100]
+      rows:
+        "25":
+          "75": [6, 1, 0, 0, 0, 0, 0]
+          "100": [25, 6, 2, 1, 0, 0, 0]
+          "125": [60, 17, 6, 3, 1, 0, 0]
+          "150": [60, 42, 16, 8, 4, 2, 1]
+          "175": [60, 60, 34, 18, 9, 4, 2]
+          "200": [60, 60, 60, 35, 18, 8, 5]
+        "50":
+          "75": [16, 4, 1, 0, 0, 0, 0]
+          "100": [60, 16, 6, 3, 1, 0, 0]
+          "125": [60, 47, 18, 9, 5, 2, 1]
+          "150": [60, 60, 44, 23, 12, 5, 3]
+          "175": [60, 60, 60, 49, 25, 12, 7]
+          "200": [60, 60, 60, 60, 48, 22, 13]
+        "62.5":
+          "75": [22, 5, 2, 1, 0, 0, 0]
+          "100": [60, 21, 8, 4, 2, 1, 0]
+          "125": [60, 60, 24, 12, 6, 3, 1]
+          "150": [60, 60, 58, 31, 15, 7, 4]
+          "175": [60, 60, 60, 60, 33, 15, 9]
+          "200": [60, 60, 60, 60, 60, 29, 17]
+        "100":
+          "75": [38, 9, 3, 1, 0, 0, 0]
+          "100": [60, 36, 14, 7, 3, 1, 1]
+          "125": [60, 60, 41, 22, 11, 5, 3]
+          "150": [60, 60, 60, 53, 27, 12, 7]
+          "175": [60, 60, 60, 60, 57, 27, 15]
+          "200": [60, 60, 60, 60, 60, 51, 30]
+        "150":
+          "75": [59, 14, 5, 2, 1, 0, 0]
+          "100": [60, 57, 22, 11, 6, 2, 1]
+          "125": [60, 60, 60, 34, 17, 8, 4]
+          "150": [60, 60, 60, 60, 42, 20, 11]
+          "175": [60, 60, 60, 60, 60, 42, 24]
+          "200": [60, 60, 60, 60, 60, 60, 46]
+    status: ai_extracted
+  - id: "9.32.3.11.(2)"
+    document: qc-building-2020
+    page: 1075
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: The duct ends outdoors, not in the attic or another closed space.
+    status: ai_extracted
+  - id: "9.32.3.11.(3)"
+    document: qc-building-2020
+    page: 1075
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: A duct through unheated space is insulated to at least RSI 0.74.
+    value: 0.74
+    unit: RSI
+    status: ai_extracted
+  - id: "9.32.3.13.(4)"
+    document: qc-building-2020
+    page: 1077
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: The outlet is at least 1.8 m from any air intake.
+    value: 1.8
+    unit: m
+    status: ai_extracted
+  - id: "9.32.3.13.(5)"
+    document: qc-building-2020
+    page: 1077
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: The outlet is not in a vented soffit.
+    status: ai_extracted
+  - id: "9.32.3.13.(8)"
+    document: qc-building-2020
+    page: 1078
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: The outlet is at least 100 mm above the ground.
+    value: 0.1
+    unit: m
+    status: ai_extracted
+  - id: "9.32.3.13.(11)"
+    document: qc-building-2020
+    page: 1078
+    areas: [bathroom, heating-ventilation]
+    check: ventilation
+    text: The outlet has a backdraft damper.
+    status: ai_extracted
+
+  # ---- lighting: Quebec Construction Code, Chapter I Building --------------
+  - id: "9.34.2.1.(1)"
+    document: qc-building-2020
+    page: 1089
+    areas: [bathroom, electrical]
+    check: lighting
+    text: Every entrance has an outdoor light switched from inside.
+    status: ai_extracted
+  - id: "9.34.2.2.(1)"
+    document: qc-building-2020
+    page: 1089
+    areas: [bathroom, electrical]
+    check: lighting
+    text: Every room has a light fixture controlled by a wall switch.
+    status: ai_extracted
+
+  # ---- bathroom plumbing: Quebec Construction Code, Chapter III Plumbing ---
+  - id: "Table 2.3.4.5"
+    document: qc-plumbing-2020
+    page: 112
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: Horizontal pipes are supported often enough for their material.
+    status: ai_extracted
+  - id: "2.4.8.1.(1)"
+    document: qc-plumbing-2020
+    page: 124
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: Drains of NPS 3 or less fall at least 1 in 50.
+    status: ai_extracted
+  - id: "Table 2.4.9.3"
+    document: qc-plumbing-2020
+    page: 125
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: Each fixture drains through a pipe at least as large as the table asks.
+    values:
+      # fixture -> minimum outlet pipe, NPS inches
+      lavatory: 1.25
+      shower: 2
+      water_closet: 3
+    unit: NPS
+    status: ai_extracted
+  - id: "2.5.2.1.(1)(b)"
+    document: qc-plumbing-2020
+    page: 131
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A wet-vented stack serves no more than 2 toilets.
+    status: ai_extracted
+  - id: "2.5.2.1.(1)(d)"
+    document: qc-plumbing-2020
+    page: 131
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: Toilets join a wet-vented stack below every other fixture.
+    status: ai_extracted
+  - id: "2.5.6.3.(1)(a)"
+    document: qc-plumbing-2020
+    page: 134
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A trap arm is at least twice as long as the trap is wide.
+    status: ai_extracted
+  - id: "2.5.6.3.(1)(b)"
+    document: qc-plumbing-2020
+    page: 134
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A trap arm falls no more than its own diameter.
+    status: ai_extracted
+  - id: "2.5.6.3.(1)(c)"
+    document: qc-plumbing-2020
+    page: 134
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A trap arm turns no more than 135 degrees in all.
+    status: ai_extracted
+  - id: "2.5.6.3.(2)"
+    document: qc-plumbing-2020
+    page: 134
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A toilet's trap arm turns no more than 225 degrees in all.
+    status: ai_extracted
+  - id: "2.5.6.3.(3)"
+    document: qc-plumbing-2020
+    page: 134
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A toilet's vent is no more than 1 m down and 3 m across from it.
+    status: ai_extracted
+  - id: "Table 2.5.6.3"
+    document: qc-plumbing-2020
+    page: 135
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A trap arm is no longer than the table allows for its size.
+    values:
+      # trap size, NPS inches -> maximum trap arm, m
+      "1.25": 1.5
+      "1.5": 1.8
+      "2": 2.4
+      "3": 3.6
+      "4": 9.8
+    unit: m
+    status: ai_extracted
+  - id: "2.5.6.4.(1)"
+    document: qc-plumbing-2020
+    page: 135
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A separate vent rises above the fixture's flood level rim.
+    status: ai_extracted
+  - id: "Table 2.5.8.1.-A"
+    document: qc-plumbing-2020
+    page: 137
+    areas: [bathroom, plumbing]
+    check: plumbing
+    text: A wet vent carries no more fixture units than its size allows.
+    values:
+      # stack size, NPS inches -> maximum load, fixture units
+      "1.25": 1
+      "1.5": 2
+      "2": 5
+      "3": 18
+      "4": 120
+    unit: fixture units
+    status: ai_extracted

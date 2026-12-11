@@ -7,6 +7,8 @@ import {
   type HouseAge,
   KNOWLEDGE,
   appliesToHouse,
+  citationUrl,
+  requirementsFor,
   sourceOf,
 } from "../knowledge";
 
@@ -17,7 +19,8 @@ const roomOf = (area: Area): RoomId | undefined =>
   ROOMS.find((room) => room.id === area.module)?.id;
 
 /** "What are we renovating?": every part of the house, and for the chosen one
- * who may do the work, the permit question, the code, hazards and grants. */
+ * who may do the work, the permit question, the code, hazards, grants and the
+ * code rules the app checks. */
 export function AreasSheet({
   onPlan,
   onClose,
@@ -85,6 +88,7 @@ function AreaDetails({
   const room = roomOf(area);
   const askAge = area.facts.some((fact) => fact.builtBefore !== undefined);
   const facts = area.facts.filter((fact) => appliesToHouse(fact, built));
+  const checks = requirementsFor(area.id);
   return (
     <>
       <p>{d(area.summary)}</p>
@@ -131,6 +135,26 @@ function AreaDetails({
           </section>
         );
       })}
+      {checks.length > 0 && (
+        <section className="area-facts facts-checks">
+          <h2>{t.checksTitle}</h2>
+          <ul>
+            {checks.map((req) => (
+              <li key={req.id}>
+                {d(req.text)}{" "}
+                <a
+                  className="citation"
+                  href={citationUrl(req)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {req.id}, {t.page(req.page)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {room ? (
         <button type="button" className="primary" onClick={() => onPlan(room)}>
           {t.planIn3D}
