@@ -50,6 +50,7 @@ export function AreasSheet({
   const area = KNOWLEDGE.areas.find((a) => a.id === chosen);
   const hits = searchAreas(query, d);
   const plans = area ? [] : housePlan();
+  const listed = new Set(plans.map((plan) => plan.area.id));
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
 
   return (
@@ -83,6 +84,7 @@ export function AreasSheet({
                   <strong>{d(a.name)}</strong>
                   {via !== undefined && <span className="area-via">{via}</span>}
                   <span className={`owner owner-${a.owner}`}>{t.owner[a.owner]}</span>
+                  {listed.has(a.id) && <span className="area-listed">{t.inYourList}</span>}
                 </button>
               </li>
             ))}

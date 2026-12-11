@@ -741,6 +741,12 @@ select:focus-visible {
   font: inherit;
 }
 
+.area-listed {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 .area-via {
   font-size: 0.85rem;
   color: var(--muted);
