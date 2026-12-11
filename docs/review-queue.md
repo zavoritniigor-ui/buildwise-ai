@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 308. Checked: 0.
+To check: 309. Checked: 0.
 
 ## Canada Greener Homes Initiative
 
@@ -440,6 +440,14 @@ Third printing, 2026-10-14, `qc-plumbing-2020`
 | [135](https://nrc-publications.canada.ca/eng/view/ft/?id=4931b15f-9344-43b6-a0f3-446b7b25c410&dp=3&dsl=en#page=135) | 2.5.6.4.(1): A separate vent rises above the fixture's flood level rim. | requirements.yaml |
 | [135](https://nrc-publications.canada.ca/eng/view/ft/?id=4931b15f-9344-43b6-a0f3-446b7b25c410&dp=3&dsl=en#page=135) | Table 2.5.6.3: A trap arm is no longer than the table allows for its size. | requirements.yaml |
 | [137](https://nrc-publications.canada.ca/eng/view/ft/?id=4931b15f-9344-43b6-a0f3-446b7b25c410&dp=3&dsl=en#page=137) | Table 2.5.8.1.-A: A wet vent carries no more fixture units than its size allows. | requirements.yaml |
+
+## Residential radon
+
+Gouvernement du Québec, <https://www.quebec.ca/en/homes-and-housing/healthy-living-environment/residential-radon>
+
+| Fact | Kept in |
+| --- | --- |
+| Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab. | areas.yaml |
 
 ## Bâtiment : mise à jour du Code de construction et du Code de sécurité
 
