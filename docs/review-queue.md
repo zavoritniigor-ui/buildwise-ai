@@ -7,7 +7,15 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 318. Checked: 0.
+To check: 319. Checked: 0.
+
+## Fiche technique FT-9.9.10.1 : fenêtres et portes d'évacuation
+
+Association de la construction du Québec, <https://www.acq.org/wp-content/uploads/2021/09/residentiel-fiches-techniques-fenetres-portes-evacuationv2.pdf>
+
+| Fact | Kept in |
+| --- | --- |
+| Quebec's Construction Code asks every bedroom to have at least one outside window or door that people can escape through, unless the home has sprinklers. It opens from inside without a key or tool and leaves a clear opening of at least 0.35 m², with no side under 380 mm. A basement window that opens into a window well needs 760 mm of clear space in front of it; a unit of about 1325 by 760 mm usually gives enough opening, but check the clear opening with the maker. | areas.yaml |
 
 ## Canada Greener Homes Initiative
 
