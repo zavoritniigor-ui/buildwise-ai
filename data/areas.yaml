@@ -180,6 +180,11 @@ references:
     publisher: Gouvernement du Québec
     url: https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/chauffage-mazout
     retrieved_on: 2026-12-11
+  - id: rbq-check-licence
+    title: Check a contractor's licence
+    publisher: Régie du bâtiment du Québec
+    url: https://www.rbq.gouv.qc.ca/vous-etes/citoyen/verifier-la-licence-dun-entrepreneur
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -197,6 +202,11 @@ shared:
     kind: grant
     text: "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months."
     sources: [mtl-renoplex, mtl-renoplex-amounts]
+    status: ai_extracted
+  - &check-licence
+    kind: who
+    text: "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute."
+    sources: [rbq-check-licence]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -339,6 +349,7 @@ areas:
       - *code-plumbing
       - *code-electrical
       - *asbestos-interior
+      - *check-licence
 
   - id: kitchen
     name: Kitchen
@@ -401,6 +412,7 @@ areas:
         text: "LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address."
         sources: [hq-logisvert]
         status: ai_extracted
+      - *check-licence
 
   - id: living-bedroom
     name: Living rooms and bedrooms
@@ -441,6 +453,7 @@ areas:
       - *asbestos-interior
       - *smoke-alarms
       - *co-alarms
+      - *check-licence
 
   - id: basement
     name: Basement
@@ -502,6 +515,7 @@ areas:
         status: ai_extracted
       - *grant-air-sealing
       - *grant-renoplex
+      - *check-licence
 
   - id: attic-roof
     name: Attic and roof
@@ -568,6 +582,7 @@ areas:
         status: ai_extracted
         until: 2027-03-01
       - *grant-air-sealing
+      - *check-licence
 
   - id: exterior-walls
     name: Exterior walls and cladding
@@ -625,6 +640,7 @@ areas:
         sources: [renoclimat-insulation]
         status: ai_extracted
       - *grant-air-sealing
+      - *check-licence
 
   - id: windows-doors
     name: Windows and doors
@@ -687,6 +703,7 @@ areas:
         status: ai_extracted
       - *grant-air-sealing
       - *grant-renoplex
+      - *check-licence
 
   - id: floors
     name: Floors
@@ -717,6 +734,7 @@ areas:
       - *permit-interior
       - *code-building
       - *asbestos-interior
+      - *check-licence
 
   - id: electrical
     name: Electrical
@@ -740,6 +758,7 @@ areas:
       - *asbestos-interior
       - *smoke-alarms
       - *co-alarms
+      - *check-licence
 
   - id: plumbing
     name: Plumbing
@@ -793,6 +812,7 @@ areas:
         sources: [renoclimat-mechanical]
         status: ai_extracted
       - *grant-renoplex
+      - *check-licence
 
   - id: heating-ventilation
     name: Heating, ventilation and air conditioning
@@ -850,6 +870,7 @@ areas:
         text: "Quebec forbids oil heating in new homes, and in an existing building of up to 600 m² and three storeys an oil unit can't be replaced with another fossil-fuel unit. Qualified professionals do all work on oil heating: they take out the old system and the tank to the standards in force and declare the work online, and an undeclared job can bring a fine."
         sources: [qc-oil-heating]
         status: ai_extracted
+      - *check-licence
 
   - id: porches-yard
     name: Porches, steps and yard
@@ -907,3 +928,4 @@ areas:
         text: Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.
         sources: [hq-before-you-dig, hq-digging-myths]
         status: ai_extracted
+      - *check-licence
