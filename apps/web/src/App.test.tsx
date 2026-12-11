@@ -274,6 +274,19 @@ test("the renovation panel finds a part of the house by what the work takes", ()
   expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Ґанок, сходи і двір");
 });
 
+test("counting items of a part of the house makes a list", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+  expect(screen.queryByRole("heading", { name: "Your list" })).toBeNull();
+  fireEvent.change(screen.getByRole("spinbutton", { name: "How many: Shut-off valve" }), {
+    target: { value: "2" },
+  });
+  const list = screen.getByRole("heading", { name: "Your list" }).closest("section");
+  if (!list) throw new Error("no list");
+  expect(within(list).getByText("2 pcs")).toBeDefined();
+});
+
 test("a search that finds nothing says so", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

@@ -175,6 +175,9 @@ const en = {
   estimatePerimeter: "Length along the floor, m",
   areaTotalTitle: "Everything for this part of the house",
   itemsTitle: "Items to buy",
+  itemCountIntro: "Enter how many you need of each, and your list collects them below.",
+  itemCountLabel: (name: string) => `How many: ${name}`,
+  itemListTitle: "Your list",
   inDevelopment: "The material planner for this part of the house is in development.",
   areasNote:
     "Gathered from the linked official pages and not yet checked by a person; check the source before relying on it.",
@@ -344,6 +347,9 @@ const uk: Messages = {
   estimatePerimeter: "Довжина по підлозі, м",
   areaTotalTitle: "Усе разом для цієї частини будинку",
   itemsTitle: "Що купити",
+  itemCountIntro: "Вкажіть, скільки потрібно кожного, і список збереться нижче.",
+  itemCountLabel: (name) => `Скільки: ${name}`,
+  itemListTitle: "Ваш список",
   inDevelopment: "Підбір матеріалів для цієї частини будинку ще в розробці.",
   areasNote:
     "Зібрано з офіційних сторінок за посиланнями й ще не перевірено людиною; перш ніж покладатися, звірте з джерелом.",
@@ -515,6 +521,9 @@ const ru: Messages = {
   estimatePerimeter: "Длина по полу, м",
   areaTotalTitle: "Всё вместе для этой части дома",
   itemsTitle: "Что купить",
+  itemCountIntro: "Укажите, сколько нужно каждого, и список соберётся ниже.",
+  itemCountLabel: (name) => `Сколько: ${name}`,
+  itemListTitle: "Ваш список",
   inDevelopment: "Подбор материалов для этой части дома ещё в разработке.",
   areasNote:
     "Собрано с официальных страниц по ссылкам и ещё не проверено человеком; прежде чем полагаться, сверьте с источником.",
@@ -690,6 +699,9 @@ const fr: Messages = {
   estimatePerimeter: "Longueur au sol, m",
   areaTotalTitle: "Tout pour cette partie de la maison",
   itemsTitle: "À acheter",
+  itemCountIntro: "Indiquez combien il vous en faut, et la liste se forme plus bas.",
+  itemCountLabel: (name) => `Combien : ${name}`,
+  itemListTitle: "Votre liste",
   inDevelopment: "Le choix des matériaux pour cette partie de la maison est en développement.",
   areasNote:
     "Tiré des pages officielles en lien et pas encore vérifié par une personne; vérifiez la source avant de vous y fier.",

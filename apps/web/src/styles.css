@@ -538,6 +538,22 @@ select:focus-visible {
   border-bottom: 1px solid var(--border);
 }
 
+.item-count {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.item-count input {
+  width: 5.5em;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 4px 8px;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
 .purchase-name {
   font-weight: 600;
 }
