@@ -308,6 +308,30 @@ test("what was typed for a part of the house is there on the next visit, until c
   expect(screen.queryByRole("heading", { name: "Your list" })).toBeNull();
 });
 
+test("the layers and the counted items of a part of the house copy together", async () => {
+  const writeText = vi.fn(() => Promise.resolve());
+  Object.defineProperty(navigator, "clipboard", { value: { writeText }, configurable: true });
+  try {
+    renderApp();
+    fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Porches, steps and yard/ }));
+    fireEvent.change(screen.getByRole("spinbutton", { name: "How many: Deck screws" }), {
+      target: { value: "2" },
+    });
+    const everything = { name: "Copy everything for this part of the house" };
+    expect(screen.queryByRole("button", everything)).toBeNull();
+    const deck = screen.getByText("Wood deck on concrete piers").closest("details");
+    if (!deck) throw new Error("no deck build-up");
+    const area = within(deck).getByRole("spinbutton", { name: "Area, m²", hidden: true });
+    fireEvent.change(area, { target: { value: "20" } });
+    fireEvent.click(screen.getByRole("button", everything));
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining("Deck boards"));
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining("- Deck screws: 2 pcs"));
+  } finally {
+    Reflect.deleteProperty(navigator, "clipboard");
+  }
+});
+
 test("a search that finds nothing says so", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

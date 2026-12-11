@@ -11,7 +11,7 @@ export function CopyListButton({ lines }: { lines: readonly PurchaseLine[] }) {
 }
 
 /** Copies a ready list as text; hidden where the browser has no clipboard. */
-export function CopyTextButton({ text }: { text: string }) {
+export function CopyTextButton({ text, label }: { text: string; label?: string }) {
   const { t } = useI18n();
   const [copied, setCopied] = useState(false);
   if (text === "" || typeof navigator === "undefined" || !navigator.clipboard) return null;
@@ -26,7 +26,7 @@ export function CopyTextButton({ text }: { text: string }) {
         );
       }}
     >
-      {copied ? t.listCopied : t.copyList}
+      {copied ? t.listCopied : (label ?? t.copyList)}
     </button>
   );
 }

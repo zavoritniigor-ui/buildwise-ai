@@ -6,7 +6,7 @@ import { BuildupEstimate, NO_MEASURE, isMeasured } from "./BuildupEstimate";
 import { PurchaseLines } from "./PurchaseList";
 import { ItemLine } from "./ItemLine";
 import { CopyTextButton } from "./CopyListButton";
-import { itemsText } from "../purchaseText";
+import { itemsText, purchaseText } from "../purchaseText";
 import { isAmounts, isAnswer, isMeasures, useSavedState } from "../saved";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
@@ -280,6 +280,12 @@ function AreaDetails({
               </ul>
               <CopyTextButton text={itemsText(counted, t, d, language)} />
             </section>
+          )}
+          {sized.length > 0 && counted.length > 0 && (
+            <CopyTextButton
+              label={t.copyEverything}
+              text={`${purchaseText(total, t, d, language)}\n${itemsText(counted, t, d, language)}`}
+            />
           )}
         </section>
       )}
