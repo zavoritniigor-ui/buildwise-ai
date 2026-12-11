@@ -130,14 +130,32 @@ export function houseFacts(
   return [...byText.values()];
 }
 
-/** The whole house's list as text, one block per part of the house. */
+/** The whole house's list as text, one block per part of the house, then the permits and grants given. */
 export function houseText(
   plans: readonly AreaPlan[],
   t: Messages,
   d: (text: string) => string,
   language: string,
   feet = false,
+  facts: readonly HouseFact[] = [],
 ): string {
+  const kinds = [...new Set(facts.map(({ fact }) => fact.kind))];
+  const before = facts.length
+    ? [
+        [
+          `${t.houseBeforeTitle}:`,
+          ...kinds.flatMap((kind) => [
+            `${t.factKinds[kind]}:`,
+            ...facts
+              .filter(({ fact }) => fact.kind === kind)
+              .map(
+                ({ fact, areas }) =>
+                  `- ${areas.map((area) => d(area.name)).join(", ")}: ${d(fact.text)}`,
+              ),
+          ]),
+        ].join("\n"),
+      ]
+    : [];
   const block = (title: string, plan: Omit<AreaPlan, "area">) =>
     [
       `${title}:`,
@@ -147,5 +165,6 @@ export function houseText(
   return [
     ...plans.map((plan) => block(d(plan.area.name), plan)),
     ...(plans.length > 1 ? [block(t.houseTotalTitle, houseTotal(plans))] : []),
+    ...before,
   ].join("\n\n");
 }

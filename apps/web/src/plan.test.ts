@@ -96,3 +96,15 @@ test("permits and grants shared by parts of the list show once, naming each part
 test("no parts in the list give no permits or grants", () => {
   expect(houseFacts([], ["permit", "grant"])).toEqual([]);
 });
+
+test("the house list's text ends with the permits and grants given", () => {
+  localStorage.setItem(savedKey("basement", "counts"), JSON.stringify({ smoke_co_alarm: 2 }));
+  localStorage.setItem(savedKey("attic-roof", "counts"), JSON.stringify({ rafter_vent: 4 }));
+  const plans = housePlan();
+  const facts = houseFacts(plans, ["permit", "grant"]);
+  const text = houseText(plans, MESSAGES.en, (s) => s, "en", false, facts);
+  const at = text.indexOf("Permits and grants for your list:");
+  expect(at).toBeGreaterThan(text.indexOf("All together:"));
+  expect(text.slice(at)).toContain("\nGrants:\n- Basement, Attic and roof: ");
+  expect(houseText(plans, MESSAGES.en, (s) => s, "en")).not.toContain("Permits and grants");
+});
