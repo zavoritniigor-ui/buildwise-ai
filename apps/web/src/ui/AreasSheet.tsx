@@ -32,6 +32,16 @@ const AGES: readonly HouseAge[] = ["unknown", "before1990", "after1990"];
 const roomOf = (area: Area): RoomId | undefined =>
   ROOMS.find((room) => room.id === area.module)?.id;
 
+/** Prints only the house list: the print styles apply while the body carries the class. */
+function printHouseList() {
+  const marked = "print-house-list";
+  document.body.classList.add(marked);
+  window.addEventListener("afterprint", () => document.body.classList.remove(marked), {
+    once: true,
+  });
+  window.print();
+}
+
 /** "What are we renovating?": every part of the house, and for the chosen one
  * who may do the work, the permit question, the code, hazards, grants, what
  * the work takes (build-ups and items, with retailer searches) and the code
@@ -131,7 +141,7 @@ export function AreasSheet({
                 title={t.houseListTitle}
                 text={houseText(plans, t, d, language)}
               />
-              <button type="button" className="link-button" onClick={() => window.print()}>
+              <button type="button" className="link-button" onClick={printHouseList}>
                 {t.printHouseList}
               </button>
               {confirming ? (
