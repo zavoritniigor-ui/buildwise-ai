@@ -5,6 +5,7 @@ import { ROOMS, type RoomId, type SurfaceId, findRoom } from "./house/model";
 import PlanView from "./house/PlanView";
 import { supportsWebGL } from "./house/webgl";
 
+import { AreasSheet } from "./ui/AreasSheet";
 import { CalculatorSheet } from "./ui/CalculatorSheet";
 import { InventorySheet } from "./ui/InventorySheet";
 import { ItemSheet, type Selection } from "./ui/ItemSheet";
@@ -22,6 +23,10 @@ export function App() {
   const [listing, setListing] = useState(false);
   const [xray, setXray] = useState(false);
   const [calculating, setCalculating] = useState(false);
+  /** the "What are we renovating?" panel is open */
+  const [exploring, setExploring] = useState(false);
+  /** another panel covers the room's sheets */
+  const covered = calculating || exploring;
   /** the product picked per slot, shared by every surface and list */
   const [picks, setPicks] = useState<Record<string, string>>({});
   const pick = (slot: string, product: string) => setPicks((p) => ({ ...p, [slot]: product }));
@@ -84,8 +89,22 @@ export function App() {
           <button
             type="button"
             className="calc-button"
+            aria-expanded={exploring}
+            onClick={() => {
+              setExploring((open) => !open);
+              setCalculating(false);
+            }}
+          >
+            {t.areasButton}
+          </button>
+          <button
+            type="button"
+            className="calc-button"
             aria-expanded={calculating}
-            onClick={() => setCalculating((open) => !open)}
+            onClick={() => {
+              setCalculating((open) => !open);
+              setExploring(false);
+            }}
           >
             {t.calculator}
           </button>
@@ -165,7 +184,7 @@ export function App() {
         </div>
       )}
 
-      {listing && !leaf && !calculating && (
+      {listing && !leaf && !covered && (
         <InventorySheet
           rooms={room ? [room] : ROOMS.map((r) => r.id)}
           title={room ? t.roomList : t.houseList}
@@ -177,7 +196,7 @@ export function App() {
         />
       )}
 
-      {room && surface && !calculating && (
+      {room && surface && !covered && (
         <SurfaceSheet
           room={room}
           surface={surface}
@@ -189,8 +208,18 @@ export function App() {
         />
       )}
 
-      {selection && !calculating && (
+      {selection && !covered && (
         <ItemSheet selection={selection} onClose={() => setSelection(null)} />
+      )}
+
+      {exploring && (
+        <AreasSheet
+          onPlan={(next) => {
+            setExploring(false);
+            selectRoom(next);
+          }}
+          onClose={() => setExploring(false)}
+        />
       )}
 
       {calculating && (

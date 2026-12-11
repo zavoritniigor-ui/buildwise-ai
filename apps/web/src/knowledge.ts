@@ -199,8 +199,43 @@ export interface ItemProduct {
   };
 }
 
+export type FactKind = "who" | "permit" | "code" | "hazard" | "grant";
+
+/** Something to know before renovating an area, with the pages it rests on. */
+export interface AreaFact {
+  kind: FactKind;
+  text: string;
+  /** reference or document ids */
+  sources: string[];
+  status: Status;
+  /** shown only for houses built before this year */
+  builtBefore?: number;
+}
+
+/** A part of the house a person can choose to renovate (data/areas.yaml). */
+export interface Area {
+  id: string;
+  name: string;
+  summary: string;
+  /** whether the owner of a single-family house may do the work themselves */
+  owner: "yes" | "partly" | "no";
+  /** the room of the 3D house whose planner covers the area */
+  module?: string;
+  facts: AreaFact[];
+}
+
+/** An official web page a fact was read from. */
+export interface Reference {
+  title: string;
+  publisher: string;
+  url: string;
+  retrievedOn: string;
+}
+
 export interface Knowledge {
   documents: Record<string, { title: string; url: string; version: string }>;
+  references: Record<string, Reference>;
+  areas: Area[];
   conditions: Record<string, Condition>;
   vocabulary: Record<string, Record<string, string>>;
   categories: Record<string, { name: string; rules: RuleSpec[] }>;
@@ -346,4 +381,24 @@ export function swapItems(
 /** The item slots these items offer, in order. */
 export function itemSlotsOf(ids: Iterable<string>, knowledge: Knowledge = KNOWLEDGE): string[] {
   return [...new Set([...ids].flatMap((id) => findItem(id, knowledge)?.slot ?? []))];
+}
+
+/** Where a renovation fact comes from: an official page or a code document. */
+export function sourceOf(
+  id: string,
+  knowledge: Knowledge = KNOWLEDGE,
+): { label: string; url: string } {
+  const reference = knowledge.references[id];
+  if (reference) return { label: reference.publisher, url: reference.url };
+  const document = knowledge.documents[id];
+  if (document) return { label: document.title, url: document.url };
+  throw new Error(`Unknown source ${id}`);
+}
+
+/** When the house was built, as far as the person knows. */
+export type HouseAge = "unknown" | "before1990" | "after1990";
+
+/** Whether a fact applies to a house of the given age; unknown age shows every fact. */
+export function appliesToHouse(fact: AreaFact, built: HouseAge): boolean {
+  return fact.builtBefore === undefined || built !== "after1990" || fact.builtBefore > 1990;
 }

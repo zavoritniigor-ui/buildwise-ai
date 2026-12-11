@@ -219,3 +219,55 @@ test("the calculator offers products for each slot and follows the pick", async 
       .getAttribute("href"),
   ).toBe("https://www.rona.ca/en/search?q=Sico%20Evolution%20semi%20gloss");
 });
+
+test("the renovation panel lists every part of the house", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  const sheet = screen.getByRole("complementary");
+  const names = within(sheet)
+    .getAllByRole("listitem")
+    .map((item) => item.querySelector("strong")?.textContent);
+  expect(names).toHaveLength(12);
+  expect(names[0]).toBe("Bathroom");
+  expect(names).toContain("Electrical");
+});
+
+test("electrical work is marked for a licensed contractor", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Electrical/ }));
+  const sheet = screen.getByRole("complementary");
+  expect(within(sheet).getByRole("heading", { level: 1 }).textContent).toBe("Electrical");
+  expect(within(sheet).getAllByText("Licensed contractor only").length).toBeGreaterThan(0);
+  expect(within(sheet).getByText(/in development/)).toBeDefined();
+});
+
+test("the asbestos warning goes away for a house built in 1990 or later", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Floors/ }));
+  expect(screen.queryByRole("heading", { name: "Before you start" })).not.toBeNull();
+  fireEvent.change(screen.getByRole("combobox", { name: "When was the house built?" }), {
+    target: { value: "after1990" },
+  });
+  expect(screen.queryByRole("heading", { name: "Before you start" })).toBeNull();
+});
+
+test("the bathroom opens its 3D planner", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Bathroom/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Plan it in 3D" }));
+  expect(screen.queryByRole("complementary")).toBeNull();
+  expect(screen.getByRole("status").textContent).toBe(
+    "Click the floor, the walls, the shower or anything in the room",
+  );
+});
+
+test("the renovation panel speaks Ukrainian", () => {
+  renderApp("uk");
+  fireEvent.click(screen.getByRole("button", { name: "Що ремонтуємо?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Підвал/ }));
+  expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Підвал");
+  expect(screen.getByRole("heading", { name: "Гранти" })).toBeDefined();
+});

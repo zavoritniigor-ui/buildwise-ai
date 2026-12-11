@@ -707,3 +707,99 @@ select:focus-visible {
 .calc-wide {
   margin-top: 6px;
 }
+
+.topbar-actions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.area-list {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.area-list button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 9px 12px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.area-list button:hover {
+  border-color: var(--accent);
+}
+
+.owner {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.owner-yes {
+  color: var(--accent);
+}
+
+.owner-partly {
+  color: #a8650c;
+}
+
+.owner-no {
+  color: #b23a3a;
+}
+
+.area-facts h2 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin: 14px 0 4px;
+}
+
+.area-facts ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.area-facts li {
+  margin: 4px 0;
+}
+
+.area-facts .citation {
+  font-size: 0.8rem;
+  margin-right: 6px;
+}
+
+.facts-hazard {
+  border-left: 3px solid #b23a3a;
+  padding-left: 10px;
+}
+
+.house-age {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.link-button {
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+  padding: 8px 0 0;
+}

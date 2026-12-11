@@ -8,6 +8,15 @@ Technical facts about materials, taken from manufacturers' official documents.
 - Allowed values and the labels of job conditions come from `vocabulary.yaml`.
 - `manufacturer.brand` is the name shoppers search for in stores.
 
+## Parts of the house
+
+`areas.yaml` lists the parts of a house a person can choose to renovate. For
+each it keeps who may do the work, the Montreal permit question, the parts of
+the Quebec Construction Code that govern it, hazards and grants. Every fact
+cites the official page it was read from (`references`) or a code document in
+`catalog/`, as a short summary in our own words. These facts follow the same
+review as the catalogue: they stay `ai_extracted` until a person checks them.
+
 ## Review
 
 Facts start as `ai_extracted` and have no effect on compatibility verdicts.

@@ -1,0 +1,308 @@
+# The parts of a house a person can choose to renovate, and what to know
+# before starting each one: who may do the work, the Montreal permit question,
+# the parts of the Quebec Construction Code that govern it, hazards and grants.
+#
+# Every fact cites the official pages it was read from (`references` below, or
+# a building-code document in data/catalog/). Texts are short summaries in our
+# own words; no code text is copied. Facts gathered by an AI from those pages
+# stay `ai_extracted` until a person checks them against the source.
+#
+# `module` names the room of the 3D house whose planner covers the area; areas
+# without one are listed with their rules while their planner is built.
+# `built_before` limits a fact to houses built before that year.
+
+references:
+  - id: rbq-own-house
+    title: Work you can do yourself
+    publisher: Régie du bâtiment du Québec
+    url: https://www.rbq.gouv.qc.ca/en/you-are/citizen/renovation-work/work-you-can-do-yourself
+    retrieved_on: 2026-12-11
+  - id: caa-licences
+    title: "Rénovation : licences et certificats de compétence requis"
+    publisher: CAA-Québec
+    url: https://www.caaquebec.com/fr/conseils/renover/renovation-licences-et-certificats-de-competence-requis
+    retrieved_on: 2026-12-11
+  - id: rbq-building-2025
+    title: "Bâtiment : mise à jour du Code de construction et du Code de sécurité"
+    publisher: Régie du bâtiment du Québec
+    url: https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2025-04-02-communique-batiment-mise-a-jour-du-code-de-construction-et-du-code-de-securite/
+    retrieved_on: 2026-12-11
+  - id: rbq-transition-2026
+    title: Prolongation de la période transitoire en bâtiment et en électricité
+    publisher: Régie du bâtiment du Québec
+    url: https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2026-08-26-prolongation-de-la-periode-transitoire-en-batiment-et-en-electricite-reglements-publies-pour-entree-en-vigueur/
+    retrieved_on: 2026-12-11
+  - id: rbq-part11
+    title: Efficacité énergétique
+    publisher: Régie du bâtiment du Québec
+    url: https://www.rbq.gouv.qc.ca/domaines-dintervention/batiment/la-reglementation/chapitre-batiment-du-code-de-construction/efficacite-energetique
+    retrieved_on: 2026-12-11
+  - id: rbq-electricity-2026
+    title: "Électricité : mise à jour du Code de construction et du Code de sécurité"
+    publisher: Régie du bâtiment du Québec
+    url: https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2026-03-12-communique-reglementation-en-electricite-mise-a-jour-du-code-de-construction-et-du-code-de-securite/
+    retrieved_on: 2026-12-11
+  - id: mtl-interior
+    title: Renovate the interior of a building
+    publisher: Ville de Montréal
+    url: https://montreal.ca/en/how-to/renovate-interior-building
+    retrieved_on: 2026-12-11
+  - id: qc-asbestos
+    title: Prévenir les effets de l'amiante sur la santé
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/sante/conseils-et-prevention/sante-et-environnement/prevenir-les-effets-amiante-sur-la-sante
+    retrieved_on: 2026-12-11
+  - id: renoclimat-insulation
+    title: "Rénoclimat : subvention pour l'isolation"
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-isolation
+    retrieved_on: 2026-12-11
+  - id: qc-halocarbons
+    title: Halocarbons, frequently asked questions
+    publisher: Ministère de l'Environnement du Québec
+    url: https://www.environnement.gouv.qc.ca/air/halocarbures/faq-en.htm
+    retrieved_on: 2026-12-11
+
+# Texts that several areas share are written once here and reused by anchor.
+shared:
+  - &who-yourself
+    kind: who
+    text: You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.
+    sources: [rbq-own-house]
+    status: ai_extracted
+  - &who-electrical
+    kind: who
+    text: Electrical work must be done by a contractor holding the right licence, even on your own house.
+    sources: [rbq-own-house, caa-licences]
+    status: ai_extracted
+  - &who-gas
+    kind: who
+    text: Gas appliances and piping must be installed by a contractor holding the right licence.
+    sources: [rbq-own-house]
+    status: ai_extracted
+  - &permit-interior
+    kind: permit
+    text: "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use."
+    sources: [mtl-interior]
+    status: ai_extracted
+  - &permit-trades
+    kind: permit
+    text: Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.
+    sources: [mtl-interior]
+    status: ai_extracted
+  - &permit-exterior
+    kind: permit
+    text: So far only Montreal's interior renovation rules are checked here, and each borough words its rules differently; ask your borough about exterior work before starting.
+    sources: [mtl-interior]
+    status: ai_extracted
+  - &code-building
+    kind: code
+    text: Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.
+    sources: [rbq-building-2025, rbq-transition-2026]
+    status: ai_extracted
+  - &code-energy
+    kind: code
+    text: Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.
+    sources: [rbq-part11]
+    status: ai_extracted
+  - &code-plumbing
+    kind: code
+    text: Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.
+    sources: [qc-plumbing-2020]
+    status: ai_extracted
+  - &code-electrical
+    kind: code
+    text: Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.
+    sources: [rbq-electricity-2026, rbq-transition-2026]
+    status: ai_extracted
+  - &asbestos-interior
+    kind: hazard
+    text: Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.
+    sources: [qc-asbestos]
+    status: ai_extracted
+    built_before: 1990
+  - &asbestos-exterior
+    kind: hazard
+    text: Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.
+    sources: [qc-asbestos]
+    status: ai_extracted
+    built_before: 1990
+  - &grant-renoclimat
+    kind: grant
+    text: Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.
+    sources: [renoclimat-insulation]
+    status: ai_extracted
+
+areas:
+  - id: bathroom
+    name: Bathroom
+    summary: Tile, waterproofing, the shower, fixtures, the fan and lighting.
+    owner: partly
+    module: bathroom
+    facts:
+      - *who-yourself
+      - *who-electrical
+      - *permit-interior
+      - *permit-trades
+      - *code-building
+      - *code-plumbing
+      - *code-electrical
+      - *asbestos-interior
+
+  - id: kitchen
+    name: Kitchen
+    summary: Cabinets, counters, the backsplash, the sink, the range hood and flooring.
+    owner: partly
+    facts:
+      - *who-yourself
+      - *who-electrical
+      - *who-gas
+      - *permit-interior
+      - *permit-trades
+      - *code-building
+      - *code-plumbing
+      - *code-electrical
+      - *asbestos-interior
+
+  - id: living-bedroom
+    name: Living rooms and bedrooms
+    summary: Walls, ceilings, flooring, trim and paint.
+    owner: partly
+    facts:
+      - *who-yourself
+      - *who-electrical
+      - *permit-interior
+      - *code-building
+      - *code-electrical
+      - *asbestos-interior
+
+  - id: basement
+    name: Basement
+    summary: Foundation wall and slab insulation, framing, finishes and drainage.
+    owner: partly
+    facts:
+      - *who-yourself
+      - *who-electrical
+      - *permit-interior
+      - *permit-trades
+      - *code-building
+      - *code-energy
+      - *code-plumbing
+      - *code-electrical
+      - *asbestos-interior
+      - *grant-renoclimat
+      - kind: grant
+        text: "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated)."
+        sources: [renoclimat-insulation]
+        status: ai_extracted
+
+  - id: attic-roof
+    name: Attic and roof
+    summary: Attic insulation and ventilation, the roof deck, roofing and flashing.
+    owner: "yes"
+    facts:
+      - *who-yourself
+      - *permit-exterior
+      - *code-building
+      - *code-energy
+      - kind: hazard
+        text: Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.
+        sources: [qc-asbestos]
+        status: ai_extracted
+        built_before: 1990
+      - *asbestos-exterior
+      - *grant-renoclimat
+      - kind: grant
+        text: "Rénoclimat range for attic or roof insulation: $50 to $1,500."
+        sources: [renoclimat-insulation]
+        status: ai_extracted
+
+  - id: exterior-walls
+    name: Exterior walls and cladding
+    summary: Wall insulation, the air barrier, the rainscreen, cladding and flashing.
+    owner: "yes"
+    facts:
+      - *who-yourself
+      - *permit-exterior
+      - *code-building
+      - *code-energy
+      - *asbestos-exterior
+      - *grant-renoclimat
+      - kind: grant
+        text: "Rénoclimat range for exterior wall insulation: $450 to $3,750."
+        sources: [renoclimat-insulation]
+        status: ai_extracted
+
+  - id: windows-doors
+    name: Windows and doors
+    summary: Replacing windows and exterior doors, their installation and trim.
+    owner: "yes"
+    facts:
+      - *who-yourself
+      - *permit-exterior
+      - *code-building
+      - *code-energy
+      - *asbestos-exterior
+
+  - id: floors
+    name: Floors
+    summary: Subfloor levelling, underlayment and floor coverings in any room.
+    owner: "yes"
+    facts:
+      - *who-yourself
+      - *permit-interior
+      - *code-building
+      - *asbestos-interior
+
+  - id: electrical
+    name: Electrical
+    summary: Circuits, outlets, lighting, the panel and smoke alarms.
+    owner: "no"
+    facts:
+      - *who-electrical
+      - *permit-trades
+      - *code-electrical
+      - *asbestos-interior
+
+  - id: plumbing
+    name: Plumbing
+    summary: Drain, waste and vent piping, water supply and fixtures.
+    owner: "yes"
+    facts:
+      - kind: who
+        text: RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.
+        sources: [rbq-own-house, caa-licences]
+        status: ai_extracted
+      - *permit-trades
+      - *code-plumbing
+      - *asbestos-interior
+
+  - id: heating-ventilation
+    name: Heating, ventilation and air conditioning
+    summary: Heat pumps, furnaces, air exchangers and ductwork.
+    owner: partly
+    facts:
+      - *who-yourself
+      - kind: who
+        text: Refrigerant is sold only to holders of the environmental qualification attestation, so charging, line sets and repairs of a heat pump go to a qualified technician.
+        sources: [qc-halocarbons]
+        status: ai_extracted
+      - *who-electrical
+      - *who-gas
+      - *permit-trades
+      - *code-building
+      - *code-electrical
+      - kind: code
+        text: Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.
+        sources: [qc-halocarbons]
+        status: ai_extracted
+      - *asbestos-interior
+
+  - id: porches-yard
+    name: Porches, steps and yard
+    summary: Porches, balconies, exterior steps, guards and concrete repairs.
+    owner: "yes"
+    facts:
+      - *who-yourself
+      - *permit-exterior
+      - *code-building

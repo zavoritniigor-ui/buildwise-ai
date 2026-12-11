@@ -244,6 +244,28 @@ def _buildup(buildup: schema.Buildup) -> Json:
     }
 
 
+def _area(area: schema.Area) -> Json:
+    facts: list[Json] = []
+    for fact in area.facts:
+        out: dict[str, Json] = {
+            "kind": fact.kind,
+            "text": fact.text,
+            "sources": list(fact.sources),
+            "status": fact.status.value,
+        }
+        if fact.built_before is not None:
+            out["builtBefore"] = fact.built_before
+        facts.append(out)
+    return {
+        "id": area.id,
+        "name": area.name,
+        "summary": area.summary,
+        "owner": area.owner,
+        **({"module": area.module} if area.module is not None else {}),
+        "facts": facts,
+    }
+
+
 def _outcome(attributes: Attributes, job: dict[str, str | Decimal], rules: Sequence[Rule]) -> Json:
     result = assess(attributes, job, rules)
     return {"verdict": result.verdict.value, "missing": list(result.missing_conditions)}
@@ -397,6 +419,14 @@ def snapshot(data_dir: Path) -> Json:
             if next(i for i in items.items if i.id == item_id).slot != item_product.slot:
                 raise ValueError(f"item {item_id!r} must name slot {item_product.slot!r}")
 
+    areas = schema.load_areas(data_dir)
+    known_sources = {r.id for r in areas.references} | documents.keys()
+    for area in areas.areas:
+        for fact in area.facts:
+            for cited in fact.sources:
+                if cited not in known_sources:
+                    raise ValueError(f"area {area.id!r} cites unknown source {cited!r}")
+
     return {
         "documents": documents,
         "conditions": dict(sorted(conditions.items())),
@@ -444,6 +474,16 @@ def snapshot(data_dir: Path) -> Json:
             for manufacturer, f in families
         ],
         "scenarios": scenarios,
+        "references": {
+            r.id: {
+                "title": r.title,
+                "publisher": r.publisher,
+                "url": str(r.url),
+                "retrievedOn": r.retrieved_on.isoformat(),
+            }
+            for r in areas.references
+        },
+        "areas": [_area(a) for a in areas.areas],
         "buildups": [_buildup(b) for b in buildups.buildups],
         "surfaceBuildups": {
             room: {surface: list(offered) for surface, offered in sorted(surfaces.items())}
@@ -519,6 +559,11 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
     for thing in _list(snap["items"]):
         add(_dict(thing)["name"])
         add(_dict(thing)["summary"])
+    for area in _list(snap["areas"]):
+        add(_dict(area)["name"])
+        add(_dict(area)["summary"])
+        for fact in _list(_dict(area)["facts"]):
+            add(_dict(fact)["text"])
     for scenario in _list(snap["scenarios"]):
         add(_dict(scenario)["title"])
         for case in _list(_dict(scenario)["cases"]):
