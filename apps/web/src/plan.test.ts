@@ -57,7 +57,7 @@ test("the same item and material from two parts of the house are added up", () =
   const total = houseTotal(plans);
   const alarms = total.counted.find(([item]) => item.id === "smoke_co_alarm");
   expect(alarms?.[1]).toBe(3);
-  expect(total.counted.map(([item]) => item.id)).toEqual(["smoke_co_alarm", "baseboard"]);
+  expect(total.counted.map(([item]) => item.id)).toEqual(["baseboard", "smoke_co_alarm"]);
   const one = plans
     .flatMap((plan) => plan.lines)
     .filter((line) => line.name === total.lines[0]?.name);
