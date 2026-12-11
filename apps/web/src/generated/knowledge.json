@@ -4996,7 +4996,10 @@
       "summary": "Attic insulation and ventilation, the roof deck, roofing and flashing.",
       "owner": "yes",
       "materials": {
-        "buildups": [],
+        "buildups": [
+          "attic-floor-loose-fill",
+          "asphalt-roof"
+        ],
         "items": [
           "loose_fill_insulation",
           "rafter_vent",
@@ -5087,7 +5090,9 @@
       "summary": "Wall insulation, the air barrier, the rainscreen, cladding and flashing.",
       "owner": "yes",
       "materials": {
-        "buildups": [],
+        "buildups": [
+          "exterior-wall-rainscreen"
+        ],
         "items": [
           "exterior_insulation_board",
           "housewrap",
@@ -8081,6 +8086,143 @@
           }
         }
       ]
+    },
+    {
+      "id": "attic-floor-loose-fill",
+      "title": "Insulated attic floor",
+      "summary": "Seal the air leaks from the rooms below, keep the soffit vents open with baffles, then blow loose-fill insulation over the ceiling joists to the depth its bag gives for the R-value you want.",
+      "layers": [
+        {
+          "role": "structure",
+          "label": "Ceiling joists"
+        },
+        {
+          "role": "membrane",
+          "label": "Air sealing around lights, pipes, wires and the hatch"
+        },
+        {
+          "role": "insulation",
+          "label": "Rafter vent baffles over the soffits, one per rafter bay"
+        },
+        {
+          "role": "insulation",
+          "label": "Loose-fill insulation over and between the joists",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0,
+            "basis": "geometry",
+            "search": "blown in attic insulation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "asphalt-roof",
+      "title": "Asphalt shingle roof",
+      "summary": "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.",
+      "layers": [
+        {
+          "role": "structure",
+          "label": "Rafters or trusses"
+        },
+        {
+          "role": "substrate",
+          "label": "Roof deck, plywood or OSB panels",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "roof sheathing plywood",
+            "package": {
+              "size": 2.97,
+              "kind": "sheet"
+            }
+          }
+        },
+        {
+          "role": "membrane",
+          "label": "Ice and water membrane at the eaves, the valleys and around chimneys"
+        },
+        {
+          "role": "underlayment",
+          "label": "Synthetic underlayment over the rest of the deck",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "synthetic roofing underlayment"
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Asphalt shingles, with drip edge, step flashing and ridge vent",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "asphalt shingles"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exterior-wall-rainscreen",
+      "title": "Exterior wall with a rainscreen",
+      "summary": "Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.",
+      "layers": [
+        {
+          "role": "structure",
+          "label": "Wood studs with sheathing"
+        },
+        {
+          "role": "membrane",
+          "label": "Housewrap, lapped upper over lower, seams taped",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "house wrap"
+          }
+        },
+        {
+          "role": "structure",
+          "label": "Vertical furring strips over the studs, 400 mm apart",
+          "quantity": {
+            "per": "area",
+            "amount": 2.5,
+            "unit": "m",
+            "waste": 0.1,
+            "basis": "estimate",
+            "search": "furring strip"
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Vinyl or fibre cement siding",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "siding"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Flashing over windows and doors, exterior sealant at the joints"
+        }
+      ]
     }
   ],
   "surfaceBuildups": {
@@ -9840,6 +9982,7 @@
       "ABS sanitary tee": "Санітарний трійник ABS",
       "Acoustic sealant": "Акустичний герметик",
       "Acoustic underlayment": "Акустична підкладка",
+      "Air sealing around lights, pipes, wires and the hatch": "Герметизація навколо світильників, труб, дротів і люка",
       "Alkali-resistant joint tape, 50 mm": "Лугостійка стрічка для швів, 50 мм",
       "Allowed floor framing": "Дозволені несучі елементи підлоги",
       "Allowed floor waterproofing": "Дозволена гідроізоляція підлоги",
@@ -9856,7 +9999,9 @@
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Через негерметичний люк багато теплого повітря йде на горище; ущільни його край і утепли кришку зверху.",
       "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Азбест може бути в азбестоцементній обшивці, штукатурці, софітах, герметику вікон і старому руберойді чи гонті. Здайте їх на аналіз перед демонтажем, а якщо азбест знайдуть, не робіть цю роботу самі.",
       "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.": "Азбест може бути в старій плитці для підлоги, її клеї, шпаклівці для швів, фактурному покритті стелі та ізоляції труб. Перед різанням чи шліфуванням здайте підозрілі матеріали на аналіз, а якщо азбест знайдуть, не робіть цю роботу самі.",
+      "Asphalt shingle roof": "Дах із бітумної черепиці",
       "Asphalt shingles": "Бітумна черепиця",
+      "Asphalt shingles, with drip edge, step flashing and ridge vent": "Бітумна черепиця з карнизною планкою, примикальними відливами й вентиляцією гребеня",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизі вона йде під підпокрівельний килим, а на фронтонах — поверх нього.",
       "Attached directly to the waste line with solvent cement.": "Приєднується прямо до каналізації на клей для труб.",
       "Attic and roof": "Горище і дах",
@@ -9903,6 +10048,7 @@
       "Canadian option, maximum joist spacing": "Канадський варіант, найбільший крок лаг",
       "Canadian option, minimum subfloor thickness": "Канадський варіант, найменша товщина основи",
       "Canadian option, subfloor at least 16 mm.": "Канадський варіант: основа щонайменше 16 мм.",
+      "Ceiling joists": "Балки стелі",
       "Ceiling joists or strapping": "Балки перекриття чи обрешітка",
       "Ceiling light fixture": "Стельовий світильник",
       "Cement backer unit": "Цементна плита",
@@ -9997,12 +10143,14 @@
       "Exterior insulation board": "Зовнішня теплоізоляційна плита",
       "Exterior sealant": "Фасадний герметик",
       "Exterior wall": "Зовнішня стіна",
+      "Exterior wall with a rainscreen": "Зовнішня стіна з вентильованим зазором",
       "Exterior walls and cladding": "Зовнішні стіни й фасад",
       "Fiber-cement backerboard": "Фіброцементна плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армована волокном вологостійка гіпсова плита",
       "Fibre cement siding": "Фіброцементний сайдинг",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заповни кожен отвір цвяхами, які вказав виробник опори; шурупи для терас їх не замінюють.",
       "Fix it into studs or with anchors rated for pulling loads.": "Кріпіть до стійок або дюбелями, розрахованими на навантаження на виривання.",
+      "Flashing over windows and doors, exterior sealant at the joints": "Відливи над вікнами й дверима, фасадний герметик у стиках",
       "Floating vinyl plank flooring": "Плаваюча вінілова підлога",
       "Flood test required": "Потрібне випробування заливанням водою",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Ділянки підлоги, на які потрапляє вода, потребують KERDI або мембрани з родини DITRA.",
@@ -10044,11 +10192,15 @@
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальне підключення до труби збоку від трапа",
       "Horizontal pipes are supported often enough for their material.": "Горизонтальні труби мають опори досить часто для свого матеріалу.",
       "Housewrap": "Вітрозахисна мембрана",
+      "Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Вітрозахисна мембрана поверх обшивки, вертикальні рейки, що лишають дренований повітряний зазор, потім сайдинг, з відливами над кожним вікном і дверима.",
       "Housewrap tape": "Стрічка для вітрозахисної мембрани",
+      "Housewrap, lapped upper over lower, seams taped": "Вітрозахисна мембрана, верхній ряд на нижній, шви проклеєні",
       "How the panel is mounted": "Як кріпиться плита",
       "How the waste pipe reaches the drain": "Як каналізаційна труба підходить до трапа",
       "Ice and water membrane": "Самоклейна мембрана від льоду й води",
+      "Ice and water membrane at the eaves, the valleys and around chimneys": "Мембрана від льоду й води на карнизах, у ендовах і навколо димарів",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "У Квебеку вентилятор має проганяти щонайменше 25 л/с (53 cfm) через свій повітровід, вмикатися вручну в цій кімнаті й бути не гучнішим за 3,5 сона (HVI); виводьте повітровід назовні, ніколи не на горище.",
+      "Insulated attic floor": "Утеплене перекриття горища",
       "Insulated basement wall": "Утеплена стіна підвалу",
       "Insulated flexible duct, 3 in": "Утеплений гнучкий повітровід, 3 дюйми",
       "Insulated flexible duct, 4 in": "Утеплений гнучкий повітровід, 4 дюйми",
@@ -10090,6 +10242,7 @@
       "Liquid waterproofing membrane, rolled on": "Рідка гідроізоляційна мембрана, наноситься валиком",
       "Living rooms and bedrooms": "Житлові кімнати й спальні",
       "Loose-fill attic insulation": "Задувний утеплювач для горища",
+      "Loose-fill insulation over and between the joists": "Задувний утеплювач між балками й поверх них",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -10202,6 +10355,8 @@
       "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Будівельний кодекс Квебеку, розділ I (Будівля), чинний з 17 квітня 2025 року; роботи, розпочаті до 17 жовтня 2027 року, ще можуть іти за попередньою редакцією.",
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "RBQ дозволяє власнику односімейного будинку робити цю роботу без ліцензії, але CAA-Québec описує випадок сантехніки вужче; перед заміною труб уточніть у RBQ.",
       "Rafter vent baffle": "Вентиляційний короб між кроквами",
+      "Rafter vent baffles over the soffits, one per rafter bay": "Вентиляційні короби над карнизом, по одному в кожен проміжок між кроквами",
+      "Rafters or trusses": "Крокви або ферми",
       "Rain shower head": "Тропічна душова лійка",
       "Raising the tray around a drain or adaptor": "Підняття піддона навколо трапа чи перехідника",
       "Range hood": "Витяжка",
@@ -10218,6 +10373,7 @@
       "Rigid foam board on the concrete, joints taped": "Жорсткі пінопластові плити на бетоні, шви проклеєні",
       "Rigid foam insulation board": "Жорстка пінопластова теплоізоляційна плита",
       "Riser clamp": "Хомут для стояка",
+      "Roof deck, plywood or OSB panels": "Настил даху з фанери чи OSB",
       "Roof vent": "Покрівельний вентиляційний вихід",
       "Roof vent flashing": "Покрівельний прохідний елемент",
       "Roofing nails": "Покрівельні цвяхи",
@@ -10251,6 +10407,7 @@
       "Screwed to wood or metal studs at 406 mm (16 in) on centre": "На шурупах до дерев'яних чи металевих стійок через 406 мм (16 дюймів) по осях",
       "Screwed to wood or metal studs at 610 mm (24 in) on centre": "На шурупах до дерев'яних чи металевих стійок через 610 мм (24 дюйми) по осях",
       "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value.": "Перед задуванням закрий щілини, через які повітря йде з кімнат унизу; на мішку написано, скільки мішків дають потрібне значення R.",
+      "Seal the air leaks from the rooms below, keep the soffit vents open with baffles, then blow loose-fill insulation over the ceiling joists to the depth its bag gives for the R-value you want.": "Закрий щілини, через які повітря йде з кімнат унизу, залиш вентиляцію карниза відкритою за допомогою коробів, потім задуй утеплювач поверх балок стелі на глибину, яку мішок вказує для потрібного значення R.",
       "Sealing tape folded up the walls at the floor joints": "Ущільнювальна стрічка, загнута на стіни в місцях стику з підлогою",
       "Sealing tape over every seam (rolls are 1 m wide)": "Ущільнювальна стрічка на кожен шов (рулони шириною 1 м)",
       "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later.": "Герметизує напуски пароізоляції й щілини навколо коробок і труб; він лишається м'яким, тож стики згодом не розходяться.",
@@ -10303,6 +10460,7 @@
       "Substrate": "Основа",
       "Sump pump": "Дренажний насос",
       "Synthetic roofing underlayment": "Синтетичний підпокрівельний килим",
+      "Synthetic underlayment over the rest of the deck": "Синтетичний підпокрівельний килим на решті настилу",
       "Takes the standard KERDI-DRAIN grates.": "Підходять стандартні решітки KERDI-DRAIN.",
       "The 488 mm detail needs a thicker subfloor": "Варіант для 488 мм потребує товстішої основи",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Піддони T, TS і TT розраховані на трап KERDI-DRAIN.",
@@ -10328,6 +10486,7 @@
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "Вихід повинен мати зворотний клапан, бути щонайменше на 100 мм над землею і за 1,8 м від повітрозабірників і вентильованих софітів.",
       "The panel may only be used where the manufacturer allows it.": "Плиту можна застосовувати лише там, де дозволяє виробник.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Плита має бути достатньо товстою для способу монтажу. Дозволені способи визначено з товщини кожної плити.",
+      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Настил даху, вкритий самоклейною мембраною там, де утворюються крижані затори, синтетичним підпокрівельним килимом деінде, потім бітумною черепицею. Кількості — на квадратний метр схилу даху, а не підлоги.",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "Основа душової — піддон KERDI-SHOWER або стяжка.",
       "The shower base must be a KERDI-SHOWER tray.": "Основа душової — піддон KERDI-SHOWER.",
       "The subfloor must be plywood or OSB.": "Основа має бути з фанери або OSB.",
@@ -10382,6 +10541,8 @@
       "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic.": "Вентиляції біля гребеня потрібен приплив через карниз; без нього повітря горищем не рухається.",
       "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "Вермикулітовий утеплювач на горищі може містити азбест; не чіпайте його і здайте на аналіз.",
       "Vertical connection to a waste pipe below the drain": "Вертикальне підключення до труби під трапом",
+      "Vertical furring strips over the studs, 400 mm apart": "Вертикальні рейки обрешітки по стійках, через 400 мм",
+      "Vinyl or fibre cement siding": "Вініловий або фіброцементний сайдинг",
       "Vinyl siding": "Вініловий сайдинг",
       "Wait before the water test": "Очікування перед випробуванням водою",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утеплення стін, повітрозахисний шар, вентильований зазор, облицювання і фартухи.",
@@ -10408,6 +10569,7 @@
       "Wood floor": "Дерев'яна підлога",
       "Wood or metal studs": "Дерев'яні чи металеві стійки",
       "Wood or metal studs, 400 mm apart": "Дерев'яні чи металеві стійки, крок 400 мм",
+      "Wood studs with sheathing": "Дерев'яні стійки з обшивкою",
       "Yes": "Так",
       "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Цю роботу можна робити самому у власному односімейному будинку; найнятий підрядник має мати ліцензію RBQ."
     },
@@ -10466,6 +10628,7 @@
       "ABS sanitary tee": "Санитарный тройник ABS",
       "Acoustic sealant": "Акустический герметик",
       "Acoustic underlayment": "Акустическая подложка",
+      "Air sealing around lights, pipes, wires and the hatch": "Герметизация вокруг светильников, труб, проводов и люка",
       "Alkali-resistant joint tape, 50 mm": "Щелочестойкая лента для швов, 50 мм",
       "Allowed floor framing": "Допустимые несущие элементы пола",
       "Allowed floor waterproofing": "Допустимая гидроизоляция пола",
@@ -10482,7 +10645,9 @@
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Через негерметичный люк много тёплого воздуха уходит на чердак; уплотни его край и утепли крышку сверху.",
       "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Асбест может быть в асбестоцементной обшивке, штукатурке, софитах, герметике окон и старом рубероиде или гонте. Сдайте их на анализ перед демонтажем, а если асбест найдут, не делайте эту работу сами.",
       "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.": "Асбест может быть в старой напольной плитке, её клее, шпаклёвке для швов, фактурном покрытии потолка и изоляции труб. Перед резкой или шлифовкой сдайте подозрительные материалы на анализ, а если асбест найдут, не делайте эту работу сами.",
+      "Asphalt shingle roof": "Крыша из битумной черепицы",
       "Asphalt shingles": "Битумная черепица",
+      "Asphalt shingles, with drip edge, step flashing and ridge vent": "Битумная черепица с карнизной планкой, примыкающими отливами и вентиляцией конька",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизе она идёт под подкровельный ковёр, а на фронтонах — поверх него.",
       "Attached directly to the waste line with solvent cement.": "Присоединяется прямо к канализации на клей для труб.",
       "Attic and roof": "Чердак и крыша",
@@ -10529,6 +10694,7 @@
       "Canadian option, maximum joist spacing": "Канадский вариант, наибольший шаг лаг",
       "Canadian option, minimum subfloor thickness": "Канадский вариант, наименьшая толщина основания",
       "Canadian option, subfloor at least 16 mm.": "Канадский вариант: основание не менее 16 мм.",
+      "Ceiling joists": "Балки потолка",
       "Ceiling joists or strapping": "Балки перекрытия или обрешётка",
       "Ceiling light fixture": "Потолочный светильник",
       "Cement backer unit": "Цементная плита",
@@ -10623,12 +10789,14 @@
       "Exterior insulation board": "Наружная теплоизоляционная плита",
       "Exterior sealant": "Фасадный герметик",
       "Exterior wall": "Наружная стена",
+      "Exterior wall with a rainscreen": "Наружная стена с вентилируемым зазором",
       "Exterior walls and cladding": "Наружные стены и фасад",
       "Fiber-cement backerboard": "Фиброцементная плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армированная волокном влагостойкая гипсовая плита",
       "Fibre cement siding": "Фиброцементный сайдинг",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заполни каждое отверстие гвоздями, которые указал производитель опоры; шурупы для террас их не заменяют.",
       "Fix it into studs or with anchors rated for pulling loads.": "Крепите к стойкам или дюбелями, рассчитанными на нагрузку на вырыв.",
+      "Flashing over windows and doors, exterior sealant at the joints": "Отливы над окнами и дверями, фасадный герметик в стыках",
       "Floating vinyl plank flooring": "Плавающий виниловый пол",
       "Flood test required": "Требуется испытание заливом водой",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Участки пола, на которые попадает вода, требуют KERDI или мембраны семейства DITRA.",
@@ -10670,11 +10838,15 @@
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальное подключение к трубе сбоку от трапа",
       "Horizontal pipes are supported often enough for their material.": "Горизонтальные трубы имеют опоры достаточно часто для своего материала.",
       "Housewrap": "Ветрозащитная мембрана",
+      "Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Ветрозащитная мембрана поверх обшивки, вертикальные рейки, оставляющие дренируемый воздушный зазор, затем сайдинг, с отливами над каждым окном и дверью.",
       "Housewrap tape": "Лента для ветрозащитной мембраны",
+      "Housewrap, lapped upper over lower, seams taped": "Ветрозащитная мембрана, верхний ряд на нижний, швы проклеены",
       "How the panel is mounted": "Как крепится плита",
       "How the waste pipe reaches the drain": "Как канализационная труба подходит к трапу",
       "Ice and water membrane": "Самоклеящаяся мембрана от льда и воды",
+      "Ice and water membrane at the eaves, the valleys and around chimneys": "Мембрана от льда и воды на карнизах, в ендовах и вокруг дымоходов",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "В Квебеке вентилятор должен прогонять не менее 25 л/с (53 cfm) через свой воздуховод, включаться вручную в этой комнате и быть не громче 3,5 сона (HVI); выводите воздуховод наружу, никогда не на чердак.",
+      "Insulated attic floor": "Утеплённое перекрытие чердака",
       "Insulated basement wall": "Утеплённая стена подвала",
       "Insulated flexible duct, 3 in": "Утеплённый гибкий воздуховод, 3 дюйма",
       "Insulated flexible duct, 4 in": "Утеплённый гибкий воздуховод, 4 дюйма",
@@ -10716,6 +10888,7 @@
       "Liquid waterproofing membrane, rolled on": "Жидкая гидроизоляционная мембрана, наносится валиком",
       "Living rooms and bedrooms": "Жилые комнаты и спальни",
       "Loose-fill attic insulation": "Задувной утеплитель для чердака",
+      "Loose-fill insulation over and between the joists": "Задувной утеплитель между балками и поверх них",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -10828,6 +11001,8 @@
       "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Строительный кодекс Квебека, глава I (Здание), действует с 17 апреля 2025 года; работы, начатые до 17 октября 2027 года, ещё могут идти по прежней редакции.",
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "RBQ разрешает владельцу односемейного дома делать эту работу без лицензии, но CAA-Québec описывает случай сантехники уже; перед заменой труб уточните в RBQ.",
       "Rafter vent baffle": "Вентиляционный короб между стропилами",
+      "Rafter vent baffles over the soffits, one per rafter bay": "Вентиляционные короба над карнизом, по одному в каждый промежуток между стропилами",
+      "Rafters or trusses": "Стропила или фермы",
       "Rain shower head": "Тропический душ",
       "Raising the tray around a drain or adaptor": "Подъём поддона вокруг трапа или переходника",
       "Range hood": "Вытяжка",
@@ -10844,6 +11019,7 @@
       "Rigid foam board on the concrete, joints taped": "Жёсткие пенопластовые плиты на бетоне, швы проклеены",
       "Rigid foam insulation board": "Жёсткая пенопластовая теплоизоляционная плита",
       "Riser clamp": "Хомут для стояка",
+      "Roof deck, plywood or OSB panels": "Настил крыши из фанеры или OSB",
       "Roof vent": "Кровельный вентиляционный выход",
       "Roof vent flashing": "Кровельный проходной элемент",
       "Roofing nails": "Кровельные гвозди",
@@ -10877,6 +11053,7 @@
       "Screwed to wood or metal studs at 406 mm (16 in) on centre": "На шурупах к деревянным или металлическим стойкам через 406 мм (16 дюймов) по осям",
       "Screwed to wood or metal studs at 610 mm (24 in) on centre": "На шурупах к деревянным или металлическим стойкам через 610 мм (24 дюйма) по осям",
       "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value.": "Перед задувкой закрой щели, через которые воздух уходит из комнат внизу; на мешке написано, сколько мешков дают нужное значение R.",
+      "Seal the air leaks from the rooms below, keep the soffit vents open with baffles, then blow loose-fill insulation over the ceiling joists to the depth its bag gives for the R-value you want.": "Закрой щели, через которые воздух уходит из комнат внизу, оставь вентиляцию карниза открытой с помощью коробов, затем задуй утеплитель поверх балок потолка на глубину, которую мешок указывает для нужного значения R.",
       "Sealing tape folded up the walls at the floor joints": "Уплотнительная лента, загнутая на стены в местах стыка с полом",
       "Sealing tape over every seam (rolls are 1 m wide)": "Уплотнительная лента на каждый шов (рулоны шириной 1 м)",
       "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later.": "Герметизирует нахлёсты пароизоляции и щели вокруг коробок и труб; он остаётся мягким, поэтому стыки потом не расходятся.",
@@ -10929,6 +11106,7 @@
       "Substrate": "Основание",
       "Sump pump": "Дренажный насос",
       "Synthetic roofing underlayment": "Синтетический подкровельный ковёр",
+      "Synthetic underlayment over the rest of the deck": "Синтетический подкровельный ковёр на остальном настиле",
       "Takes the standard KERDI-DRAIN grates.": "Подходят стандартные решётки KERDI-DRAIN.",
       "The 488 mm detail needs a thicker subfloor": "Вариант для 488 мм требует более толстого основания",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Поддоны T, TS и TT рассчитаны на трап KERDI-DRAIN.",
@@ -10954,6 +11132,7 @@
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "Выход должен иметь обратный клапан, быть не ниже 100 мм над землёй и в 1,8 м от воздухозаборников и вентилируемых софитов.",
       "The panel may only be used where the manufacturer allows it.": "Плиту можно применять только там, где разрешает производитель.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Плита должна быть достаточно толстой для способа монтажа. Допустимые способы определены по толщине каждой плиты.",
+      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Настил крыши, покрытый самоклеящейся мембраной там, где образуются ледяные заторы, синтетическим подкровельным ковром в остальных местах, затем битумной черепицей. Количества — на квадратный метр ската крыши, а не пола.",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "Основание душевой — поддон KERDI-SHOWER или стяжка.",
       "The shower base must be a KERDI-SHOWER tray.": "Основание душевой — поддон KERDI-SHOWER.",
       "The subfloor must be plywood or OSB.": "Основание должно быть из фанеры или OSB.",
@@ -11008,6 +11187,8 @@
       "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic.": "Вентиляции у конька нужен приток через карниз; без него воздух по чердаку не движется.",
       "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "Вермикулитовый утеплитель на чердаке может содержать асбест; не трогайте его и сдайте на анализ.",
       "Vertical connection to a waste pipe below the drain": "Вертикальное подключение к трубе под трапом",
+      "Vertical furring strips over the studs, 400 mm apart": "Вертикальные рейки обрешётки по стойкам, через 400 мм",
+      "Vinyl or fibre cement siding": "Виниловый или фиброцементный сайдинг",
       "Vinyl siding": "Виниловый сайдинг",
       "Wait before the water test": "Ожидание перед испытанием водой",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утепление стен, ветрозащита, вентилируемый зазор, облицовка и фартуки.",
@@ -11034,6 +11215,7 @@
       "Wood floor": "Деревянный пол",
       "Wood or metal studs": "Деревянные или металлические стойки",
       "Wood or metal studs, 400 mm apart": "Деревянные или металлические стойки, шаг 400 мм",
+      "Wood studs with sheathing": "Деревянные стойки с обшивкой",
       "Yes": "Да",
       "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Эту работу можно делать самому в собственном односемейном доме; нанятый подрядчик должен иметь лицензию RBQ."
     },
@@ -11092,6 +11274,7 @@
       "ABS sanitary tee": "Té sanitaire ABS",
       "Acoustic sealant": "Scellant acoustique",
       "Acoustic underlayment": "Sous-couche acoustique",
+      "Air sealing around lights, pipes, wires and the hatch": "Étanchéité à l'air autour des luminaires, des tuyaux, des fils et de la trappe",
       "Alkali-resistant joint tape, 50 mm": "Ruban à joints résistant aux alcalis, 50 mm",
       "Allowed floor framing": "Ossature de plancher admise",
       "Allowed floor waterproofing": "Imperméabilisation de plancher admise",
@@ -11108,7 +11291,9 @@
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Une trappe mal scellée laisse passer beaucoup d'air chaud au grenier; posez un coupe-froid sur son pourtour et isolez aussi son dessus.",
       "Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans le parement d'amiante-ciment, le stuc, les soffites, le calfeutrage des fenêtres et les anciens feutres ou bardeaux de toiture. Faites-les analyser avant de les enlever, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
       "Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans les anciennes tuiles de plancher, leurs adhésifs, le composé à joints, le crépi de plafond et l'isolant des tuyaux. Faites analyser les matériaux suspects avant de couper ou de poncer, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
+      "Asphalt shingle roof": "Toit en bardeaux d'asphalte",
       "Asphalt shingles": "Bardeaux d'asphalte",
+      "Asphalt shingles, with drip edge, step flashing and ridge vent": "Bardeaux d'asphalte, avec larmier, solins en gradins et évent de faîte",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "Aux avant-toits, il passe sous la sous-couche; le long des pignons, il passe par-dessus.",
       "Attached directly to the waste line with solvent cement.": "Raccordé directement à la conduite d'évacuation avec de la colle à solvant.",
       "Attic and roof": "Entretoit et toiture",
@@ -11155,6 +11340,7 @@
       "Canadian option, maximum joist spacing": "Option canadienne, espacement maximal des solives",
       "Canadian option, minimum subfloor thickness": "Option canadienne, épaisseur minimale du sous-plancher",
       "Canadian option, subfloor at least 16 mm.": "Option canadienne : sous-plancher d'au moins 16 mm.",
+      "Ceiling joists": "Solives de plafond",
       "Ceiling joists or strapping": "Solives de plafond ou fourrures",
       "Ceiling light fixture": "Plafonnier",
       "Cement backer unit": "Panneau de ciment",
@@ -11249,12 +11435,14 @@
       "Exterior insulation board": "Panneau isolant extérieur",
       "Exterior sealant": "Scellant extérieur",
       "Exterior wall": "Mur extérieur",
+      "Exterior wall with a rainscreen": "Mur extérieur avec écran pare-pluie",
       "Exterior walls and cladding": "Murs extérieurs et revêtement",
       "Fiber-cement backerboard": "Panneau de fibrociment",
       "Fiber-reinforced water-resistant gypsum backerboard": "Panneau de gypse hydrofuge renforcé de fibres",
       "Fibre cement siding": "Revêtement de fibrociment",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Remplissez chaque trou avec les clous que précise le fabricant de l'étrier; les vis à terrasse ne les remplacent pas.",
       "Fix it into studs or with anchors rated for pulling loads.": "Fixez-le dans les montants ou avec des ancrages adaptés à l'arrachement.",
+      "Flashing over windows and doors, exterior sealant at the joints": "Solins au-dessus des fenêtres et des portes, scellant extérieur aux joints",
       "Floating vinyl plank flooring": "Plancher flottant en lattes de vinyle",
       "Flood test required": "Essai d'étanchéité par inondation requis",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Les zones de plancher exposées à l'eau exigent KERDI ou une membrane de la famille DITRA.",
@@ -11296,11 +11484,15 @@
       "Horizontal connection to a waste pipe beside the drain": "Raccord horizontal à un tuyau situé à côté du drain",
       "Horizontal pipes are supported often enough for their material.": "Les tuyaux horizontaux sont supportés assez souvent pour leur matériau.",
       "Housewrap": "Membrane pare-air",
+      "Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Une membrane pare-air sur le revêtement intermédiaire, des fourrures verticales qui laissent une lame d'air drainée, puis le revêtement, avec un solin au-dessus de chaque fenêtre et porte.",
       "Housewrap tape": "Ruban pour membrane pare-air",
+      "Housewrap, lapped upper over lower, seams taped": "Membrane pare-air, le haut par-dessus le bas, joints rubanés",
       "How the panel is mounted": "Mode de pose du panneau",
       "How the waste pipe reaches the drain": "Arrivée du tuyau d'évacuation au drain",
       "Ice and water membrane": "Membrane autocollante glace et eau",
+      "Ice and water membrane at the eaves, the valleys and around chimneys": "Membrane glace et eau aux avant-toits, dans les noues et autour des cheminées",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "Au Québec, il doit évacuer au moins 25 L/s (53 pi³/min) dans son conduit, être commandé manuellement dans la pièce et ne pas dépasser 3,5 sones (HVI); raccordez-le à l’extérieur, jamais dans l’entretoit.",
+      "Insulated attic floor": "Plancher de grenier isolé",
       "Insulated basement wall": "Mur de sous-sol isolé",
       "Insulated flexible duct, 3 in": "Conduit flexible isolé, 3 po",
       "Insulated flexible duct, 4 in": "Conduit flexible isolé, 4 po",
@@ -11342,6 +11534,7 @@
       "Liquid waterproofing membrane, rolled on": "Membrane d'étanchéité liquide, appliquée au rouleau",
       "Living rooms and bedrooms": "Pièces habitables et chambres",
       "Loose-fill attic insulation": "Isolant en vrac pour combles",
+      "Loose-fill insulation over and between the joists": "Isolant en vrac entre les solives et par-dessus",
       "MAPEI Keraflex Super": "MAPEI Keraflex Super",
       "MAPEI Mapeguard UM": "MAPEI Mapeguard UM",
       "MAPEI Mapeguard WP 200": "MAPEI Mapeguard WP 200",
@@ -11454,6 +11647,8 @@
       "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Code de construction du Québec, chapitre I (Bâtiment), en vigueur depuis le 17 avril 2025; les travaux commencés avant le 17 octobre 2027 peuvent encore suivre la version précédente.",
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "La RBQ permet au propriétaire d'une maison unifamiliale de faire ces travaux sans licence, mais CAA-Québec décrit le cas de la plomberie de façon plus restreinte; vérifiez auprès de la RBQ avant de modifier la tuyauterie.",
       "Rafter vent baffle": "Déflecteur de ventilation",
+      "Rafter vent baffles over the soffits, one per rafter bay": "Déflecteurs de ventilation au-dessus des soffites, un par espace entre chevrons",
+      "Rafters or trusses": "Chevrons ou fermes de toit",
       "Rain shower head": "Pomme de douche pluie",
       "Raising the tray around a drain or adaptor": "Rehausse du receveur autour d'un drain ou d'un adaptateur",
       "Range hood": "Hotte de cuisinière",
@@ -11470,6 +11665,7 @@
       "Rigid foam board on the concrete, joints taped": "Panneaux de mousse rigide sur le béton, joints rubanés",
       "Rigid foam insulation board": "Panneau isolant rigide en mousse",
       "Riser clamp": "Collier de colonne",
+      "Roof deck, plywood or OSB panels": "Platelage de toit en contreplaqué ou en OSB",
       "Roof vent": "Évent de toit",
       "Roof vent flashing": "Solin d'évent de toiture",
       "Roofing nails": "Clous à toiture",
@@ -11503,6 +11699,7 @@
       "Screwed to wood or metal studs at 406 mm (16 in) on centre": "Vissé sur montants de bois ou de métal à 406 mm (16 po) c/c",
       "Screwed to wood or metal studs at 610 mm (24 in) on centre": "Vissé sur montants de bois ou de métal à 610 mm (24 po) c/c",
       "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value.": "Scellez les fuites d'air des pièces du dessous avant de souffler l'isolant; le sac indique combien de sacs donnent une valeur R donnée.",
+      "Seal the air leaks from the rooms below, keep the soffit vents open with baffles, then blow loose-fill insulation over the ceiling joists to the depth its bag gives for the R-value you want.": "Scellez les fuites d'air des pièces du dessous, gardez les évents de soffite dégagés avec des déflecteurs, puis soufflez l'isolant en vrac sur les solives à l'épaisseur que le sac indique pour la valeur R voulue.",
       "Sealing tape folded up the walls at the floor joints": "Bande d'étanchéité repliée sur les murs aux jonctions avec le plancher",
       "Sealing tape over every seam (rolls are 1 m wide)": "Bande d'étanchéité sur chaque joint (rouleaux de 1 m de large)",
       "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later.": "Scelle les chevauchements du pare-vapeur et le tour des boîtes et des tuyaux; il reste souple, donc les joints ne s'ouvrent pas plus tard.",
@@ -11555,6 +11752,7 @@
       "Substrate": "Support",
       "Sump pump": "Pompe de puisard",
       "Synthetic roofing underlayment": "Sous-couche synthétique de toiture",
+      "Synthetic underlayment over the rest of the deck": "Sous-couche synthétique sur le reste du platelage",
       "Takes the standard KERDI-DRAIN grates.": "Accepte les grilles KERDI-DRAIN standard.",
       "The 488 mm detail needs a thicker subfloor": "Le détail à 488 mm exige un sous-plancher plus épais",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Les receveurs T, TS et TT sont conçus pour le KERDI-DRAIN.",
@@ -11580,6 +11778,7 @@
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "La sortie doit avoir un clapet antiretour, être à au moins 100 mm du sol et à 1,8 m des prises d’air et des soffites ventilés.",
       "The panel may only be used where the manufacturer allows it.": "Le panneau ne peut être utilisé qu'aux endroits admis par le fabricant.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Le panneau doit être assez épais pour son mode de pose. Les modes admis sont déduits de l'épaisseur de chaque panneau.",
+      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Le platelage couvert d'une membrane autocollante là où se forment les barrages de glace, d'une sous-couche synthétique ailleurs, puis de bardeaux d'asphalte. Les quantités sont par mètre carré de versant, pas de plancher.",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "La base de douche doit être un receveur KERDI-SHOWER ou un lit de mortier.",
       "The shower base must be a KERDI-SHOWER tray.": "La base de douche doit être un receveur KERDI-SHOWER.",
       "The subfloor must be plywood or OSB.": "Le sous-plancher doit être en contreplaqué ou en OSB.",
@@ -11634,6 +11833,8 @@
       "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic.": "Les évents près du faîte ont besoin d'entrées d'air aux soffites; sans elles, l'air ne circule pas dans le grenier.",
       "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "La vermiculite dans l'entretoit peut contenir de l'amiante; n'y touchez pas et faites-la analyser.",
       "Vertical connection to a waste pipe below the drain": "Raccord vertical à un tuyau sous le drain",
+      "Vertical furring strips over the studs, 400 mm apart": "Fourrures verticales sur les montants, aux 400 mm",
+      "Vinyl or fibre cement siding": "Revêtement de vinyle ou de fibrociment",
       "Vinyl siding": "Revêtement de vinyle",
       "Wait before the water test": "Délai avant l'essai d'étanchéité",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Isolation des murs, pare-air, lame d'air, revêtement et solins.",
@@ -11660,6 +11861,7 @@
       "Wood floor": "Plancher de bois",
       "Wood or metal studs": "Montants de bois ou de métal",
       "Wood or metal studs, 400 mm apart": "Montants de bois ou de métal aux 400 mm",
+      "Wood studs with sheathing": "Montants de bois avec revêtement intermédiaire",
       "Yes": "Oui",
       "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Vous pouvez faire ces travaux vous-même dans votre propre maison unifamiliale; l'entrepreneur que vous engagez doit détenir une licence de la RBQ."
     }

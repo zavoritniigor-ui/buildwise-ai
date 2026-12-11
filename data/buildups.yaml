@@ -1399,6 +1399,105 @@ buildups:
           waste: 0.1
           basis: geometry
           search: vinyl plank flooring
+  - id: attic-floor-loose-fill
+    title: Insulated attic floor
+    summary: >-
+      Seal the air leaks from the rooms below, keep the soffit vents open with baffles, then blow
+      loose-fill insulation over the ceiling joists to the depth its bag gives for the R-value you
+      want.
+    layers:
+      - role: structure
+        label: Ceiling joists
+      - role: membrane
+        label: Air sealing around lights, pipes, wires and the hatch
+      - role: insulation
+        label: Rafter vent baffles over the soffits, one per rafter bay
+      - role: insulation
+        label: Loose-fill insulation over and between the joists
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          basis: geometry
+          search: blown in attic insulation
+  - id: asphalt-roof
+    title: Asphalt shingle roof
+    summary: >-
+      The roof deck covered with a self-adhering membrane where ice dams form, synthetic
+      underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope,
+      not of floor.
+    layers:
+      - role: structure
+        label: Rafters or trusses
+      - role: substrate
+        label: Roof deck, plywood or OSB panels
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.1
+          basis: geometry
+          package:
+            size: 2.97
+            kind: sheet
+          search: roof sheathing plywood
+      - role: membrane
+        label: Ice and water membrane at the eaves, the valleys and around chimneys
+      - role: underlayment
+        label: Synthetic underlayment over the rest of the deck
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.1
+          basis: geometry
+          search: synthetic roofing underlayment
+      - role: covering
+        label: Asphalt shingles, with drip edge, step flashing and ridge vent
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.1
+          basis: geometry
+          search: asphalt shingles
+  - id: exterior-wall-rainscreen
+    title: Exterior wall with a rainscreen
+    summary: >-
+      Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the
+      siding, with flashing over every window and door.
+    layers:
+      - role: structure
+        label: Wood studs with sheathing
+      - role: membrane
+        label: Housewrap, lapped upper over lower, seams taped
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.1
+          basis: geometry
+          search: house wrap
+      - role: structure
+        label: Vertical furring strips over the studs, 400 mm apart
+        quantity:
+          per: area
+          amount: 2.5
+          unit: m
+          waste: 0.1
+          basis: estimate
+          search: furring strip
+      - role: covering
+        label: Vinyl or fibre cement siding
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.1
+          basis: geometry
+          search: siding
+      - role: finish
+        label: Flashing over windows and doors, exterior sealant at the joints
 
 surfaces:
   living:
