@@ -287,3 +287,14 @@ test("heating and plumbing say what Rénoclimat pays for, and that heat pumps we
   expect(grants("heating-ventilation")).toEqual(["grant", "grant"]);
   expect(grants("plumbing")).toEqual(["grant"]);
 });
+
+test("Hydro-Québec's LogisVert grants show where the work is", () => {
+  const count = (id: string) =>
+    KNOWLEDGE.areas
+      .find((a) => a.id === id)
+      ?.facts.filter((fact) => fact.kind === "grant" && fact.sources.includes("hq-logisvert"))
+      .length;
+  expect(count("heating-ventilation")).toBe(2);
+  expect(count("attic-roof")).toBe(1);
+  expect(count("kitchen")).toBe(1);
+});

@@ -4665,6 +4665,12 @@
       "publisher": "Gouvernement du Québec",
       "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-systemes-mecaniques",
       "retrievedOn": "2026-12-11"
+    },
+    "hq-logisvert": {
+      "title": "LogisVert Efficient Homes Program, residential customers",
+      "publisher": "Hydro-Québec",
+      "url": "https://www.hydroquebec.com/residential/energy-wise/financial-assistance/logisvert/residential.html",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -4983,6 +4989,14 @@
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
+        },
+        {
+          "kind": "grant",
+          "text": "LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address.",
+          "sources": [
+            "hq-logisvert"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5431,6 +5445,14 @@
           "text": "Rénoclimat range for attic or roof insulation: $50 to $1,500.",
           "sources": [
             "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months.",
+          "sources": [
+            "hq-logisvert"
           ],
           "status": "ai_extracted"
         }
@@ -6050,6 +6072,22 @@
           "text": "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump.",
           "sources": [
             "renoclimat-mechanical"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Hydro-Québec's LogisVert pays $50 per 1,000 BTU/h of heating at -8 °C for a new ENERGY STAR heat pump, central or wall-mounted, or $120 for a cold-climate model, up to $6,700. The outdoor unit is at least 12,000 BTU/h, it is bought from a Quebec retailer, and the installer holds RBQ licences 15.1, 15.7 or 15.8 plus 15.9 or 15.10, with the electrical work by a licence 16 holder.",
+          "sources": [
+            "hq-logisvert"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice.",
+          "sources": [
+            "hq-logisvert"
           ],
           "status": "ai_extracted"
         }
@@ -11002,6 +11040,7 @@
       "Housewrap, lapped upper over lower, seams taped": "Вітрозахисна мембрана, верхній ряд на нижній, шви проклеєні",
       "How the panel is mounted": "Як кріпиться плита",
       "How the waste pipe reaches the drain": "Як каналізаційна труба підходить до трапа",
+      "Hydro-Québec's LogisVert pays $50 per 1,000 BTU/h of heating at -8 °C for a new ENERGY STAR heat pump, central or wall-mounted, or $120 for a cold-climate model, up to $6,700. The outdoor unit is at least 12,000 BTU/h, it is bought from a Quebec retailer, and the installer holds RBQ licences 15.1, 15.7 or 15.8 plus 15.9 or 15.10, with the electrical work by a licence 16 holder.": "LogisVert від Hydro-Québec платить 50 $ за кожні 1000 BTU/год опалення при -8 °C за новий тепловий насос ENERGY STAR, центральний чи настінний, або 120 $ за модель для холодного клімату, до 6700 $. Зовнішній блок має щонайменше 12 000 BTU/год, його куплено в продавця з Квебеку, а монтажник має ліцензії RBQ 15.1, 15.7 чи 15.8 плюс 15.9 чи 15.10, а електричні роботи виконує власник ліцензії 16.",
       "Ice and water membrane": "Самоклейна мембрана від льоду й води",
       "Ice and water membrane at the eaves, the valleys and around chimneys": "Мембрана від льоду й води на карнизах, у ендовах і навколо димарів",
       "In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16.": "У Монреалі житло з приладом, що спалює паливо, як-от газове, мазутне чи дров'яне опалення, або з прямим виходом у внутрішній гараж, мусить мати сповіщувач чадного газу. Його встановлює власник там, де радить виробник; обирайте сертифікований за CAN/CSA-6.16.",
@@ -11049,6 +11088,9 @@
       "Liquid waterproofing membrane": "Рідка гідроізоляційна мембрана",
       "Liquid waterproofing membrane, rolled on": "Рідка гідроізоляційна мембрана, наноситься валиком",
       "Living rooms and bedrooms": "Житлові кімнати й спальні",
+      "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice.": "LogisVert також платить 250 $ за кожні 1000 BTU/год, до 18 000 $, за заміну зношеного геотермального теплового насоса; 750 $ за кожні 1000 BTU/год за геотермальний тепловий насос замість центрального опалення; і 15 000 $ за електричне акумуляційне опалення або 22 000 $ разом із центральним тепловим насосом. Дві останні суми віднімаються з рахунку монтажника.",
+      "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months.": "LogisVert платить 1500 $ за утеплення всього даху щонайменше до RSI 8,8 (R-50) і герметизацію будинку, що опалюється переважно електрикою, підрядником з ліцензією RBQ 7.0. Цей захід скасовують: завершіть роботи до 1 березня 2027 року й подайте заявку протягом дев'яти місяців.",
+      "LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address.": "LogisVert платить 250 $ за нову індукційну плиту з щонайменше чотирма індукційними конфорками й конвекційною духовкою, куплену в Квебеку; окрема варильна поверхня не рахується, і лише одна на адресу.",
       "Loose-fill attic insulation": "Задувний утеплювач для горища",
       "Loose-fill insulation over and between the joists": "Задувний утеплювач між балками й поверх них",
       "Low-expansion foam in the gap between the frame and the opening": "Піна з малим розширенням у зазорі між рамою й прорізом",
@@ -11731,6 +11773,7 @@
       "Housewrap, lapped upper over lower, seams taped": "Ветрозащитная мембрана, верхний ряд на нижний, швы проклеены",
       "How the panel is mounted": "Как крепится плита",
       "How the waste pipe reaches the drain": "Как канализационная труба подходит к трапу",
+      "Hydro-Québec's LogisVert pays $50 per 1,000 BTU/h of heating at -8 °C for a new ENERGY STAR heat pump, central or wall-mounted, or $120 for a cold-climate model, up to $6,700. The outdoor unit is at least 12,000 BTU/h, it is bought from a Quebec retailer, and the installer holds RBQ licences 15.1, 15.7 or 15.8 plus 15.9 or 15.10, with the electrical work by a licence 16 holder.": "LogisVert от Hydro-Québec платит 50 $ за каждые 1000 BTU/ч отопления при -8 °C за новый тепловой насос ENERGY STAR, центральный или настенный, или 120 $ за модель для холодного климата, до 6700 $. Наружный блок не меньше 12 000 BTU/ч, куплен у продавца из Квебека, а монтажник имеет лицензии RBQ 15.1, 15.7 или 15.8 плюс 15.9 или 15.10, а электрические работы выполняет владелец лицензии 16.",
       "Ice and water membrane": "Самоклеящаяся мембрана от льда и воды",
       "Ice and water membrane at the eaves, the valleys and around chimneys": "Мембрана от льда и воды на карнизах, в ендовах и вокруг дымоходов",
       "In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16.": "В Монреале жильё с прибором, сжигающим топливо, например газовым, мазутным или дровяным отоплением, или с прямым выходом во внутренний гараж, должно иметь извещатель угарного газа. Его устанавливает владелец там, где советует производитель; выбирайте сертифицированный по CAN/CSA-6.16.",
@@ -11778,6 +11821,9 @@
       "Liquid waterproofing membrane": "Жидкая гидроизоляционная мембрана",
       "Liquid waterproofing membrane, rolled on": "Жидкая гидроизоляционная мембрана, наносится валиком",
       "Living rooms and bedrooms": "Жилые комнаты и спальни",
+      "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice.": "LogisVert также платит 250 $ за каждые 1000 BTU/ч, до 18 000 $, за замену изношенного геотермального теплового насоса; 750 $ за каждые 1000 BTU/ч за геотермальный тепловой насос вместо центрального отопления; и 15 000 $ за электрическое аккумуляционное отопление или 22 000 $ вместе с центральным тепловым насосом. Две последние суммы вычитаются из счёта монтажника.",
+      "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months.": "LogisVert платит 1500 $ за утепление всей крыши не меньше чем до RSI 8,8 (R-50) и герметизацию дома, отапливаемого в основном электричеством, подрядчиком с лицензией RBQ 7.0. Эту меру отменяют: закончите работы до 1 марта 2027 года и подайте заявку в течение девяти месяцев.",
+      "LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address.": "LogisVert платит 250 $ за новую индукционную плиту не меньше чем с четырьмя индукционными конфорками и конвекционной духовкой, купленную в Квебеке; отдельная варочная панель не считается, и только одна на адрес.",
       "Loose-fill attic insulation": "Задувной утеплитель для чердака",
       "Loose-fill insulation over and between the joists": "Задувной утеплитель между балками и поверх них",
       "Low-expansion foam in the gap between the frame and the opening": "Пена с малым расширением в зазоре между рамой и проёмом",
@@ -12460,6 +12506,7 @@
       "Housewrap, lapped upper over lower, seams taped": "Membrane pare-air, le haut par-dessus le bas, joints rubanés",
       "How the panel is mounted": "Mode de pose du panneau",
       "How the waste pipe reaches the drain": "Arrivée du tuyau d'évacuation au drain",
+      "Hydro-Québec's LogisVert pays $50 per 1,000 BTU/h of heating at -8 °C for a new ENERGY STAR heat pump, central or wall-mounted, or $120 for a cold-climate model, up to $6,700. The outdoor unit is at least 12,000 BTU/h, it is bought from a Quebec retailer, and the installer holds RBQ licences 15.1, 15.7 or 15.8 plus 15.9 or 15.10, with the electrical work by a licence 16 holder.": "LogisVert d'Hydro-Québec verse 50 $ par 1 000 BTU/h de chauffage à -8 °C pour une thermopompe neuve homologuée ENERGY STAR, centrale ou murale, ou 120 $ pour un modèle pour climat froid, jusqu'à 6 700 $. L'unité extérieure fait au moins 12 000 BTU/h, elle est achetée chez un détaillant du Québec, et l'installateur détient les licences RBQ 15.1, 15.7 ou 15.8 ainsi que 15.9 ou 15.10, les travaux électriques étant faits par un titulaire de la licence 16.",
       "Ice and water membrane": "Membrane autocollante glace et eau",
       "Ice and water membrane at the eaves, the valleys and around chimneys": "Membrane glace et eau aux avant-toits, dans les noues et autour des cheminées",
       "In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16.": "À Montréal, un logement avec un appareil à combustion, comme un chauffage au gaz, au mazout ou au bois, ou avec un accès direct à un garage intérieur doit avoir un avertisseur de monoxyde de carbone. Le propriétaire l'installe à l'endroit recommandé par le fabricant; choisissez-en un certifié CAN/CSA-6.16.",
@@ -12507,6 +12554,9 @@
       "Liquid waterproofing membrane": "Membrane d'étanchéité liquide",
       "Liquid waterproofing membrane, rolled on": "Membrane d'étanchéité liquide, appliquée au rouleau",
       "Living rooms and bedrooms": "Pièces habitables et chambres",
+      "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice.": "LogisVert verse aussi 250 $ par 1 000 BTU/h, jusqu'à 18 000 $, pour remplacer une thermopompe géothermique en fin de vie; 750 $ par 1 000 BTU/h pour une thermopompe géothermique qui remplace le chauffage central; et 15 000 $ pour un système de chauffage à accumulation thermique, ou 22 000 $ avec une thermopompe centrale. Ces deux derniers montants sont déduits de la facture de l'installateur.",
+      "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months.": "LogisVert verse 1 500 $ pour isoler toute la toiture à au moins RSI 8,8 (R-50) et calfeutrer la maison, chauffée principalement à l'électricité, par un entrepreneur détenant la licence RBQ 7.0. La mesure est retirée : terminez les travaux d'ici le 1er mars 2027 et faites la demande dans les neuf mois.",
+      "LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address.": "LogisVert verse 250 $ pour une cuisinière à induction neuve d'au moins quatre éléments à induction avec four à convection, achetée au Québec; une table de cuisson seule n'est pas admissible, et une seule par adresse.",
       "Loose-fill attic insulation": "Isolant en vrac pour combles",
       "Loose-fill insulation over and between the joists": "Isolant en vrac entre les solives et par-dessus",
       "Low-expansion foam in the gap between the frame and the opening": "Mousse à faible expansion dans le jeu entre le cadre et l'ouverture",
