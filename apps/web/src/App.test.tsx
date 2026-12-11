@@ -475,6 +475,20 @@ test("a size can be typed in feet and is kept in metres", () => {
   expect(localStorage.getItem("buildwise:units")).toBeNull();
 });
 
+test("a length to buy can be typed in feet", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Floors/ }));
+  fireEvent.click(screen.getByRole("radio", { name: "Feet" }));
+  const baseboard = screen.getByRole("spinbutton", { name: "How many: Baseboard" });
+  fireEvent.change(baseboard, { target: { value: "32.81" } });
+  fireEvent.click(screen.getByRole("radio", { name: "Metres" }));
+  expect(screen.getByRole("spinbutton", { name: "How many: Baseboard" })).toHaveProperty(
+    "value",
+    "10",
+  );
+});
+
 test("redoing only the kitchen floor lists no cabinets", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

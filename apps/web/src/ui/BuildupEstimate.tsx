@@ -7,7 +7,7 @@ import type { Units } from "../saved";
 export const NO_MEASURE: Measure = { area: 0, perimeter: 0 };
 
 /** Feet per metre, and square feet per square metre. */
-const FEET: Record<keyof Measure, number> = { area: 10.7639, perimeter: 3.28084 };
+export const FEET: Record<keyof Measure, number> = { area: 10.7639, perimeter: 3.28084 };
 
 export const isMeasured = (measure: Measure | undefined): measure is Measure =>
   measure !== undefined && (measure.area > 0 || measure.perimeter > 0);
