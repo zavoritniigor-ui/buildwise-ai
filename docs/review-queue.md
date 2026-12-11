@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 273. Checked: 0.
+To check: 274. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -190,6 +190,14 @@ Hydro-Québec, <https://hydroquebec.com/safety/digging-five-myths-debunk.html>
 | [2](https://assets.schluter.com/asset/570120892212/document_gl4h79gcu14r17g24vkuvois38/kerdi-data-sheet.pdf#page=2) | vapor_permeance_astm_e96_e = 0.9 perm | catalog/schluter-kerdi.yaml, Schluter-KERDI |
 | [2](https://assets.schluter.com/asset/570120892212/document_gl4h79gcu14r17g24vkuvois38/kerdi-data-sheet.pdf#page=2) | waterproofing_standard = ANSI A118.10-S | catalog/schluter-kerdi.yaml, Schluter-KERDI |
 | [3](https://assets.schluter.com/asset/570120892212/document_gl4h79gcu14r17g24vkuvois38/kerdi-data-sheet.pdf#page=3) | thickness = 4 mil | catalog/schluter-kerdi.yaml, Schluter-KERDI-BAND |
+
+## Backflow stop valve: the key to preventing sewer back-up and flooding
+
+Ville de Montréal, <https://montreal.ca/en/articles/backflow-stop-valve-key-to-preventing-sewer-back-and-flooding-27249>
+
+| Fact | Kept in |
+| --- | --- |
+| Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them. | areas.yaml |
 
 ## Renovate the interior of a building
 

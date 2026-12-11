@@ -4599,6 +4599,12 @@
       "publisher": "Service de sécurité incendie de Montréal",
       "url": "https://sim.montreal.ca/en/protecting-yourself-carbon-monoxide-poisoning-co",
       "retrievedOn": "2026-12-11"
+    },
+    "mtl-backflow-valves": {
+      "title": "Backflow stop valve: the key to preventing sewer back-up and flooding",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/articles/backflow-stop-valve-key-to-preventing-sewer-back-and-flooding-27249",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -5210,6 +5216,14 @@
           "status": "ai_extracted"
         },
         {
+          "kind": "code",
+          "text": "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.",
+          "sources": [
+            "mtl-backflow-valves"
+          ],
+          "status": "ai_extracted"
+        },
+        {
           "kind": "grant",
           "text": "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).",
           "sources": [
@@ -5806,6 +5820,14 @@
         }
       },
       "facts": [
+        {
+          "kind": "code",
+          "text": "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.",
+          "sources": [
+            "mtl-backflow-valves"
+          ],
+          "status": "ai_extracted"
+        },
         {
           "kind": "who",
           "text": "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.",
@@ -10963,6 +10985,7 @@
       "Moisture-resistant painted ceiling": "Вологостійка фарбована стеля",
       "Moisture-resistant painted wall": "Вологостійка фарбована стіна",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Монреаль не видає дозволів на сантехнічні, електричні й опалювальні роботи; правила Квебеку все одно діють.",
+      "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Регламент Монреаля 11-010 про зворотний потік каналізації вимагає зворотного клапана на каналізаційній лінії в нових будівлях. У будинку, який уже затоплювало або де був зворотний потік каналізації, поставте зворотний клапан на злив кожного приладу чи групи приладів у підвалі (унітаз, раковина, душ, пральна машина, трап) і на приямок дренажного насоса, а двічі на рік перевіряйте, що вони працюють і не забиті. Порадити й встановити їх може сантехнічний підрядник, член CMMTQ.",
       "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Монреаль: дозвіл не потрібен для нової підлоги, фарбування, шаф, стільниць чи заміни мийки або ванни; він потрібен, якщо переносять стіни або змінюють розмір, планування чи призначення кімнати.",
       "Mortar over the membrane": "Розчин над мембраною",
       "Mortar under the membrane": "Розчин під мембраною",
@@ -11682,6 +11705,7 @@
       "Moisture-resistant painted ceiling": "Влагостойкий окрашенный потолок",
       "Moisture-resistant painted wall": "Влагостойкая окрашенная стена",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Монреаль не выдаёт разрешений на сантехнические, электрические и отопительные работы; правила Квебека всё равно действуют.",
+      "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Регламент Монреаля 11-010 об обратном потоке канализации требует обратного клапана на канализационной линии в новых зданиях. В доме, который уже затапливало или где был обратный поток канализации, поставьте обратный клапан на слив каждого прибора или группы приборов в подвале (унитаз, раковина, душ, стиральная машина, трап) и на приямок дренажного насоса, а дважды в год проверяйте, что они работают и не забиты. Посоветовать и установить их может сантехнический подрядчик, член CMMTQ.",
       "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Монреаль: разрешение не нужно для нового пола, покраски, шкафов, столешниц или замены раковины либо ванны; оно нужно, если переносят стены или меняют размер, планировку или назначение комнаты.",
       "Mortar over the membrane": "Клей над мембраной",
       "Mortar under the membrane": "Клей под мембраной",
@@ -12401,6 +12425,7 @@
       "Moisture-resistant painted ceiling": "Plafond peint résistant à l'humidité",
       "Moisture-resistant painted wall": "Mur peint résistant à l'humidité",
       "Montreal issues no permit for plumbing, electrical or heating work; Quebec's rules still apply.": "Montréal ne délivre aucun permis pour les travaux de plomberie, d'électricité ou de chauffage; les règles du Québec s'appliquent quand même.",
+      "Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.": "Le règlement 11-010 de Montréal sur les refoulements d'égout exige un clapet antiretour sur la conduite d'égout des nouveaux bâtiments. Dans une maison déjà inondée ou qui a subi un refoulement, posez un clapet antiretour sur le drain de chaque appareil ou groupe d'appareils du sous-sol (toilette, lavabo, douche, laveuse, drain de plancher) et sur la fosse de retenue, et vérifiez deux fois par année qu'ils fonctionnent et ne sont pas obstrués. Un entrepreneur en plomberie membre de la CMMTQ peut vous conseiller et les installer.",
       "Montreal: no permit for new flooring, paint, cabinets, counters, or replacing a sink or tub; you need one if walls move or a room changes size, layout or use.": "Montréal : aucun permis pour un nouveau revêtement de sol, la peinture, les armoires, les comptoirs ou le remplacement d'un évier ou d'une baignoire; il en faut un si des murs bougent ou si une pièce change de taille, d'aménagement ou d'usage.",
       "Mortar over the membrane": "Mortier sur la membrane",
       "Mortar under the membrane": "Mortier sous la membrane",
