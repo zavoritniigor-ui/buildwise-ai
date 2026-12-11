@@ -185,6 +185,11 @@ references:
     publisher: Régie du bâtiment du Québec
     url: https://www.rbq.gouv.qc.ca/vous-etes/citoyen/verifier-la-licence-dun-entrepreneur
     retrieved_on: 2026-12-11
+  - id: rbq-renovation-contract
+    title: Signing a renovation contract
+    publisher: Régie du bâtiment du Québec
+    url: https://www.rbq.gouv.qc.ca/en/vous-etes/citoyen/travaux-de-renovation/signing-a-renovation-contract/
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -207,6 +212,11 @@ shared:
     kind: who
     text: "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute."
     sources: [rbq-check-licence]
+    status: ai_extracted
+  - &written-contract
+    kind: who
+    text: "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit."
+    sources: [rbq-renovation-contract]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -350,6 +360,7 @@ areas:
       - *code-electrical
       - *asbestos-interior
       - *check-licence
+      - *written-contract
 
   - id: kitchen
     name: Kitchen
@@ -413,6 +424,7 @@ areas:
         sources: [hq-logisvert]
         status: ai_extracted
       - *check-licence
+      - *written-contract
 
   - id: living-bedroom
     name: Living rooms and bedrooms
@@ -454,6 +466,7 @@ areas:
       - *smoke-alarms
       - *co-alarms
       - *check-licence
+      - *written-contract
 
   - id: basement
     name: Basement
@@ -516,6 +529,7 @@ areas:
       - *grant-air-sealing
       - *grant-renoplex
       - *check-licence
+      - *written-contract
 
   - id: attic-roof
     name: Attic and roof
@@ -583,6 +597,7 @@ areas:
         until: 2027-03-01
       - *grant-air-sealing
       - *check-licence
+      - *written-contract
 
   - id: exterior-walls
     name: Exterior walls and cladding
@@ -641,6 +656,7 @@ areas:
         status: ai_extracted
       - *grant-air-sealing
       - *check-licence
+      - *written-contract
 
   - id: windows-doors
     name: Windows and doors
@@ -704,6 +720,7 @@ areas:
       - *grant-air-sealing
       - *grant-renoplex
       - *check-licence
+      - *written-contract
 
   - id: floors
     name: Floors
@@ -735,6 +752,7 @@ areas:
       - *code-building
       - *asbestos-interior
       - *check-licence
+      - *written-contract
 
   - id: electrical
     name: Electrical
@@ -759,6 +777,7 @@ areas:
       - *smoke-alarms
       - *co-alarms
       - *check-licence
+      - *written-contract
 
   - id: plumbing
     name: Plumbing
@@ -813,6 +832,7 @@ areas:
         status: ai_extracted
       - *grant-renoplex
       - *check-licence
+      - *written-contract
 
   - id: heating-ventilation
     name: Heating, ventilation and air conditioning
@@ -871,6 +891,7 @@ areas:
         sources: [qc-oil-heating]
         status: ai_extracted
       - *check-licence
+      - *written-contract
 
   - id: porches-yard
     name: Porches, steps and yard
@@ -929,3 +950,4 @@ areas:
         sources: [hq-before-you-dig, hq-digging-myths]
         status: ai_extracted
       - *check-licence
+      - *written-contract

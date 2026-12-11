@@ -4719,6 +4719,12 @@
       "publisher": "Régie du bâtiment du Québec",
       "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/verifier-la-licence-dun-entrepreneur",
       "retrievedOn": "2026-12-11"
+    },
+    "rbq-renovation-contract": {
+      "title": "Signing a renovation contract",
+      "publisher": "Régie du bâtiment du Québec",
+      "url": "https://www.rbq.gouv.qc.ca/en/vous-etes/citoyen/travaux-de-renovation/signing-a-renovation-contract/",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -4886,6 +4892,14 @@
           "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
           "sources": [
             "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
         }
@@ -5061,6 +5075,14 @@
             "rbq-check-licence"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5194,6 +5216,14 @@
           "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
           "sources": [
             "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
         }
@@ -5409,6 +5439,14 @@
             "rbq-check-licence"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5577,6 +5615,14 @@
             "rbq-check-licence"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5712,6 +5758,14 @@
           "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
           "sources": [
             "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
         }
@@ -5860,6 +5914,14 @@
             "rbq-check-licence"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5943,6 +6005,14 @@
             "rbq-check-licence"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6022,6 +6092,14 @@
           "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
           "sources": [
             "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
         }
@@ -6163,6 +6241,14 @@
           "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
           "sources": [
             "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
         }
@@ -6337,6 +6423,14 @@
             "rbq-check-licence"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6452,6 +6546,14 @@
           "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
           "sources": [
             "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
+          "sources": [
+            "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
         }
@@ -11275,6 +11377,7 @@
       "GFCI receptacle": "Розетка з захистом від витоку (GFCI)",
       "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs.": "Оцинковані й досить довгі, щоб пройти крізь настил; на упаковці черепиці написано, скільки їх треба на кожну плитку.",
       "Gas appliances and piping must be installed by a contractor holding the right licence.": "Газові прилади й газові труби має встановлювати підрядник із відповідною ліцензією.",
+      "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.": "Укладайте договір письмово: детальний опис робіт, дати, юридична назва підрядника, номер ліцензії RBQ, NEQ і номери GST/QST, умови оплати та загальна ціна з роботою, матеріалами, доставкою й орендою обладнання. Платіть якомога менший аванс до початку робіт і визначте в договорі, хто отримує дозвіл міста: ви чи підрядник.",
       "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring.": "Кладеться поверх обшивки, ззовні стійок, щоб каркас лишався теплим; потрібні кріплення, досить довгі, щоб крізь обрешітку дістати до стійок.",
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Кладеться під кожну дерев'яну обв'язку на бетоні, щоб волога й повітря не проходили через стик.",
       "Grout": "Затирка",
@@ -12015,6 +12118,7 @@
       "GFCI receptacle": "Розетка с защитой от утечки (GFCI)",
       "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs.": "Оцинкованные и достаточно длинные, чтобы пройти сквозь настил; на упаковке черепицы написано, сколько их нужно на каждую плитку.",
       "Gas appliances and piping must be installed by a contractor holding the right licence.": "Газовые приборы и газовые трубы должен устанавливать подрядчик с соответствующей лицензией.",
+      "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.": "Заключайте договор письменно: подробное описание работ, сроки, юридическое название подрядчика, номер лицензии RBQ, NEQ и номера GST/QST, условия оплаты и общая цена с работой, материалами, доставкой и арендой оборудования. Платите как можно меньший аванс до начала работ и укажите в договоре, кто получает разрешение города: вы или подрядчик.",
       "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring.": "Кладётся поверх обшивки, снаружи стоек, чтобы каркас оставался тёплым; нужен крепёж, достаточно длинный, чтобы сквозь обрешётку достать до стоек.",
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Кладётся под каждую деревянную обвязку на бетоне, чтобы влага и воздух не проходили через стык.",
       "Grout": "Затирка",
@@ -12755,6 +12859,7 @@
       "GFCI receptacle": "Prise DDFT",
       "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs.": "Galvanisés et assez longs pour traverser le platelage; l'emballage des bardeaux indique combien il en faut par bardeau.",
       "Gas appliances and piping must be installed by a contractor holding the right licence.": "Les appareils et la tuyauterie au gaz doivent être installés par un entrepreneur qui détient la bonne licence.",
+      "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.": "Faites un contrat écrit : la description détaillée des travaux, les dates, le nom légal de l'entrepreneur, son numéro de licence RBQ, son NEQ et ses numéros de TPS et TVQ, les modalités de paiement et le prix total avec la main-d'œuvre, les matériaux, la livraison et la location d'équipement. Versez le plus petit acompte possible avant le début des travaux, et précisez au contrat qui, de vous ou de l'entrepreneur, obtient le permis de la municipalité.",
       "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring.": "Se pose sur le revêtement intermédiaire, à l'extérieur des montants, pour garder la charpente au chaud; il faut des fixations assez longues pour atteindre les montants à travers les fourrures.",
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Se pose sous toute lisse de bois posée sur le béton, pour empêcher l'humidité et l'air de passer.",
       "Grout": "Coulis",
