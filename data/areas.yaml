@@ -225,6 +225,11 @@ references:
     publisher: Government of Canada
     url: https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative.html
     retrieved_on: 2026-12-11
+  - id: qc-radon
+    title: Residential radon
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/en/homes-and-housing/healthy-living-environment/residential-radon
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -272,6 +277,11 @@ shared:
     kind: grant
     text: "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026."
     sources: [ca-greener-homes]
+    status: ai_extracted
+  - &radon
+    kind: hazard
+    text: "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab."
+    sources: [qc-radon]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -580,6 +590,7 @@ areas:
       - *code-plumbing
       - *code-electrical
       - *asbestos-interior
+      - *radon
       - *grant-renoclimat
       - *grant-renoclimat-row
       - *smoke-alarms
@@ -652,6 +663,7 @@ areas:
         status: ai_extracted
         built_before: 1990
       - *asbestos-exterior
+      - *radon
       - *grant-renoclimat
       - *grant-renoclimat-row
       - kind: grant
@@ -720,6 +732,7 @@ areas:
       - *code-building
       - *code-energy
       - *asbestos-exterior
+      - *radon
       - *grant-renoclimat
       - *grant-renoclimat-row
       - kind: grant

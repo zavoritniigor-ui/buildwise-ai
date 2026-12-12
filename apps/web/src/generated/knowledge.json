@@ -4767,6 +4767,12 @@
       "publisher": "Government of Canada",
       "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative.html",
       "retrievedOn": "2026-12-11"
+    },
+    "qc-radon": {
+      "title": "Residential radon",
+      "publisher": "Gouvernement du Québec",
+      "url": "https://www.quebec.ca/en/homes-and-housing/healthy-living-environment/residential-radon",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -5474,6 +5480,14 @@
           "builtBefore": 1990
         },
         {
+          "kind": "hazard",
+          "text": "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.",
+          "sources": [
+            "qc-radon"
+          ],
+          "status": "ai_extracted"
+        },
+        {
           "kind": "grant",
           "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
           "sources": [
@@ -5714,6 +5728,14 @@
           "builtBefore": 1990
         },
         {
+          "kind": "hazard",
+          "text": "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.",
+          "sources": [
+            "qc-radon"
+          ],
+          "status": "ai_extracted"
+        },
+        {
           "kind": "grant",
           "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
           "sources": [
@@ -5898,6 +5920,14 @@
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
+        },
+        {
+          "kind": "hazard",
+          "text": "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.",
+          "sources": [
+            "qc-radon"
+          ],
+          "status": "ai_extracted"
         },
         {
           "kind": "grant",
@@ -11978,6 +12008,7 @@
       "Quebec forbids oil heating in new homes, and in an existing building of up to 600 m² and three storeys an oil unit can't be replaced with another fossil-fuel unit. Qualified professionals do all work on oil heating: they take out the old system and the tank to the standards in force and declare the work online, and an undeclared job can bring a fine.": "Квебек забороняє опалення на мазуті в нових будинках, а в наявній будівлі площею до 600 м² і до трьох поверхів мазутний прилад не можна замінити іншим приладом на викопному паливі. Усі роботи з опаленням на мазуті виконують кваліфіковані фахівці: вони демонтують стару систему й бак згідно з чинними нормами та декларують роботи онлайн, а за незадекларовані роботи можуть оштрафувати.",
       "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger.": "Квебекська програма Écorecharge платить 600 $ за домашню зарядну станцію для електромобіля, куплену чи взяту в оренду дорожче за 600 $ без податків і зі списку дозволених зарядних станцій. Подавайте заявку, коли станцію вже встановлено і електромобіль у вас; строку після купівлі авто немає, але станції, куплені до 1 січня 2024 року або з 1 лютого по 31 березня 2025 року, не підходять. Проводку робить ліцензований підрядник-електрик, і в рахунку має бути сказано, що установка підходить для зарядної станції рівня 2.",
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "RBQ дозволяє власнику односімейного будинку робити цю роботу без ліцензії, але CAA-Québec описує випадок сантехніки вужче; перед заміною труб уточніть у RBQ.",
+      "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.": "Радон, радіоактивний газ із ґрунту, може накопичуватися в домі. Перевірте його пасивним датчиком щонайменше три місяці, бажано з жовтня по квітень, приблизно на 1 м над підлогою підвалу, і перевірте знову після утеплення чи змін фундаменту. Понад 200 Бк/м³ Квебек радить виправити це протягом року: закрити тріщини й отвори до ґрунту, накрити і провітрити дренажний колодязь, покращити вентиляцію, а для системи, що відводить радон з-під плити, найняти компанію, сертифіковану C-NRPP.",
       "Rafter vent baffle": "Вентиляційний короб між кроквами",
       "Rafter vent baffles over the soffits, one per rafter bay": "Вентиляційні короби над карнизом, по одному в кожен проміжок між кроквами",
       "Rafters or trusses": "Крокви або ферми",
@@ -12725,6 +12756,7 @@
       "Quebec forbids oil heating in new homes, and in an existing building of up to 600 m² and three storeys an oil unit can't be replaced with another fossil-fuel unit. Qualified professionals do all work on oil heating: they take out the old system and the tank to the standards in force and declare the work online, and an undeclared job can bring a fine.": "Квебек запрещает отопление на мазуте в новых домах, а в существующем здании площадью до 600 м² и до трёх этажей мазутный прибор нельзя заменить другим прибором на ископаемом топливе. Все работы с отоплением на мазуте выполняют квалифицированные специалисты: они демонтируют старую систему и бак по действующим нормам и декларируют работы онлайн, а за незадекларированные работы могут оштрафовать.",
       "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger.": "Квебекская программа Écorecharge платит 600 $ за домашнюю зарядную станцию для электромобиля, купленную или взятую в аренду дороже 600 $ без налогов и из списка разрешённых станций. Подавайте заявку, когда станция уже установлена и электромобиль у вас; срока после покупки машины нет, но станции, купленные до 1 января 2024 года или с 1 февраля по 31 марта 2025 года, не подходят. Проводку делает лицензированный подрядчик-электрик, и в счёте должно быть указано, что установка подходит для зарядной станции уровня 2.",
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "RBQ разрешает владельцу односемейного дома делать эту работу без лицензии, но CAA-Québec описывает случай сантехники уже; перед заменой труб уточните в RBQ.",
+      "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.": "Радон, радиоактивный газ из грунта, может накапливаться в доме. Проверьте его пассивным датчиком не меньше трёх месяцев, лучше с октября по апрель, примерно на 1 м над полом подвала, и проверьте снова после утепления или изменений фундамента. Выше 200 Бк/м³ Квебек советует исправить это в течение года: заделать трещины и отверстия к грунту, закрыть и проветрить дренажный колодец, улучшить вентиляцию, а для системы, отводящей радон из-под плиты, нанять компанию, сертифицированную C-NRPP.",
       "Rafter vent baffle": "Вентиляционный короб между стропилами",
       "Rafter vent baffles over the soffits, one per rafter bay": "Вентиляционные короба над карнизом, по одному в каждый промежуток между стропилами",
       "Rafters or trusses": "Стропила или фермы",
@@ -13472,6 +13504,7 @@
       "Quebec forbids oil heating in new homes, and in an existing building of up to 600 m² and three storeys an oil unit can't be replaced with another fossil-fuel unit. Qualified professionals do all work on oil heating: they take out the old system and the tank to the standards in force and declare the work online, and an undeclared job can bring a fine.": "Le Québec interdit le chauffage au mazout dans les nouvelles constructions résidentielles, et dans un bâtiment existant d'au plus 600 m² et trois étages, un appareil au mazout ne peut pas être remplacé par un autre appareil aux combustibles fossiles. Des professionnels qualifiés font tous les travaux sur le chauffage au mazout : ils retirent l'ancien système et le réservoir selon les normes en vigueur et déclarent les travaux en ligne, et des travaux non déclarés peuvent entraîner une amende.",
       "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger.": "Écorecharge, du Québec, verse 600 $ pour une borne de recharge de véhicule électrique à domicile, achetée ou louée plus de 600 $ avant taxes et figurant sur la liste des bornes admissibles. Faites la demande une fois la borne installée et le véhicule en votre possession ; aucun délai après l'achat du véhicule, mais les bornes achetées avant le 1er janvier 2024 ou entre le 1er février et le 31 mars 2025 ne sont pas admissibles. Un entrepreneur électricien licencié fait le câblage, et la facture doit indiquer que l'installation convient à une borne de niveau 2.",
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "La RBQ permet au propriétaire d'une maison unifamiliale de faire ces travaux sans licence, mais CAA-Québec décrit le cas de la plomberie de façon plus restreinte; vérifiez auprès de la RBQ avant de modifier la tuyauterie.",
+      "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.": "Le radon, un gaz radioactif venant du sol, peut s'accumuler dans une maison. Mesurez-le avec un dosimètre passif pendant au moins trois mois, de préférence d'octobre à avril, à environ 1 m du plancher du sous-sol, et mesurez de nouveau après une isolation ou des travaux aux fondations. Au-delà de 200 Bq/m³, le Québec conseille de corriger dans l'année : sceller les fissures et ouvertures en contact avec le sol, couvrir et ventiler le puisard, améliorer la ventilation, et faire appel à une entreprise certifiée par le PNCR-C pour un système qui évacue le radon sous la dalle.",
       "Rafter vent baffle": "Déflecteur de ventilation",
       "Rafter vent baffles over the soffits, one per rafter bay": "Déflecteurs de ventilation au-dessus des soffites, un par espace entre chevrons",
       "Rafters or trusses": "Chevrons ou fermes de toit",

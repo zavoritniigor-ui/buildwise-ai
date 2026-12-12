@@ -446,3 +446,12 @@ test("energy areas say the federal Greener Homes grant and loan are closed", () 
     "heating-ventilation",
   ]);
 });
+
+test("the basement, attic and walls warn about radon", () => {
+  const withRadon = KNOWLEDGE.areas
+    .filter((area) =>
+      area.facts.some((fact) => fact.kind === "hazard" && fact.sources.includes("qc-radon")),
+    )
+    .map((area) => area.id);
+  expect(withRadon).toEqual(["basement", "attic-roof", "exterior-walls"]);
+});
