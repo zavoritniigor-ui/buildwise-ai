@@ -32,4 +32,13 @@ describe("what is inside an older house", () => {
       expect(existingSection("new", kind)).toBeDefined();
     }
   });
+
+  test("a new house shows today's wall, with insulation outside the studs", () => {
+    const today = existingSection("new", "exterior-wall");
+    const roles = today?.layers.map((layer) => layer.role);
+    expect(roles?.indexOf("insulation")).toBeGreaterThan(roles?.indexOf("structure") ?? 99);
+    for (const kind of ["exterior-wall", "floor", "attic", "roof"] as const) {
+      expect(existingSection("new", kind)).toBeDefined();
+    }
+  });
 });
