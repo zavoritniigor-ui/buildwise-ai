@@ -265,6 +265,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/en/articles/replacing-your-water-service-line-your-responsibility-53006
     retrieved_on: 2026-12-11
+  - id: mtl-spot-lead-line
+    title: Comment reconnaître une entrée d'eau en plomb
+    publisher: Ville de Montréal
+    url: https://montreal.ca/articles/comment-reconnaitre-une-entree-deau-en-plomb-19804
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -1000,6 +1005,11 @@ areas:
         text: "In Montreal, a lead water service line must be replaced, its private part included, under the bylaw on water and sewer connections that has applied since 2021; after a notice of non-compliance the owner has 24 months. You may hire your own contractor before the city reaches your street: ask your borough which permit you need, then declare the new pipe's material to the city with an invoice or photos. If the city replaces the private part, it bills the owner, on average $1,200 to $1,400 per metre."
         sources: [mtl-lead-service-line]
         status: ai_extracted
+      - kind: hazard
+        text: "In Montreal, buildings of eight homes or fewer built before 1970 are the most likely to have a lead water service line. At the main water valve inside, a lead pipe is grey, doesn't ring when tapped, shows shiny metal when scratched, and a magnet won't stick to it; the buried part can still be lead, which only a water test confirms. The city's map shows what is known for your address."
+        sources: [mtl-spot-lead-line]
+        status: ai_extracted
+        built_before: 1970
       - *asbestos-interior
       - *mould
       - kind: grant

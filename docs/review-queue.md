@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 316. Checked: 0.
+To check: 317. Checked: 0.
 
 ## Canada Greener Homes Initiative
 
@@ -341,6 +341,14 @@ Ville de Montréal, <https://montreal.ca/en/how-to/repair-or-replacing-your-exte
 | Fact | Kept in |
 | --- | --- |
 | Montreal: repairing siding with identical materials, colour, texture and form needs no permit; replacing all or part of a wall's siding does. In a historic sector a repair may need one too, and each borough sets its own limits, so ask your borough's permit counter. | areas.yaml |
+
+## Comment reconnaître une entrée d'eau en plomb
+
+Ville de Montréal, <https://montreal.ca/articles/comment-reconnaitre-une-entree-deau-en-plomb-19804>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal, buildings of eight homes or fewer built before 1970 are the most likely to have a lead water service line. At the main water valve inside, a lead pipe is grey, doesn't ring when tapped, shows shiny metal when scratched, and a magnet won't stick to it; the buried part can still be lead, which only a water test confirms. The city's map shows what is known for your address. | areas.yaml |
 
 ## Building or replacing a terrace, balcony, veranda or stoop
 
