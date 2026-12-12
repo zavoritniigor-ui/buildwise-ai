@@ -920,3 +920,25 @@ test("a beginner is walked from the floor to what to buy", () => {
   expect(within(guide).getByText("Step 5 of 5")).toBeDefined();
   expect(within(guide).getByRole("region", { name: "Shopping list", hidden: true })).toBeDefined();
 });
+
+test("a beginner is walked from the kitchen walls to the paint", () => {
+  render(
+    <I18nProvider language="en">
+      <App />
+    </I18nProvider>,
+  );
+  fireEvent.click(screen.getByRole("button", { name: /I'm planning my first renovation/ }));
+  const guide = screen.getByRole("complementary", { name: "Your renovation, step by step" });
+  fireEvent.click(within(guide).getByRole("button", { name: /^Walls and paint/ }));
+  const kitchen = within(guide).getByRole("button", { name: /^Kitchen/ });
+  expect(kitchen.textContent).toContain("washable");
+  fireEvent.click(kitchen);
+  fireEvent.click(within(guide).getByRole("button", { name: "Next" }));
+  const area = within(guide).getByRole("spinbutton", {
+    name: "Wall area less doors and windows, m²",
+  });
+  expect(Number((area as HTMLInputElement).value)).toBeGreaterThan(0);
+  fireEvent.click(within(guide).getByRole("button", { name: "Next" }));
+  expect(within(guide).getByText(/the litres follow that maker's data sheet/)).toBeDefined();
+  expect(within(guide).getByRole("region", { name: "Shopping list", hidden: true })).toBeDefined();
+});

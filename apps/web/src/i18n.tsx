@@ -243,11 +243,25 @@ const en = {
   guideTitle: "Your renovation, step by step",
   guideStep: (n: number, total: number) => `Step ${n} of ${total}`,
   guideWhat: "What are you renovating?",
-  guideJobs: { floor: "Floor" },
+  guideJobs: { floor: "Floor", walls: "Walls and paint" },
   guideJobNotes: {
     floor: "Replace or lay a floor: the base, the membranes, the covering and the trims.",
+    walls: "Repaint, or redo a wall from the studs: board, tape, compound, primer and paint.",
   },
-  guideMore: "Walls and paint come next.",
+  guideMore: "Ceilings, the roof and the rest of the house come next.",
+  guideWallHints: {
+    wet: "Around a tub or shower the wall needs a waterproof board or membrane under the tile; elsewhere a bathroom paint that resists mildew.",
+    kitchen:
+      "Kitchen walls get grease and splashes: a washable eggshell or pearl paint wipes clean.",
+    living: "A living room or bedroom: a matte or eggshell finish hides small flaws in the wall.",
+    hallway: "Hallways get bumped and touched: a washable eggshell or pearl finish holds up.",
+    basement:
+      "A basement wall stands against cold concrete: foam on the concrete, then a stud wall with insulation and drywall.",
+    outside:
+      "The outside wall is the shell of the house: studs, insulation, sheathing, housewrap and siding.",
+  },
+  guidePaintNote:
+    "Choose the paint below: the litres follow that maker's data sheet for two coats.",
   guideWhere: "Which room?",
   guideHints: {
     wet: "A bathroom floor gets wet: under the tile it needs waterproofing sealed to the walls.",
@@ -257,11 +271,11 @@ const en = {
     attic: "In the attic the floor is the insulation that keeps the house warm.",
     outside: "Outside, the floor is a deck of treated wood on piers.",
   },
-  guideOption: "Which floor?",
+  guideOptions: { floor: "Which floor?", walls: "Which wall?" },
   guideOptionOne: "This room has one proven way to do it; the next step sizes it.",
   guideSize: "How big is it?",
   guideSizeNote: "Taken from the plan. Change them to your own room's sizes.",
-  guideArea: "Floor area, m²",
+  guideAreas: { floor: "Floor area, m²", walls: "Wall area less doors and windows, m²" },
   guidePerimeter: "Length of the walls around it, m",
   guideBuy: "What to buy",
   guideBuyNote: "Add it to the cart, or open a store's search for each material.",
@@ -568,9 +582,27 @@ const uk: Messages = {
   guideTitle: "Ваш ремонт крок за кроком",
   guideStep: (n: number, total: number) => `Крок ${n} з ${total}`,
   guideWhat: "Що ремонтуємо?",
-  guideJobs: { floor: "Підлога" },
-  guideJobNotes: { floor: "Замінити або покласти підлогу: основа, мембрани, покриття й планки." },
-  guideMore: "Стіни й фарба з'являться наступними.",
+  guideJobs: { floor: "Підлога", walls: "Стіни й фарба" },
+  guideJobNotes: {
+    floor: "Замінити або покласти підлогу: основа, мембрани, покриття й планки.",
+    walls:
+      "Перефарбувати або переробити стіну від стійок: гіпсокартон, стрічка, шпаклівка, ґрунт і фарба.",
+  },
+  guideMore: "Стелі, дах і решта будинку з'являться наступними.",
+  guideWallHints: {
+    wet: "Біля ванни чи душу під плиткою потрібна волостійка плита або мембрана; деінде — фарба для ванної, стійка до плісняви.",
+    kitchen:
+      "На кухні стіни бачать жир і бризки: миюча фарба яєчної шкаралупи чи перламутрова легко витирається.",
+    living: "Вітальня чи спальня: матова або яєчна шкаралупа приховує дрібні нерівності стіни.",
+    hallway:
+      "У коридорі стіни зачіпають і торкаються: миюча фарба яєчної шкаралупи чи перламутрова витримує.",
+    basement:
+      "Стіна підвалу стоїть біля холодного бетону: пінопласт на бетон, далі каркас з утепленням і гіпсокартоном.",
+    outside:
+      "Зовнішня стіна — оболонка будинку: стійки, утеплення, обшивка, вітрозахисна мембрана й сайдинг.",
+  },
+  guidePaintNote:
+    "Виберіть фарбу нижче: літри рахуються за технічним листом виробника на два шари.",
   guideWhere: "Яка кімната?",
   guideHints: {
     wet: "Підлога у ванній мокне: під плиткою потрібна гідроізоляція, заведена на стіни.",
@@ -580,11 +612,11 @@ const uk: Messages = {
     attic: "На горищі підлога — це утеплення, яке тримає тепло в будинку.",
     outside: "Надворі підлога — це тераса з обробленого дерева на опорах.",
   },
-  guideOption: "Яка підлога?",
+  guideOptions: { floor: "Яка підлога?", walls: "Яка стіна?" },
   guideOptionOne: "Для цієї кімнати є один перевірений спосіб; наступний крок рахує розміри.",
   guideSize: "Який розмір?",
   guideSizeNote: "Взято з плану. Змініть на розміри своєї кімнати.",
-  guideArea: "Площа підлоги, м²",
+  guideAreas: { floor: "Площа підлоги, м²", walls: "Площа стін без дверей і вікон, м²" },
   guidePerimeter: "Довжина стін навколо, м",
   guideBuy: "Що купити",
   guideBuyNote: "Додайте в кошик або відкрийте пошук магазину для кожного матеріалу.",
@@ -894,9 +926,27 @@ const ru: Messages = {
   guideTitle: "Ваш ремонт шаг за шагом",
   guideStep: (n: number, total: number) => `Шаг ${n} из ${total}`,
   guideWhat: "Что ремонтируем?",
-  guideJobs: { floor: "Пол" },
-  guideJobNotes: { floor: "Заменить или уложить пол: основание, мембраны, покрытие и планки." },
-  guideMore: "Стены и краска появятся следующими.",
+  guideJobs: { floor: "Пол", walls: "Стены и краска" },
+  guideJobNotes: {
+    floor: "Заменить или уложить пол: основание, мембраны, покрытие и планки.",
+    walls:
+      "Перекрасить или переделать стену от стоек: гипсокартон, лента, шпаклёвка, грунт и краска.",
+  },
+  guideMore: "Потолки, крыша и остальной дом появятся следующими.",
+  guideWallHints: {
+    wet: "У ванны или душа под плиткой нужна влагостойкая плита или мембрана; в остальном — краска для ванной, стойкая к плесени.",
+    kitchen:
+      "На кухне стены видят жир и брызги: моющаяся краска яичной скорлупы или перламутровая легко отмывается.",
+    living: "Гостиная или спальня: матовая или яичная скорлупа скрывает мелкие неровности стены.",
+    hallway:
+      "В коридоре стены задевают и трогают: моющаяся краска яичной скорлупы или перламутровая выдерживает.",
+    basement:
+      "Стена подвала стоит у холодного бетона: пенопласт на бетон, затем каркас с утеплением и гипсокартоном.",
+    outside:
+      "Наружная стена — оболочка дома: стойки, утепление, обшивка, ветрозащитная мембрана и сайдинг.",
+  },
+  guidePaintNote:
+    "Выберите краску ниже: литры считаются по техническому листу производителя на два слоя.",
   guideWhere: "Какая комната?",
   guideHints: {
     wet: "Пол в ванной намокает: под плиткой нужна гидроизоляция, заведённая на стены.",
@@ -906,11 +956,11 @@ const ru: Messages = {
     attic: "На чердаке пол — это утепление, которое держит тепло в доме.",
     outside: "Снаружи пол — это терраса из обработанного дерева на опорах.",
   },
-  guideOption: "Какой пол?",
+  guideOptions: { floor: "Какой пол?", walls: "Какая стена?" },
   guideOptionOne: "Для этой комнаты есть один проверенный способ; следующий шаг считает размеры.",
   guideSize: "Какой размер?",
   guideSizeNote: "Взято с плана. Измените на размеры своей комнаты.",
-  guideArea: "Площадь пола, м²",
+  guideAreas: { floor: "Площадь пола, м²", walls: "Площадь стен без дверей и окон, м²" },
   guidePerimeter: "Длина стен вокруг, м",
   guideBuy: "Что купить",
   guideBuyNote: "Добавьте в корзину или откройте поиск магазина для каждого материала.",
@@ -1235,12 +1285,29 @@ const fr: Messages = {
   guideTitle: "Votre rénovation pas à pas",
   guideStep: (n: number, total: number) => `Étape ${n} sur ${total}`,
   guideWhat: "Qu'est-ce qu'on rénove?",
-  guideJobs: { floor: "Plancher" },
+  guideJobs: { floor: "Plancher", walls: "Murs et peinture" },
   guideJobNotes: {
     floor:
       "Remplacer ou poser un plancher : la base, les membranes, le revêtement et les moulures.",
+    walls:
+      "Repeindre, ou refaire un mur depuis les montants : gypse, ruban, composé, apprêt et peinture.",
   },
-  guideMore: "Les murs et la peinture suivront.",
+  guideMore: "Les plafonds, le toit et le reste de la maison suivront.",
+  guideWallHints: {
+    wet: "Autour d'une baignoire ou d'une douche, le mur demande un panneau ou une membrane étanche sous la céramique; ailleurs, une peinture de salle de bain qui résiste à la moisissure.",
+    kitchen:
+      "Les murs de cuisine reçoivent graisse et éclaboussures : une peinture lavable coquille d'œuf ou perle se nettoie bien.",
+    living:
+      "Un salon ou une chambre : un fini mat ou coquille d'œuf cache les petits défauts du mur.",
+    hallway:
+      "Les murs de corridor sont heurtés et touchés : un fini lavable coquille d'œuf ou perle résiste.",
+    basement:
+      "Un mur de sous-sol est contre le béton froid : de l'isolant rigide sur le béton, puis une ossature isolée et du gypse.",
+    outside:
+      "Le mur extérieur est l'enveloppe de la maison : montants, isolant, revêtement intermédiaire, pare-air et parement.",
+  },
+  guidePaintNote:
+    "Choisissez la peinture ci-dessous : les litres suivent la fiche technique du fabricant pour deux couches.",
   guideWhere: "Quelle pièce?",
   guideHints: {
     wet: "Le plancher d'une salle de bain se mouille : sous la céramique, il faut une étanchéité remontée sur les murs.",
@@ -1250,11 +1317,14 @@ const fr: Messages = {
     attic: "Dans le grenier, le plancher est l'isolant qui garde la maison au chaud.",
     outside: "Dehors, le plancher est une terrasse en bois traité sur des piliers.",
   },
-  guideOption: "Quel plancher?",
+  guideOptions: { floor: "Quel plancher?", walls: "Quel mur?" },
   guideOptionOne: "Cette pièce a une seule façon éprouvée; l'étape suivante la dimensionne.",
   guideSize: "Quelle taille?",
   guideSizeNote: "Pris sur le plan. Changez-les pour les dimensions de votre pièce.",
-  guideArea: "Surface du plancher, m²",
+  guideAreas: {
+    floor: "Surface du plancher, m²",
+    walls: "Surface des murs sans portes ni fenêtres, m²",
+  },
   guidePerimeter: "Longueur des murs autour, m",
   guideBuy: "Quoi acheter",
   guideBuyNote: "Ajoutez au panier, ou ouvrez la recherche d'un magasin pour chaque matériau.",
