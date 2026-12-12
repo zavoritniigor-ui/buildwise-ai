@@ -12937,6 +12937,25 @@
           "label": "Wood clapboard siding",
           "thicknessMm": 20
         }
+      ],
+      "framing": [
+        {
+          "part": "Studs",
+          "size": "Full-size 2x4, about 50 x 100 mm",
+          "spacingMm": 400
+        },
+        {
+          "part": "Top plate",
+          "size": "One full-size 2x4, sometimes two"
+        },
+        {
+          "part": "Sill plate on the foundation",
+          "size": "Full-size 2x6, often with no anchor bolts"
+        },
+        {
+          "part": "Wall sheathing",
+          "size": "Boards, about 19 mm, often on the diagonal"
+        }
       ]
     },
     {
@@ -12975,6 +12994,25 @@
           "label": "Wood or aluminium siding, or brick",
           "thicknessMm": 20
         }
+      ],
+      "framing": [
+        {
+          "part": "Studs",
+          "size": "2x4, 38 x 89 mm",
+          "spacingMm": 400
+        },
+        {
+          "part": "Top plate",
+          "size": "Two 2x4"
+        },
+        {
+          "part": "Sill plate on the foundation",
+          "size": "2x4 or 2x6 on anchor bolts"
+        },
+        {
+          "part": "Wall sheathing",
+          "size": "Plywood or fibreboard"
+        }
       ]
     },
     {
@@ -13012,6 +13050,25 @@
           "role": "covering",
           "label": "Vinyl or aluminium siding, or brick",
           "thicknessMm": 20
+        }
+      ],
+      "framing": [
+        {
+          "part": "Studs",
+          "size": "2x4, 38 x 89 mm, sometimes 2x6",
+          "spacingMm": 400
+        },
+        {
+          "part": "Top plate",
+          "size": "Two 2x4"
+        },
+        {
+          "part": "Sill plate on the foundation",
+          "size": "2x6 on anchor bolts, with a foam gasket"
+        },
+        {
+          "part": "Wall sheathing",
+          "size": "Fibreboard or plywood"
         }
       ]
     },
@@ -13056,6 +13113,25 @@
           "label": "Vinyl or fibre cement siding",
           "thicknessMm": 20
         }
+      ],
+      "framing": [
+        {
+          "part": "Studs",
+          "size": "2x6, 38 x 140 mm",
+          "spacingMm": 400
+        },
+        {
+          "part": "Top plate",
+          "size": "Two 2x6"
+        },
+        {
+          "part": "Sill plate on the foundation",
+          "size": "2x6 on anchor bolts, with a foam gasket"
+        },
+        {
+          "part": "Wall sheathing",
+          "size": "OSB, about 11 mm"
+        }
       ]
     },
     {
@@ -13089,6 +13165,21 @@
           "label": "Plaster on wood lath on the ceiling below",
           "thicknessMm": 22
         }
+      ],
+      "framing": [
+        {
+          "part": "Floor joists",
+          "size": "Full-size 2x8, about 50 x 200 mm",
+          "spacingMm": 400
+        },
+        {
+          "part": "Rim joist",
+          "size": "Same lumber as the joists"
+        },
+        {
+          "part": "Subfloor",
+          "size": "Boards, about 19 mm, often on the diagonal"
+        }
       ]
     },
     {
@@ -13116,6 +13207,21 @@
           "role": "finish",
           "label": "Gypsum board on the ceiling below",
           "thicknessMm": 12.7
+        }
+      ],
+      "framing": [
+        {
+          "part": "Floor joists",
+          "size": "2x8, 38 x 184 mm",
+          "spacingMm": 400
+        },
+        {
+          "part": "Rim joist",
+          "size": "2x8"
+        },
+        {
+          "part": "Subfloor",
+          "size": "Plywood, about 16 mm"
         }
       ]
     },
@@ -13150,6 +13256,21 @@
           "label": "Gypsum board on the ceiling below",
           "thicknessMm": 12.7
         }
+      ],
+      "framing": [
+        {
+          "part": "Floor joists",
+          "size": "2x8 or 2x10",
+          "spacingMm": 400
+        },
+        {
+          "part": "Rim joist",
+          "size": "Same lumber as the joists"
+        },
+        {
+          "part": "Subfloor",
+          "size": "Plywood, about 16 mm"
+        }
       ]
     },
     {
@@ -13178,6 +13299,21 @@
           "label": "Gypsum board on the ceiling below",
           "thicknessMm": 12.7
         }
+      ],
+      "framing": [
+        {
+          "part": "Floor joists",
+          "size": "2x10 or wood I-joists",
+          "spacingMm": 400
+        },
+        {
+          "part": "Rim joist",
+          "size": "Same depth as the joists, or an engineered rim board"
+        },
+        {
+          "part": "Subfloor",
+          "size": "Tongue-and-groove OSB or plywood, about 16 to 19 mm"
+        }
       ]
     },
     {
@@ -13201,6 +13337,17 @@
           "label": "Plaster on wood lath on the ceiling below",
           "thicknessMm": 22
         }
+      ],
+      "framing": [
+        {
+          "part": "Ceiling joists",
+          "size": "Full-size 2x4 to 2x6",
+          "spacingMm": 400
+        },
+        {
+          "part": "Bracing",
+          "size": "Collar ties or none"
+        }
       ]
     },
     {
@@ -13223,6 +13370,17 @@
           "role": "finish",
           "label": "Gypsum board on the ceiling below",
           "thicknessMm": 12.7
+        }
+      ],
+      "framing": [
+        {
+          "part": "Ceiling joists",
+          "size": "2x6, 38 x 140 mm",
+          "spacingMm": 400
+        },
+        {
+          "part": "Bracing",
+          "size": "Rafter ties at the ceiling joists"
         }
       ]
     },
@@ -13252,6 +13410,17 @@
           "label": "Gypsum board on the ceiling below",
           "thicknessMm": 12.7
         }
+      ],
+      "framing": [
+        {
+          "part": "Roof trusses",
+          "size": "Factory-built, 2x4 chords",
+          "spacingMm": 600
+        },
+        {
+          "part": "Bracing",
+          "size": "Bracing nailed across the truss webs"
+        }
       ]
     },
     {
@@ -13279,6 +13448,17 @@
           "role": "finish",
           "label": "Gypsum board on the ceiling below",
           "thicknessMm": 12.7
+        }
+      ],
+      "framing": [
+        {
+          "part": "Roof trusses",
+          "size": "Factory-built, 2x4 chords",
+          "spacingMm": 600
+        },
+        {
+          "part": "Bracing",
+          "size": "Bracing nailed across the truss webs"
         }
       ]
     },
@@ -13308,6 +13488,17 @@
           "label": "Rafters, about 2x6 in and often full-size lumber",
           "thicknessMm": 140
         }
+      ],
+      "framing": [
+        {
+          "part": "Rafters",
+          "size": "Full-size 2x6",
+          "spacingMm": 400
+        },
+        {
+          "part": "Roof deck",
+          "size": "Boards, about 19 mm, sometimes with gaps"
+        }
       ]
     },
     {
@@ -13335,6 +13526,17 @@
           "role": "structure",
           "label": "2x6 rafters, 400 mm apart",
           "thicknessMm": 140
+        }
+      ],
+      "framing": [
+        {
+          "part": "Rafters",
+          "size": "2x6, 38 x 140 mm",
+          "spacingMm": 400
+        },
+        {
+          "part": "Roof deck",
+          "size": "Plywood, about 9.5 to 12.5 mm"
         }
       ]
     },
@@ -13364,6 +13566,17 @@
           "label": "Roof trusses, 2x4 top chords, 600 mm apart",
           "thicknessMm": 89
         }
+      ],
+      "framing": [
+        {
+          "part": "Roof trusses",
+          "size": "Factory-built, 2x4 chords",
+          "spacingMm": 600
+        },
+        {
+          "part": "Roof deck",
+          "size": "Plywood, about 9.5 mm, with H-clips"
+        }
       ]
     },
     {
@@ -13391,6 +13604,17 @@
           "role": "structure",
           "label": "Roof trusses, 2x4 top chords, 600 mm apart",
           "thicknessMm": 89
+        }
+      ],
+      "framing": [
+        {
+          "part": "Roof trusses",
+          "size": "Factory-built, 2x4 chords",
+          "spacingMm": 600
+        },
+        {
+          "part": "Roof deck",
+          "size": "OSB, about 11 mm, with H-clips"
         }
       ]
     },
@@ -13440,7 +13664,8 @@
           "label": "Siding",
           "thicknessMm": 20
         }
-      ]
+      ],
+      "framing": []
     },
     {
       "era": "new",
@@ -13468,7 +13693,8 @@
           "label": "Gypsum board on the ceiling below",
           "thicknessMm": 12.7
         }
-      ]
+      ],
+      "framing": []
     },
     {
       "era": "new",
@@ -13501,7 +13727,8 @@
           "label": "Gypsum board on the ceiling below",
           "thicknessMm": 12.7
         }
-      ]
+      ],
+      "framing": []
     },
     {
       "era": "new",
@@ -13529,7 +13756,8 @@
           "label": "Roof trusses, 2x4 top chords, 600 mm apart",
           "thicknessMm": 89
         }
-      ]
+      ],
+      "framing": []
     }
   ],
   "surfaceBuildups": {
@@ -16728,14 +16956,23 @@
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 дюйма (номінально 3/4 дюйма), шпунт-паз. Для натурального каменю потрібен подвійний шар незалежно від кроку лаг.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Плита 25 мм — для перехідних кілець KERDI-DRAIN-A чи KERDI-LINE-A; плита 89 мм — для корпусу KERDI-DRAIN-H і труби під піддонами T, TS чи TT (с. 2).",
       "2x10 joists or wood I-joists, 400 mm apart": "Лаги 2x10 або дерев'яні двотаврові балки, через 400 мм",
+      "2x10 or wood I-joists": "2x10 або дерев'яні двотаврові балки",
+      "2x4 or 2x6 on anchor bolts": "2x4 або 2x6 на анкерних болтах",
       "2x4 studs, 400 mm apart, sometimes 2x6, with glass-fibre batts filling the space": "Стійки 2x4 через 400 мм, іноді 2x6, проміжки заповнені склотканинними матами",
       "2x4 studs, 400 mm apart, with glass-fibre batts often thinner than the space": "Стійки 2x4 через 400 мм, склотканинні мати часто тонші за проміжок",
+      "2x4, 38 x 89 mm": "2x4, 38 x 89 мм",
+      "2x4, 38 x 89 mm, sometimes 2x6": "2x4, 38 x 89 мм, іноді 2x6",
       "2x6 ceiling joists, 400 mm apart": "Стельові балки 2x6 через 400 мм",
+      "2x6 on anchor bolts, with a foam gasket": "2x6 на анкерних болтах, з пінною прокладкою",
       "2x6 rafters, 400 mm apart": "Крокви 2x6 через 400 мм",
       "2x6 studs, 400 mm apart, with batts filling the space": "Стійки 2x6 через 400 мм, проміжки заповнені матами",
       "2x6 studs, 400 mm apart, with mineral wool or glass-fibre batts": "Стійки 2x6 через 400 мм з матами з мінеральної вати або скловолокна",
+      "2x6, 38 x 140 mm": "2x6, 38 x 140 мм",
+      "2x8": "2x8",
       "2x8 joists, 400 mm apart": "Лаги 2x8 через 400 мм",
+      "2x8 or 2x10": "2x8 або 2x10",
       "2x8 or 2x10 joists, 400 mm apart": "Лаги 2x8 або 2x10 через 400 мм",
+      "2x8, 38 x 184 mm": "2x8, 38 x 184 мм",
       "3 in (75 mm) waste pipe": "Каналізаційна труба 75 мм (3 дюйми)",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, разом зі швами, клеять розчином Schluter або немодифікованим клеєм для плитки, що підходить до основи. Перед купівлею перевірте, який розчин називає виробник мембрани.",
       "A basement window": "Вікно підвалу",
@@ -16889,11 +17126,15 @@
       "Bifold or sliding: measure the finished opening, not the old door.": "Складні чи розсувні: міряйте готовий проріз, а не старі двері.",
       "Blown cellulose or glass-fibre loose fill": "Задута целюлоза або засипка зі скловолокна",
       "Board sheathing, planks often laid on the diagonal": "Дощата обшивка, дошки часто по діагоналі",
+      "Boards, about 19 mm, often on the diagonal": "Дошки, близько 19 мм, часто по діагоналі",
+      "Boards, about 19 mm, sometimes with gaps": "Дошки, близько 19 мм, іноді з проміжками",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеять на ALL-SET, FAST-SET або модифікований клейовий розчин.",
       "Bonded waterproofing at joints and corners": "Приклеювана гідроізоляція на стиках і кутах",
       "Bonds the membrane to the wood.": "Приклеює мембрану до дерев'яної основи.",
       "Both": "Обидва",
       "Bottom plate, pressure-treated 2x4": "Нижня обв'язка, просочений брус 2x4",
+      "Bracing": "Розкріплення",
+      "Bracing nailed across the truss webs": "Розкоси, прибиті поперек решітки ферм",
       "Braided supply line": "Гнучка підводка в обплетенні",
       "Breathable sealer only on brick; a film can trap water and break the face in frost.": "На цеглу лише паропроникне; плівка може затримати воду, і мороз зруйнує поверхню.",
       "Brick or stone": "Цеглу чи камінь",
@@ -16995,6 +17236,7 @@
       "Coated glass mat water-resistant gypsum backerboard": "Вологостійка гіпсова плита з покритим склополотном",
       "Coated or stainless, rated for the treated wood or the composite boards you use.": "З покриттям або нержавіючі, розраховані на просочену деревину чи композитні дошки, які ти використовуєш.",
       "Cold-climate heat pump": "Тепловий насос для холодного клімату",
+      "Collar ties or none": "Ригелі або нічого",
       "Compatible drain systems": "Сумісні трапи",
       "Compatible shower bases": "Сумісні основи душової",
       "Compatible tile setting mortars": "Сумісні клейові розчини для плитки",
@@ -17131,6 +17373,7 @@
       "Exterior wall with a rainscreen": "Зовнішня стіна з вентильованим зазором",
       "Exterior walls and cladding": "Зовнішні стіни й фасад",
       "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation.": "Зовнішні стіни нових будинків у Квебеку зазвичай із 2x6, щоб умістити більше утеплювача.",
+      "Factory-built, 2x4 chords": "Заводські, пояси 2x4",
       "Fascia cover": "Лобова дошка (облицювання)",
       "Fasten the bottom and top plates, into the joists where they cross.": "Закріпіть нижню й верхню обв'язки, у балки там, де вони перетинаються.",
       "Fasten the ledger to the house over flashing, then set the posts and beams.": "Закріпіть опорну дошку до будинку поверх відливу, потім поставте стовпи й прогони.",
@@ -17139,6 +17382,7 @@
       "Fiber-cement backerboard": "Фіброцементна плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армована волокном вологостійка гіпсова плита",
       "Fibre cement siding": "Фіброцементний сайдинг",
+      "Fibreboard or plywood": "Деревоволокниста плита або фанера",
       "Fibreboard or plywood sheathing": "Обшивка з волокнистої плити або фанери",
       "Fibreboard, plywood or, later, OSB sheathing": "Обшивка з волокнистої плити, фанери або, пізніше, OSB",
       "Fibreglass batt insulation": "Скловата в матах",
@@ -17233,6 +17477,11 @@
       "From above, seal every hole in the ceiling: light boxes, pipes, wires and the hatch.": "Згори закрийте кожен отвір у стелі: коробки світильників, труби, дроти й люк.",
       "From below, glue shims into the gap between the joist and the subfloor.": "Знизу вклейте клинці в щілину між балкою й чорновою підлогою.",
       "Frost-free outdoor faucet": "Морозостійкий зовнішній кран",
+      "Full-size 2x4 to 2x6": "Повнорозмірні 2x4–2x6",
+      "Full-size 2x4, about 50 x 100 mm": "Повнорозмірний 2x4, близько 50 x 100 мм",
+      "Full-size 2x6": "Повнорозмірні 2x6",
+      "Full-size 2x6, often with no anchor bolts": "Повнорозмірний 2x6, часто без анкерних болтів",
+      "Full-size 2x8, about 50 x 200 mm": "Повнорозмірні 2x8, близько 50 x 200 мм",
       "Fully embedded in thin-set mortar on an existing wall": "Повністю вклеєна в клейовий розчин на наявній стіні",
       "Furnace and air handler filter": "Фільтр для повітряної системи",
       "Furring strip": "Рейка обрешітки",
@@ -17539,12 +17788,15 @@
       "OSB roof deck": "Настил даху з OSB",
       "OSB sheathing": "Обшивка з OSB",
       "OSB sheathing panel": "Плита OSB",
+      "OSB, about 11 mm": "OSB, близько 11 мм",
+      "OSB, about 11 mm, with H-clips": "OSB, близько 11 мм, з H-скобами",
       "Off-center": "Зміщено від центру",
       "Often paired with a heat pump coil; check the breaker size it needs at the panel.": "Часто поєднується з теплообмінником теплового насоса; перевірте, який автомат їй потрібен у щиті.",
       "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box.": "На зовнішніх стінах і стелі верхнього поверху зберігає пароізоляцію цілою навколо коробки.",
       "On treated wood take the maker's corrosion-rated version and its own nails.": "На обробленій деревині беріть варіант виробника зі стійкістю до корозії та його власні цвяхи.",
       "Once the grout has cured as its bag says, cut out and replace the silicone at the corners and along the tub or base.": "Коли затирка затвердіє, як написано на мішку, виріжте й замініть силікон у кутах і вздовж ванни чи піддона.",
       "One at each end holds the flexible duct tight on the fan collar and on the wall cap.": "По одному на кожен кінець: щільно тримає гнучкий повітровід на патрубку вентилятора й на стінному ковпаку.",
+      "One full-size 2x4, sometimes two": "Один повнорозмірний 2x4, іноді два",
       "One line per fixture makes each easy to shut off; label the valves.": "Окрема лінія на кожен прилад дає змогу легко його перекрити; підпишіть крани.",
       "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below.": "Де дах примикає до стіни, в кожен ряд черепиці йде по одній деталі з напуском, щоб вода стікала на черепицю нижче.",
       "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in.": "Одне кільце на кожен кінець труби у фітингу; купуйте кільця обох розмірів, 1/2 і 3/4 дюйма.",
@@ -17622,12 +17874,16 @@
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Затикає активну течу у фундаменті; тріщина, що росте, потребує фахівця.",
       "Plumbing": "Сантехніка",
       "Plywood": "Фанера",
+      "Plywood or fibreboard": "Фанера або деревоволокниста плита",
       "Plywood or particleboard underlay": "Підкладка з фанери або ДСП",
       "Plywood roof deck": "Фанерний настил даху",
       "Plywood sheathing": "Фанера для обшивки",
       "Plywood subfloor": "Фанерна основа",
       "Plywood subfloor, 16 mm tongue-and-groove": "Фанерна основа, 16 мм, шпунт-паз",
       "Plywood subfloor, 19 mm tongue-and-groove": "Чорнова підлога з фанери 19 мм, шпунт-паз",
+      "Plywood, about 16 mm": "Фанера, близько 16 мм",
+      "Plywood, about 9.5 mm, with H-clips": "Фанера, близько 9,5 мм, з H-скобами",
+      "Plywood, about 9.5 to 12.5 mm": "Фанера, близько 9,5–12,5 мм",
       "Point drain with a bonded flange": "Точковий трап з фланцем під гідроізоляцію",
       "Polyethylene vapour barrier": "Поліетиленова пароізоляція",
       "Polyethylene vapour barrier on the warm side, joints lapped and sealed": "Поліетиленова пароізоляція з теплого боку, стики внахлест і загерметизовані",
@@ -17673,8 +17929,10 @@
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "RBQ дозволяє власнику односімейного будинку робити цю роботу без ліцензії, але CAA-Québec описує випадок сантехніки вужче; перед заміною труб уточніть у RBQ.",
       "Radon test kit": "Тест на радон",
       "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.": "Радон, радіоактивний газ із ґрунту, може накопичуватися в домі. Перевірте його пасивним датчиком щонайменше три місяці, бажано з жовтня по квітень, приблизно на 1 м над підлогою підвалу, і перевірте знову після утеплення чи змін фундаменту. Понад 200 Бк/м³ Квебек радить виправити це протягом року: закрити тріщини й отвори до ґрунту, накрити і провітрити дренажний колодязь, покращити вентиляцію, а для системи, що відводить радон з-під плити, найняти компанію, сертифіковану C-NRPP.",
+      "Rafter ties at the ceiling joists": "Затяжки на рівні стельових балок",
       "Rafter vent baffle": "Вентиляційний короб між кроквами",
       "Rafter vent baffles over the soffits, one per rafter bay": "Вентиляційні короби над карнизом, по одному в кожен проміжок між кроквами",
+      "Rafters": "Крокви",
       "Rafters or trusses": "Крокви або ферми",
       "Rafters, about 2x6 in and often full-size lumber": "Крокви, приблизно 2x6 дюйми, часто з повнорозмірного лісу",
       "Rain shower head": "Тропічна душова лійка",
@@ -17718,13 +17976,16 @@
       "Rigid foam board on the concrete, joints taped": "Жорсткі пінопластові плити на бетоні, шви проклеєні",
       "Rigid foam insulation board": "Жорстка пінопластова теплоізоляційна плита",
       "Rigid insulation board over the sheathing": "Жорсткі плити ізоляції поверх обшивки",
+      "Rim joist": "Обв'язувальна балка",
       "Riser clamp": "Хомут для стояка",
+      "Roof deck": "Настил даху",
       "Roof deck, plywood or OSB panels": "Настил даху з фанери чи OSB",
       "Roof of a house built before 1960": "Дах будинку, збудованого до 1960",
       "Roof of a house built from 1970 to 1989": "Дах будинку, збудованого у 1970–1989",
       "Roof of a house built in 1990 or later": "Дах будинку, збудованого з 1990",
       "Roof of a house built in the 1960s": "Дах будинку, збудованого в 1960-х",
       "Roof of a new house built to today's standards": "Дах нового будинку за сучасними стандартами",
+      "Roof trusses": "Кроквяні ферми",
       "Roof trusses, 2x4 bottom chords, 600 mm apart": "Кроквяні ферми, нижні пояси 2x4, через 600 мм",
       "Roof trusses, 2x4 top chords, 600 mm apart": "Кроквяні ферми, верхні пояси 2x4, через 600 мм",
       "Roof vent": "Покрівельний вентиляційний вихід",
@@ -17749,6 +18010,8 @@
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Сума Rénoclimat за утеплення зовнішніх стін: від 450 до 3 750 $.",
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Суми Rénoclimat: стіни підвалу від 250 до 2 500 $, обв'язка (rim joists) від 200 до 250 $ (утеплити щонайменше 80% її довжини).",
       "Safety glasses": "Захисні окуляри",
+      "Same depth as the joists, or an engineered rim board": "Тієї ж висоти, що й балки, або клеєна обв'язувальна плита",
+      "Same lumber as the joists": "Той самий лісоматеріал, що й балки",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Затирка з піском, для плитки 30 × 30 см зі швом 3 мм",
       "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Затирка з піском, для мозаїки 5 × 5 см зі швом 3 мм",
       "Schluter ALL-SET": "Schluter ALL-SET",
@@ -17827,6 +18090,7 @@
       "Siding trims and corners": "Доборні елементи для обшивки",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Подивись уздовж кожної стійки й залиш рівні для стін під гіпсокартон.",
       "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m": "Силікон у деформаційному шві біля стін, смуга 5 мм, одна туба 298 мл на 15,5 м",
+      "Sill plate on the foundation": "Лежень на фундаменті",
       "Single-hole or widespread: match the holes in the vanity top.": "На один отвір чи розставний: звірте з отворами в стільниці.",
       "Sister a new piece to a soft joist before laying the new board.": "Прикріпіть нову накладку до м'якої балки, перш ніж класти нову дошку.",
       "Size and spacing come from the span tables in the code or the deck plans.": "Переріз і крок беруть із таблиць прольотів у нормах або з креслень тераси.",
@@ -17874,7 +18138,9 @@
       "Strapping that leaves a drained air space": "Рейки, що лишають дренований повітряний зазор",
       "Strapping that leaves room for wiring": "Рейки, що лишають місце для проводки",
       "Structural screws": "Конструкційні шурупи",
+      "Studs": "Стійки",
       "Studs, 2x4, one every 400 mm": "Стійки 2x4, кожні 400 мм",
+      "Subfloor": "Чорнова підлога",
       "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Клей для чорнової підлоги, смуга 6 мм на кожну лагу, одна туба 295 мл на 9,3 м",
       "Subfloor at least 16 mm.": "Основа щонайменше 16 мм.",
       "Subfloor at least 19 mm.": "Основа щонайменше 19 мм.",
@@ -17985,14 +18251,18 @@
       "Toilets join a wet-vented stack below every other fixture.": "Унітази під'єднано до стояка з мокрою вентиляцією нижче за всі інші прилади.",
       "Tongue-and-groove": "Шпунт-паз",
       "Tongue-and-groove OSB or plywood subfloor, glued and screwed": "Шпунтована чорнова підлога з OSB або фанери, на клеї й шурупах",
+      "Tongue-and-groove OSB or plywood, about 16 to 19 mm": "OSB або фанера з пазом і гребенем, близько 16–19 мм",
       "Tongue-and-groove plywood or OSB panels, floating": "Шпунтовані панелі з фанери чи OSB, плаваючі",
       "Tongue-and-groove subfloor panel": "Плита основи підлоги шпунт-паз",
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Розшийте шви під старі, коли розчин затвердіє так, що лишає лише слід пальця.",
+      "Top plate": "Верхня обв'язка",
       "Top plate, 2x4": "Верхня обв'язка, брус 2x4",
       "Towel bar": "Тримач для рушника",
       "Transition strip at the doorway": "Поріг-перехід біля дверей",
       "Trim and door paint": "Фарба для дверей і лиштви",
       "Turn the unit off and unplug it.": "Вимкніть пристрій і витягніть вилку з розетки.",
+      "Two 2x4": "Два 2x4",
+      "Two 2x6": "Два 2x6",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Розподільна й гідроізоляційна мембрана, рулони шириною 1 м укладені встик",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Розділювальна й гідроізоляційна мембрана; стики підлоги зі стінами закривають KERDI-BAND",
       "Uncoupling membrane": "Розділювальна мембрана",
@@ -18040,6 +18310,7 @@
       "Wait before the water test": "Очікування перед випробуванням водою",
       "Wait for the sealant's curing time before using the shower.": "Перш ніж користуватися душем, зачекайте, поки герметик затвердіє.",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утеплення стін, повітрозахисний шар, вентильований зазор, облицювання і фартухи.",
+      "Wall sheathing": "Обшивка стіни",
       "Wall sheathing, OSB or plywood panels": "Обшивка стін, плити OSB або фанера",
       "Wall tile is softer than floor tile: never use it on a floor.": "Стінова плитка м'якша за підлогову: на підлогу її не кладуть.",
       "Walls and ceiling": "Стіни й стелю",
@@ -18123,14 +18394,23 @@
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 дюйма (номинально 3/4 дюйма), шпунт-паз. Для натурального камня нужен двойной слой независимо от шага лаг.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Плита 25 мм — для переходных колец KERDI-DRAIN-A или KERDI-LINE-A; плита 89 мм — для корпуса KERDI-DRAIN-H и трубы под поддонами T, TS или TT (с. 2).",
       "2x10 joists or wood I-joists, 400 mm apart": "Лаги 2x10 или деревянные двутавровые балки, через 400 мм",
+      "2x10 or wood I-joists": "2x10 или деревянные двутавровые балки",
+      "2x4 or 2x6 on anchor bolts": "2x4 или 2x6 на анкерных болтах",
       "2x4 studs, 400 mm apart, sometimes 2x6, with glass-fibre batts filling the space": "Стойки 2x4 через 400 мм, иногда 2x6, промежутки заполнены стекловолоконными матами",
       "2x4 studs, 400 mm apart, with glass-fibre batts often thinner than the space": "Стойки 2x4 через 400 мм, стекловолоконные маты часто тоньше промежутка",
+      "2x4, 38 x 89 mm": "2x4, 38 x 89 мм",
+      "2x4, 38 x 89 mm, sometimes 2x6": "2x4, 38 x 89 мм, иногда 2x6",
       "2x6 ceiling joists, 400 mm apart": "Потолочные балки 2x6 через 400 мм",
+      "2x6 on anchor bolts, with a foam gasket": "2x6 на анкерных болтах, с пенной прокладкой",
       "2x6 rafters, 400 mm apart": "Стропила 2x6 через 400 мм",
       "2x6 studs, 400 mm apart, with batts filling the space": "Стойки 2x6 через 400 мм, промежутки заполнены матами",
       "2x6 studs, 400 mm apart, with mineral wool or glass-fibre batts": "Стойки 2x6 через 400 мм с матами из минеральной ваты или стекловолокна",
+      "2x6, 38 x 140 mm": "2x6, 38 x 140 мм",
+      "2x8": "2x8",
       "2x8 joists, 400 mm apart": "Лаги 2x8 через 400 мм",
+      "2x8 or 2x10": "2x8 или 2x10",
       "2x8 or 2x10 joists, 400 mm apart": "Лаги 2x8 или 2x10 через 400 мм",
+      "2x8, 38 x 184 mm": "2x8, 38 x 184 мм",
       "3 in (75 mm) waste pipe": "Канализационная труба 75 мм (3 дюйма)",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, вместе со швами, клеят раствором Schluter или немодифицированным плиточным клеем, подходящим к основанию. Перед покупкой проверьте, какой раствор называет производитель мембраны.",
       "A basement window": "Окно подвала",
@@ -18284,11 +18564,15 @@
       "Bifold or sliding: measure the finished opening, not the old door.": "Складные или раздвижные: измеряйте готовый проём, а не старую дверь.",
       "Blown cellulose or glass-fibre loose fill": "Выдувная целлюлоза или засыпка из стекловолокна",
       "Board sheathing, planks often laid on the diagonal": "Дощатая обшивка, доски часто по диагонали",
+      "Boards, about 19 mm, often on the diagonal": "Доски, около 19 мм, часто по диагонали",
+      "Boards, about 19 mm, sometimes with gaps": "Доски, около 19 мм, иногда с промежутками",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеят на ALL-SET, FAST-SET или модифицированный плиточный клей.",
       "Bonded waterproofing at joints and corners": "Приклеиваемая гидроизоляция на стыках и углах",
       "Bonds the membrane to the wood.": "Приклеивает мембрану к деревянному основанию.",
       "Both": "Оба",
       "Bottom plate, pressure-treated 2x4": "Нижняя обвязка, пропитанный брус 2x4",
+      "Bracing": "Раскрепление",
+      "Bracing nailed across the truss webs": "Раскосы, прибитые поперёк решётки ферм",
       "Braided supply line": "Гибкая подводка в оплётке",
       "Breathable sealer only on brick; a film can trap water and break the face in frost.": "На кирпич только паропроницаемая; плёнка может задержать воду, и мороз разрушит поверхность.",
       "Brick or stone": "Кирпич или камень",
@@ -18390,6 +18674,7 @@
       "Coated glass mat water-resistant gypsum backerboard": "Влагостойкая гипсовая плита с покрытым стеклохолстом",
       "Coated or stainless, rated for the treated wood or the composite boards you use.": "С покрытием или нержавеющие, рассчитанные на пропитанную древесину или композитные доски, которые ты используешь.",
       "Cold-climate heat pump": "Тепловой насос для холодного климата",
+      "Collar ties or none": "Ригели или ничего",
       "Compatible drain systems": "Совместимые трапы",
       "Compatible shower bases": "Совместимые основания душевой",
       "Compatible tile setting mortars": "Совместимые плиточные клеи",
@@ -18526,6 +18811,7 @@
       "Exterior wall with a rainscreen": "Наружная стена с вентилируемым зазором",
       "Exterior walls and cladding": "Наружные стены и фасад",
       "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation.": "Наружные стены новых домов в Квебеке обычно из 2x6, чтобы вместить больше утеплителя.",
+      "Factory-built, 2x4 chords": "Заводские, пояса 2x4",
       "Fascia cover": "Лобовая доска (облицовка)",
       "Fasten the bottom and top plates, into the joists where they cross.": "Закрепите нижнюю и верхнюю обвязки, в балки там, где они пересекаются.",
       "Fasten the ledger to the house over flashing, then set the posts and beams.": "Закрепите опорную доску к дому поверх отлива, затем поставьте столбы и прогоны.",
@@ -18534,6 +18820,7 @@
       "Fiber-cement backerboard": "Фиброцементная плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армированная волокном влагостойкая гипсовая плита",
       "Fibre cement siding": "Фиброцементный сайдинг",
+      "Fibreboard or plywood": "Древесноволокнистая плита или фанера",
       "Fibreboard or plywood sheathing": "Обшивка из волокнистой плиты или фанеры",
       "Fibreboard, plywood or, later, OSB sheathing": "Обшивка из волокнистой плиты, фанеры или, позже, OSB",
       "Fibreglass batt insulation": "Стекловата в матах",
@@ -18628,6 +18915,11 @@
       "From above, seal every hole in the ceiling: light boxes, pipes, wires and the hatch.": "Сверху закройте каждое отверстие в потолке: коробки светильников, трубы, провода и люк.",
       "From below, glue shims into the gap between the joist and the subfloor.": "Снизу вклейте клинья в щель между балкой и черновым полом.",
       "Frost-free outdoor faucet": "Морозостойкий наружный кран",
+      "Full-size 2x4 to 2x6": "Полноразмерные 2x4–2x6",
+      "Full-size 2x4, about 50 x 100 mm": "Полноразмерный 2x4, около 50 x 100 мм",
+      "Full-size 2x6": "Полноразмерные 2x6",
+      "Full-size 2x6, often with no anchor bolts": "Полноразмерный 2x6, часто без анкерных болтов",
+      "Full-size 2x8, about 50 x 200 mm": "Полноразмерные 2x8, около 50 x 200 мм",
       "Fully embedded in thin-set mortar on an existing wall": "Полностью вклеена в плиточный клей на существующей стене",
       "Furnace and air handler filter": "Фильтр для воздушной системы",
       "Furring strip": "Рейка обрешётки",
@@ -18934,12 +19226,15 @@
       "OSB roof deck": "Настил крыши из OSB",
       "OSB sheathing": "Обшивка из OSB",
       "OSB sheathing panel": "Плита OSB",
+      "OSB, about 11 mm": "OSB, около 11 мм",
+      "OSB, about 11 mm, with H-clips": "OSB, около 11 мм, с H-скобами",
       "Off-center": "Смещено от центра",
       "Often paired with a heat pump coil; check the breaker size it needs at the panel.": "Часто сочетается с теплообменником теплового насоса; проверьте, какой автомат ей нужен в щите.",
       "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box.": "На наружных стенах и потолке верхнего этажа сохраняет пароизоляцию целой вокруг коробки.",
       "On treated wood take the maker's corrosion-rated version and its own nails.": "На обработанной древесине берите вариант производителя со стойкостью к коррозии и его собственные гвозди.",
       "Once the grout has cured as its bag says, cut out and replace the silicone at the corners and along the tub or base.": "Когда затирка затвердеет, как написано на мешке, вырежьте и замените силикон в углах и вдоль ванны или поддона.",
       "One at each end holds the flexible duct tight on the fan collar and on the wall cap.": "По одному на каждый конец: плотно держит гибкий воздуховод на патрубке вентилятора и на стенном колпаке.",
+      "One full-size 2x4, sometimes two": "Один полноразмерный 2x4, иногда два",
       "One line per fixture makes each easy to shut off; label the valves.": "Отдельная линия на каждый прибор позволяет легко его перекрыть; подпишите краны.",
       "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below.": "Где крыша примыкает к стене, в каждый ряд черепицы идёт по одной детали с нахлёстом, чтобы вода стекала на черепицу ниже.",
       "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in.": "Одно кольцо на каждый конец трубы в фитинге; покупайте кольца обоих размеров, 1/2 и 3/4 дюйма.",
@@ -19017,12 +19312,16 @@
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Затыкает активную течь в фундаменте; растущая трещина требует специалиста.",
       "Plumbing": "Сантехника",
       "Plywood": "Фанера",
+      "Plywood or fibreboard": "Фанера или древесноволокнистая плита",
       "Plywood or particleboard underlay": "Подложка из фанеры или ДСП",
       "Plywood roof deck": "Фанерный настил крыши",
       "Plywood sheathing": "Фанера для обшивки",
       "Plywood subfloor": "Фанерное основание",
       "Plywood subfloor, 16 mm tongue-and-groove": "Фанерное основание, 16 мм, шпунт-паз",
       "Plywood subfloor, 19 mm tongue-and-groove": "Черновой пол из фанеры 19 мм, шпунт-паз",
+      "Plywood, about 16 mm": "Фанера, около 16 мм",
+      "Plywood, about 9.5 mm, with H-clips": "Фанера, около 9,5 мм, с H-скобами",
+      "Plywood, about 9.5 to 12.5 mm": "Фанера, около 9,5–12,5 мм",
       "Point drain with a bonded flange": "Точечный трап с фланцем под гидроизоляцию",
       "Polyethylene vapour barrier": "Полиэтиленовая пароизоляция",
       "Polyethylene vapour barrier on the warm side, joints lapped and sealed": "Полиэтиленовая пароизоляция с тёплой стороны, стыки внахлёст и загерметизированы",
@@ -19068,8 +19367,10 @@
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "RBQ разрешает владельцу односемейного дома делать эту работу без лицензии, но CAA-Québec описывает случай сантехники уже; перед заменой труб уточните в RBQ.",
       "Radon test kit": "Тест на радон",
       "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.": "Радон, радиоактивный газ из грунта, может накапливаться в доме. Проверьте его пассивным датчиком не меньше трёх месяцев, лучше с октября по апрель, примерно на 1 м над полом подвала, и проверьте снова после утепления или изменений фундамента. Выше 200 Бк/м³ Квебек советует исправить это в течение года: заделать трещины и отверстия к грунту, закрыть и проветрить дренажный колодец, улучшить вентиляцию, а для системы, отводящей радон из-под плиты, нанять компанию, сертифицированную C-NRPP.",
+      "Rafter ties at the ceiling joists": "Затяжки на уровне потолочных балок",
       "Rafter vent baffle": "Вентиляционный короб между стропилами",
       "Rafter vent baffles over the soffits, one per rafter bay": "Вентиляционные короба над карнизом, по одному в каждый промежуток между стропилами",
+      "Rafters": "Стропила",
       "Rafters or trusses": "Стропила или фермы",
       "Rafters, about 2x6 in and often full-size lumber": "Стропила, примерно 2x6 дюйма, часто из полноразмерного леса",
       "Rain shower head": "Тропический душ",
@@ -19113,13 +19414,16 @@
       "Rigid foam board on the concrete, joints taped": "Жёсткие пенопластовые плиты на бетоне, швы проклеены",
       "Rigid foam insulation board": "Жёсткая пенопластовая теплоизоляционная плита",
       "Rigid insulation board over the sheathing": "Жёсткие плиты изоляции поверх обшивки",
+      "Rim joist": "Обвязочная балка",
       "Riser clamp": "Хомут для стояка",
+      "Roof deck": "Настил крыши",
       "Roof deck, plywood or OSB panels": "Настил крыши из фанеры или OSB",
       "Roof of a house built before 1960": "Крыша дома, построенного до 1960",
       "Roof of a house built from 1970 to 1989": "Крыша дома, построенного в 1970–1989",
       "Roof of a house built in 1990 or later": "Крыша дома, построенного с 1990",
       "Roof of a house built in the 1960s": "Крыша дома, построенного в 1960-х",
       "Roof of a new house built to today's standards": "Крыша нового дома по современным стандартам",
+      "Roof trusses": "Стропильные фермы",
       "Roof trusses, 2x4 bottom chords, 600 mm apart": "Стропильные фермы, нижние пояса 2x4, через 600 мм",
       "Roof trusses, 2x4 top chords, 600 mm apart": "Стропильные фермы, верхние пояса 2x4, через 600 мм",
       "Roof vent": "Кровельный вентиляционный выход",
@@ -19144,6 +19448,8 @@
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Сумма Rénoclimat за утепление наружных стен: от 450 до 3 750 $.",
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Суммы Rénoclimat: стены подвала от 250 до 2 500 $, обвязка (rim joists) от 200 до 250 $ (утеплить не меньше 80% её длины).",
       "Safety glasses": "Защитные очки",
+      "Same depth as the joists, or an engineered rim board": "Той же высоты, что и балки, или клеёная обвязочная плита",
+      "Same lumber as the joists": "Тот же пиломатериал, что и балки",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Затирка с песком, для плитки 30 × 30 см со швом 3 мм",
       "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Затирка с песком, для мозаики 5 × 5 см со швом 3 мм",
       "Schluter ALL-SET": "Schluter ALL-SET",
@@ -19222,6 +19528,7 @@
       "Siding trims and corners": "Доборные элементы для обшивки",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Посмотри вдоль каждой стойки и оставь ровные для стен под гипсокартон.",
       "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m": "Силикон в деформационном шве у стен, полоса 5 мм, один тюбик 298 мл на 15,5 м",
+      "Sill plate on the foundation": "Лежень на фундаменте",
       "Single-hole or widespread: match the holes in the vanity top.": "На одно отверстие или раздельный: сверьте с отверстиями в столешнице.",
       "Sister a new piece to a soft joist before laying the new board.": "Прикрепите новую накладку к мягкой балке, прежде чем класть новую доску.",
       "Size and spacing come from the span tables in the code or the deck plans.": "Сечение и шаг берут из таблиц пролётов в нормах или из чертежей террасы.",
@@ -19269,7 +19576,9 @@
       "Strapping that leaves a drained air space": "Рейки, оставляющие дренируемый воздушный зазор",
       "Strapping that leaves room for wiring": "Рейки, оставляющие место для проводки",
       "Structural screws": "Конструкционные саморезы",
+      "Studs": "Стойки",
       "Studs, 2x4, one every 400 mm": "Стойки 2x4, через каждые 400 мм",
+      "Subfloor": "Черновой пол",
       "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Клей для чернового пола, полоса 6 мм на каждую лагу, один тюбик 295 мл на 9,3 м",
       "Subfloor at least 16 mm.": "Основание не менее 16 мм.",
       "Subfloor at least 19 mm.": "Основание не менее 19 мм.",
@@ -19380,14 +19689,18 @@
       "Toilets join a wet-vented stack below every other fixture.": "Унитазы подключены к стояку с мокрой вентиляцией ниже всех других приборов.",
       "Tongue-and-groove": "Шпунт-паз",
       "Tongue-and-groove OSB or plywood subfloor, glued and screwed": "Шпунтованный черновой пол из OSB или фанеры, на клею и шурупах",
+      "Tongue-and-groove OSB or plywood, about 16 to 19 mm": "OSB или фанера с пазом и гребнем, около 16–19 мм",
       "Tongue-and-groove plywood or OSB panels, floating": "Шпунтованные панели из фанеры или OSB, плавающие",
       "Tongue-and-groove subfloor panel": "Плита основания пола шпунт-паз",
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Расшейте швы под старые, когда раствор затвердеет так, что оставляет лишь след пальца.",
+      "Top plate": "Верхняя обвязка",
       "Top plate, 2x4": "Верхняя обвязка, брус 2x4",
       "Towel bar": "Держатель для полотенца",
       "Transition strip at the doorway": "Порог-переход у двери",
       "Trim and door paint": "Краска для дверей и наличников",
       "Turn the unit off and unplug it.": "Выключите устройство и выньте вилку из розетки.",
+      "Two 2x4": "Два 2x4",
+      "Two 2x6": "Два 2x6",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Разделительная и гидроизоляционная мембрана, рулоны шириной 1 м уложены встык",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Разделительная и гидроизоляционная мембрана; стыки пола со стенами закрывают KERDI-BAND",
       "Uncoupling membrane": "Разделительная мембрана",
@@ -19435,6 +19748,7 @@
       "Wait before the water test": "Ожидание перед испытанием водой",
       "Wait for the sealant's curing time before using the shower.": "Прежде чем пользоваться душем, подождите, пока герметик затвердеет.",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утепление стен, ветрозащита, вентилируемый зазор, облицовка и фартуки.",
+      "Wall sheathing": "Обшивка стены",
       "Wall sheathing, OSB or plywood panels": "Обшивка стен, плиты OSB или фанера",
       "Wall tile is softer than floor tile: never use it on a floor.": "Настенная плитка мягче напольной: на пол её не кладут.",
       "Walls and ceiling": "Стены и потолок",
@@ -19518,14 +19832,23 @@
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 po (3/4 po nominal), bouveté. La pierre naturelle exige une double couche, quel que soit l'espacement des solives.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Panneau de 25 mm pour les bagues d'adaptation KERDI-DRAIN-A ou KERDI-LINE-A; panneau de 89 mm pour le corps du KERDI-DRAIN-H et le tuyau sous les receveurs T, TS ou TT (p. 2).",
       "2x10 joists or wood I-joists, 400 mm apart": "Solives 2x10 ou poutrelles en I de bois, à 400 mm",
+      "2x10 or wood I-joists": "2x10 ou poutrelles en I",
+      "2x4 or 2x6 on anchor bolts": "2x4 ou 2x6 sur boulons d'ancrage",
       "2x4 studs, 400 mm apart, sometimes 2x6, with glass-fibre batts filling the space": "Montants 2x4 à 400 mm, parfois 2x6, cavités remplies de matelas de fibre de verre",
       "2x4 studs, 400 mm apart, with glass-fibre batts often thinner than the space": "Montants 2x4 à 400 mm, matelas de fibre de verre souvent plus minces que la cavité",
+      "2x4, 38 x 89 mm": "2x4, 38 x 89 mm",
+      "2x4, 38 x 89 mm, sometimes 2x6": "2x4, 38 x 89 mm, parfois 2x6",
       "2x6 ceiling joists, 400 mm apart": "Solives de plafond 2x6 à 400 mm",
+      "2x6 on anchor bolts, with a foam gasket": "2x6 sur boulons d'ancrage, avec un joint de mousse",
       "2x6 rafters, 400 mm apart": "Chevrons 2x6 à 400 mm",
       "2x6 studs, 400 mm apart, with batts filling the space": "Montants 2x6 à 400 mm, cavités remplies de matelas isolants",
       "2x6 studs, 400 mm apart, with mineral wool or glass-fibre batts": "Montants 2x6 à 400 mm, avec matelas de laine minérale ou de fibre de verre",
+      "2x6, 38 x 140 mm": "2x6, 38 x 140 mm",
+      "2x8": "2x8",
       "2x8 joists, 400 mm apart": "Solives 2x8 à 400 mm",
+      "2x8 or 2x10": "2x8 ou 2x10",
       "2x8 or 2x10 joists, 400 mm apart": "Solives 2x8 ou 2x10 à 400 mm",
+      "2x8, 38 x 184 mm": "2x8, 38 x 184 mm",
       "3 in (75 mm) waste pipe": "Tuyau d'évacuation de 75 mm (3 po)",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "La membrane KERDI, joints compris, se colle avec le mortier de Schluter ou un mortier-colle non modifié adapté au support. Vérifiez quel mortier le fabricant de la membrane indique avant d'acheter.",
       "A basement window": "Une fenêtre de sous-sol",
@@ -19679,11 +20002,15 @@
       "Bifold or sliding: measure the finished opening, not the old door.": "Pliante ou coulissante: mesurez l'ouverture finie, pas l'ancienne porte.",
       "Blown cellulose or glass-fibre loose fill": "Cellulose ou fibre de verre soufflée en vrac",
       "Board sheathing, planks often laid on the diagonal": "Revêtement intermédiaire en planches, souvent posées en diagonale",
+      "Boards, about 19 mm, often on the diagonal": "Planches, environ 19 mm, souvent en diagonale",
+      "Boards, about 19 mm, sometimes with gaps": "Planches, environ 19 mm, parfois espacées",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Coller la membrane avec ALL-SET, FAST-SET ou un mortier-colle modifié.",
       "Bonded waterproofing at joints and corners": "Imperméabilisation collée aux joints et aux coins",
       "Bonds the membrane to the wood.": "Colle la membrane au support en bois.",
       "Both": "Les deux",
       "Bottom plate, pressure-treated 2x4": "Lisse basse, 2x4 traité sous pression",
+      "Bracing": "Contreventement",
+      "Bracing nailed across the truss webs": "Entretoises clouées en travers des membrures des fermes",
       "Braided supply line": "Conduit d'alimentation tressé",
       "Breathable sealer only on brick; a film can trap water and break the face in frost.": "Seulement un scellant respirant sur la brique; un film peut retenir l'eau et faire éclater la face au gel.",
       "Brick or stone": "Brique ou pierre",
@@ -19785,6 +20112,7 @@
       "Coated glass mat water-resistant gypsum backerboard": "Panneau de gypse hydrofuge à mat de verre enduit",
       "Coated or stainless, rated for the treated wood or the composite boards you use.": "Enduites ou inoxydables, faites pour le bois traité ou les planches composites que vous utilisez.",
       "Cold-climate heat pump": "Thermopompe pour climat froid",
+      "Collar ties or none": "Entraits retroussés ou rien",
       "Compatible drain systems": "Drains compatibles",
       "Compatible shower bases": "Bases de douche compatibles",
       "Compatible tile setting mortars": "Mortiers-colles compatibles",
@@ -19921,6 +20249,7 @@
       "Exterior wall with a rainscreen": "Mur extérieur avec écran pare-pluie",
       "Exterior walls and cladding": "Murs extérieurs et revêtement",
       "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation.": "Les murs extérieurs des maisons neuves au Québec sont souvent en 2x6 pour plus d'isolant.",
+      "Factory-built, 2x4 chords": "Préfabriquées, membrures 2x4",
       "Fascia cover": "Revêtement de fascia",
       "Fasten the bottom and top plates, into the joists where they cross.": "Fixez les lisses basse et haute dans les solives là où elles se croisent.",
       "Fasten the ledger to the house over flashing, then set the posts and beams.": "Fixez la lambourde à la maison par-dessus un solin, puis posez les poteaux et les poutres.",
@@ -19929,6 +20258,7 @@
       "Fiber-cement backerboard": "Panneau de fibrociment",
       "Fiber-reinforced water-resistant gypsum backerboard": "Panneau de gypse hydrofuge renforcé de fibres",
       "Fibre cement siding": "Revêtement de fibrociment",
+      "Fibreboard or plywood": "Panneau de fibres ou contreplaqué",
       "Fibreboard or plywood sheathing": "Revêtement intermédiaire en fibre de bois ou contreplaqué",
       "Fibreboard, plywood or, later, OSB sheathing": "Revêtement intermédiaire en fibre de bois, contreplaqué ou, plus tard, OSB",
       "Fibreglass batt insulation": "Isolant en natte de fibre de verre",
@@ -20023,6 +20353,11 @@
       "From above, seal every hole in the ceiling: light boxes, pipes, wires and the hatch.": "Par le dessus, scellez chaque ouverture du plafond : boîtes de luminaires, tuyaux, fils et trappe.",
       "From below, glue shims into the gap between the joist and the subfloor.": "Par le dessous, collez des cales dans l'espace entre la solive et le sous-plancher.",
       "Frost-free outdoor faucet": "Robinet extérieur antigel",
+      "Full-size 2x4 to 2x6": "2x4 à 2x6 pleine dimension",
+      "Full-size 2x4, about 50 x 100 mm": "2x4 pleine dimension, environ 50 x 100 mm",
+      "Full-size 2x6": "2x6 pleine dimension",
+      "Full-size 2x6, often with no anchor bolts": "2x6 pleine dimension, souvent sans boulons d'ancrage",
+      "Full-size 2x8, about 50 x 200 mm": "2x8 pleine dimension, environ 50 x 200 mm",
       "Fully embedded in thin-set mortar on an existing wall": "Entièrement noyé dans le mortier-colle sur un mur existant",
       "Furnace and air handler filter": "Filtre de fournaise",
       "Furring strip": "Fourrure de bois",
@@ -20329,12 +20664,15 @@
       "OSB roof deck": "Pontage de toit en OSB",
       "OSB sheathing": "Revêtement intermédiaire en OSB",
       "OSB sheathing panel": "Panneau OSB",
+      "OSB, about 11 mm": "OSB, environ 11 mm",
+      "OSB, about 11 mm, with H-clips": "OSB, environ 11 mm, avec agrafes en H",
       "Off-center": "Excentré",
       "Often paired with a heat pump coil; check the breaker size it needs at the panel.": "Souvent jumelée à un serpentin de thermopompe; vérifiez le disjoncteur qu'elle demande au panneau.",
       "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box.": "Sur les murs extérieurs et les plafonds du dernier étage, elle garde le pare-vapeur continu autour de la boîte.",
       "On treated wood take the maker's corrosion-rated version and its own nails.": "Sur du bois traité, prenez la version du fabricant résistante à la corrosion et ses propres clous.",
       "Once the grout has cured as its bag says, cut out and replace the silicone at the corners and along the tub or base.": "Une fois le coulis durci comme l'indique le sac, retirez et refaites le silicone dans les coins et le long de la baignoire ou de la base.",
       "One at each end holds the flexible duct tight on the fan collar and on the wall cap.": "Un à chaque bout maintient le conduit flexible serré sur le collet du ventilateur et sur la sortie murale.",
+      "One full-size 2x4, sometimes two": "Un 2x4 pleine dimension, parfois deux",
       "One line per fixture makes each easy to shut off; label the valves.": "Une ligne par appareil permet de couper chacun facilement; identifiez les robinets.",
       "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below.": "Là où le toit rencontre un mur, une pièce va dans chaque rang de bardeaux, en chevauchement pour que l'eau coule sur le bardeau du dessous.",
       "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in.": "Une bague par bout de tuyau dans chaque raccord; prenez-en des deux tailles, 1/2 po et 3/4 po.",
@@ -20412,12 +20750,16 @@
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Bouche une fuite active dans une fondation; une fissure qui s'agrandit demande un spécialiste.",
       "Plumbing": "Plomberie",
       "Plywood": "Contreplaqué",
+      "Plywood or fibreboard": "Contreplaqué ou panneau de fibres",
       "Plywood or particleboard underlay": "Sous-finition de contreplaqué ou d'aggloméré",
       "Plywood roof deck": "Pontage de toit en contreplaqué",
       "Plywood sheathing": "Contreplaqué de revêtement",
       "Plywood subfloor": "Sous-plancher en contreplaqué",
       "Plywood subfloor, 16 mm tongue-and-groove": "Sous-plancher en contreplaqué, 16 mm, bouveté",
       "Plywood subfloor, 19 mm tongue-and-groove": "Sous-plancher en contreplaqué de 19 mm, bouveté",
+      "Plywood, about 16 mm": "Contreplaqué, environ 16 mm",
+      "Plywood, about 9.5 mm, with H-clips": "Contreplaqué, environ 9,5 mm, avec agrafes en H",
+      "Plywood, about 9.5 to 12.5 mm": "Contreplaqué, environ 9,5 à 12,5 mm",
       "Point drain with a bonded flange": "Drain ponctuel avec bride d'adhérence",
       "Polyethylene vapour barrier": "Pare-vapeur en polyéthylène",
       "Polyethylene vapour barrier on the warm side, joints lapped and sealed": "Pare-vapeur en polyéthylène du côté chaud, joints chevauchés et scellés",
@@ -20463,8 +20805,10 @@
       "RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.": "La RBQ permet au propriétaire d'une maison unifamiliale de faire ces travaux sans licence, mais CAA-Québec décrit le cas de la plomberie de façon plus restreinte; vérifiez auprès de la RBQ avant de modifier la tuyauterie.",
       "Radon test kit": "Trousse de test du radon",
       "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.": "Le radon, un gaz radioactif venant du sol, peut s'accumuler dans une maison. Mesurez-le avec un dosimètre passif pendant au moins trois mois, de préférence d'octobre à avril, à environ 1 m du plancher du sous-sol, et mesurez de nouveau après une isolation ou des travaux aux fondations. Au-delà de 200 Bq/m³, le Québec conseille de corriger dans l'année : sceller les fissures et ouvertures en contact avec le sol, couvrir et ventiler le puisard, améliorer la ventilation, et faire appel à une entreprise certifiée par le PNCR-C pour un système qui évacue le radon sous la dalle.",
+      "Rafter ties at the ceiling joists": "Entraits au niveau des solives de plafond",
       "Rafter vent baffle": "Déflecteur de ventilation",
       "Rafter vent baffles over the soffits, one per rafter bay": "Déflecteurs de ventilation au-dessus des soffites, un par espace entre chevrons",
+      "Rafters": "Chevrons",
       "Rafters or trusses": "Chevrons ou fermes de toit",
       "Rafters, about 2x6 in and often full-size lumber": "Chevrons, environ 2x6 po, souvent en bois de pleine dimension",
       "Rain shower head": "Pomme de douche pluie",
@@ -20508,13 +20852,16 @@
       "Rigid foam board on the concrete, joints taped": "Panneaux de mousse rigide sur le béton, joints rubanés",
       "Rigid foam insulation board": "Panneau isolant rigide en mousse",
       "Rigid insulation board over the sheathing": "Panneau isolant rigide sur le revêtement intermédiaire",
+      "Rim joist": "Solive de rive",
       "Riser clamp": "Collier de colonne",
+      "Roof deck": "Platelage de toit",
       "Roof deck, plywood or OSB panels": "Platelage de toit en contreplaqué ou en OSB",
       "Roof of a house built before 1960": "Toit d'une maison construite avant 1960",
       "Roof of a house built from 1970 to 1989": "Toit d'une maison construite de 1970 à 1989",
       "Roof of a house built in 1990 or later": "Toit d'une maison construite en 1990 ou après",
       "Roof of a house built in the 1960s": "Toit d'une maison construite dans les années 1960",
       "Roof of a new house built to today's standards": "Toit d'une maison neuve selon les normes d'aujourd'hui",
+      "Roof trusses": "Fermes de toit",
       "Roof trusses, 2x4 bottom chords, 600 mm apart": "Fermes de toit, entraits 2x4, à 600 mm",
       "Roof trusses, 2x4 top chords, 600 mm apart": "Fermes de toit, arbalétriers 2x4, à 600 mm",
       "Roof vent": "Évent de toit",
@@ -20539,6 +20886,8 @@
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Montant Rénoclimat pour l'isolation des murs extérieurs : de 450 $ à 3 750 $.",
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Montants Rénoclimat : murs du sous-sol de 250 $ à 2 500 $, solives de rive de 200 $ à 250 $ (au moins 80 % isolées).",
       "Safety glasses": "Lunettes de sécurité",
+      "Same depth as the joists, or an engineered rim board": "Même hauteur que les solives, ou une rive en bois d'ingénierie",
+      "Same lumber as the joists": "Même bois que les solives",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Coulis avec sable, pour carreaux de 12 x 12 po et joints de 1/8 po",
       "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Coulis avec sable, pour mosaïque de 2 x 2 po et joints de 1/8 po",
       "Schluter ALL-SET": "Schluter ALL-SET",
@@ -20617,6 +20966,7 @@
       "Siding trims and corners": "Moulures et coins de revêtement",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Visez le long de chaque montant et gardez les plus droits pour les murs qui recevront du gypse.",
       "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m": "Silicone dans le joint de mouvement le long des murs, cordon de 5 mm, un tube de 298 ml pour 15,5 m",
+      "Sill plate on the foundation": "Lisse d'assise sur la fondation",
       "Single-hole or widespread: match the holes in the vanity top.": "Monotrou ou à trois trous : suivez les trous du dessus de meuble.",
       "Sister a new piece to a soft joist before laying the new board.": "Jumelez une pièce neuve à une solive molle avant de poser la nouvelle planche.",
       "Size and spacing come from the span tables in the code or the deck plans.": "La section et l'espacement viennent des tables de portées du code ou des plans de la terrasse.",
@@ -20664,7 +21014,9 @@
       "Strapping that leaves a drained air space": "Fourrures qui laissent une lame d'air drainée",
       "Strapping that leaves room for wiring": "Fourrures qui laissent place au filage",
       "Structural screws": "Vis structurales",
+      "Studs": "Montants",
       "Studs, 2x4, one every 400 mm": "Montants de 2x4, un aux 400 mm",
+      "Subfloor": "Sous-plancher",
       "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Adhésif à sous-plancher, cordon de 6 mm sur chaque solive, un tube de 295 ml pour 9,3 m",
       "Subfloor at least 16 mm.": "Sous-plancher d'au moins 16 mm.",
       "Subfloor at least 19 mm.": "Sous-plancher d'au moins 19 mm.",
@@ -20775,14 +21127,18 @@
       "Toilets join a wet-vented stack below every other fixture.": "Les toilettes se raccordent à la colonne à ventilation humide sous tous les autres appareils.",
       "Tongue-and-groove": "Bouveté",
       "Tongue-and-groove OSB or plywood subfloor, glued and screwed": "Sous-plancher bouveté d'OSB ou de contreplaqué, collé et vissé",
+      "Tongue-and-groove OSB or plywood, about 16 to 19 mm": "OSB ou contreplaqué bouveté, environ 16 à 19 mm",
       "Tongue-and-groove plywood or OSB panels, floating": "Panneaux bouvetés de contreplaqué ou d'OSB, flottants",
       "Tongue-and-groove subfloor panel": "Panneau de sous-plancher bouveté",
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Façonnez les joints comme les anciens quand le mortier garde à peine l'empreinte du pouce.",
+      "Top plate": "Sablière",
       "Top plate, 2x4": "Sablière, 2x4",
       "Towel bar": "Porte-serviettes",
       "Transition strip at the doorway": "Seuil de transition à la porte",
       "Trim and door paint": "Peinture pour boiseries et portes",
       "Turn the unit off and unplug it.": "Arrêtez l'appareil et débranchez-le.",
+      "Two 2x4": "Deux 2x4",
+      "Two 2x6": "Deux 2x6",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Membrane de désolidarisation et d'étanchéité, rouleaux de 1 m de large posés bord à bord",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Membrane de désolidarisation et d'imperméabilisation; jonctions plancher/mur scellées avec KERDI-BAND",
       "Uncoupling membrane": "Membrane de désolidarisation",
@@ -20830,6 +21186,7 @@
       "Wait before the water test": "Délai avant l'essai d'étanchéité",
       "Wait for the sealant's curing time before using the shower.": "Attendez le temps de mûrissement du scellant avant d'utiliser la douche.",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Isolation des murs, pare-air, lame d'air, revêtement et solins.",
+      "Wall sheathing": "Revêtement intermédiaire du mur",
       "Wall sheathing, OSB or plywood panels": "Revêtement intermédiaire des murs, panneaux OSB ou contreplaqué",
       "Wall tile is softer than floor tile: never use it on a floor.": "Le carreau mural est plus tendre que celui de plancher: ne le posez jamais au sol.",
       "Walls and ceiling": "Les murs et le plafond",

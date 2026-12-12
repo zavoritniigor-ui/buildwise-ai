@@ -263,6 +263,14 @@ class SectionLayer(_Strict):
     thickness_mm: Decimal = Field(gt=0)
 
 
+class FramingPart(_Strict):
+    """One member of the framing, with its usual size and spacing for the era."""
+
+    part: str
+    size: str
+    spacing_mm: Decimal | None = Field(default=None, gt=0)
+
+
 class ExistingSection(_Strict):
     """What a wall, floor, attic or roof of a house built in an era is usually
     made of, layer by layer from one face to the other: inside to outside for a
@@ -275,6 +283,8 @@ class ExistingSection(_Strict):
     title: str
     summary: str
     layers: list[SectionLayer] = Field(min_length=2)
+    framing: list[FramingPart] = []
+    """The framing members, typical for the era; today's sizes wait on the code text."""
 
 
 class BuildupFile(_Strict):

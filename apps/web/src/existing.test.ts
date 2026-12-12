@@ -21,6 +21,7 @@ describe("what is inside an older house", () => {
     const recent = existingSection("after1990", "exterior-wall");
     const studs = recent?.layers.find((layer) => layer.role === "structure");
     expect(studs?.thicknessMm).toBe(140);
+    expect(old?.framing.find((f) => f.part === "Studs")?.spacingMm).toBe(400);
   });
 
   test("a new house shows today's wall, with insulation outside the studs", () => {
