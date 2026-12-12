@@ -1994,3 +1994,228 @@ surfaces:
   porch:
     floor:
       - wood-deck
+# What the walls, floors, attics and roofs of older houses are usually made
+# of, by the years the house was built (the same eras as the house-age
+# question). These are typical wood-frame assemblies, written from common
+# trade knowledge, not checked yet against an official or historical source:
+# the app shows them as typical and not verified, so a person opens a small
+# hole or asks an inspector before planning. Layers run from one face to the
+# other: inside to outside for a wall, top to bottom for a floor or an attic,
+# outside to inside for a roof. Thicknesses are the usual sizes, in mm.
+existing:
+  - era: before1960
+    kind: exterior-wall
+    title: Outside wall of a house built before 1960
+    summary: Plaster on wood lath, solid wood studs and plank sheathing. Many Montreal houses of this time have brick outside instead of wood siding.
+    layers:
+      - { role: finish, label: "Plaster on wood lath", thickness_mm: 22 }
+      - {
+          role: structure,
+          label: "Wood studs, about 2x4 in and often full-size lumber; the space between is often empty or holds sawdust or shavings",
+          thickness_mm: 100,
+        }
+      - {
+          role: substrate,
+          label: "Board sheathing, planks often laid on the diagonal",
+          thickness_mm: 19,
+        }
+      - { role: membrane, label: "Building paper", thickness_mm: 1 }
+      - { role: covering, label: "Wood clapboard siding", thickness_mm: 20 }
+  - era: from1960
+    kind: exterior-wall
+    title: Outside wall of a house built in the 1960s
+    summary: Drywall, 2x4 studs with thin glass-fibre batts, and fibreboard or plywood sheathing.
+    layers:
+      - { role: finish, label: "Gypsum board, 12.7 mm", thickness_mm: 12.7 }
+      - {
+          role: membrane,
+          label: "Vapour retarder, kraft paper on the batts or polyethylene",
+          thickness_mm: 1,
+        }
+      - {
+          role: structure,
+          label: "2x4 studs, 400 mm apart, with glass-fibre batts often thinner than the space",
+          thickness_mm: 89,
+        }
+      - { role: substrate, label: "Fibreboard or plywood sheathing", thickness_mm: 12 }
+      - { role: membrane, label: "Building paper", thickness_mm: 1 }
+      - { role: covering, label: "Wood or aluminium siding, or brick", thickness_mm: 20 }
+  - era: from1970
+    kind: exterior-wall
+    title: Outside wall of a house built from 1970 to 1989
+    summary: Drywall, a polyethylene vapour barrier and batts that fill the studs. Urea-formaldehyde foam (UFFI) was blown into some walls in the 1970s.
+    layers:
+      - { role: finish, label: "Gypsum board, 12.7 mm", thickness_mm: 12.7 }
+      - { role: membrane, label: "Polyethylene vapour barrier", thickness_mm: 1 }
+      - {
+          role: structure,
+          label: "2x4 studs, 400 mm apart, sometimes 2x6, with glass-fibre batts filling the space",
+          thickness_mm: 89,
+        }
+      - { role: substrate, label: "Fibreboard, plywood or, later, OSB sheathing", thickness_mm: 12 }
+      - { role: membrane, label: "Building paper or an early housewrap", thickness_mm: 1 }
+      - { role: covering, label: "Vinyl or aluminium siding, or brick", thickness_mm: 20 }
+  - era: after1990
+    kind: exterior-wall
+    title: Outside wall of a house built in 1990 or later
+    summary: Drywall, a polyethylene vapour barrier, 2x6 studs with batts, OSB, housewrap and siding, often over an air space.
+    layers:
+      - { role: finish, label: "Gypsum board, 12.7 mm", thickness_mm: 12.7 }
+      - { role: membrane, label: "Polyethylene vapour barrier", thickness_mm: 1 }
+      - {
+          role: structure,
+          label: "2x6 studs, 400 mm apart, with batts filling the space",
+          thickness_mm: 140,
+        }
+      - { role: substrate, label: "OSB sheathing", thickness_mm: 11 }
+      - { role: membrane, label: "Housewrap", thickness_mm: 1 }
+      - {
+          role: substrate,
+          label: "Air space on furring strips, common in newer houses",
+          thickness_mm: 19,
+        }
+      - { role: covering, label: "Vinyl or fibre cement siding", thickness_mm: 20 }
+  - era: before1960
+    kind: floor
+    title: Floor between storeys of a house built before 1960
+    summary: Hardwood strips on plank subfloor over solid wood joists, with a plaster ceiling below.
+    layers:
+      - { role: covering, label: "Hardwood strip flooring", thickness_mm: 19 }
+      - { role: membrane, label: "Building paper", thickness_mm: 1 }
+      - { role: substrate, label: "Plank subfloor", thickness_mm: 19 }
+      - {
+          role: structure,
+          label: "Wood joists, about 2x8 in and often full-size lumber, 400 mm apart",
+          thickness_mm: 200,
+        }
+      - { role: finish, label: "Plaster on wood lath on the ceiling below", thickness_mm: 22 }
+  - era: from1960
+    kind: floor
+    title: Floor between storeys of a house built in the 1960s
+    summary: Hardwood or vinyl tiles on plywood over 2x8 joists. Vinyl floor tiles and their glue from this time may contain asbestos.
+    layers:
+      - { role: covering, label: "Hardwood strips or vinyl floor tiles", thickness_mm: 19 }
+      - { role: substrate, label: "Plywood subfloor", thickness_mm: 16 }
+      - { role: structure, label: "2x8 joists, 400 mm apart", thickness_mm: 184 }
+      - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+  - era: from1970
+    kind: floor
+    title: Floor between storeys of a house built from 1970 to 1989
+    summary: Carpet, sheet vinyl or hardwood on an underlay, plywood subfloor and 2x8 or 2x10 joists. Sheet vinyl and floor tiles from these years may contain asbestos.
+    layers:
+      - { role: covering, label: "Carpet, sheet vinyl or hardwood", thickness_mm: 10 }
+      - { role: underlayment, label: "Plywood or particleboard underlay", thickness_mm: 6 }
+      - { role: substrate, label: "Plywood subfloor", thickness_mm: 16 }
+      - { role: structure, label: "2x8 or 2x10 joists, 400 mm apart", thickness_mm: 184 }
+      - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+  - era: after1990
+    kind: floor
+    title: Floor between storeys of a house built in 1990 or later
+    summary: "Hardwood, laminate or tile on a glued and screwed subfloor over 2x10 joists or wood I-joists."
+    layers:
+      - { role: covering, label: "Hardwood, laminate or tile", thickness_mm: 15 }
+      - {
+          role: substrate,
+          label: "Tongue-and-groove OSB or plywood subfloor, glued and screwed",
+          thickness_mm: 16,
+        }
+      - { role: structure, label: "2x10 joists or wood I-joists, 400 mm apart", thickness_mm: 241 }
+      - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+  - era: before1960
+    kind: attic
+    title: Attic floor of a house built before 1960
+    summary: Little or no insulation over the ceiling. Loose grey-brown shiny pebbles may be vermiculite, which can contain asbestos; leave it undisturbed and have it tested.
+    layers:
+      - {
+          role: insulation,
+          label: "Little insulation: shavings, sawdust or vermiculite, if any",
+          thickness_mm: 50,
+        }
+      - { role: structure, label: "Ceiling joists, about 2x6 in", thickness_mm: 140 }
+      - { role: finish, label: "Plaster on wood lath on the ceiling below", thickness_mm: 22 }
+  - era: from1960
+    kind: attic
+    title: Attic floor of a house built in the 1960s
+    summary: A thin layer of glass-fibre batts or loose fill between the ceiling joists.
+    layers:
+      - { role: insulation, label: "Thin glass-fibre batts or loose fill", thickness_mm: 75 }
+      - { role: structure, label: "2x6 ceiling joists, 400 mm apart", thickness_mm: 140 }
+      - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+  - era: from1970
+    kind: attic
+    title: Attic floor of a house built from 1970 to 1989
+    summary: Batts or loose fill over and between the bottom of the trusses, a polyethylene vapour barrier and drywall.
+    layers:
+      - {
+          role: insulation,
+          label: "Glass-fibre batts or loose fill over and between the truss bottoms",
+          thickness_mm: 150,
+        }
+      - {
+          role: structure,
+          label: "Roof trusses, 2x4 bottom chords, 600 mm apart",
+          thickness_mm: 89,
+        }
+      - { role: membrane, label: "Polyethylene vapour barrier", thickness_mm: 1 }
+      - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+  - era: after1990
+    kind: attic
+    title: Attic floor of a house built in 1990 or later
+    summary: A deep layer of blown cellulose or glass fibre over the trusses, a polyethylene vapour barrier and drywall.
+    layers:
+      - { role: insulation, label: "Blown cellulose or glass-fibre loose fill", thickness_mm: 300 }
+      - {
+          role: structure,
+          label: "Roof trusses, 2x4 bottom chords, 600 mm apart",
+          thickness_mm: 89,
+        }
+      - { role: membrane, label: "Polyethylene vapour barrier", thickness_mm: 1 }
+      - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+  - era: before1960
+    kind: roof
+    title: Roof of a house built before 1960
+    summary: Asphalt or cedar shingles, sometimes several layers, on plank decking over solid wood rafters.
+    layers:
+      - {
+          role: covering,
+          label: "Asphalt or cedar shingles, sometimes several layers",
+          thickness_mm: 6,
+        }
+      - { role: membrane, label: "Roofing felt", thickness_mm: 1 }
+      - { role: substrate, label: "Plank roof decking", thickness_mm: 19 }
+      - {
+          role: structure,
+          label: "Rafters, about 2x6 in and often full-size lumber",
+          thickness_mm: 140,
+        }
+  - era: from1960
+    kind: roof
+    title: Roof of a house built in the 1960s
+    summary: Asphalt shingles on felt over a plywood deck and 2x6 rafters.
+    layers:
+      - { role: covering, label: "Asphalt shingles", thickness_mm: 6 }
+      - { role: membrane, label: "Roofing felt", thickness_mm: 1 }
+      - { role: substrate, label: "Plywood roof deck", thickness_mm: 12 }
+      - { role: structure, label: "2x6 rafters, 400 mm apart", thickness_mm: 140 }
+  - era: from1970
+    kind: roof
+    title: Roof of a house built from 1970 to 1989
+    summary: Asphalt shingles on felt over a plywood deck carried by factory-built trusses.
+    layers:
+      - { role: covering, label: "Asphalt shingles", thickness_mm: 6 }
+      - { role: membrane, label: "Roofing felt", thickness_mm: 1 }
+      - { role: substrate, label: "Plywood roof deck", thickness_mm: 12 }
+      - { role: structure, label: "Roof trusses, 2x4 top chords, 600 mm apart", thickness_mm: 89 }
+  - era: after1990
+    kind: roof
+    title: Roof of a house built in 1990 or later
+    summary: Asphalt shingles over underlayment and an ice and water membrane at the eaves, on OSB and trusses.
+    layers:
+      - { role: covering, label: "Asphalt shingles", thickness_mm: 6 }
+      - {
+          role: membrane,
+          label: "Underlayment with an ice and water membrane at the eaves",
+          thickness_mm: 1,
+        }
+      - { role: substrate, label: "OSB roof deck", thickness_mm: 11 }
+      - { role: structure, label: "Roof trusses, 2x4 top chords, 600 mm apart", thickness_mm: 89 }

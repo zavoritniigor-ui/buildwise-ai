@@ -12905,6 +12905,496 @@
       ]
     }
   ],
+  "existingSections": [
+    {
+      "era": "before1960",
+      "kind": "exterior-wall",
+      "title": "Outside wall of a house built before 1960",
+      "summary": "Plaster on wood lath, solid wood studs and plank sheathing. Many Montreal houses of this time have brick outside instead of wood siding.",
+      "layers": [
+        {
+          "role": "finish",
+          "label": "Plaster on wood lath",
+          "thicknessMm": 22
+        },
+        {
+          "role": "structure",
+          "label": "Wood studs, about 2x4 in and often full-size lumber; the space between is often empty or holds sawdust or shavings",
+          "thicknessMm": 100
+        },
+        {
+          "role": "substrate",
+          "label": "Board sheathing, planks often laid on the diagonal",
+          "thicknessMm": 19
+        },
+        {
+          "role": "membrane",
+          "label": "Building paper",
+          "thicknessMm": 1
+        },
+        {
+          "role": "covering",
+          "label": "Wood clapboard siding",
+          "thicknessMm": 20
+        }
+      ]
+    },
+    {
+      "era": "from1960",
+      "kind": "exterior-wall",
+      "title": "Outside wall of a house built in the 1960s",
+      "summary": "Drywall, 2x4 studs with thin glass-fibre batts, and fibreboard or plywood sheathing.",
+      "layers": [
+        {
+          "role": "finish",
+          "label": "Gypsum board, 12.7 mm",
+          "thicknessMm": 12.7
+        },
+        {
+          "role": "membrane",
+          "label": "Vapour retarder, kraft paper on the batts or polyethylene",
+          "thicknessMm": 1
+        },
+        {
+          "role": "structure",
+          "label": "2x4 studs, 400 mm apart, with glass-fibre batts often thinner than the space",
+          "thicknessMm": 89
+        },
+        {
+          "role": "substrate",
+          "label": "Fibreboard or plywood sheathing",
+          "thicknessMm": 12
+        },
+        {
+          "role": "membrane",
+          "label": "Building paper",
+          "thicknessMm": 1
+        },
+        {
+          "role": "covering",
+          "label": "Wood or aluminium siding, or brick",
+          "thicknessMm": 20
+        }
+      ]
+    },
+    {
+      "era": "from1970",
+      "kind": "exterior-wall",
+      "title": "Outside wall of a house built from 1970 to 1989",
+      "summary": "Drywall, a polyethylene vapour barrier and batts that fill the studs. Urea-formaldehyde foam (UFFI) was blown into some walls in the 1970s.",
+      "layers": [
+        {
+          "role": "finish",
+          "label": "Gypsum board, 12.7 mm",
+          "thicknessMm": 12.7
+        },
+        {
+          "role": "membrane",
+          "label": "Polyethylene vapour barrier",
+          "thicknessMm": 1
+        },
+        {
+          "role": "structure",
+          "label": "2x4 studs, 400 mm apart, sometimes 2x6, with glass-fibre batts filling the space",
+          "thicknessMm": 89
+        },
+        {
+          "role": "substrate",
+          "label": "Fibreboard, plywood or, later, OSB sheathing",
+          "thicknessMm": 12
+        },
+        {
+          "role": "membrane",
+          "label": "Building paper or an early housewrap",
+          "thicknessMm": 1
+        },
+        {
+          "role": "covering",
+          "label": "Vinyl or aluminium siding, or brick",
+          "thicknessMm": 20
+        }
+      ]
+    },
+    {
+      "era": "after1990",
+      "kind": "exterior-wall",
+      "title": "Outside wall of a house built in 1990 or later",
+      "summary": "Drywall, a polyethylene vapour barrier, 2x6 studs with batts, OSB, housewrap and siding, often over an air space.",
+      "layers": [
+        {
+          "role": "finish",
+          "label": "Gypsum board, 12.7 mm",
+          "thicknessMm": 12.7
+        },
+        {
+          "role": "membrane",
+          "label": "Polyethylene vapour barrier",
+          "thicknessMm": 1
+        },
+        {
+          "role": "structure",
+          "label": "2x6 studs, 400 mm apart, with batts filling the space",
+          "thicknessMm": 140
+        },
+        {
+          "role": "substrate",
+          "label": "OSB sheathing",
+          "thicknessMm": 11
+        },
+        {
+          "role": "membrane",
+          "label": "Housewrap",
+          "thicknessMm": 1
+        },
+        {
+          "role": "substrate",
+          "label": "Air space on furring strips, common in newer houses",
+          "thicknessMm": 19
+        },
+        {
+          "role": "covering",
+          "label": "Vinyl or fibre cement siding",
+          "thicknessMm": 20
+        }
+      ]
+    },
+    {
+      "era": "before1960",
+      "kind": "floor",
+      "title": "Floor between storeys of a house built before 1960",
+      "summary": "Hardwood strips on plank subfloor over solid wood joists, with a plaster ceiling below.",
+      "layers": [
+        {
+          "role": "covering",
+          "label": "Hardwood strip flooring",
+          "thicknessMm": 19
+        },
+        {
+          "role": "membrane",
+          "label": "Building paper",
+          "thicknessMm": 1
+        },
+        {
+          "role": "substrate",
+          "label": "Plank subfloor",
+          "thicknessMm": 19
+        },
+        {
+          "role": "structure",
+          "label": "Wood joists, about 2x8 in and often full-size lumber, 400 mm apart",
+          "thicknessMm": 200
+        },
+        {
+          "role": "finish",
+          "label": "Plaster on wood lath on the ceiling below",
+          "thicknessMm": 22
+        }
+      ]
+    },
+    {
+      "era": "from1960",
+      "kind": "floor",
+      "title": "Floor between storeys of a house built in the 1960s",
+      "summary": "Hardwood or vinyl tiles on plywood over 2x8 joists. Vinyl floor tiles and their glue from this time may contain asbestos.",
+      "layers": [
+        {
+          "role": "covering",
+          "label": "Hardwood strips or vinyl floor tiles",
+          "thicknessMm": 19
+        },
+        {
+          "role": "substrate",
+          "label": "Plywood subfloor",
+          "thicknessMm": 16
+        },
+        {
+          "role": "structure",
+          "label": "2x8 joists, 400 mm apart",
+          "thicknessMm": 184
+        },
+        {
+          "role": "finish",
+          "label": "Gypsum board on the ceiling below",
+          "thicknessMm": 12.7
+        }
+      ]
+    },
+    {
+      "era": "from1970",
+      "kind": "floor",
+      "title": "Floor between storeys of a house built from 1970 to 1989",
+      "summary": "Carpet, sheet vinyl or hardwood on an underlay, plywood subfloor and 2x8 or 2x10 joists. Sheet vinyl and floor tiles from these years may contain asbestos.",
+      "layers": [
+        {
+          "role": "covering",
+          "label": "Carpet, sheet vinyl or hardwood",
+          "thicknessMm": 10
+        },
+        {
+          "role": "underlayment",
+          "label": "Plywood or particleboard underlay",
+          "thicknessMm": 6
+        },
+        {
+          "role": "substrate",
+          "label": "Plywood subfloor",
+          "thicknessMm": 16
+        },
+        {
+          "role": "structure",
+          "label": "2x8 or 2x10 joists, 400 mm apart",
+          "thicknessMm": 184
+        },
+        {
+          "role": "finish",
+          "label": "Gypsum board on the ceiling below",
+          "thicknessMm": 12.7
+        }
+      ]
+    },
+    {
+      "era": "after1990",
+      "kind": "floor",
+      "title": "Floor between storeys of a house built in 1990 or later",
+      "summary": "Hardwood, laminate or tile on a glued and screwed subfloor over 2x10 joists or wood I-joists.",
+      "layers": [
+        {
+          "role": "covering",
+          "label": "Hardwood, laminate or tile",
+          "thicknessMm": 15
+        },
+        {
+          "role": "substrate",
+          "label": "Tongue-and-groove OSB or plywood subfloor, glued and screwed",
+          "thicknessMm": 16
+        },
+        {
+          "role": "structure",
+          "label": "2x10 joists or wood I-joists, 400 mm apart",
+          "thicknessMm": 241
+        },
+        {
+          "role": "finish",
+          "label": "Gypsum board on the ceiling below",
+          "thicknessMm": 12.7
+        }
+      ]
+    },
+    {
+      "era": "before1960",
+      "kind": "attic",
+      "title": "Attic floor of a house built before 1960",
+      "summary": "Little or no insulation over the ceiling. Loose grey-brown shiny pebbles may be vermiculite, which can contain asbestos; leave it undisturbed and have it tested.",
+      "layers": [
+        {
+          "role": "insulation",
+          "label": "Little insulation: shavings, sawdust or vermiculite, if any",
+          "thicknessMm": 50
+        },
+        {
+          "role": "structure",
+          "label": "Ceiling joists, about 2x6 in",
+          "thicknessMm": 140
+        },
+        {
+          "role": "finish",
+          "label": "Plaster on wood lath on the ceiling below",
+          "thicknessMm": 22
+        }
+      ]
+    },
+    {
+      "era": "from1960",
+      "kind": "attic",
+      "title": "Attic floor of a house built in the 1960s",
+      "summary": "A thin layer of glass-fibre batts or loose fill between the ceiling joists.",
+      "layers": [
+        {
+          "role": "insulation",
+          "label": "Thin glass-fibre batts or loose fill",
+          "thicknessMm": 75
+        },
+        {
+          "role": "structure",
+          "label": "2x6 ceiling joists, 400 mm apart",
+          "thicknessMm": 140
+        },
+        {
+          "role": "finish",
+          "label": "Gypsum board on the ceiling below",
+          "thicknessMm": 12.7
+        }
+      ]
+    },
+    {
+      "era": "from1970",
+      "kind": "attic",
+      "title": "Attic floor of a house built from 1970 to 1989",
+      "summary": "Batts or loose fill over and between the bottom of the trusses, a polyethylene vapour barrier and drywall.",
+      "layers": [
+        {
+          "role": "insulation",
+          "label": "Glass-fibre batts or loose fill over and between the truss bottoms",
+          "thicknessMm": 150
+        },
+        {
+          "role": "structure",
+          "label": "Roof trusses, 2x4 bottom chords, 600 mm apart",
+          "thicknessMm": 89
+        },
+        {
+          "role": "membrane",
+          "label": "Polyethylene vapour barrier",
+          "thicknessMm": 1
+        },
+        {
+          "role": "finish",
+          "label": "Gypsum board on the ceiling below",
+          "thicknessMm": 12.7
+        }
+      ]
+    },
+    {
+      "era": "after1990",
+      "kind": "attic",
+      "title": "Attic floor of a house built in 1990 or later",
+      "summary": "A deep layer of blown cellulose or glass fibre over the trusses, a polyethylene vapour barrier and drywall.",
+      "layers": [
+        {
+          "role": "insulation",
+          "label": "Blown cellulose or glass-fibre loose fill",
+          "thicknessMm": 300
+        },
+        {
+          "role": "structure",
+          "label": "Roof trusses, 2x4 bottom chords, 600 mm apart",
+          "thicknessMm": 89
+        },
+        {
+          "role": "membrane",
+          "label": "Polyethylene vapour barrier",
+          "thicknessMm": 1
+        },
+        {
+          "role": "finish",
+          "label": "Gypsum board on the ceiling below",
+          "thicknessMm": 12.7
+        }
+      ]
+    },
+    {
+      "era": "before1960",
+      "kind": "roof",
+      "title": "Roof of a house built before 1960",
+      "summary": "Asphalt or cedar shingles, sometimes several layers, on plank decking over solid wood rafters.",
+      "layers": [
+        {
+          "role": "covering",
+          "label": "Asphalt or cedar shingles, sometimes several layers",
+          "thicknessMm": 6
+        },
+        {
+          "role": "membrane",
+          "label": "Roofing felt",
+          "thicknessMm": 1
+        },
+        {
+          "role": "substrate",
+          "label": "Plank roof decking",
+          "thicknessMm": 19
+        },
+        {
+          "role": "structure",
+          "label": "Rafters, about 2x6 in and often full-size lumber",
+          "thicknessMm": 140
+        }
+      ]
+    },
+    {
+      "era": "from1960",
+      "kind": "roof",
+      "title": "Roof of a house built in the 1960s",
+      "summary": "Asphalt shingles on felt over a plywood deck and 2x6 rafters.",
+      "layers": [
+        {
+          "role": "covering",
+          "label": "Asphalt shingles",
+          "thicknessMm": 6
+        },
+        {
+          "role": "membrane",
+          "label": "Roofing felt",
+          "thicknessMm": 1
+        },
+        {
+          "role": "substrate",
+          "label": "Plywood roof deck",
+          "thicknessMm": 12
+        },
+        {
+          "role": "structure",
+          "label": "2x6 rafters, 400 mm apart",
+          "thicknessMm": 140
+        }
+      ]
+    },
+    {
+      "era": "from1970",
+      "kind": "roof",
+      "title": "Roof of a house built from 1970 to 1989",
+      "summary": "Asphalt shingles on felt over a plywood deck carried by factory-built trusses.",
+      "layers": [
+        {
+          "role": "covering",
+          "label": "Asphalt shingles",
+          "thicknessMm": 6
+        },
+        {
+          "role": "membrane",
+          "label": "Roofing felt",
+          "thicknessMm": 1
+        },
+        {
+          "role": "substrate",
+          "label": "Plywood roof deck",
+          "thicknessMm": 12
+        },
+        {
+          "role": "structure",
+          "label": "Roof trusses, 2x4 top chords, 600 mm apart",
+          "thicknessMm": 89
+        }
+      ]
+    },
+    {
+      "era": "after1990",
+      "kind": "roof",
+      "title": "Roof of a house built in 1990 or later",
+      "summary": "Asphalt shingles over underlayment and an ice and water membrane at the eaves, on OSB and trusses.",
+      "layers": [
+        {
+          "role": "covering",
+          "label": "Asphalt shingles",
+          "thicknessMm": 6
+        },
+        {
+          "role": "membrane",
+          "label": "Underlayment with an ice and water membrane at the eaves",
+          "thicknessMm": 1
+        },
+        {
+          "role": "substrate",
+          "label": "OSB roof deck",
+          "thicknessMm": 11
+        },
+        {
+          "role": "structure",
+          "label": "Roof trusses, 2x4 top chords, 600 mm apart",
+          "thicknessMm": 89
+        }
+      ]
+    }
+  ],
   "surfaceBuildups": {
     "attic": {
       "floor": [
@@ -16100,6 +16590,14 @@
       "23/32 in (3/4 in nominal) tongue-and-groove.": "23/32 дюйма (номінально 3/4 дюйма), шпунт-паз.",
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 дюйма (номінально 3/4 дюйма), шпунт-паз. Для натурального каменю потрібен подвійний шар незалежно від кроку лаг.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Плита 25 мм — для перехідних кілець KERDI-DRAIN-A чи KERDI-LINE-A; плита 89 мм — для корпусу KERDI-DRAIN-H і труби під піддонами T, TS чи TT (с. 2).",
+      "2x10 joists or wood I-joists, 400 mm apart": "Лаги 2x10 або дерев'яні двотаврові балки, через 400 мм",
+      "2x4 studs, 400 mm apart, sometimes 2x6, with glass-fibre batts filling the space": "Стійки 2x4 через 400 мм, іноді 2x6, проміжки заповнені склотканинними матами",
+      "2x4 studs, 400 mm apart, with glass-fibre batts often thinner than the space": "Стійки 2x4 через 400 мм, склотканинні мати часто тонші за проміжок",
+      "2x6 ceiling joists, 400 mm apart": "Стельові балки 2x6 через 400 мм",
+      "2x6 rafters, 400 mm apart": "Крокви 2x6 через 400 мм",
+      "2x6 studs, 400 mm apart, with batts filling the space": "Стійки 2x6 через 400 мм, проміжки заповнені матами",
+      "2x8 joists, 400 mm apart": "Лаги 2x8 через 400 мм",
+      "2x8 or 2x10 joists, 400 mm apart": "Лаги 2x8 або 2x10 через 400 мм",
       "3 in (75 mm) waste pipe": "Каналізаційна труба 75 мм (3 дюйми)",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, разом зі швами, клеять розчином Schluter або немодифікованим клеєм для плитки, що підходить до основи. Перед купівлею перевірте, який розчин називає виробник мембрани.",
       "A basement window": "Вікно підвалу",
@@ -16109,6 +16607,7 @@
       "A bedroom window must stay big enough to escape; check before choosing a smaller one.": "Вікно спальні має лишатися достатньо великим для евакуації; перевірте це, перш ніж брати менше.",
       "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Договір, підписаний у вас удома з продавцем, який прийшов до вас, навіть на ваше запрошення, можна скасувати письмовим повідомленням продавцю протягом 10 днів після отримання вашої підписаної копії; у ці 10 днів продавець не може брати оплату чи завдаток або виконувати роботу. За рідкими винятками продавці вдома не можуть укладати договори на опалювальні чи кондиціонувальні прилади, як-от теплові насоси й печі, або на утеплення чи дезактивацію. Підрядник, який так продає двері, вікна, утеплення, покрівлю чи обшивку, мусить мати дозвіл Office de la protection du consommateur.",
       "A deck": "Терасу",
+      "A deep layer of blown cellulose or glass fibre over the trusses, a polyethylene vapour barrier and drywall.": "Товстий шар задутої целюлози чи скловолокна над фермами, поліетиленова пароізоляція і гіпсокартон.",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Стеля сухої кімнати: гіпсокартон на балках чи обрешітці, зі стрічкою на швах, шпаклюванням і фарбою.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Підлога сухої кімнати на дерев'яних лагах з інженерною дошкою.",
       "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Повітровід сушильної машини має бути металевим, якомога коротшим і прямішим, не більше ніж із чотирма колінами, якщо виробник не вказує інакше. Перевіряйте зовнішній вихід на пух, сніг і лід.",
@@ -16133,6 +16632,7 @@
       "A shower or wet-area wall waterproofed behind the tile.": "Стіна душової чи вологої зони з гідроізоляцією під плиткою.",
       "A sloped tray drained to a point drain, waterproofed and tiled.": "Піддон з ухилом до точкового трапа, гідроізольований і облицьований плиткою.",
       "A standard dry-room wall of gypsum board on studs, taped, finished and painted.": "Звичайна стіна сухої кімнати: гіпсокартон на стійках, зі стрічкою на швах, шпаклюванням і фарбою.",
+      "A thin layer of glass-fibre batts or loose fill between the ceiling joists.": "Тонкий шар склотканинних матів або засипки між стельовими балками.",
       "A tiled bathroom floor over a wood subfloor, on cement board underlayment painted with a liquid waterproofing membrane.": "Плиткова підлога ванної на дерев'яній основі, на цементній плиті, покритій рідкою гідроізоляцією.",
       "A tiled floor over a wood subfloor on an uncoupling membrane made waterproof by taping its seams and the floor-wall joints.": "Плитка на дерев'яній основі по розподільній мембрані, яка стає гідроізоляцією, коли її шви та стики підлоги зі стінами проклеєно стрічкою.",
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Стіна душу чи мокрої зони з цементної плити, вкрита приклеєною листовою гідроізоляційною мембраною, під плитку.",
@@ -16173,6 +16673,7 @@
       "Against a foundation below grade, choose extruded polystyrene, which takes up little moisture.": "На фундаменті нижче рівня землі беріть екструдований пінополістирол, який мало вбирає вологу.",
       "Air admittance valve": "Повітряний клапан каналізації",
       "Air sealing around lights, pipes, wires and the hatch": "Герметизація навколо світильників, труб, дротів і люка",
+      "Air space on furring strips, common in newer houses": "Повітряний зазор на рейках, поширений у новіших будинках",
       "Airtight electrical box": "Герметична монтажна коробка",
       "Alkali-resistant joint tape, 50 mm": "Лугостійка стрічка для швів, 50 мм",
       "Allowed floor framing": "Дозволені несучі елементи підлоги",
@@ -16201,13 +16702,22 @@
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Азбест може бути в азбестоцементній обшивці, штукатурці, герметику вікон і старому покрівельному толі, будівельному папері чи гонті. Здайте їх на аналіз перед демонтажем, а якщо азбест знайдуть, не робіть цю роботу самі.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "Азбест може бути в старій вініловій плитці для підлоги та її клеї, шпаклівці гіпсокартону, акустичній стельовій плитці та ізоляції труб. Перед різанням чи шліфуванням доручіть перевірку підозрілих матеріалів кваліфікованому підряднику або лабораторії, у разі сумніву вважайте, що в них є азбест, а якщо азбест знайдуть, не робіть цю роботу самі.",
       "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it.": "Беріть модель, розраховану на монреальську зиму; монтує її ліцензований холодильник.",
+      "Asphalt or cedar shingles, sometimes several layers": "Асфальтова або кедрова черепиця, іноді кілька шарів",
+      "Asphalt or cedar shingles, sometimes several layers, on plank decking over solid wood rafters.": "Асфальтова або кедрова черепиця, іноді кілька шарів, на дощатому настилі по масивних дерев'яних кроквах.",
       "Asphalt shingle roof": "Дах із бітумної черепиці",
       "Asphalt shingles": "Бітумна черепиця",
       "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Асфальтову черепицю ніколи не кладуть на дах, положистіший за 2:12. Від 2:12 до 4:12 решту настилу поза захистом звису вкривають двома шарами підкладки.",
+      "Asphalt shingles on felt over a plywood deck and 2x6 rafters.": "Асфальтова черепиця на руберойді по фанерному настилу і кроквах 2x6.",
+      "Asphalt shingles on felt over a plywood deck carried by factory-built trusses.": "Асфальтова черепиця на руберойді по фанерному настилу на заводських фермах.",
+      "Asphalt shingles over underlayment and an ice and water membrane at the eaves, on OSB and trusses.": "Асфальтова черепиця по підкладковому шару і мембрані від льоду й води біля карнизів, на OSB і фермах.",
       "Asphalt shingles, with step flashing where the roof meets a wall": "Асфальтова черепиця з покроковими фартухами там, де дах прилягає до стіни",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизі вона йде під підпокрівельний килим, а на фронтонах — поверх нього.",
       "Attached directly to the waste line with solvent cement.": "Приєднується прямо до каналізації на клей для труб.",
       "Attic and roof": "Горище і дах",
+      "Attic floor of a house built before 1960": "Підлога горища будинку, збудованого до 1960",
+      "Attic floor of a house built from 1970 to 1989": "Підлога горища будинку, збудованого у 1970–1989",
+      "Attic floor of a house built in 1990 or later": "Підлога горища будинку, збудованого з 1990",
+      "Attic floor of a house built in the 1960s": "Підлога горища будинку, збудованого в 1960-х",
       "Attic hatch weatherstripping": "Ущільнювач для люка на горище",
       "Attic insulation and ventilation, the roof deck, roofing and flashing.": "Утеплення й вентиляція горища, настил даху, покрівля і фартухи.",
       "Backsplash tile": "Плитка для фартуха",
@@ -16228,12 +16738,15 @@
       "Bathroom vanity": "Тумба для ванної",
       "Bathtub": "Ванна",
       "Bathtub surround": "Стіни навколо ванни",
+      "Batts or loose fill over and between the bottom of the trusses, a polyethylene vapour barrier and drywall.": "Мати або засипка над і між нижніми поясами ферм, поліетиленова пароізоляція і гіпсокартон.",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Перед купівлею виміряйте відстань від готової стіни до центру каналізаційного отвору в підлозі.",
       "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Перш ніж наймати підрядника, введіть номер його ліцензії в реєстр власників ліцензій RBQ: він показує, чи ліцензія чинна, її категорії й підкатегорії та хто надає підрядникові гарантійну заставу. Найнявши підрядника з ліцензією, ви маєте доступ до фінансової гарантії в разі спору.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Перш ніж копати, навіть вручну під опори тераси, стовпи чи посадки, замовте в Info-Excavation розмітку підземних мереж; запит безкоштовний. Мережі можуть лежати близько до поверхні. Копайте лише в межах розміченої ділянки й не ближче 1,5 м від електроопори чи її розтяжки.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
       "Bifold or sliding: measure the finished opening, not the old door.": "Складні чи розсувні: міряйте готовий проріз, а не старі двері.",
+      "Blown cellulose or glass-fibre loose fill": "Задута целюлоза або засипка зі скловолокна",
+      "Board sheathing, planks often laid on the diagonal": "Дощата обшивка, дошки часто по діагоналі",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеять на ALL-SET, FAST-SET або модифікований клейовий розчин.",
       "Bonded waterproofing at joints and corners": "Приклеювана гідроізоляція на стиках і кутах",
       "Bonds the membrane to the wood.": "Приклеює мембрану до дерев'яної основи.",
@@ -16247,6 +16760,8 @@
       "Build a deck on posts": "Збудувати терасу на стовпах",
       "Build a new partition wall": "Збудувати нову перегородку",
       "Build a tiled shower": "Збудувати душ із плиткою",
+      "Building paper": "Будівельний папір",
+      "Building paper or an early housewrap": "Будівельний папір або рання вітрозахисна мембрана",
       "Buy a little more than the measured length to allow for the corner cuts.": "Купуйте трохи більше за виміряну довжину, щоб вистачило на кутові підрізки.",
       "Buy about a tenth more than the wall's area for cuts, and every box from the same lot so the colour matches.": "Купуйте приблизно на десяту частину більше за площу стіни на підрізку, і всі коробки з однієї партії, щоб збігся колір.",
       "Buy the board deeper than the wall so it overhangs the trim.": "Беріть дошку глибшу за стіну, щоб вона виступала над лиштвою.",
@@ -16274,10 +16789,13 @@
       "Canadian option, minimum subfloor thickness": "Канадський варіант, найменша товщина основи",
       "Canadian option, subfloor at least 16 mm.": "Канадський варіант: основа щонайменше 16 мм.",
       "Carpet and underpad": "Ковролін і підкладка",
+      "Carpet, sheet vinyl or hardwood": "Килим, вініловий лінолеум або паркет",
+      "Carpet, sheet vinyl or hardwood on an underlay, plywood subfloor and 2x8 or 2x10 joists. Sheet vinyl and floor tiles from these years may contain asbestos.": "Килим, вініловий лінолеум або паркет на підкладці, фанерна чорнова підлога і лаги 2x8 чи 2x10. Вініл і плитка тих років можуть містити азбест.",
       "Carry the water well away from the foundation, never into the sewer where the city forbids it.": "Відводьте воду подалі від фундаменту і не в каналізацію там, де місто це забороняє.",
       "Caulking, tape and gaskets seal joints that don't move; weatherstripping seals the ones that do, like the edges of doors, opening windows and the attic hatch.": "Герметик, стрічка й ущільнювачі закривають шви, що не рухаються; ущільнювальна стрічка для дверей і вікон закриває рухомі, як краї дверей, вікон, що відчиняються, і люка на горище.",
       "Ceiling joists": "Балки стелі",
       "Ceiling joists or strapping": "Балки перекриття чи обрешітка",
+      "Ceiling joists, about 2x6 in": "Стельові балки, приблизно 2x6 дюйми",
       "Ceiling light fixture": "Стельовий світильник",
       "Cement backer board": "Цементна плита під плитку",
       "Cement backer unit": "Цементна плита",
@@ -16422,6 +16940,9 @@
       "Drywall screws": "Шурупи для гіпсокартону",
       "Drywall screws, Type W": "Шурупи для гіпсокартону, тип W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Шурупи для гіпсокартону, тип W, крок 300 мм на стелі",
+      "Drywall, 2x4 studs with thin glass-fibre batts, and fibreboard or plywood sheathing.": "Гіпсокартон, стійки 2x4 з тонкими склотканинними матами і обшивка з волокнистої плити або фанери.",
+      "Drywall, a polyethylene vapour barrier and batts that fill the studs. Urea-formaldehyde foam (UFFI) was blown into some walls in the 1970s.": "Гіпсокартон, поліетиленова пароізоляція і мати, що заповнюють каркас. У 1970-х у деякі стіни задували карбамідоформальдегідну піну (UFFI).",
+      "Drywall, a polyethylene vapour barrier, 2x6 studs with batts, OSB, housewrap and siding, often over an air space.": "Гіпсокартон, поліетиленова пароізоляція, стійки 2x6 з матами, OSB, вітрозахисна мембрана і сайдинг, часто з повітряним зазором.",
       "Duct clamp": "Хомут для повітроводу",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Стики повітроводу треба герметизувати мастикою, металевою фольгованою стрічкою або герметиком виробника; тканинна армована стрічка не підходить.",
       "Duct mastic": "Мастика для повітроводів",
@@ -16476,6 +16997,8 @@
       "Fiber-cement backerboard": "Фіброцементна плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армована волокном вологостійка гіпсова плита",
       "Fibre cement siding": "Фіброцементний сайдинг",
+      "Fibreboard or plywood sheathing": "Обшивка з волокнистої плити або фанери",
+      "Fibreboard, plywood or, later, OSB sheathing": "Обшивка з волокнистої плити, фанери або, пізніше, OSB",
       "Fibreglass batt insulation": "Скловата в матах",
       "Fill and finish over the screw heads.": "Зашпаклюйте й оздобте місця над головками шурупів.",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заповни кожен отвір цвяхами, які вказав виробник опори; шурупи для терас їх не замінюють.",
@@ -16516,6 +17039,10 @@
       "Flood test required": "Потрібне випробування заливанням водою",
       "Flood-test the floor for a day before any tile goes on.": "Перш ніж класти плитку, залийте підлогу водою на добу для перевірки.",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Ділянки підлоги, на які потрапляє вода, потребують KERDI або мембрани з родини DITRA.",
+      "Floor between storeys of a house built before 1960": "Міжповерхове перекриття будинку, збудованого до 1960",
+      "Floor between storeys of a house built from 1970 to 1989": "Міжповерхове перекриття будинку, збудованого у 1970–1989",
+      "Floor between storeys of a house built in 1990 or later": "Міжповерхове перекриття будинку, збудованого з 1990",
+      "Floor between storeys of a house built in the 1960s": "Міжповерхове перекриття будинку, збудованого в 1960-х",
       "Floor drain": "Трап у підлозі",
       "Floor framing": "Несучі елементи підлоги",
       "Floor joists": "Лаги перекриття",
@@ -16573,6 +17100,7 @@
       "Garage door": "Гаражні ворота",
       "Gas appliances and piping must be installed by a contractor holding the right licence.": "Газові прилади й газові труби має встановлювати підрядник із відповідною ліцензією.",
       "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.": "Укладайте договір письмово: детальний опис робіт, дати, юридична назва підрядника, номер ліцензії RBQ, NEQ і номери GST/QST, умови оплати та загальна ціна з роботою, матеріалами, доставкою й орендою обладнання. Платіть якомога менший аванс до початку робіт і визначте в договорі, хто отримує дозвіл міста: ви чи підрядник.",
+      "Glass-fibre batts or loose fill over and between the truss bottoms": "Склотканинні мати або засипка над і між нижніми поясами ферм",
       "Glue rigid foam board to the concrete and seal its joints.": "Приклейте жорсткі пінні плити до бетону й загерметизуйте їхні шви.",
       "Goes into deep or wide joints first so the sealant stays thin and flexible.": "Спершу закладають у глибокі чи широкі шви, щоб шар герметика лишався тонким і пружним.",
       "Goes on the outside of the foundation below grade, before backfilling.": "Наносять ззовні на фундамент нижче рівня землі, перед зворотною засипкою.",
@@ -16585,6 +17113,7 @@
       "Guard and railing where the code asks for one": "Огорожа й поручні там, де їх вимагають норми",
       "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying.": "Огорожі навколо терас і сходів мають відповідати правилам будівельних норм щодо висоти й отворів; звір набір із ними перед купівлею.",
       "Gutters, soffits and fascia": "Жолоби, софіти й лобові дошки",
+      "Gypsum board on the ceiling below": "Гіпсокартон на стелі нижче",
       "Gypsum board, 1/2 in": "Гіпсокартон 12,7 мм (1/2 дюйма)",
       "Gypsum board, 12.7 mm": "Гіпсокартон, 12,7 мм",
       "Gypsum wallboard": "Гіпсокартон",
@@ -16596,6 +17125,12 @@
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Підвіс не має перетискати, різати чи стирати трубу; ставте його й на кожному повороті.",
       "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it.": "Відділяє стельовий лист від балок, щоб менше чути між поверхами; жоден шуруп не має доходити крізь нього до балки.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Дротові з'єднані між собою датчики спрацьовують разом; комбінований датчик виявляє й чадний газ.",
+      "Hardwood or vinyl tiles on plywood over 2x8 joists. Vinyl floor tiles and their glue from this time may contain asbestos.": "Паркет або вінілова плитка на фанері по лагах 2x8. Вінілова плитка та її клей тих часів можуть містити азбест.",
+      "Hardwood strip flooring": "Паркетна дошка з масиву",
+      "Hardwood strips on plank subfloor over solid wood joists, with a plaster ceiling below.": "Паркетна дошка на дощатій чорновій підлозі по масивних лагах, знизу штукатурна стеля.",
+      "Hardwood strips or vinyl floor tiles": "Паркетна дошка або вінілова плитка",
+      "Hardwood, laminate or tile": "Паркет, ламінат або плитка",
+      "Hardwood, laminate or tile on a glued and screwed subfloor over 2x10 joists or wood I-joists.": "Паркет, ламінат або плитка на клеєній і пригвинченій чорновій підлозі по лагах 2x10 чи двотаврових балках.",
       "Has the basement had water or damp in the last few years?": "Чи була в підвалі вода або вогкість за останні роки?",
       "Have its airflows balanced after installation, and give it a drain.": "Після монтажу треба збалансувати повітряні потоки й підвести дренаж.",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Відлив над вікном під вітрозахисною мембраною, герметик біля лиштви, внутрішнє обрамлення",
@@ -16738,6 +17273,8 @@
       "Linear shower drain": "Лінійний душовий трап",
       "Liquid waterproofing membrane": "Рідка гідроізоляційна мембрана",
       "Liquid waterproofing membrane, rolled on": "Рідка гідроізоляційна мембрана, наноситься валиком",
+      "Little insulation: shavings, sawdust or vermiculite, if any": "Мало утеплення: стружка, тирса або вермикуліт, якщо взагалі є",
+      "Little or no insulation over the ceiling. Loose grey-brown shiny pebbles may be vermiculite, which can contain asbestos; leave it undisturbed and have it tested.": "Над стелею мало або зовсім немає утеплення. Сипкі сіро-коричневі блискучі гранули можуть бути вермикулітом з азбестом: не чіпайте їх і віддайте на аналіз.",
       "Living rooms and bedrooms": "Житлові кімнати й спальні",
       "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice.": "LogisVert також платить 250 $ за кожні 1000 BTU/год, до 18 000 $, за заміну зношеного геотермального теплового насоса; 750 $ за кожні 1000 BTU/год за геотермальний тепловий насос замість центрального опалення; і 15 000 $ за електричне акумуляційне опалення або 22 000 $ разом із центральним тепловим насосом. Дві останні суми віднімаються з рахунку монтажника.",
       "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months.": "LogisVert платить 1500 $ за утеплення всього даху щонайменше до RSI 8,8 (R-50) і герметизацію будинку, що опалюється переважно електрикою, підрядником з ліцензією RBQ 7.0. Цей захід скасовують: завершіть роботи до 1 березня 2027 року й подайте заявку протягом дев'яти місяців.",
@@ -16854,6 +17391,8 @@
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Не для основної зовнішньої гідроізоляції, парильних кімнат постійного використання, чутливого до вологи каменю чи гідростатичного тиску.",
       "Not intended for exterior applications. Floors are not listed as a use.": "Не призначено для зовнішніх робіт. Підлоги серед застосувань не названо.",
       "Note what was running when it tripped, and whether it trips at once or after a while.": "Запишіть, що працювало, коли вибило, і чи вибиває одразу, чи через деякий час.",
+      "OSB roof deck": "Настил даху з OSB",
+      "OSB sheathing": "Обшивка з OSB",
       "OSB sheathing panel": "Плита OSB",
       "Off-center": "Зміщено від центру",
       "Often paired with a heat pump coil; check the breaker size it needs at the panel.": "Часто поєднується з теплообмінником теплового насоса; перевірте, який автомат їй потрібен у щиті.",
@@ -16880,6 +17419,10 @@
       "Outdoor power, water and the garage": "Зовнішню електрику, воду й гараж",
       "Outlet 8 in from the channel end, to avoid obstacles such as joists.": "Вихід за 203 мм (8 дюймів) від краю каналу, щоб обійти перешкоди, як-от лаги.",
       "Outlet distance from the channel end": "Відстань виходу від краю каналу",
+      "Outside wall of a house built before 1960": "Зовнішня стіна будинку, збудованого до 1960",
+      "Outside wall of a house built from 1970 to 1989": "Зовнішня стіна будинку, збудованого у 1970–1989",
+      "Outside wall of a house built in 1990 or later": "Зовнішня стіна будинку, збудованого з 1990",
+      "Outside wall of a house built in the 1960s": "Зовнішня стіна будинку, збудованого в 1960-х",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Над островом чи столом вішайте його досить низько, щоб освітлювати поверхню, і досить високо, щоб не заважав бачити.",
       "P-trap, 1-1/4 in": "Сифон, 1¼ дюйма",
       "P100 filters for dust and insulation; add organic-vapour cartridges for solvents and spray foam.": "Фільтри P100 для пилу й утеплювача; для розчинників і монтажної піни додайте патрони від органічних парів.",
@@ -16922,12 +17465,19 @@
       "Pipe insulation": "Ізоляція для труб",
       "Plan the drain route sloping to the stack, with a vent close enough to the trap.": "Сплануйте трасу зливу з ухилом до стояка й вентиляцію досить близько до сифона.",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Сплануйте вихід проводу чи вилки ще до облицювання фартуха.",
+      "Plank roof decking": "Дощатий настил даху",
+      "Plank subfloor": "Дощата чорнова підлога",
+      "Plaster on wood lath": "Штукатурка по дерев'яній дранці",
+      "Plaster on wood lath on the ceiling below": "Штукатурка по дранці на стелі нижче",
+      "Plaster on wood lath, solid wood studs and plank sheathing. Many Montreal houses of this time have brick outside instead of wood siding.": "Штукатурка по дранці, масивні дерев'яні стійки і дощата обшивка. Багато монреальських будинків тих часів мають зовні цеглу замість дерев'яної обшивки.",
       "Plastic foam insulation inside the house must be covered with a fire-resistant finish, usually 13 mm (1/2 in) gypsum board fastened to the framing.": "Пластиковий пінний утеплювач усередині будинку треба закрити вогнестійким оздобленням, зазвичай гіпсокартоном 13 мм (1/2 дюйма), прикріпленим до каркаса.",
       "Plug it back in and set the speed.": "Увімкніть знову й виставте швидкість.",
       "Plug things back in one at a time to find the one that trips it.": "Вмикайте прилади по одному, щоб знайти той, через який вибиває.",
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Затикає активну течу у фундаменті; тріщина, що росте, потребує фахівця.",
       "Plumbing": "Сантехніка",
       "Plywood": "Фанера",
+      "Plywood or particleboard underlay": "Підкладка з фанери або ДСП",
+      "Plywood roof deck": "Фанерний настил даху",
       "Plywood sheathing": "Фанера для обшивки",
       "Plywood subfloor": "Фанерна основа",
       "Plywood subfloor, 16 mm tongue-and-groove": "Фанерна основа, 16 мм, шпунт-паз",
@@ -16980,6 +17530,7 @@
       "Rafter vent baffle": "Вентиляційний короб між кроквами",
       "Rafter vent baffles over the soffits, one per rafter bay": "Вентиляційні короби над карнизом, по одному в кожен проміжок між кроквами",
       "Rafters or trusses": "Крокви або ферми",
+      "Rafters, about 2x6 in and often full-size lumber": "Крокви, приблизно 2x6 дюйми, часто з повнорозмірного лісу",
       "Rain shower head": "Тропічна душова лійка",
       "Raised panels leave an air gap over the slab; fix any water entry before covering the slab.": "Підняті панелі лишають повітряний зазор над плитою; спершу усуньте будь-яке надходження води.",
       "Raising the tray around a drain or adaptor": "Підняття піддона навколо трапа чи перехідника",
@@ -17021,9 +17572,16 @@
       "Rigid foam insulation board": "Жорстка пінопластова теплоізоляційна плита",
       "Riser clamp": "Хомут для стояка",
       "Roof deck, plywood or OSB panels": "Настил даху з фанери чи OSB",
+      "Roof of a house built before 1960": "Дах будинку, збудованого до 1960",
+      "Roof of a house built from 1970 to 1989": "Дах будинку, збудованого у 1970–1989",
+      "Roof of a house built in 1990 or later": "Дах будинку, збудованого з 1990",
+      "Roof of a house built in the 1960s": "Дах будинку, збудованого в 1960-х",
+      "Roof trusses, 2x4 bottom chords, 600 mm apart": "Кроквяні ферми, нижні пояси 2x4, через 600 мм",
+      "Roof trusses, 2x4 top chords, 600 mm apart": "Кроквяні ферми, верхні пояси 2x4, через 600 мм",
       "Roof vent": "Покрівельний вентиляційний вихід",
       "Roof vent flashing": "Покрівельний прохідний елемент",
       "Roofing cement": "Покрівельна мастика",
+      "Roofing felt": "Покрівельний руберойд",
       "Roofing nails": "Покрівельні цвяхи",
       "Roofing nails, about four per shingle": "Покрівельні цвяхи, приблизно чотири на гонт",
       "Rough in a new sink": "Підвести комунікації до нової мийки",
@@ -17241,6 +17799,7 @@
       "Thermostatic mixing valve": "Термостатичний змішувальний клапан",
       "They keep the edges of large tiles flush while the mortar sets; take them out once it has cured.": "Вони тримають краї великої плитки врівень, поки розчин схоплюється; знімайте їх, коли він затвердне.",
       "Thickness": "Товщина",
+      "Thin glass-fibre batts or loose fill": "Тонкі склотканинні мати або засипка",
       "Thin tray with a KERDI-DRAIN point drain": "Тонкий піддон із точковим трапом KERDI-DRAIN",
       "Thin-set mortar": "Клейовий розчин",
       "This detail is for ceramic or porcelain tile.": "Цей варіант — для керамічної плитки чи керамограніту.",
@@ -17272,6 +17831,7 @@
       "Toilet seal with closet bolts": "Ущільнення для унітаза з болтами",
       "Toilets join a wet-vented stack below every other fixture.": "Унітази під'єднано до стояка з мокрою вентиляцією нижче за всі інші прилади.",
       "Tongue-and-groove": "Шпунт-паз",
+      "Tongue-and-groove OSB or plywood subfloor, glued and screwed": "Шпунтована чорнова підлога з OSB або фанери, на клеї й шурупах",
       "Tongue-and-groove plywood or OSB panels, floating": "Шпунтовані панелі з фанери чи OSB, плаваючі",
       "Tongue-and-groove subfloor panel": "Плита основи підлоги шпунт-паз",
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Розшийте шви під старі, коли розчин затвердіє так, що лишає лише слід пальця.",
@@ -17286,6 +17846,7 @@
       "Uncoupling membrane, bonded with modified thin-set": "Розділювальна мембрана, приклеєна модифікованим розчином",
       "Under an insulated ceiling use an IC-rated, airtight model.": "Під утепленою стелею беріть модель з позначкою IC, герметичну.",
       "Under-cabinet light": "Підсвітка під шафи",
+      "Underlayment with an ice and water membrane at the eaves": "Підкладковий шар з мембраною від льоду й води біля карнизів",
       "United States": "США",
       "Unmodified thin-set mortar": "Немодифікований клейовий розчин",
       "Unplug everything on the circuit and reset the breaker.": "Вимкніть з розеток усе на цій лінії й увімкніть автомат.",
@@ -17312,11 +17873,13 @@
       "Vapour barrier tape": "Стрічка для пароізоляції",
       "Vapour permeance (ASTM E96)": "Паропроникність (ASTM E96)",
       "Vapour permeance (ASTM E96, method E)": "Паропроникність (ASTM E96, метод E)",
+      "Vapour retarder, kraft paper on the batts or polyethylene": "Пароізоляція: крафт-папір на матах або поліетилен",
       "Vented soffit": "Вентильований софіт",
       "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic.": "Вентиляції біля гребеня потрібен приплив через карниз; без нього повітря горищем не рухається.",
       "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "Вермикулітовий утеплювач на горищі може містити азбест; не чіпайте його і здайте на аналіз.",
       "Vertical connection to a waste pipe below the drain": "Вертикальне підключення до труби під трапом",
       "Vertical furring strips over the studs, 400 mm apart": "Вертикальні рейки обрешітки по стійках, через 400 мм",
+      "Vinyl or aluminium siding, or brick": "Вініловий чи алюмінієвий сайдинг або цегла",
       "Vinyl or fibre cement siding": "Вініловий або фіброцементний сайдинг",
       "Vinyl siding": "Вініловий сайдинг",
       "Wainscoting panel": "Стінова панель (вейнскот)",
@@ -17372,13 +17935,17 @@
       "Wire connectors": "З'єднувачі для проводів",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Електропроводка підпадає під розділ V (Електрика), чинний з 26 березня 2026 року; у розрахунку навантаження тепер ураховують зарядку електромобіля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "З піддонами T, TS чи TT навколо корпусу трапа й труби потрібна компенсаційна плита KERDI-SHOWER-CB 89 мм (с. 2).",
+      "Wood clapboard siding": "Дерев'яна обшивка внакладку",
       "Wood deck on concrete piers": "Дерев'яна тераса на бетонних опорах",
       "Wood filler": "Шпаклівка для дерева",
       "Wood floor": "Дерев'яна підлога",
+      "Wood joists, about 2x8 in and often full-size lumber, 400 mm apart": "Дерев'яні лаги, приблизно 2x8 дюйми, часто з повнорозмірного лісу, через 400 мм",
+      "Wood or aluminium siding, or brick": "Дерев'яний чи алюмінієвий сайдинг або цегла",
       "Wood or metal studs": "Дерев'яні чи металеві стійки",
       "Wood or metal studs, 400 mm apart": "Дерев'яні чи металеві стійки, крок 400 мм",
       "Wood siding": "Дерев'яна обшивка",
       "Wood studs": "Дерев'яні стійки",
+      "Wood studs, about 2x4 in and often full-size lumber; the space between is often empty or holds sawdust or shavings": "Дерев'яні стійки, приблизно 2x4 дюйми, часто з повнорозмірного лісу; проміжки часто порожні або засипані тирсою чи стружкою",
       "Work on a mild, dry day so the shingles aren't brittle.": "Працюйте в м'який сухий день, щоб черепиця не була крихкою.",
       "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby.": "Працює лише разом із вентильованими софітами знизу; не поєднуйте його з іншими вентилями поруч.",
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Обгортайте труби з гарячою водою і будь-які труби в неопалюваних місцях.",
@@ -17399,6 +17966,14 @@
       "23/32 in (3/4 in nominal) tongue-and-groove.": "23/32 дюйма (номинально 3/4 дюйма), шпунт-паз.",
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 дюйма (номинально 3/4 дюйма), шпунт-паз. Для натурального камня нужен двойной слой независимо от шага лаг.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Плита 25 мм — для переходных колец KERDI-DRAIN-A или KERDI-LINE-A; плита 89 мм — для корпуса KERDI-DRAIN-H и трубы под поддонами T, TS или TT (с. 2).",
+      "2x10 joists or wood I-joists, 400 mm apart": "Лаги 2x10 или деревянные двутавровые балки, через 400 мм",
+      "2x4 studs, 400 mm apart, sometimes 2x6, with glass-fibre batts filling the space": "Стойки 2x4 через 400 мм, иногда 2x6, промежутки заполнены стекловолоконными матами",
+      "2x4 studs, 400 mm apart, with glass-fibre batts often thinner than the space": "Стойки 2x4 через 400 мм, стекловолоконные маты часто тоньше промежутка",
+      "2x6 ceiling joists, 400 mm apart": "Потолочные балки 2x6 через 400 мм",
+      "2x6 rafters, 400 mm apart": "Стропила 2x6 через 400 мм",
+      "2x6 studs, 400 mm apart, with batts filling the space": "Стойки 2x6 через 400 мм, промежутки заполнены матами",
+      "2x8 joists, 400 mm apart": "Лаги 2x8 через 400 мм",
+      "2x8 or 2x10 joists, 400 mm apart": "Лаги 2x8 или 2x10 через 400 мм",
       "3 in (75 mm) waste pipe": "Канализационная труба 75 мм (3 дюйма)",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, вместе со швами, клеят раствором Schluter или немодифицированным плиточным клеем, подходящим к основанию. Перед покупкой проверьте, какой раствор называет производитель мембраны.",
       "A basement window": "Окно подвала",
@@ -17408,6 +17983,7 @@
       "A bedroom window must stay big enough to escape; check before choosing a smaller one.": "Окно спальни должно оставаться достаточно большим для эвакуации; проверьте это, прежде чем брать меньше.",
       "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Договор, подписанный у вас дома с продавцом, который пришёл к вам, даже по вашему приглашению, можно отменить письменным уведомлением продавцу в течение 10 дней после получения вашей подписанной копии; в эти 10 дней продавец не может брать оплату или задаток или выполнять работу. За редкими исключениями продавцы на дому не могут заключать договоры на отопительные или кондиционирующие приборы, например тепловые насосы и печи, или на утепление или дезактивацию. Подрядчик, который так продаёт двери, окна, утепление, кровлю или обшивку, должен иметь разрешение Office de la protection du consommateur.",
       "A deck": "Террасу",
+      "A deep layer of blown cellulose or glass fibre over the trusses, a polyethylene vapour barrier and drywall.": "Толстый слой выдувной целлюлозы или стекловолокна над фермами, полиэтиленовая пароизоляция и гипсокартон.",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Потолок сухой комнаты: гипсокартон на балках или обрешётке, с лентой на швах, шпаклёвкой и краской.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Пол сухой комнаты на деревянных лагах с инженерной доской.",
       "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Воздуховод сушильной машины должен быть металлическим, как можно короче и прямее, не более чем с четырьмя коленами, если производитель не указывает иное. Проверяйте наружный выход на пух, снег и лёд.",
@@ -17432,6 +18008,7 @@
       "A shower or wet-area wall waterproofed behind the tile.": "Стена душевой или влажной зоны с гидроизоляцией под плиткой.",
       "A sloped tray drained to a point drain, waterproofed and tiled.": "Поддон с уклоном к точечному трапу, гидроизолированный и облицованный плиткой.",
       "A standard dry-room wall of gypsum board on studs, taped, finished and painted.": "Обычная стена сухой комнаты: гипсокартон на стойках, с лентой на швах, шпаклёвкой и краской.",
+      "A thin layer of glass-fibre batts or loose fill between the ceiling joists.": "Тонкий слой стекловолоконных матов или засыпки между потолочными балками.",
       "A tiled bathroom floor over a wood subfloor, on cement board underlayment painted with a liquid waterproofing membrane.": "Плиточный пол ванной на деревянном основании, на цементной плите, покрытой жидкой гидроизоляцией.",
       "A tiled floor over a wood subfloor on an uncoupling membrane made waterproof by taping its seams and the floor-wall joints.": "Плитка на деревянном основании по разделительной мембране, которая становится гидроизоляцией, когда её швы и стыки пола со стенами проклеены лентой.",
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Стена душа или мокрой зоны из цементной плиты, покрытая приклеенной листовой гидроизоляционной мембраной, под плитку.",
@@ -17472,6 +18049,7 @@
       "Against a foundation below grade, choose extruded polystyrene, which takes up little moisture.": "На фундаменте ниже уровня земли берите экструдированный пенополистирол, который мало впитывает влагу.",
       "Air admittance valve": "Воздушный клапан канализации",
       "Air sealing around lights, pipes, wires and the hatch": "Герметизация вокруг светильников, труб, проводов и люка",
+      "Air space on furring strips, common in newer houses": "Воздушный зазор на рейках, обычен в более новых домах",
       "Airtight electrical box": "Герметичная монтажная коробка",
       "Alkali-resistant joint tape, 50 mm": "Щелочестойкая лента для швов, 50 мм",
       "Allowed floor framing": "Допустимые несущие элементы пола",
@@ -17500,13 +18078,22 @@
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Асбест может быть в асбестоцементной обшивке, штукатурке, герметике окон и старом кровельном толе, строительной бумаге или гонте. Сдайте их на анализ перед демонтажем, а если асбест найдут, не делайте эту работу сами.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "Асбест может быть в старой виниловой напольной плитке и её клее, шпаклёвке гипсокартона, акустической потолочной плитке и изоляции труб. Перед резкой или шлифовкой поручите проверку подозрительных материалов квалифицированному подрядчику или лаборатории, при сомнении считайте, что в них есть асбест, а если асбест найдут, не делайте эту работу сами.",
       "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it.": "Берите модель, рассчитанную на монреальскую зиму; монтирует её лицензированный холодильщик.",
+      "Asphalt or cedar shingles, sometimes several layers": "Асфальтовая или кедровая черепица, иногда в несколько слоёв",
+      "Asphalt or cedar shingles, sometimes several layers, on plank decking over solid wood rafters.": "Асфальтовая или кедровая черепица, иногда в несколько слоёв, на дощатом настиле по массивным деревянным стропилам.",
       "Asphalt shingle roof": "Крыша из битумной черепицы",
       "Asphalt shingles": "Битумная черепица",
       "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Асфальтовую черепицу никогда не кладут на крышу более пологую, чем 2:12. От 2:12 до 4:12 остальной настил за защитой свеса покрывают двумя слоями подложки.",
+      "Asphalt shingles on felt over a plywood deck and 2x6 rafters.": "Асфальтовая черепица на рубероиде по фанерному настилу и стропилам 2x6.",
+      "Asphalt shingles on felt over a plywood deck carried by factory-built trusses.": "Асфальтовая черепица на рубероиде по фанерному настилу на заводских фермах.",
+      "Asphalt shingles over underlayment and an ice and water membrane at the eaves, on OSB and trusses.": "Асфальтовая черепица по подкладочному слою и мембране от льда и воды у карнизов, на OSB и фермах.",
       "Asphalt shingles, with step flashing where the roof meets a wall": "Асфальтовая черепица с пошаговыми фартуками там, где крыша примыкает к стене",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизе она идёт под подкровельный ковёр, а на фронтонах — поверх него.",
       "Attached directly to the waste line with solvent cement.": "Присоединяется прямо к канализации на клей для труб.",
       "Attic and roof": "Чердак и крыша",
+      "Attic floor of a house built before 1960": "Пол чердака дома, построенного до 1960",
+      "Attic floor of a house built from 1970 to 1989": "Пол чердака дома, построенного в 1970–1989",
+      "Attic floor of a house built in 1990 or later": "Пол чердака дома, построенного с 1990",
+      "Attic floor of a house built in the 1960s": "Пол чердака дома, построенного в 1960-х",
       "Attic hatch weatherstripping": "Уплотнитель для люка на чердак",
       "Attic insulation and ventilation, the roof deck, roofing and flashing.": "Утепление и вентиляция чердака, настил крыши, кровля и фартуки.",
       "Backsplash tile": "Плитка для фартука",
@@ -17527,12 +18114,15 @@
       "Bathroom vanity": "Тумба для ванной",
       "Bathtub": "Ванна",
       "Bathtub surround": "Стены вокруг ванны",
+      "Batts or loose fill over and between the bottom of the trusses, a polyethylene vapour barrier and drywall.": "Маты или засыпка над и между нижними поясами ферм, полиэтиленовая пароизоляция и гипсокартон.",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Перед покупкой измерьте расстояние от готовой стены до центра канализационного отверстия в полу.",
       "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Прежде чем нанимать подрядчика, введите номер его лицензии в реестр владельцев лицензий RBQ: он показывает, действует ли лицензия, её категории и подкатегории и кто предоставляет подрядчику гарантийный залог. Наняв подрядчика с лицензией, вы получаете доступ к финансовой гарантии в случае спора.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Прежде чем копать, даже вручную под опоры террасы, столбы или посадки, закажите в Info-Excavation разметку подземных сетей; запрос бесплатный. Сети могут лежать близко к поверхности. Копайте только в пределах размеченного участка и не ближе 1,5 м от электроопоры или её растяжки.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
       "Bifold or sliding: measure the finished opening, not the old door.": "Складные или раздвижные: измеряйте готовый проём, а не старую дверь.",
+      "Blown cellulose or glass-fibre loose fill": "Выдувная целлюлоза или засыпка из стекловолокна",
+      "Board sheathing, planks often laid on the diagonal": "Дощатая обшивка, доски часто по диагонали",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеят на ALL-SET, FAST-SET или модифицированный плиточный клей.",
       "Bonded waterproofing at joints and corners": "Приклеиваемая гидроизоляция на стыках и углах",
       "Bonds the membrane to the wood.": "Приклеивает мембрану к деревянному основанию.",
@@ -17546,6 +18136,8 @@
       "Build a deck on posts": "Построить террасу на столбах",
       "Build a new partition wall": "Построить новую перегородку",
       "Build a tiled shower": "Построить душ с плиткой",
+      "Building paper": "Строительная бумага",
+      "Building paper or an early housewrap": "Строительная бумага или ранняя ветрозащитная мембрана",
       "Buy a little more than the measured length to allow for the corner cuts.": "Покупайте немного больше измеренной длины, чтобы хватило на угловые подрезки.",
       "Buy about a tenth more than the wall's area for cuts, and every box from the same lot so the colour matches.": "Покупайте примерно на десятую часть больше площади стены на подрезку, и все коробки из одной партии, чтобы совпал цвет.",
       "Buy the board deeper than the wall so it overhangs the trim.": "Берите доску глубже стены, чтобы она выступала над наличником.",
@@ -17573,10 +18165,13 @@
       "Canadian option, minimum subfloor thickness": "Канадский вариант, наименьшая толщина основания",
       "Canadian option, subfloor at least 16 mm.": "Канадский вариант: основание не менее 16 мм.",
       "Carpet and underpad": "Ковролин и подложка",
+      "Carpet, sheet vinyl or hardwood": "Ковролин, виниловый линолеум или паркет",
+      "Carpet, sheet vinyl or hardwood on an underlay, plywood subfloor and 2x8 or 2x10 joists. Sheet vinyl and floor tiles from these years may contain asbestos.": "Ковролин, виниловый линолеум или паркет на подложке, фанерный черновой пол и лаги 2x8 или 2x10. Винил и плитка тех лет могут содержать асбест.",
       "Carry the water well away from the foundation, never into the sewer where the city forbids it.": "Отводите воду подальше от фундамента и не в канализацию там, где город это запрещает.",
       "Caulking, tape and gaskets seal joints that don't move; weatherstripping seals the ones that do, like the edges of doors, opening windows and the attic hatch.": "Герметик, лента и уплотнители закрывают швы, которые не двигаются; уплотнитель для дверей и окон закрывает подвижные, как края дверей, открывающихся окон и люка на чердак.",
       "Ceiling joists": "Балки потолка",
       "Ceiling joists or strapping": "Балки перекрытия или обрешётка",
+      "Ceiling joists, about 2x6 in": "Потолочные балки, примерно 2x6 дюйма",
       "Ceiling light fixture": "Потолочный светильник",
       "Cement backer board": "Цементная плита под плитку",
       "Cement backer unit": "Цементная плита",
@@ -17721,6 +18316,9 @@
       "Drywall screws": "Саморезы для гипсокартона",
       "Drywall screws, Type W": "Шурупы для гипсокартона, тип W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Шурупы для гипсокартона, тип W, шаг 300 мм на потолке",
+      "Drywall, 2x4 studs with thin glass-fibre batts, and fibreboard or plywood sheathing.": "Гипсокартон, стойки 2x4 с тонкими стекловолоконными матами и обшивка из волокнистой плиты или фанеры.",
+      "Drywall, a polyethylene vapour barrier and batts that fill the studs. Urea-formaldehyde foam (UFFI) was blown into some walls in the 1970s.": "Гипсокартон, полиэтиленовая пароизоляция и маты, заполняющие каркас. В 1970-х в некоторые стены задували карбамидоформальдегидную пену (UFFI).",
+      "Drywall, a polyethylene vapour barrier, 2x6 studs with batts, OSB, housewrap and siding, often over an air space.": "Гипсокартон, полиэтиленовая пароизоляция, стойки 2x6 с матами, OSB, ветрозащитная мембрана и сайдинг, часто с воздушным зазором.",
       "Duct clamp": "Хомут для воздуховода",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Стыки воздуховода нужно герметизировать мастикой, металлической фольгированной лентой или герметиком производителя; тканевая армированная лента не подходит.",
       "Duct mastic": "Мастика для воздуховодов",
@@ -17775,6 +18373,8 @@
       "Fiber-cement backerboard": "Фиброцементная плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армированная волокном влагостойкая гипсовая плита",
       "Fibre cement siding": "Фиброцементный сайдинг",
+      "Fibreboard or plywood sheathing": "Обшивка из волокнистой плиты или фанеры",
+      "Fibreboard, plywood or, later, OSB sheathing": "Обшивка из волокнистой плиты, фанеры или, позже, OSB",
       "Fibreglass batt insulation": "Стекловата в матах",
       "Fill and finish over the screw heads.": "Зашпаклюйте и отделайте места над головками шурупов.",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заполни каждое отверстие гвоздями, которые указал производитель опоры; шурупы для террас их не заменяют.",
@@ -17815,6 +18415,10 @@
       "Flood test required": "Требуется испытание заливом водой",
       "Flood-test the floor for a day before any tile goes on.": "Прежде чем класть плитку, залейте пол водой на сутки для проверки.",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Участки пола, на которые попадает вода, требуют KERDI или мембраны семейства DITRA.",
+      "Floor between storeys of a house built before 1960": "Межэтажное перекрытие дома, построенного до 1960",
+      "Floor between storeys of a house built from 1970 to 1989": "Межэтажное перекрытие дома, построенного в 1970–1989",
+      "Floor between storeys of a house built in 1990 or later": "Межэтажное перекрытие дома, построенного с 1990",
+      "Floor between storeys of a house built in the 1960s": "Межэтажное перекрытие дома, построенного в 1960-х",
       "Floor drain": "Трап в полу",
       "Floor framing": "Несущие элементы пола",
       "Floor joists": "Лаги перекрытия",
@@ -17872,6 +18476,7 @@
       "Garage door": "Гаражные ворота",
       "Gas appliances and piping must be installed by a contractor holding the right licence.": "Газовые приборы и газовые трубы должен устанавливать подрядчик с соответствующей лицензией.",
       "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.": "Заключайте договор письменно: подробное описание работ, сроки, юридическое название подрядчика, номер лицензии RBQ, NEQ и номера GST/QST, условия оплаты и общая цена с работой, материалами, доставкой и арендой оборудования. Платите как можно меньший аванс до начала работ и укажите в договоре, кто получает разрешение города: вы или подрядчик.",
+      "Glass-fibre batts or loose fill over and between the truss bottoms": "Стекловолоконные маты или засыпка над и между нижними поясами ферм",
       "Glue rigid foam board to the concrete and seal its joints.": "Приклейте жёсткие пенные плиты к бетону и загерметизируйте их швы.",
       "Goes into deep or wide joints first so the sealant stays thin and flexible.": "Сначала закладывают в глубокие или широкие швы, чтобы слой герметика оставался тонким и упругим.",
       "Goes on the outside of the foundation below grade, before backfilling.": "Наносят снаружи на фундамент ниже уровня земли, перед обратной засыпкой.",
@@ -17884,6 +18489,7 @@
       "Guard and railing where the code asks for one": "Ограждение и поручни там, где их требуют нормы",
       "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying.": "Ограждения вокруг террас и лестниц должны соответствовать правилам строительных норм по высоте и отверстиям; сверь набор с ними перед покупкой.",
       "Gutters, soffits and fascia": "Желоба, софиты и лобовые доски",
+      "Gypsum board on the ceiling below": "Гипсокартон на потолке ниже",
       "Gypsum board, 1/2 in": "Гипсокартон 12,7 мм (1/2 дюйма)",
       "Gypsum board, 12.7 mm": "Гипсокартон, 12,7 мм",
       "Gypsum wallboard": "Гипсокартон",
@@ -17895,6 +18501,12 @@
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Подвес не должен пережимать, резать или истирать трубу; ставьте его и на каждом повороте.",
       "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it.": "Отделяет потолочный лист от балок, чтобы меньше было слышно между этажами; ни один саморез не должен доходить сквозь него до балки.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Проводные связанные между собой датчики срабатывают вместе; комбинированный датчик обнаруживает и угарный газ.",
+      "Hardwood or vinyl tiles on plywood over 2x8 joists. Vinyl floor tiles and their glue from this time may contain asbestos.": "Паркет или виниловая плитка на фанере по лагам 2x8. Виниловая плитка и её клей того времени могут содержать асбест.",
+      "Hardwood strip flooring": "Паркетная доска из массива",
+      "Hardwood strips on plank subfloor over solid wood joists, with a plaster ceiling below.": "Паркетная доска на дощатом черновом полу по массивным лагам, снизу штукатурный потолок.",
+      "Hardwood strips or vinyl floor tiles": "Паркетная доска или виниловая плитка",
+      "Hardwood, laminate or tile": "Паркет, ламинат или плитка",
+      "Hardwood, laminate or tile on a glued and screwed subfloor over 2x10 joists or wood I-joists.": "Паркет, ламинат или плитка на клееном и прикрученном черновом полу по лагам 2x10 или двутавровым балкам.",
       "Has the basement had water or damp in the last few years?": "Была ли в подвале вода или сырость за последние годы?",
       "Have its airflows balanced after installation, and give it a drain.": "После монтажа нужно сбалансировать воздушные потоки и подвести дренаж.",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Отлив над окном под ветрозащитной мембраной, герметик у наличника, внутреннее обрамление",
@@ -18037,6 +18649,8 @@
       "Linear shower drain": "Линейный душевой трап",
       "Liquid waterproofing membrane": "Жидкая гидроизоляционная мембрана",
       "Liquid waterproofing membrane, rolled on": "Жидкая гидроизоляционная мембрана, наносится валиком",
+      "Little insulation: shavings, sawdust or vermiculite, if any": "Мало утепления: стружка, опилки или вермикулит, если вообще есть",
+      "Little or no insulation over the ceiling. Loose grey-brown shiny pebbles may be vermiculite, which can contain asbestos; leave it undisturbed and have it tested.": "Над потолком мало или совсем нет утепления. Сыпучие серо-коричневые блестящие гранулы могут быть вермикулитом с асбестом: не трогайте их и сдайте на анализ.",
       "Living rooms and bedrooms": "Жилые комнаты и спальни",
       "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice.": "LogisVert также платит 250 $ за каждые 1000 BTU/ч, до 18 000 $, за замену изношенного геотермального теплового насоса; 750 $ за каждые 1000 BTU/ч за геотермальный тепловой насос вместо центрального отопления; и 15 000 $ за электрическое аккумуляционное отопление или 22 000 $ вместе с центральным тепловым насосом. Две последние суммы вычитаются из счёта монтажника.",
       "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months.": "LogisVert платит 1500 $ за утепление всей крыши не меньше чем до RSI 8,8 (R-50) и герметизацию дома, отапливаемого в основном электричеством, подрядчиком с лицензией RBQ 7.0. Эту меру отменяют: закончите работы до 1 марта 2027 года и подайте заявку в течение девяти месяцев.",
@@ -18153,6 +18767,8 @@
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Не для основной наружной гидроизоляции, парилок постоянного использования, чувствительного к влаге камня или гидростатического давления.",
       "Not intended for exterior applications. Floors are not listed as a use.": "Не предназначено для наружных работ. Полы среди применений не указаны.",
       "Note what was running when it tripped, and whether it trips at once or after a while.": "Запишите, что работало, когда выбило, и выбивает ли сразу или через некоторое время.",
+      "OSB roof deck": "Настил крыши из OSB",
+      "OSB sheathing": "Обшивка из OSB",
       "OSB sheathing panel": "Плита OSB",
       "Off-center": "Смещено от центра",
       "Often paired with a heat pump coil; check the breaker size it needs at the panel.": "Часто сочетается с теплообменником теплового насоса; проверьте, какой автомат ей нужен в щите.",
@@ -18179,6 +18795,10 @@
       "Outdoor power, water and the garage": "Наружное электричество, воду и гараж",
       "Outlet 8 in from the channel end, to avoid obstacles such as joists.": "Выход в 203 мм (8 дюймов) от края канала, чтобы обойти препятствия, например лаги.",
       "Outlet distance from the channel end": "Расстояние выхода от края канала",
+      "Outside wall of a house built before 1960": "Наружная стена дома, построенного до 1960",
+      "Outside wall of a house built from 1970 to 1989": "Наружная стена дома, построенного в 1970–1989",
+      "Outside wall of a house built in 1990 or later": "Наружная стена дома, построенного с 1990",
+      "Outside wall of a house built in the 1960s": "Наружная стена дома, построенного в 1960-х",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Над островом или столом вешайте его достаточно низко, чтобы освещать поверхность, и достаточно высоко, чтобы не мешал обзору.",
       "P-trap, 1-1/4 in": "Сифон, 1¼ дюйма",
       "P100 filters for dust and insulation; add organic-vapour cartridges for solvents and spray foam.": "Фильтры P100 для пыли и утеплителя; для растворителей и монтажной пены добавьте патроны от органических паров.",
@@ -18221,12 +18841,19 @@
       "Pipe insulation": "Изоляция для труб",
       "Plan the drain route sloping to the stack, with a vent close enough to the trap.": "Спланируйте трассу слива с уклоном к стояку и вентиляцию достаточно близко к сифону.",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Спланируйте выход провода или вилки ещё до облицовки фартука.",
+      "Plank roof decking": "Дощатый настил крыши",
+      "Plank subfloor": "Дощатый черновой пол",
+      "Plaster on wood lath": "Штукатурка по деревянной дранке",
+      "Plaster on wood lath on the ceiling below": "Штукатурка по дранке на потолке ниже",
+      "Plaster on wood lath, solid wood studs and plank sheathing. Many Montreal houses of this time have brick outside instead of wood siding.": "Штукатурка по дранке, массивные деревянные стойки и дощатая обшивка. У многих монреальских домов того времени снаружи кирпич вместо деревянной обшивки.",
       "Plastic foam insulation inside the house must be covered with a fire-resistant finish, usually 13 mm (1/2 in) gypsum board fastened to the framing.": "Пластиковый пенный утеплитель внутри дома нужно закрыть огнестойкой отделкой, обычно гипсокартоном 13 мм (1/2 дюйма), прикреплённым к каркасу.",
       "Plug it back in and set the speed.": "Включите снова и выставьте скорость.",
       "Plug things back in one at a time to find the one that trips it.": "Включайте приборы по одному, чтобы найти тот, из-за которого выбивает.",
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Затыкает активную течь в фундаменте; растущая трещина требует специалиста.",
       "Plumbing": "Сантехника",
       "Plywood": "Фанера",
+      "Plywood or particleboard underlay": "Подложка из фанеры или ДСП",
+      "Plywood roof deck": "Фанерный настил крыши",
       "Plywood sheathing": "Фанера для обшивки",
       "Plywood subfloor": "Фанерное основание",
       "Plywood subfloor, 16 mm tongue-and-groove": "Фанерное основание, 16 мм, шпунт-паз",
@@ -18279,6 +18906,7 @@
       "Rafter vent baffle": "Вентиляционный короб между стропилами",
       "Rafter vent baffles over the soffits, one per rafter bay": "Вентиляционные короба над карнизом, по одному в каждый промежуток между стропилами",
       "Rafters or trusses": "Стропила или фермы",
+      "Rafters, about 2x6 in and often full-size lumber": "Стропила, примерно 2x6 дюйма, часто из полноразмерного леса",
       "Rain shower head": "Тропический душ",
       "Raised panels leave an air gap over the slab; fix any water entry before covering the slab.": "Приподнятые панели оставляют воздушный зазор над плитой; сначала устраните любое поступление воды.",
       "Raising the tray around a drain or adaptor": "Подъём поддона вокруг трапа или переходника",
@@ -18320,9 +18948,16 @@
       "Rigid foam insulation board": "Жёсткая пенопластовая теплоизоляционная плита",
       "Riser clamp": "Хомут для стояка",
       "Roof deck, plywood or OSB panels": "Настил крыши из фанеры или OSB",
+      "Roof of a house built before 1960": "Крыша дома, построенного до 1960",
+      "Roof of a house built from 1970 to 1989": "Крыша дома, построенного в 1970–1989",
+      "Roof of a house built in 1990 or later": "Крыша дома, построенного с 1990",
+      "Roof of a house built in the 1960s": "Крыша дома, построенного в 1960-х",
+      "Roof trusses, 2x4 bottom chords, 600 mm apart": "Стропильные фермы, нижние пояса 2x4, через 600 мм",
+      "Roof trusses, 2x4 top chords, 600 mm apart": "Стропильные фермы, верхние пояса 2x4, через 600 мм",
       "Roof vent": "Кровельный вентиляционный выход",
       "Roof vent flashing": "Кровельный проходной элемент",
       "Roofing cement": "Кровельная мастика",
+      "Roofing felt": "Кровельный рубероид",
       "Roofing nails": "Кровельные гвозди",
       "Roofing nails, about four per shingle": "Кровельные гвозди, примерно четыре на гонт",
       "Rough in a new sink": "Подвести коммуникации к новой мойке",
@@ -18540,6 +19175,7 @@
       "Thermostatic mixing valve": "Термостатический смесительный клапан",
       "They keep the edges of large tiles flush while the mortar sets; take them out once it has cured.": "Они держат края крупной плитки вровень, пока раствор схватывается; снимайте их, когда он затвердеет.",
       "Thickness": "Толщина",
+      "Thin glass-fibre batts or loose fill": "Тонкие стекловолоконные маты или засыпка",
       "Thin tray with a KERDI-DRAIN point drain": "Тонкий поддон с точечным трапом KERDI-DRAIN",
       "Thin-set mortar": "Плиточный клей",
       "This detail is for ceramic or porcelain tile.": "Этот вариант — для керамической плитки или керамогранита.",
@@ -18571,6 +19207,7 @@
       "Toilet seal with closet bolts": "Уплотнение для унитаза с болтами",
       "Toilets join a wet-vented stack below every other fixture.": "Унитазы подключены к стояку с мокрой вентиляцией ниже всех других приборов.",
       "Tongue-and-groove": "Шпунт-паз",
+      "Tongue-and-groove OSB or plywood subfloor, glued and screwed": "Шпунтованный черновой пол из OSB или фанеры, на клею и шурупах",
       "Tongue-and-groove plywood or OSB panels, floating": "Шпунтованные панели из фанеры или OSB, плавающие",
       "Tongue-and-groove subfloor panel": "Плита основания пола шпунт-паз",
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Расшейте швы под старые, когда раствор затвердеет так, что оставляет лишь след пальца.",
@@ -18585,6 +19222,7 @@
       "Uncoupling membrane, bonded with modified thin-set": "Разделительная мембрана, приклеенная модифицированным клеем",
       "Under an insulated ceiling use an IC-rated, airtight model.": "Под утеплённым потолком берите модель с отметкой IC, герметичную.",
       "Under-cabinet light": "Подсветка под шкафы",
+      "Underlayment with an ice and water membrane at the eaves": "Подкладочный слой с мембраной от льда и воды у карнизов",
       "United States": "США",
       "Unmodified thin-set mortar": "Немодифицированный плиточный клей",
       "Unplug everything on the circuit and reset the breaker.": "Выключите из розеток всё на этой линии и включите автомат.",
@@ -18611,11 +19249,13 @@
       "Vapour barrier tape": "Лента для пароизоляции",
       "Vapour permeance (ASTM E96)": "Паропроницаемость (ASTM E96)",
       "Vapour permeance (ASTM E96, method E)": "Паропроницаемость (ASTM E96, метод E)",
+      "Vapour retarder, kraft paper on the batts or polyethylene": "Пароизоляция: крафт-бумага на матах или полиэтилен",
       "Vented soffit": "Вентилируемый софит",
       "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic.": "Вентиляции у конька нужен приток через карниз; без него воздух по чердаку не движется.",
       "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "Вермикулитовый утеплитель на чердаке может содержать асбест; не трогайте его и сдайте на анализ.",
       "Vertical connection to a waste pipe below the drain": "Вертикальное подключение к трубе под трапом",
       "Vertical furring strips over the studs, 400 mm apart": "Вертикальные рейки обрешётки по стойкам, через 400 мм",
+      "Vinyl or aluminium siding, or brick": "Виниловый или алюминиевый сайдинг либо кирпич",
       "Vinyl or fibre cement siding": "Виниловый или фиброцементный сайдинг",
       "Vinyl siding": "Виниловый сайдинг",
       "Wainscoting panel": "Стеновая панель (вейнскот)",
@@ -18671,13 +19311,17 @@
       "Wire connectors": "Соединители для проводов",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Электропроводка подпадает под главу V (Электричество), действующую с 26 марта 2026 года; в расчёте нагрузки теперь учитывают зарядку электромобиля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "С поддонами T, TS или TT вокруг корпуса трапа и трубы нужна компенсационная плита KERDI-SHOWER-CB 89 мм (с. 2).",
+      "Wood clapboard siding": "Деревянная обшивка внахлёст",
       "Wood deck on concrete piers": "Деревянная терраса на бетонных опорах",
       "Wood filler": "Шпаклёвка для дерева",
       "Wood floor": "Деревянный пол",
+      "Wood joists, about 2x8 in and often full-size lumber, 400 mm apart": "Деревянные лаги, примерно 2x8 дюйма, часто из полноразмерного леса, через 400 мм",
+      "Wood or aluminium siding, or brick": "Деревянный или алюминиевый сайдинг либо кирпич",
       "Wood or metal studs": "Деревянные или металлические стойки",
       "Wood or metal studs, 400 mm apart": "Деревянные или металлические стойки, шаг 400 мм",
       "Wood siding": "Деревянная обшивка",
       "Wood studs": "Деревянные стойки",
+      "Wood studs, about 2x4 in and often full-size lumber; the space between is often empty or holds sawdust or shavings": "Деревянные стойки, примерно 2x4 дюйма, часто из полноразмерного леса; промежутки часто пустые или засыпаны опилками или стружкой",
       "Work on a mild, dry day so the shingles aren't brittle.": "Работайте в мягкий сухой день, чтобы черепица не была хрупкой.",
       "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby.": "Работает только вместе с вентилируемыми софитами снизу; не совмещайте его с другими вентилями рядом.",
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Оборачивайте трубы с горячей водой и любые трубы в неотапливаемых местах.",
@@ -18698,6 +19342,14 @@
       "23/32 in (3/4 in nominal) tongue-and-groove.": "23/32 po (3/4 po nominal), bouveté.",
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 po (3/4 po nominal), bouveté. La pierre naturelle exige une double couche, quel que soit l'espacement des solives.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Panneau de 25 mm pour les bagues d'adaptation KERDI-DRAIN-A ou KERDI-LINE-A; panneau de 89 mm pour le corps du KERDI-DRAIN-H et le tuyau sous les receveurs T, TS ou TT (p. 2).",
+      "2x10 joists or wood I-joists, 400 mm apart": "Solives 2x10 ou poutrelles en I de bois, à 400 mm",
+      "2x4 studs, 400 mm apart, sometimes 2x6, with glass-fibre batts filling the space": "Montants 2x4 à 400 mm, parfois 2x6, cavités remplies de matelas de fibre de verre",
+      "2x4 studs, 400 mm apart, with glass-fibre batts often thinner than the space": "Montants 2x4 à 400 mm, matelas de fibre de verre souvent plus minces que la cavité",
+      "2x6 ceiling joists, 400 mm apart": "Solives de plafond 2x6 à 400 mm",
+      "2x6 rafters, 400 mm apart": "Chevrons 2x6 à 400 mm",
+      "2x6 studs, 400 mm apart, with batts filling the space": "Montants 2x6 à 400 mm, cavités remplies de matelas isolants",
+      "2x8 joists, 400 mm apart": "Solives 2x8 à 400 mm",
+      "2x8 or 2x10 joists, 400 mm apart": "Solives 2x8 ou 2x10 à 400 mm",
       "3 in (75 mm) waste pipe": "Tuyau d'évacuation de 75 mm (3 po)",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "La membrane KERDI, joints compris, se colle avec le mortier de Schluter ou un mortier-colle non modifié adapté au support. Vérifiez quel mortier le fabricant de la membrane indique avant d'acheter.",
       "A basement window": "Une fenêtre de sous-sol",
@@ -18707,6 +19359,7 @@
       "A bedroom window must stay big enough to escape; check before choosing a smaller one.": "Une fenêtre de chambre doit rester assez grande pour s'échapper; vérifiez avant d'en prendre une plus petite.",
       "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Un contrat signé chez vous avec un vendeur venu vous voir, même à votre invitation, peut être annulé par un avis écrit au vendeur dans les 10 jours suivant la réception de votre copie signée ; pendant ces 10 jours, le vendeur ne peut ni recevoir de paiement ou d'acompte, ni faire les travaux. Sauf exceptions, les vendeurs itinérants ne peuvent pas conclure de contrats pour des appareils de chauffage ou de climatisation, comme les thermopompes et les fournaises, ni pour l'isolation ou la décontamination. Un entrepreneur qui vend ainsi des portes, des fenêtres, de l'isolation, de la toiture ou du revêtement extérieur doit détenir un permis de l'Office de la protection du consommateur.",
       "A deck": "Une terrasse",
+      "A deep layer of blown cellulose or glass fibre over the trusses, a polyethylene vapour barrier and drywall.": "Une épaisse couche de cellulose ou de fibre de verre soufflée sur les fermes, un pare-vapeur de polyéthylène et du gypse.",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Plafond de pièce sèche : panneaux de gypse sur solives ou fourrures, tirés à joints et peints.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Un plancher de pièce sèche sur solives de bois, fini en bois d'ingénierie.",
       "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Le conduit d'une sécheuse doit être en métal, le plus court et le plus droit possible, avec quatre coudes au plus sauf indication du fabricant. Vérifiez la sortie extérieure pour la charpie, la neige et la glace.",
@@ -18731,6 +19384,7 @@
       "A shower or wet-area wall waterproofed behind the tile.": "Un mur de douche ou de zone humide imperméabilisé derrière le carreau.",
       "A sloped tray drained to a point drain, waterproofed and tiled.": "Un receveur en pente vers un drain ponctuel, imperméabilisé et carrelé.",
       "A standard dry-room wall of gypsum board on studs, taped, finished and painted.": "Mur ordinaire de pièce sèche : panneaux de gypse sur montants, tirés à joints et peints.",
+      "A thin layer of glass-fibre batts or loose fill between the ceiling joists.": "Une mince couche de matelas de fibre de verre ou d'isolant en vrac entre les solives de plafond.",
       "A tiled bathroom floor over a wood subfloor, on cement board underlayment painted with a liquid waterproofing membrane.": "Plancher de salle de bain carrelé sur un sous-plancher de bois, sur une sous-couche de panneau de ciment enduite d'une membrane d'étanchéité liquide.",
       "A tiled floor over a wood subfloor on an uncoupling membrane made waterproof by taping its seams and the floor-wall joints.": "Carrelage sur support de bois posé sur une membrane de désolidarisation rendue étanche par le scellement de ses joints et des jonctions plancher-mur.",
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Mur de douche ou de zone humide en panneau de ciment recouvert d'une membrane d'étanchéité en feuille collée, sous carrelage.",
@@ -18771,6 +19425,7 @@
       "Against a foundation below grade, choose extruded polystyrene, which takes up little moisture.": "Contre une fondation sous le niveau du sol, prenez du polystyrène extrudé, qui absorbe peu d'humidité.",
       "Air admittance valve": "Clapet d'admission d'air",
       "Air sealing around lights, pipes, wires and the hatch": "Étanchéité à l'air autour des luminaires, des tuyaux, des fils et de la trappe",
+      "Air space on furring strips, common in newer houses": "Lame d'air sur fourrures, courante dans les maisons récentes",
       "Airtight electrical box": "Boîte électrique étanche",
       "Alkali-resistant joint tape, 50 mm": "Ruban à joints résistant aux alcalis, 50 mm",
       "Allowed floor framing": "Ossature de plancher admise",
@@ -18799,13 +19454,22 @@
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans le parement d'amiante-ciment, le stuc, le calfeutrage des fenêtres et les anciens feutres, papiers de construction ou bardeaux de toiture. Faites-les analyser avant de les enlever, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans les anciennes tuiles de vinyle et leurs adhésifs, le remplissage des panneaux de gypse, les tuiles acoustiques de plafond et l'isolant des tuyaux. Faites vérifier les matériaux suspects par un entrepreneur qualifié ou un laboratoire avant de couper ou de poncer, traitez-les comme de l'amiante en cas de doute, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
       "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it.": "Demandez un modèle conçu pour les hivers de Montréal; un frigoriste licencié l'installe.",
+      "Asphalt or cedar shingles, sometimes several layers": "Bardeaux d'asphalte ou de cèdre, parfois en plusieurs couches",
+      "Asphalt or cedar shingles, sometimes several layers, on plank decking over solid wood rafters.": "Bardeaux d'asphalte ou de cèdre, parfois en plusieurs couches, sur un pontage de planches et des chevrons de bois massif.",
       "Asphalt shingle roof": "Toit en bardeaux d'asphalte",
       "Asphalt shingles": "Bardeaux d'asphalte",
       "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Les bardeaux d'asphalte ne vont jamais sur un toit de pente inférieure à 2:12. De 2:12 à 4:12, le reste du platelage au-delà de la protection d'avant-toit reçoit deux couches de sous-couche.",
+      "Asphalt shingles on felt over a plywood deck and 2x6 rafters.": "Bardeaux d'asphalte sur feutre, pontage de contreplaqué et chevrons 2x6.",
+      "Asphalt shingles on felt over a plywood deck carried by factory-built trusses.": "Bardeaux d'asphalte sur feutre, pontage de contreplaqué porté par des fermes préfabriquées.",
+      "Asphalt shingles over underlayment and an ice and water membrane at the eaves, on OSB and trusses.": "Bardeaux d'asphalte sur sous-couche et membrane de protection contre la glace aux avant-toits, sur OSB et fermes.",
       "Asphalt shingles, with step flashing where the roof meets a wall": "Bardeaux d'asphalte, avec solins à gradins là où le toit rencontre un mur",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "Aux avant-toits, il passe sous la sous-couche; le long des pignons, il passe par-dessus.",
       "Attached directly to the waste line with solvent cement.": "Raccordé directement à la conduite d'évacuation avec de la colle à solvant.",
       "Attic and roof": "Entretoit et toiture",
+      "Attic floor of a house built before 1960": "Plancher de l'entretoit d'une maison construite avant 1960",
+      "Attic floor of a house built from 1970 to 1989": "Plancher de l'entretoit d'une maison construite de 1970 à 1989",
+      "Attic floor of a house built in 1990 or later": "Plancher de l'entretoit d'une maison construite en 1990 ou après",
+      "Attic floor of a house built in the 1960s": "Plancher de l'entretoit d'une maison construite dans les années 1960",
       "Attic hatch weatherstripping": "Coupe-froid pour trappe de grenier",
       "Attic insulation and ventilation, the roof deck, roofing and flashing.": "Isolation et ventilation de l'entretoit, platelage, couverture et solins.",
       "Backsplash tile": "Carreaux de dosseret",
@@ -18826,12 +19490,15 @@
       "Bathroom vanity": "Meuble-lavabo",
       "Bathtub": "Baignoire",
       "Bathtub surround": "Pourtour de baignoire",
+      "Batts or loose fill over and between the bottom of the trusses, a polyethylene vapour barrier and drywall.": "Matelas ou isolant en vrac sur et entre les entraits des fermes, un pare-vapeur de polyéthylène et du gypse.",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Avant l'achat, mesurez la distance du mur fini au centre du drain au plancher.",
       "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Avant d'embaucher un entrepreneur, saisissez son numéro de licence dans le Registre des détenteurs de licence de la RBQ : il indique si la licence est valide, ses catégories et sous-catégories, et qui fournit le cautionnement de l'entrepreneur. Faire affaire avec un entrepreneur titulaire d'une licence vous donne accès à une garantie financière en cas de litige.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Avant de creuser, même à la main pour des pieux de terrasse, des poteaux ou des plantations, demandez à Info-Excavation de localiser les réseaux souterrains; la demande est gratuite. Les réseaux peuvent être près de la surface. Creusez seulement dans la zone marquée, et restez à 1,5 m d'un poteau ou de son hauban.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
       "Bifold or sliding: measure the finished opening, not the old door.": "Pliante ou coulissante: mesurez l'ouverture finie, pas l'ancienne porte.",
+      "Blown cellulose or glass-fibre loose fill": "Cellulose ou fibre de verre soufflée en vrac",
+      "Board sheathing, planks often laid on the diagonal": "Revêtement intermédiaire en planches, souvent posées en diagonale",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Coller la membrane avec ALL-SET, FAST-SET ou un mortier-colle modifié.",
       "Bonded waterproofing at joints and corners": "Imperméabilisation collée aux joints et aux coins",
       "Bonds the membrane to the wood.": "Colle la membrane au support en bois.",
@@ -18845,6 +19512,8 @@
       "Build a deck on posts": "Construire une terrasse sur poteaux",
       "Build a new partition wall": "Construire un nouveau mur de séparation",
       "Build a tiled shower": "Construire une douche en céramique",
+      "Building paper": "Papier de construction",
+      "Building paper or an early housewrap": "Papier de construction ou un des premiers pare-air",
       "Buy a little more than the measured length to allow for the corner cuts.": "Achetez un peu plus que la longueur mesurée pour les coupes d'angle.",
       "Buy about a tenth more than the wall's area for cuts, and every box from the same lot so the colour matches.": "Achetez environ un dixième de plus que la surface du mur pour les coupes, et toutes les boîtes du même lot pour que la couleur corresponde.",
       "Buy the board deeper than the wall so it overhangs the trim.": "Prenez une planche plus profonde que le mur pour qu'elle dépasse la moulure.",
@@ -18872,10 +19541,13 @@
       "Canadian option, minimum subfloor thickness": "Option canadienne, épaisseur minimale du sous-plancher",
       "Canadian option, subfloor at least 16 mm.": "Option canadienne : sous-plancher d'au moins 16 mm.",
       "Carpet and underpad": "Tapis et sous-tapis",
+      "Carpet, sheet vinyl or hardwood": "Tapis, prélart de vinyle ou bois franc",
+      "Carpet, sheet vinyl or hardwood on an underlay, plywood subfloor and 2x8 or 2x10 joists. Sheet vinyl and floor tiles from these years may contain asbestos.": "Tapis, prélart de vinyle ou bois franc sur une sous-finition, sous-plancher de contreplaqué et solives 2x8 ou 2x10. Le vinyle et les tuiles de ces années peuvent contenir de l'amiante.",
       "Carry the water well away from the foundation, never into the sewer where the city forbids it.": "Éloignez l'eau de la fondation, jamais vers l'égout là où la ville l'interdit.",
       "Caulking, tape and gaskets seal joints that don't move; weatherstripping seals the ones that do, like the edges of doors, opening windows and the attic hatch.": "Le calfeutrant, le ruban et les joints scellent les joints immobiles; le coupe-froid scelle ceux qui bougent, comme les bords des portes, des fenêtres ouvrantes et de la trappe du grenier.",
       "Ceiling joists": "Solives de plafond",
       "Ceiling joists or strapping": "Solives de plafond ou fourrures",
+      "Ceiling joists, about 2x6 in": "Solives de plafond, environ 2x6 po",
       "Ceiling light fixture": "Plafonnier",
       "Cement backer board": "Panneau de ciment",
       "Cement backer unit": "Panneau de ciment",
@@ -19020,6 +19692,9 @@
       "Drywall screws": "Vis à gypse",
       "Drywall screws, Type W": "Vis à gypse, type W",
       "Drywall screws, Type W, 300 mm apart on ceilings": "Vis à gypse, type W, aux 300 mm au plafond",
+      "Drywall, 2x4 studs with thin glass-fibre batts, and fibreboard or plywood sheathing.": "Gypse, montants 2x4 avec de minces matelas de fibre de verre et revêtement intermédiaire en fibre de bois ou contreplaqué.",
+      "Drywall, a polyethylene vapour barrier and batts that fill the studs. Urea-formaldehyde foam (UFFI) was blown into some walls in the 1970s.": "Gypse, pare-vapeur de polyéthylène et matelas qui remplissent l'ossature. De la mousse d'urée-formaldéhyde (MIUF) a été injectée dans certains murs dans les années 1970.",
+      "Drywall, a polyethylene vapour barrier, 2x6 studs with batts, OSB, housewrap and siding, often over an air space.": "Gypse, pare-vapeur de polyéthylène, montants 2x6 isolés, OSB, pare-air et parement, souvent sur une lame d'air.",
       "Duct clamp": "Collier de serrage pour conduit",
       "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.": "Les joints des conduits doivent être scellés avec du mastic, du ruban métallique ou le scellant du fabricant; le ruban en toile ne convient pas.",
       "Duct mastic": "Mastic à conduits",
@@ -19074,6 +19749,8 @@
       "Fiber-cement backerboard": "Panneau de fibrociment",
       "Fiber-reinforced water-resistant gypsum backerboard": "Panneau de gypse hydrofuge renforcé de fibres",
       "Fibre cement siding": "Revêtement de fibrociment",
+      "Fibreboard or plywood sheathing": "Revêtement intermédiaire en fibre de bois ou contreplaqué",
+      "Fibreboard, plywood or, later, OSB sheathing": "Revêtement intermédiaire en fibre de bois, contreplaqué ou, plus tard, OSB",
       "Fibreglass batt insulation": "Isolant en natte de fibre de verre",
       "Fill and finish over the screw heads.": "Bouchez et finissez par-dessus les têtes de vis.",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Remplissez chaque trou avec les clous que précise le fabricant de l'étrier; les vis à terrasse ne les remplacent pas.",
@@ -19114,6 +19791,10 @@
       "Flood test required": "Essai d'étanchéité par inondation requis",
       "Flood-test the floor for a day before any tile goes on.": "Faites un essai d'inondation du plancher pendant une journée avant de poser la céramique.",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Les zones de plancher exposées à l'eau exigent KERDI ou une membrane de la famille DITRA.",
+      "Floor between storeys of a house built before 1960": "Plancher entre étages d'une maison construite avant 1960",
+      "Floor between storeys of a house built from 1970 to 1989": "Plancher entre étages d'une maison construite de 1970 à 1989",
+      "Floor between storeys of a house built in 1990 or later": "Plancher entre étages d'une maison construite en 1990 ou après",
+      "Floor between storeys of a house built in the 1960s": "Plancher entre étages d'une maison construite dans les années 1960",
       "Floor drain": "Drain de plancher",
       "Floor framing": "Ossature du plancher",
       "Floor joists": "Solives de plancher",
@@ -19171,6 +19852,7 @@
       "Garage door": "Porte de garage",
       "Gas appliances and piping must be installed by a contractor holding the right licence.": "Les appareils et la tuyauterie au gaz doivent être installés par un entrepreneur qui détient la bonne licence.",
       "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.": "Faites un contrat écrit : la description détaillée des travaux, les dates, le nom légal de l'entrepreneur, son numéro de licence RBQ, son NEQ et ses numéros de TPS et TVQ, les modalités de paiement et le prix total avec la main-d'œuvre, les matériaux, la livraison et la location d'équipement. Versez le plus petit acompte possible avant le début des travaux, et précisez au contrat qui, de vous ou de l'entrepreneur, obtient le permis de la municipalité.",
+      "Glass-fibre batts or loose fill over and between the truss bottoms": "Matelas de fibre de verre ou isolant en vrac sur et entre les entraits",
       "Glue rigid foam board to the concrete and seal its joints.": "Collez les panneaux de mousse rigide sur le béton et scellez leurs joints.",
       "Goes into deep or wide joints first so the sealant stays thin and flexible.": "Se pose d'abord dans les joints profonds ou larges pour que le scellant reste mince et souple.",
       "Goes on the outside of the foundation below grade, before backfilling.": "Se pose sur l'extérieur de la fondation sous le niveau du sol, avant le remblai.",
@@ -19183,6 +19865,7 @@
       "Guard and railing where the code asks for one": "Garde-corps et main courante là où le code en exige",
       "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying.": "Les garde-corps des terrasses et des escaliers doivent respecter les règles du code sur la hauteur et les ouvertures; vérifiez la trousse avant de l'acheter.",
       "Gutters, soffits and fascia": "Gouttières, soffites et fascias",
+      "Gypsum board on the ceiling below": "Gypse au plafond en dessous",
       "Gypsum board, 1/2 in": "Panneau de gypse 1/2 po",
       "Gypsum board, 12.7 mm": "Panneau de gypse, 12,7 mm",
       "Gypsum wallboard": "Panneau de gypse",
@@ -19194,6 +19877,12 @@
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Le support ne doit pas comprimer, couper ni user le tuyau; ajoutez-en un à chaque changement de direction.",
       "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it.": "Suspend le gypse du plafond pour couper le bruit entre étages; aucune vis ne doit atteindre la solive à travers elle.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Des avertisseurs raccordés et reliés entre eux sonnent ensemble; un appareil combiné détecte aussi le monoxyde de carbone.",
+      "Hardwood or vinyl tiles on plywood over 2x8 joists. Vinyl floor tiles and their glue from this time may contain asbestos.": "Bois franc ou tuiles de vinyle sur contreplaqué et solives 2x8. Les tuiles de vinyle et leur colle de cette époque peuvent contenir de l'amiante.",
+      "Hardwood strip flooring": "Lattes de bois franc",
+      "Hardwood strips on plank subfloor over solid wood joists, with a plaster ceiling below.": "Lattes de bois franc sur un sous-plancher de planches et des solives de bois massif, avec un plafond de plâtre en dessous.",
+      "Hardwood strips or vinyl floor tiles": "Lattes de bois franc ou tuiles de vinyle",
+      "Hardwood, laminate or tile": "Bois franc, stratifié ou céramique",
+      "Hardwood, laminate or tile on a glued and screwed subfloor over 2x10 joists or wood I-joists.": "Bois franc, stratifié ou céramique sur un sous-plancher collé et vissé, solives 2x10 ou poutrelles en I.",
       "Has the basement had water or damp in the last few years?": "Le sous-sol a-t-il eu de l'eau ou de l'humidité ces dernières années?",
       "Have its airflows balanced after installation, and give it a drain.": "Faites équilibrer les débits après l'installation et prévoyez un drain.",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Solin de tête sous la membrane pare-air, scellant aux moulures, chambranle intérieur",
@@ -19336,6 +20025,8 @@
       "Linear shower drain": "Drain de douche linéaire",
       "Liquid waterproofing membrane": "Membrane d'étanchéité liquide",
       "Liquid waterproofing membrane, rolled on": "Membrane d'étanchéité liquide, appliquée au rouleau",
+      "Little insulation: shavings, sawdust or vermiculite, if any": "Peu d'isolant : copeaux, bran de scie ou vermiculite, s'il y en a",
+      "Little or no insulation over the ceiling. Loose grey-brown shiny pebbles may be vermiculite, which can contain asbestos; leave it undisturbed and have it tested.": "Peu ou pas d'isolant sur le plafond. De petits grains gris-brun brillants peuvent être de la vermiculite, qui peut contenir de l'amiante : n'y touchez pas et faites-la analyser.",
       "Living rooms and bedrooms": "Pièces habitables et chambres",
       "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice.": "LogisVert verse aussi 250 $ par 1 000 BTU/h, jusqu'à 18 000 $, pour remplacer une thermopompe géothermique en fin de vie; 750 $ par 1 000 BTU/h pour une thermopompe géothermique qui remplace le chauffage central; et 15 000 $ pour un système de chauffage à accumulation thermique, ou 22 000 $ avec une thermopompe centrale. Ces deux derniers montants sont déduits de la facture de l'installateur.",
       "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months.": "LogisVert verse 1 500 $ pour isoler toute la toiture à au moins RSI 8,8 (R-50) et calfeutrer la maison, chauffée principalement à l'électricité, par un entrepreneur détenant la licence RBQ 7.0. La mesure est retirée : terminez les travaux d'ici le 1er mars 2027 et faites la demande dans les neuf mois.",
@@ -19452,6 +20143,8 @@
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Ne convient pas à l'imperméabilisation extérieure principale, aux hammams à usage continu, à la pierre sensible à l'humidité ni à la pression hydrostatique.",
       "Not intended for exterior applications. Floors are not listed as a use.": "Non destiné à l'extérieur. Les planchers ne figurent pas parmi les usages.",
       "Note what was running when it tripped, and whether it trips at once or after a while.": "Notez ce qui fonctionnait quand il a sauté, et s'il saute tout de suite ou après un moment.",
+      "OSB roof deck": "Pontage de toit en OSB",
+      "OSB sheathing": "Revêtement intermédiaire en OSB",
       "OSB sheathing panel": "Panneau OSB",
       "Off-center": "Excentré",
       "Often paired with a heat pump coil; check the breaker size it needs at the panel.": "Souvent jumelée à un serpentin de thermopompe; vérifiez le disjoncteur qu'elle demande au panneau.",
@@ -19478,6 +20171,10 @@
       "Outdoor power, water and the garage": "L'électricité, l'eau extérieure et le garage",
       "Outlet 8 in from the channel end, to avoid obstacles such as joists.": "Sortie à 8 po de l'extrémité du canal, pour éviter des obstacles comme les solives.",
       "Outlet distance from the channel end": "Distance de la sortie à l'extrémité du canal",
+      "Outside wall of a house built before 1960": "Mur extérieur d'une maison construite avant 1960",
+      "Outside wall of a house built from 1970 to 1989": "Mur extérieur d'une maison construite de 1970 à 1989",
+      "Outside wall of a house built in 1990 or later": "Mur extérieur d'une maison construite en 1990 ou après",
+      "Outside wall of a house built in the 1960s": "Mur extérieur d'une maison construite dans les années 1960",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Au-dessus d'un îlot ou d'une table, suspendez-le assez bas pour éclairer la surface, mais assez haut pour voir par-dessus.",
       "P-trap, 1-1/4 in": "Siphon en P, 1-1/4 po",
       "P100 filters for dust and insulation; add organic-vapour cartridges for solvents and spray foam.": "Filtres P100 pour la poussière et l'isolant; ajoutez des cartouches vapeurs organiques pour solvants et mousse.",
@@ -19520,12 +20217,19 @@
       "Pipe insulation": "Isolant pour tuyaux",
       "Plan the drain route sloping to the stack, with a vent close enough to the trap.": "Planifiez le trajet du drain en pente vers la colonne, avec un évent assez près du siphon.",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Prévoyez la sortie du fil ou de la fiche avant de poser le dosseret.",
+      "Plank roof decking": "Pontage de toit en planches",
+      "Plank subfloor": "Sous-plancher de planches",
+      "Plaster on wood lath": "Plâtre sur lattes de bois",
+      "Plaster on wood lath on the ceiling below": "Plâtre sur lattes au plafond en dessous",
+      "Plaster on wood lath, solid wood studs and plank sheathing. Many Montreal houses of this time have brick outside instead of wood siding.": "Plâtre sur lattes, montants de bois massif et revêtement de planches. Beaucoup de maisons montréalaises de cette époque ont de la brique à l'extérieur plutôt qu'un clin de bois.",
       "Plastic foam insulation inside the house must be covered with a fire-resistant finish, usually 13 mm (1/2 in) gypsum board fastened to the framing.": "Un isolant de mousse plastique à l'intérieur de la maison doit être couvert d'un fini résistant au feu, habituellement du gypse de 13 mm (1/2 po) fixé à l'ossature.",
       "Plug it back in and set the speed.": "Rebranchez-le et réglez la vitesse.",
       "Plug things back in one at a time to find the one that trips it.": "Rebranchez les appareils un à un pour trouver celui qui le fait sauter.",
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Bouche une fuite active dans une fondation; une fissure qui s'agrandit demande un spécialiste.",
       "Plumbing": "Plomberie",
       "Plywood": "Contreplaqué",
+      "Plywood or particleboard underlay": "Sous-finition de contreplaqué ou d'aggloméré",
+      "Plywood roof deck": "Pontage de toit en contreplaqué",
       "Plywood sheathing": "Contreplaqué de revêtement",
       "Plywood subfloor": "Sous-plancher en contreplaqué",
       "Plywood subfloor, 16 mm tongue-and-groove": "Sous-plancher en contreplaqué, 16 mm, bouveté",
@@ -19578,6 +20282,7 @@
       "Rafter vent baffle": "Déflecteur de ventilation",
       "Rafter vent baffles over the soffits, one per rafter bay": "Déflecteurs de ventilation au-dessus des soffites, un par espace entre chevrons",
       "Rafters or trusses": "Chevrons ou fermes de toit",
+      "Rafters, about 2x6 in and often full-size lumber": "Chevrons, environ 2x6 po, souvent en bois de pleine dimension",
       "Rain shower head": "Pomme de douche pluie",
       "Raised panels leave an air gap over the slab; fix any water entry before covering the slab.": "Ces panneaux surélevés laissent un vide d'air sur la dalle; réglez toute infiltration d'eau avant de couvrir la dalle.",
       "Raising the tray around a drain or adaptor": "Rehausse du receveur autour d'un drain ou d'un adaptateur",
@@ -19619,9 +20324,16 @@
       "Rigid foam insulation board": "Panneau isolant rigide en mousse",
       "Riser clamp": "Collier de colonne",
       "Roof deck, plywood or OSB panels": "Platelage de toit en contreplaqué ou en OSB",
+      "Roof of a house built before 1960": "Toit d'une maison construite avant 1960",
+      "Roof of a house built from 1970 to 1989": "Toit d'une maison construite de 1970 à 1989",
+      "Roof of a house built in 1990 or later": "Toit d'une maison construite en 1990 ou après",
+      "Roof of a house built in the 1960s": "Toit d'une maison construite dans les années 1960",
+      "Roof trusses, 2x4 bottom chords, 600 mm apart": "Fermes de toit, entraits 2x4, à 600 mm",
+      "Roof trusses, 2x4 top chords, 600 mm apart": "Fermes de toit, arbalétriers 2x4, à 600 mm",
       "Roof vent": "Évent de toit",
       "Roof vent flashing": "Solin d'évent de toiture",
       "Roofing cement": "Ciment à toiture",
+      "Roofing felt": "Feutre de toiture",
       "Roofing nails": "Clous à toiture",
       "Roofing nails, about four per shingle": "Clous à toiture, environ quatre par bardeau",
       "Rough in a new sink": "Faire la plomberie brute d'un nouvel évier",
@@ -19839,6 +20551,7 @@
       "Thermostatic mixing valve": "Mitigeur thermostatique",
       "They keep the edges of large tiles flush while the mortar sets; take them out once it has cured.": "Ils gardent les bords des grands carreaux à niveau pendant la prise du mortier; retirez-les une fois qu'il a durci.",
       "Thickness": "Épaisseur",
+      "Thin glass-fibre batts or loose fill": "Minces matelas de fibre de verre ou isolant en vrac",
       "Thin tray with a KERDI-DRAIN point drain": "Receveur mince avec drain ponctuel KERDI-DRAIN",
       "Thin-set mortar": "Mortier-colle",
       "This detail is for ceramic or porcelain tile.": "Ce détail vise les carreaux de céramique ou de porcelaine.",
@@ -19870,6 +20583,7 @@
       "Toilet seal with closet bolts": "Joint de toilette avec boulons",
       "Toilets join a wet-vented stack below every other fixture.": "Les toilettes se raccordent à la colonne à ventilation humide sous tous les autres appareils.",
       "Tongue-and-groove": "Bouveté",
+      "Tongue-and-groove OSB or plywood subfloor, glued and screwed": "Sous-plancher bouveté d'OSB ou de contreplaqué, collé et vissé",
       "Tongue-and-groove plywood or OSB panels, floating": "Panneaux bouvetés de contreplaqué ou d'OSB, flottants",
       "Tongue-and-groove subfloor panel": "Panneau de sous-plancher bouveté",
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Façonnez les joints comme les anciens quand le mortier garde à peine l'empreinte du pouce.",
@@ -19884,6 +20598,7 @@
       "Uncoupling membrane, bonded with modified thin-set": "Membrane de désolidarisation, collée au mortier-colle modifié",
       "Under an insulated ceiling use an IC-rated, airtight model.": "Sous un plafond isolé, prenez un modèle classé IC et étanche à l'air.",
       "Under-cabinet light": "Éclairage sous les armoires",
+      "Underlayment with an ice and water membrane at the eaves": "Sous-couche avec membrane de protection contre la glace aux avant-toits",
       "United States": "États-Unis",
       "Unmodified thin-set mortar": "Mortier-colle non modifié",
       "Unplug everything on the circuit and reset the breaker.": "Débranchez tout sur le circuit et réenclenchez le disjoncteur.",
@@ -19910,11 +20625,13 @@
       "Vapour barrier tape": "Ruban pour pare-vapeur",
       "Vapour permeance (ASTM E96)": "Perméance à la vapeur d'eau (ASTM E96)",
       "Vapour permeance (ASTM E96, method E)": "Perméance à la vapeur d'eau (ASTM E96, méthode E)",
+      "Vapour retarder, kraft paper on the batts or polyethylene": "Pare-vapeur : papier kraft sur les matelas ou polyéthylène",
       "Vented soffit": "Soffite ventilé",
       "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic.": "Les évents près du faîte ont besoin d'entrées d'air aux soffites; sans elles, l'air ne circule pas dans le grenier.",
       "Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested.": "La vermiculite dans l'entretoit peut contenir de l'amiante; n'y touchez pas et faites-la analyser.",
       "Vertical connection to a waste pipe below the drain": "Raccord vertical à un tuyau sous le drain",
       "Vertical furring strips over the studs, 400 mm apart": "Fourrures verticales sur les montants, aux 400 mm",
+      "Vinyl or aluminium siding, or brick": "Parement de vinyle ou d'aluminium, ou brique",
       "Vinyl or fibre cement siding": "Revêtement de vinyle ou de fibrociment",
       "Vinyl siding": "Revêtement de vinyle",
       "Wainscoting panel": "Panneau de lambris",
@@ -19970,13 +20687,17 @@
       "Wire connectors": "Connecteurs de fils",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Le câblage suit le chapitre V (Électricité), en vigueur depuis le 26 mars 2026; le calcul de charge compte désormais la recharge des véhicules électriques.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "Avec les receveurs T, TS ou TT, le panneau de compensation KERDI-SHOWER-CB de 89 mm est requis autour du corps du drain et du tuyau (p. 2).",
+      "Wood clapboard siding": "Clin de bois",
       "Wood deck on concrete piers": "Terrasse en bois sur piliers de béton",
       "Wood filler": "Pâte de bois",
       "Wood floor": "Plancher de bois",
+      "Wood joists, about 2x8 in and often full-size lumber, 400 mm apart": "Solives de bois, environ 2x8 po, souvent en bois de pleine dimension, à 400 mm",
+      "Wood or aluminium siding, or brick": "Parement de bois ou d'aluminium, ou brique",
       "Wood or metal studs": "Montants de bois ou de métal",
       "Wood or metal studs, 400 mm apart": "Montants de bois ou de métal aux 400 mm",
       "Wood siding": "Revêtement de bois",
       "Wood studs": "Montants de bois",
+      "Wood studs, about 2x4 in and often full-size lumber; the space between is often empty or holds sawdust or shavings": "Montants de bois, environ 2x4 po, souvent en bois de pleine dimension; les cavités sont souvent vides ou contiennent du bran de scie ou des copeaux",
       "Work on a mild, dry day so the shingles aren't brittle.": "Travaillez par temps doux et sec pour que les bardeaux ne soient pas cassants.",
       "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby.": "Il ne fonctionne qu'avec des soffites ventilés en bas; ne le mélangez pas avec d'autres évents proches.",
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Couvrez les tuyaux d'eau chaude et tout tuyau qui passe dans un espace non chauffé.",

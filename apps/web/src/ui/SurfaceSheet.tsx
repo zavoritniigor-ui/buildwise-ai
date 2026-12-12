@@ -6,10 +6,12 @@ import {
   applyProducts,
   buildupForSurface,
   buildupsForSurface,
+  sectionKindOf,
 } from "../knowledge";
 import { ProductPicker } from "./ProductPicker";
 import { BuildupView } from "./Buildup";
 import { PurchaseList } from "./PurchaseList";
+import { ExistingSectionView } from "./ExistingSection";
 
 /** The panel shown when a person has clicked a surface: its area, the
  * proposed build-up with quantities, and the shopping list. */
@@ -41,6 +43,7 @@ export function SurfaceSheet({
   const buildup = base && applyProducts(base, picks);
   const place = findRoom(room);
   const measure = surfaceMeasure(place, surface);
+  const kind = sectionKindOf(room, surface);
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
       <header>
@@ -90,6 +93,7 @@ export function SurfaceSheet({
       ) : (
         <p className="placeholder">{t.noBuildup}</p>
       )}
+      {kind && <ExistingSectionView kind={kind} />}
       <p className="muted small">{t.dataNote}</p>
     </aside>
   );
