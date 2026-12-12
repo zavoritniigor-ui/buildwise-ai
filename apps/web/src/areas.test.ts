@@ -47,3 +47,11 @@ test("the kitchen takes cabinets, a counter, a sink and a range hood", () => {
   for (const id of ["base_cabinet", "countertop", "kitchen_sink", "range_hood"])
     expect(ids).toContain(id);
 });
+
+test("every part of the house, the roof and the yard included, lists something to buy", () => {
+  for (const area of KNOWLEDGE.areas) expect(areaMaterials(area).items.length).toBeGreaterThan(0);
+  const roof = KNOWLEDGE.areas.find((a) => a.id === "attic-roof");
+  const ids = roof ? areaMaterials(roof).items.map((i) => i.id) : [];
+  for (const id of ["loose_fill_insulation", "rafter_vent", "asphalt_shingle"])
+    expect(ids).toContain(id);
+});

@@ -133,7 +133,7 @@ test("every object in the 3D model is an item of the knowledge base", () => {
     const where = node.extras?.room ?? node.extras?.opening;
     expect(where, node.name).toBeDefined();
   }
-  // every item is used somewhere in the house: built in 3D or counted
+  // every item is used somewhere: built in 3D, counted, or listed for a part of the house
   const used = new Set<string | undefined>(tagged.map((n) => n.extras?.item));
   for (const line of inventory(ROOMS.map((r) => r.id))) used.add(line.item.id);
   // items a chosen brand needs in place of others (PEX-a expansion rings)
@@ -142,6 +142,7 @@ test("every object in the 3D model is an item of the knowledge base", () => {
   }
   const sample = { length: 3, width: 2.5, height: 2.4, doors: 1, windows: 1 };
   for (const e of electrical("bathroom", sample)) used.add(e.item);
+  for (const area of KNOWLEDGE.areas) for (const id of area.materials?.items ?? []) used.add(id);
   expect([...known].filter((id) => !used.has(id))).toEqual([]);
 });
 

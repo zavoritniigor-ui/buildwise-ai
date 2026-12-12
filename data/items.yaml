@@ -7,7 +7,9 @@
 # renovating, so only the house's structure, finishes and systems are items.
 #
 # category: cabinetry | plumbing | electrical | lighting | heating |
-#           ventilation | door | window | hardware | trim
+#           ventilation | door | window | hardware | trim | framing |
+#           insulation | membrane | roofing | cladding | decking | concrete |
+#           drainage
 # measure:  each (counted, the default) | length (metres, e.g. baseboard)
 # summary:  what to check before buying, in one sentence
 
@@ -382,3 +384,195 @@ items:
     summary: "14/2 copper NMD90 suits 15 A lighting and receptacle circuits; heavier loads need 12/2 on a 20 A breaker."
     search: "NMD90 14/2"
     slot: nmd90-cable
+  - id: rigid_foam_board
+    name: "Rigid foam insulation board"
+    category: insulation
+    summary: "Check the R-value printed on the board; indoors, most foam boards must be covered, usually with drywall."
+    search: "rigid foam insulation board"
+  - id: mineral_wool_batt
+    name: "Mineral wool batt"
+    category: insulation
+    summary: "Match the batt width to the stud spacing and its thickness to the stud depth, so it fills the cavity without being squeezed."
+    search: "mineral wool batt insulation"
+  - id: spray_foam_kit
+    name: "Spray foam kit for rim joists"
+    category: insulation
+    summary: "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for."
+    search: "spray foam insulation kit"
+  - id: framing_stud
+    name: "Framing stud (2x4)"
+    category: framing
+    summary: "Sight down each stud and keep the straight ones for walls that get drywall."
+    search: "2x4 stud"
+  - id: sill_gasket
+    name: "Foam sill gasket"
+    category: membrane
+    measure: length
+    summary: "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint."
+    search: "sill gasket"
+  - id: poly_vapour_barrier
+    name: "Polyethylene vapour barrier"
+    category: membrane
+    summary: "Check whether your insulation needs one: some foam boards already stop vapour, and two barriers can trap moisture between them."
+    search: "6 mil poly vapour barrier"
+  - id: acoustic_sealant
+    name: "Acoustic sealant"
+    category: membrane
+    summary: "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later."
+    search: "acoustic sealant"
+  - id: dimpled_membrane
+    name: "Dimpled membrane"
+    category: membrane
+    summary: "Lets the concrete slab dry under a finished basement floor; lay it dimples down and float the subfloor on top."
+    search: "dimpled membrane basement floor"
+  - id: sump_pump
+    name: "Sump pump"
+    category: drainage
+    summary: "Size it for the height it has to lift the water; a battery backup keeps it running in a power cut."
+    search: "sump pump"
+  - id: backwater_valve
+    name: "Backwater valve"
+    category: drainage
+    summary: "Stops sewer water from backing up into the basement; it goes in the building drain, so check your city's rules before installing it."
+    search: "backwater valve"
+  - id: dehumidifier
+    name: "Dehumidifier"
+    category: ventilation
+    summary: "Size it for the basement's area and how damp it is, and drain it to a floor drain if one is close."
+    search: "dehumidifier"
+  - id: loose_fill_insulation
+    name: "Loose-fill attic insulation"
+    category: insulation
+    summary: "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value."
+    search: "blown in attic insulation"
+  - id: rafter_vent
+    name: "Rafter vent baffle"
+    category: insulation
+    summary: "Keeps the insulation off the soffit vents, so air can flow from the eaves to the roof vents."
+    search: "rafter vent baffle"
+  - id: attic_hatch_weatherstrip
+    name: "Attic hatch weatherstripping"
+    category: membrane
+    summary: "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too."
+    search: "attic hatch weatherstrip"
+  - id: roof_vent
+    name: "Roof vent"
+    category: ventilation
+    summary: "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic."
+    search: "roof vent"
+  - id: asphalt_shingle
+    name: "Asphalt shingles"
+    category: roofing
+    summary: "Each bundle covers the area printed on its wrapper; nail where and as often as the wrapper shows, or the warranty may not hold."
+    search: "asphalt shingles"
+  - id: roofing_underlayment
+    name: "Synthetic roofing underlayment"
+    category: roofing
+    summary: "Covers the roof deck under the shingles; overlap the rows as the lines printed on the roll show."
+    search: "synthetic roofing underlayment"
+  - id: ice_water_membrane
+    name: "Ice and water membrane"
+    category: roofing
+    summary: "Self-adhering membrane for the eaves, valleys and around chimneys, where ice dams push water back under the shingles."
+    search: "ice and water shield"
+  - id: drip_edge
+    name: "Drip edge"
+    category: roofing
+    measure: length
+    summary: "At the eaves it goes under the underlayment; along the gable ends it goes over it."
+    search: "drip edge"
+  - id: step_flashing
+    name: "Step flashing"
+    category: roofing
+    summary: "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below."
+    search: "step flashing"
+  - id: roofing_nail
+    name: "Roofing nails"
+    category: roofing
+    summary: "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs."
+    search: "roofing nails"
+  - id: housewrap
+    name: "Housewrap"
+    category: membrane
+    summary: "Lap it like shingles, upper over lower, so water runs off; it stops air and water but lets vapour out."
+    search: "house wrap"
+  - id: housewrap_tape
+    name: "Housewrap tape"
+    category: membrane
+    measure: length
+    summary: "Use the tape the housewrap's maker sells for its seams; ordinary tape lets go."
+    search: "house wrap tape"
+  - id: exterior_insulation_board
+    name: "Exterior insulation board"
+    category: insulation
+    summary: "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring."
+    search: "exterior insulation board"
+  - id: furring_strip
+    name: "Furring strip"
+    category: framing
+    measure: length
+    summary: "Leaves an air gap behind the cladding, so water that gets behind it can drain and the wall can dry."
+    search: "furring strip"
+  - id: vinyl_siding
+    name: "Vinyl siding"
+    category: cladding
+    summary: "Nail it loosely in the middle of the slots, so it can move as the temperature changes."
+    search: "vinyl siding"
+  - id: fibre_cement_siding
+    name: "Fibre cement siding"
+    category: cladding
+    summary: "Cutting it makes silica dust: cut outdoors with a blade made for it and wear a dust mask."
+    search: "fiber cement siding"
+  - id: head_flashing
+    name: "Window head flashing"
+    category: cladding
+    summary: "Sheds water over windows and doors; tuck its top under the housewrap above it."
+    search: "window head flashing"
+  - id: exterior_sealant
+    name: "Exterior sealant"
+    category: cladding
+    summary: "Pick one made for outdoor use and for both materials it joins."
+    search: "exterior sealant"
+  - id: pressure_treated_lumber
+    name: "Pressure-treated lumber"
+    category: framing
+    measure: length
+    summary: "Use nails, screws and hangers rated for treated wood; ordinary steel corrodes in it."
+    search: "pressure treated lumber"
+  - id: deck_board
+    name: "Deck board"
+    category: decking
+    measure: length
+    summary: "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use."
+    search: "deck board"
+  - id: deck_screw
+    name: "Deck screws"
+    category: hardware
+    summary: "Coated or stainless, rated for the treated wood or the composite boards you use."
+    search: "deck screws"
+  - id: joist_hanger
+    name: "Joist hanger"
+    category: hardware
+    summary: "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute."
+    search: "joist hanger"
+  - id: guard_railing
+    name: "Guard and railing kit"
+    category: decking
+    measure: length
+    summary: "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying."
+    search: "deck railing kit"
+  - id: concrete_form_tube
+    name: "Concrete form tube"
+    category: concrete
+    summary: "Shapes the pier above its footing; the footing must sit below the frost line, so ask your city how deep that is."
+    search: "concrete form tube"
+  - id: concrete_mix
+    name: "Concrete mix"
+    category: concrete
+    summary: "Each bag says how much volume it fills; mix only what you can place before it starts to set."
+    search: "concrete mix"
+  - id: concrete_repair_mortar
+    name: "Concrete repair mortar"
+    category: concrete
+    summary: "For patching chipped steps and slabs: remove the loose concrete and prepare the surface as the bag says."
+    search: "concrete repair mortar"
