@@ -11,6 +11,7 @@ import { CalculatorSheet } from "./ui/CalculatorSheet";
 import { InventorySheet } from "./ui/InventorySheet";
 import { ItemSheet, type Selection } from "./ui/ItemSheet";
 import { SurfaceSheet } from "./ui/SurfaceSheet";
+import { SystemsLegend } from "./ui/SystemsLegend";
 import { findItem } from "./knowledge";
 
 const HouseScene = lazy(() => import("./house/HouseScene"));
@@ -100,6 +101,7 @@ export function App() {
           )}
         </div>
       </Suspense>
+      {has3D && (room || floor3D) && xray && <SystemsLegend />}
 
       <header className="topbar">
         <div className="brand">

@@ -426,6 +426,24 @@ items:
     summary: "14/2 copper NMD90 suits 15 A lighting and receptacle circuits; heavier loads need 12/2 on a 20 A breaker."
     search: "NMD90 14/2"
     slot: nmd90-cable
+  - id: nmd90_cable_14_3
+    name: "NMD90 cable 14/3"
+    category: electrical
+    measure: length
+    summary: "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit."
+    search: "NMD90 14/3"
+  - id: nmd90_cable_12_2
+    name: "NMD90 cable 12/2"
+    category: electrical
+    measure: length
+    summary: "For 20 A circuits such as kitchen counter receptacles and the laundry; it takes a 20 A breaker."
+    search: "NMD90 12/2"
+  - id: nmd90_cable_10_2
+    name: "NMD90 cable 10/2"
+    category: electrical
+    measure: length
+    summary: "For 30 A loads such as a water heater, on a two-pole 30 A breaker; check the appliance's nameplate."
+    search: "NMD90 10/2"
   - id: rigid_foam_board
     name: "Rigid foam insulation board"
     category: insulation
@@ -1182,6 +1200,21 @@ items:
     category: heating
     summary: "Lift the outdoor unit above the snow so it can defrost and drain."
     search: "heat pump wall bracket stand"
+  - id: heat_pump_indoor_unit
+    name: "Heat pump wall head (indoor unit)"
+    category: heating
+    summary: "It comes matched to its outdoor unit; mount it high on an outside wall with room for the line set and its condensate drain."
+    search: "mini split indoor wall unit"
+  - id: ac_disconnect
+    name: "Outdoor disconnect switch for a heat pump"
+    category: electrical
+    summary: "Mounted within sight of the outdoor unit so it can be shut off for service; its rating follows the unit's nameplate."
+    search: "AC disconnect switch outdoor"
+  - id: line_set_cover
+    name: "Line set cover kit"
+    category: heating
+    summary: "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice."
+    search: "line set cover kit"
   - id: refrigerant_line_set
     name: "Refrigerant line set"
     category: heating

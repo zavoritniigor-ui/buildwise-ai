@@ -31,12 +31,12 @@ export interface Run {
 
 export interface Fixture {
   id: string;
-  kind: "lavatory" | "shower" | "water_closet";
+  kind: "lavatory" | "shower" | "water_closet" | "kitchen_sink" | "laundry_tray" | "clothes_washer";
   room: string;
   /** nominal pipe size of the trap, inches */
   trapNps: number;
-  /** hydraulic load, Table 2.4.9.3 (p. 125) */
-  fixtureUnits: number;
+  /** hydraulic load, Table 2.4.9.3 (p. 125); given for the fixtures on the wet-vented stack */
+  fixtureUnits?: number;
   run: string;
   /** vertex of the run at the trap outlet */
   trap: number;
@@ -189,11 +189,17 @@ export const pipeRadius = (pipe: string) => PIPES[pipe]?.radius ?? 0.01;
 // ---- code checks -------------------------------------------------------------
 
 /** Minimum fixture outlet pipe, Table 2.4.9.3 (p. 125); the shower discharges 9.5 to 20 L/min. */
-const MIN_OUTLET = limitsOf("Table 2.4.9.3") as Record<Fixture["kind"], number>;
+const MIN_OUTLET = limitsOf("Table 2.4.9.3") as Partial<Record<Fixture["kind"], number>>;
 /** Maximum trap arm length by trap size, Table 2.5.6.3 (p. 135). */
 const MAX_TRAP_ARM = limitsOf("Table 2.5.6.3");
 /** Maximum hydraulic load on a wet vent serving one storey, Table 2.5.8.1.-A (p. 137). */
 const MAX_WET_VENT_LOAD = limitsOf("Table 2.5.8.1.-A");
+
+/** Fixtures in the house whose minimum outlet size isn't checked yet, because
+ * their row of Table 2.4.9.3 hasn't been read from the code. */
+export const UNREAD_OUTLETS = FIXTURES.filter((f) => MIN_OUTLET[f.kind] === undefined).map(
+  (f) => f.kind,
+);
 
 export interface Breach {
   rule: string;
@@ -234,11 +240,13 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
       breaches.push({ rule: "data", page: 0, detail: `${fixture.id}: no run ${fixture.run}` });
       continue;
     }
-    // Table 2.4.9.3, p. 125: minimum fixture outlet pipe
-    if (pipeNps(run.pipe) < MIN_OUTLET[fixture.kind])
+    // Table 2.4.9.3, p. 125: minimum fixture outlet pipe, for the fixtures
+    // whose row of the table has been read (see UNREAD_OUTLETS)
+    const minOutlet = MIN_OUTLET[fixture.kind];
+    if (minOutlet !== undefined && pipeNps(run.pipe) < minOutlet)
       breaches.push({
         ...cite("Table 2.4.9.3"),
-        detail: `${fixture.id}: ${run.pipe} smaller than NPS ${MIN_OUTLET[fixture.kind]}`,
+        detail: `${fixture.id}: ${run.pipe} smaller than NPS ${minOutlet}`,
       });
 
     const arm = run.points.slice(fixture.trap, fixture.vent + 1);
@@ -333,7 +341,7 @@ export function checkPlumbing(runs: readonly Run[] = RUNS, fixtures = FIXTURES):
     const lowest = Math.min(...joins.map((j) => j.height));
     const load = joins
       .filter((j) => j.height > lowest)
-      .reduce((sum, j) => sum + j.fixture.fixtureUnits, 0);
+      .reduce((sum, j) => sum + (j.fixture.fixtureUnits ?? 0), 0);
     const max = MAX_WET_VENT_LOAD[String(pipeNps(stack.pipe))] ?? 0;
     if (load > max)
       breaches.push({
