@@ -184,6 +184,9 @@ const en = {
   itemCountLabel: (name: string) => `How many: ${name}`,
   itemListTitle: "Your list",
   clearArea: "Clear what I entered here",
+  clearHouse: "Clear the whole list",
+  clearHouseConfirm: "Yes, clear every part of the house",
+  keepHouse: "Keep it",
   inDevelopment: "The material planner for this part of the house is in development.",
   areasNote:
     "Gathered from the linked official pages and not yet checked by a person; check the source before relying on it.",
@@ -363,6 +366,9 @@ const uk: Messages = {
   itemCountLabel: (name) => `Скільки: ${name}`,
   itemListTitle: "Ваш список",
   clearArea: "Очистити все введене тут",
+  clearHouse: "Очистити весь список",
+  clearHouseConfirm: "Так, очистити всі частини будинку",
+  keepHouse: "Залишити",
   inDevelopment: "Підбір матеріалів для цієї частини будинку ще в розробці.",
   areasNote:
     "Зібрано з офіційних сторінок за посиланнями й ще не перевірено людиною; перш ніж покладатися, звірте з джерелом.",
@@ -543,6 +549,9 @@ const ru: Messages = {
   itemCountLabel: (name) => `Сколько: ${name}`,
   itemListTitle: "Ваш список",
   clearArea: "Очистить всё введённое здесь",
+  clearHouse: "Очистить весь список",
+  clearHouseConfirm: "Да, очистить все части дома",
+  keepHouse: "Оставить",
   inDevelopment: "Подбор материалов для этой части дома ещё в разработке.",
   areasNote:
     "Собрано с официальных страниц по ссылкам и ещё не проверено человеком; прежде чем полагаться, сверьте с источником.",
@@ -728,6 +737,9 @@ const fr: Messages = {
   itemCountLabel: (name) => `Combien : ${name}`,
   itemListTitle: "Votre liste",
   clearArea: "Effacer ce que j’ai saisi ici",
+  clearHouse: "Effacer toute la liste",
+  clearHouseConfirm: "Oui, effacer toutes les parties de la maison",
+  keepHouse: "Garder",
   inDevelopment: "Le choix des matériaux pour cette partie de la maison est en développement.",
   areasNote:
     "Tiré des pages officielles en lien et pas encore vérifié par une personne; vérifiez la source avant de vous y fier.",

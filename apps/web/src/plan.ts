@@ -69,6 +69,15 @@ export function housePlan(knowledge: Knowledge = KNOWLEDGE): AreaPlan[] {
     .filter((plan) => plan.lines.length > 0 || plan.counted.length > 0);
 }
 
+/** Forget what was entered in every part of the house. */
+export function clearHouse(knowledge: Knowledge = KNOWLEDGE): void {
+  for (const area of knowledge.areas) {
+    for (const what of ["answer", "measures", "counts"] as const) {
+      localStorage.removeItem(savedKey(area.id, what));
+    }
+  }
+}
+
 /** The whole house's list as text, one block per part of the house. */
 export function houseText(
   plans: readonly AreaPlan[],
