@@ -84,13 +84,14 @@ export function houseText(
   t: Messages,
   d: (text: string) => string,
   language: string,
+  feet = false,
 ): string {
   return plans
     .map((plan) =>
       [
         `${d(plan.area.name)}:`,
         ...(plan.lines.length ? [purchaseText(plan.lines, t, d, language)] : []),
-        ...(plan.counted.length ? [itemsText(plan.counted, t, d, language)] : []),
+        ...(plan.counted.length ? [itemsText(plan.counted, t, d, language, feet)] : []),
       ].join("\n"),
     )
     .join("\n\n");

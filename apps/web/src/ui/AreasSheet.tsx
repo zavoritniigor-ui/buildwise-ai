@@ -7,7 +7,15 @@ import { PurchaseLines } from "./PurchaseList";
 import { ItemLine } from "./ItemLine";
 import { CopyTextButton, ShareTextButton } from "./CopyListButton";
 import { itemsText, purchaseText } from "../purchaseText";
-import { type Units, isAmounts, isAnswer, isMeasures, isUnits, useSavedState } from "../saved";
+import {
+  type Units,
+  isAmounts,
+  isAnswer,
+  isMeasures,
+  isUnits,
+  readSaved,
+  useSavedState,
+} from "../saved";
 import { clearHouse, housePlan, houseText, savedKey } from "../plan";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
@@ -63,6 +71,7 @@ export function AreasSheet({
   const area = KNOWLEDGE.areas.find((a) => a.id === chosen);
   const hits = searchAreas(query, d);
   const plans = area ? [] : housePlan();
+  const feet = readSaved<Units>("buildwise:units", "metric", isUnits) === "imperial";
   const listed = new Set(plans.map((plan) => plan.area.id));
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
 
@@ -130,16 +139,19 @@ export function AreasSheet({
                       </li>
                     ))}
                     {plan.counted.map(([item, amount]) => (
-                      <ItemLine key={item.id} item={item} amount={amount} picks={{}} />
+                      <ItemLine key={item.id} item={item} amount={amount} picks={{}} feet={feet} />
                     ))}
                   </ul>
                 </div>
               ))}
-              <CopyTextButton label={t.copyHouseList} text={houseText(plans, t, d, language)} />
+              <CopyTextButton
+                label={t.copyHouseList}
+                text={houseText(plans, t, d, language, feet)}
+              />
               <ShareTextButton
                 label={t.shareHouseList}
                 title={t.houseListTitle}
-                text={houseText(plans, t, d, language)}
+                text={houseText(plans, t, d, language, feet)}
               />
               <button type="button" className="link-button" onClick={printHouseList}>
                 {t.printHouseList}
@@ -225,6 +237,7 @@ function AreaDetails({
     isAmounts,
   );
   const [units, setUnits] = useSavedState<Units>("buildwise:units", "metric", isUnits);
+  const feet = units === "imperial";
   const entered =
     answered !== null ||
     Object.values(measures).some(isMeasured) ||
@@ -397,16 +410,16 @@ function AreaDetails({
               <h3>{t.itemListTitle}</h3>
               <ul className="purchase-lines">
                 {counted.map(([item, amount]) => (
-                  <ItemLine key={item.id} item={item} amount={amount} picks={{}} />
+                  <ItemLine key={item.id} item={item} amount={amount} picks={{}} feet={feet} />
                 ))}
               </ul>
-              <CopyTextButton text={itemsText(counted, t, d, language)} />
+              <CopyTextButton text={itemsText(counted, t, d, language, feet)} />
             </section>
           )}
           {sized.length > 0 && counted.length > 0 && (
             <CopyTextButton
               label={t.copyEverything}
-              text={`${purchaseText(total, t, d, language)}\n${itemsText(counted, t, d, language)}`}
+              text={`${purchaseText(total, t, d, language)}\n${itemsText(counted, t, d, language, feet)}`}
             />
           )}
         </section>

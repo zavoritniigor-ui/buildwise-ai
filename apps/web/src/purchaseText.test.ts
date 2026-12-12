@@ -35,4 +35,7 @@ test("counted items copy with their pieces or metres", () => {
   expect(itemsText(counted, MESSAGES.en, (s) => s, "en")).toBe(
     "- Shut-off valve: 2 pcs\n- PEX pipe, 3/4 in: 12.5 m",
   );
+  expect(itemsText(counted, MESSAGES.en, (s) => s, "en", true)).toBe(
+    "- Shut-off valve: 2 pcs\n- PEX pipe, 3/4 in: 41.01 ft",
+  );
 });

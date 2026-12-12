@@ -1,6 +1,7 @@
 import { useI18n } from "../i18n";
 import { type Item, type ProductPicks, citationUrl, itemPurchase } from "../knowledge";
 import { StoreLinks } from "../StoreLinks";
+import { lengthText } from "../purchaseText";
 
 /** One counted item of a shopping list; with the chosen brand's packages when
  * the item is supplied by a brand (pipe in coils or lengths, cable in coils). */
@@ -9,12 +10,15 @@ export function ItemLine({
   amount,
   picks,
   category = false,
+  feet = false,
 }: {
   item: Item;
   amount: number;
   picks: ProductPicks;
   /** show the item's category after the amount */
   category?: boolean;
+  /** say a length in feet (it is kept in metres) */
+  feet?: boolean;
 }) {
   const { t, d, language } = useI18n();
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
@@ -25,7 +29,7 @@ export function ItemLine({
     <li className="purchase-line">
       <span className="purchase-name">{name}</span>
       <span className="purchase-amount">
-        {item.measure === "length" ? t.metres(fmt(amount)) : t.pieces(fmt(amount))}
+        {item.measure === "length" ? lengthText(t, fmt, amount, feet) : t.pieces(fmt(amount))}
         {sold && (
           <>
             {" · "}
