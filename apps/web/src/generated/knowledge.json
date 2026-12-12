@@ -4701,6 +4701,12 @@
       "publisher": "Ville de Montréal",
       "url": "https://montreal.ca/articles/renoplex-montants-accordes-par-type-de-travaux-11573",
       "retrievedOn": "2026-12-11"
+    },
+    "chauffez-vert": {
+      "title": "Financial aid to remove oil heating (Chauffez vert)",
+      "publisher": "Gouvernement du Québec",
+      "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/chauffez-vert-mazout-propane",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -6209,6 +6215,16 @@
           "text": "Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months.",
           "sources": [
             "mtl-renoplex",
+            "mtl-renoplex-amounts"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating.",
+          "sources": [
+            "chauffez-vert",
+            "hq-logisvert",
             "mtl-renoplex-amounts"
           ],
           "status": "ai_extracted"
@@ -11011,6 +11027,7 @@
       "Cement leveler, mortar bed or render coat, cured": "Цементна вирівнювальна суміш, стяжка або штукатурка, що набрали міцність",
       "Center": "По центру",
       "Ceramic tile": "Керамічна плитка",
+      "Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating.": "Chauffez vert більше не платить за переведення опалення з мазуту чи пропану: допомога закінчилася 31 березня 2026 року, і заявки, отримані після цієї дати, не приймаються. Тепловий насос і далі може отримати LogisVert, а в Монреалі RénoPlex платить за заміну опалення на мазуті чи газі центральним електричним.",
       "Check on the bag which joint widths it is made for before you choose the spacers.": "Перевірте на мішку, для якої ширини швів вона призначена, перш ніж обирати хрестики.",
       "Check that the arm and the thread match the valve's outlet.": "Перевірте, що кронштейн і різьба підходять до виходу змішувача.",
       "Check that the floor's maker accepts it; some floors come with an underlayment already attached.": "Перевірте, що виробник підлоги її допускає; деякі покриття вже мають підкладку.",
@@ -11748,6 +11765,7 @@
       "Cement leveler, mortar bed or render coat, cured": "Цементная выравнивающая смесь, стяжка или штукатурка, набравшие прочность",
       "Center": "По центру",
       "Ceramic tile": "Керамическая плитка",
+      "Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating.": "Chauffez vert больше не платит за перевод отопления с мазута или пропана: помощь закончилась 31 марта 2026 года, и заявки, полученные после этой даты, не принимаются. Тепловой насос по-прежнему может получить LogisVert, а в Монреале RénoPlex платит за замену отопления на мазуте или газе центральным электрическим.",
       "Check on the bag which joint widths it is made for before you choose the spacers.": "Проверьте на мешке, для какой ширины швов она предназначена, прежде чем выбирать крестики.",
       "Check that the arm and the thread match the valve's outlet.": "Проверьте, что кронштейн и резьба подходят к выходу смесителя.",
       "Check that the floor's maker accepts it; some floors come with an underlayment already attached.": "Проверьте, что производитель пола её допускает; у некоторых покрытий подложка уже есть.",
@@ -12485,6 +12503,7 @@
       "Cement leveler, mortar bed or render coat, cured": "Ragréage, lit de mortier ou crépi à base de ciment, mûri",
       "Center": "Au centre",
       "Ceramic tile": "Carreau de céramique",
+      "Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating.": "Chauffez vert ne paie plus la conversion d'un chauffage au mazout ou au propane : l'aide a pris fin le 31 mars 2026, et aucune demande reçue après cette date n'est acceptée. Une thermopompe peut encore obtenir LogisVert, et à Montréal, RénoPlex paie le remplacement d'un chauffage au mazout ou au gaz par un chauffage central électrique.",
       "Check on the bag which joint widths it is made for before you choose the spacers.": "Vérifiez sur le sac pour quelles largeurs de joint il est fait avant de choisir les croisillons.",
       "Check that the arm and the thread match the valve's outlet.": "Vérifiez que le bras et le filetage correspondent à la sortie du robinet.",
       "Check that the floor's maker accepts it; some floors come with an underlayment already attached.": "Vérifiez que le fabricant du plancher l'accepte ; certains planchers ont déjà une sous-couche intégrée.",

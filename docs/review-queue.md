@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 294. Checked: 0.
+To check: 297. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -17,6 +17,14 @@ CAA-Québec, <https://www.caaquebec.com/fr/conseils/renover/renovation-licences-
 | --- | --- |
 | Electrical work must be done by a contractor holding the right licence, even on your own house. | areas.yaml |
 | RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes. | areas.yaml |
+
+## Financial aid to remove oil heating (Chauffez vert)
+
+Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/chauffez-vert-mazout-propane>
+
+| Fact | Kept in |
+| --- | --- |
+| Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating. | areas.yaml |
 
 ## Schluter-DITRA Installation Handbook
 
@@ -151,6 +159,7 @@ Hydro-Québec, <https://www.hydroquebec.com/residential/energy-wise/financial-as
 
 | Fact | Kept in |
 | --- | --- |
+| Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating. | areas.yaml |
 | Hydro-Québec's LogisVert pays $50 per 1,000 BTU/h of heating at -8 °C for a new ENERGY STAR heat pump, central or wall-mounted, or $120 for a cold-climate model, up to $6,700. The outdoor unit is at least 12,000 BTU/h, it is bought from a Quebec retailer, and the installer holds RBQ licences 15.1, 15.7 or 15.8 plus 15.9 or 15.10, with the electrical work by a licence 16 holder. | areas.yaml |
 | LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice. | areas.yaml |
 | LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months. | areas.yaml |
@@ -257,6 +266,7 @@ Ville de Montréal, <https://montreal.ca/articles/renoplex-montants-accordes-par
 
 | Fact | Kept in |
 | --- | --- |
+| Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating. | areas.yaml |
 | Montreal's RénoPlex pays set amounts for work on buildings of 1 to 5 dwellings, up to $26,000 for a single-family house and $52,000 for 2 to 5 dwellings: for example $3,500 for a watertight door, $1,000 per dwelling to replace oil or gas heating with central electric heating, and $410 per window (2 to 5 dwellings only). Wait for the city's approval before starting (about 3 to 4 months), get the borough's permits, then finish within 18 months. | areas.yaml |
 
 ## Renovate a flat roof or a low sloped roof
