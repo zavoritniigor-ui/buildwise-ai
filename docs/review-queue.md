@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 309. Checked: 0.
+To check: 310. Checked: 0.
 
 ## Canada Greener Homes Initiative
 
@@ -144,6 +144,14 @@ Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-
 | [6](https://assets.schluter.com/asset/570120892212/document_943vbnqrgt3ol0fc95n9ofe057/ditra-installation-handbook.pdf#page=6) | min_tile_side_mm = 50 mm | catalog/schluter-ditra-wood-floors.yaml, assembly schluter-d-w-s |
 | [6](https://assets.schluter.com/asset/570120892212/document_943vbnqrgt3ol0fc95n9ofe057/ditra-installation-handbook.pdf#page=6) | min_tile_side_mm = 50 mm | catalog/schluter-ditra-wood-floors.yaml, assembly schluter-d-w24-xl-t |
 | [6](https://assets.schluter.com/asset/570120892212/document_943vbnqrgt3ol0fc95n9ofe057/ditra-installation-handbook.pdf#page=6) | min_underlayment_thickness_mm = 10 mm | catalog/schluter-ditra-wood-floors.yaml, assembly schluter-d-w-s |
+
+## Lead-based paint
+
+Health Canada, <https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html>
+
+| Fact | Kept in |
+| --- | --- |
+| A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day. | areas.yaml |
 
 ## What to do before you dig
 

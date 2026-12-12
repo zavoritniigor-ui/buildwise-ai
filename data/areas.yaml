@@ -230,6 +230,11 @@ references:
     publisher: Gouvernement du Québec
     url: https://www.quebec.ca/en/homes-and-housing/healthy-living-environment/residential-radon
     retrieved_on: 2026-12-11
+  - id: hc-lead-paint
+    title: Lead-based paint
+    publisher: Health Canada
+    url: https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -283,6 +288,12 @@ shared:
     text: "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab."
     sources: [qc-radon]
     status: ai_extracted
+  - &lead-paint
+    kind: hazard
+    text: "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day."
+    sources: [hc-lead-paint]
+    status: ai_extracted
+    built_before: 1990
   - &backflow-valves
     kind: code
     text: Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.
@@ -424,6 +435,7 @@ areas:
       - *code-plumbing
       - *code-electrical
       - *asbestos-interior
+      - *lead-paint
       - *check-licence
       - *written-contract
       - *permit-street
@@ -487,6 +499,7 @@ areas:
       - *code-plumbing
       - *code-electrical
       - *asbestos-interior
+      - *lead-paint
       - kind: grant
         text: "LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address."
         sources: [hq-logisvert]
@@ -534,6 +547,7 @@ areas:
       - *code-building
       - *code-electrical
       - *asbestos-interior
+      - *lead-paint
       - *smoke-alarms
       - *co-alarms
       - *check-licence
@@ -590,6 +604,7 @@ areas:
       - *code-plumbing
       - *code-electrical
       - *asbestos-interior
+      - *lead-paint
       - *radon
       - *grant-renoclimat
       - *grant-renoclimat-row
@@ -732,6 +747,7 @@ areas:
       - *code-building
       - *code-energy
       - *asbestos-exterior
+      - *lead-paint
       - *radon
       - *grant-renoclimat
       - *grant-renoclimat-row
@@ -802,6 +818,7 @@ areas:
       - *code-building
       - *code-energy
       - *asbestos-exterior
+      - *lead-paint
       - kind: grant
         text: "Rénoclimat pays $150 per rough opening when an existing door or window in a wall or roof is replaced with an ENERGY STAR model; a bay of three windows in one opening counts once. A new pane, sash or door without its frame doesn't count, the home's ÉnerGuide rating has to improve, and the advisor asks to see the invoices and ENERGY STAR labels."
         sources: [renoclimat-doors-windows]
@@ -1063,6 +1080,7 @@ areas:
         text: Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.
         sources: [hq-before-you-dig, hq-digging-myths]
         status: ai_extracted
+      - *lead-paint
       - *check-licence
       - *written-contract
       - *permit-street

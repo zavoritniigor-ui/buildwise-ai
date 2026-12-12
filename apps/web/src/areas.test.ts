@@ -455,3 +455,20 @@ test("the basement, attic and walls warn about radon", () => {
     .map((area) => area.id);
   expect(withRadon).toEqual(["basement", "attic-roof", "exterior-walls"]);
 });
+
+test("painted areas warn about lead paint in houses built before 1990", () => {
+  const withLead = KNOWLEDGE.areas.flatMap((area) =>
+    area.facts
+      .filter((fact) => fact.sources.includes("hc-lead-paint"))
+      .map((fact) => [area.id, fact.kind, fact.builtBefore]),
+  );
+  expect(withLead).toEqual([
+    ["bathroom", "hazard", 1990],
+    ["kitchen", "hazard", 1990],
+    ["living-bedroom", "hazard", 1990],
+    ["basement", "hazard", 1990],
+    ["exterior-walls", "hazard", 1990],
+    ["windows-doors", "hazard", 1990],
+    ["porches-yard", "hazard", 1990],
+  ]);
+});

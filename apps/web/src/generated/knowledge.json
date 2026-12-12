@@ -4773,6 +4773,12 @@
       "publisher": "Gouvernement du Québec",
       "url": "https://www.quebec.ca/en/homes-and-housing/healthy-living-environment/residential-radon",
       "retrievedOn": "2026-12-11"
+    },
+    "hc-lead-paint": {
+      "title": "Lead-based paint",
+      "publisher": "Health Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -4931,6 +4937,15 @@
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
           "sources": [
             "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "hazard",
+          "text": "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.",
+          "sources": [
+            "hc-lead-paint"
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
@@ -5133,6 +5148,15 @@
           "builtBefore": 1990
         },
         {
+          "kind": "hazard",
+          "text": "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.",
+          "sources": [
+            "hc-lead-paint"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
           "kind": "grant",
           "text": "LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address.",
           "sources": [
@@ -5287,6 +5311,15 @@
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
           "sources": [
             "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "hazard",
+          "text": "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.",
+          "sources": [
+            "hc-lead-paint"
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
@@ -5475,6 +5508,15 @@
           "text": "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.",
           "sources": [
             "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "hazard",
+          "text": "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.",
+          "sources": [
+            "hc-lead-paint"
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
@@ -5923,6 +5965,15 @@
         },
         {
           "kind": "hazard",
+          "text": "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.",
+          "sources": [
+            "hc-lead-paint"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "hazard",
           "text": "Radon, a radioactive gas from the ground, can build up in a home. Test with a passive monitor for at least three months, preferably between October and April, about 1 m above the basement floor, and test again after insulating or changing the foundation. Above 200 Bq/m³, Quebec advises fixing it within a year: seal cracks and openings to the ground, cover and vent the sump, improve ventilation, and hire a company certified by the C-NRPP for a system that vents radon from under the slab.",
           "sources": [
             "qc-radon"
@@ -6118,6 +6169,15 @@
           "text": "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.",
           "sources": [
             "qc-asbestos"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
+        },
+        {
+          "kind": "hazard",
+          "text": "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.",
+          "sources": [
+            "hc-lead-paint"
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
@@ -6934,6 +6994,15 @@
             "hq-digging-myths"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.",
+          "sources": [
+            "hc-lead-paint"
+          ],
+          "status": "ai_extracted",
+          "builtBefore": 1990
         },
         {
           "kind": "who",
@@ -11540,6 +11609,7 @@
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Оздоблена стіна фундаменту: жорсткий пінопласт на бетоні, каркас 2x4 з мінеральною ватою, потім пофарбований гіпсокартон. Кількість деталей каркаса — оцінка для стін висотою до 2,4 м. Перш ніж закривати стіну, перевір, чи вимагають норми поліетиленову пароізоляцію з вибраним пінопластом.",
       "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Плаваюча підлога над бетонною плитою: профільована мембрана дає плиті просихати, шпунтовані панелі розподіляють навантаження, а вінілові дошки завершують покриття.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Найкраще працює витяжка з виведенням назовні; вона має бути не вужчою за варильну поверхню.",
+      "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.": "У будинку, збудованому до 1960 року, найімовірніше є свинцева фарба, а в збудованому з 1960 по 1990 рік вона може бути зовні, і менше її всередині. Віддайте шматочки фарби на аналіз у лабораторію або запросіть підрядника з рентгенівським детектором. Не знімайте її шліфувальною машинкою, будівельним феном чи пальником: використовуйте пасту-змивку, яку наносять пензлем, відгородіть кімнату плівкою, надягніть окуляри, рукавиці й добру маску, тримайте дітей і вагітних подалі і прибирайте наприкінці кожного дня.",
       "A second layer (underlayment) at least 10 mm is required.": "Потрібен другий шар (підкладка) завтовшки щонайменше 10 мм.",
       "A separate vent rises above the fixture's flood level rim.": "Окрема вентиляційна труба піднімається вище за край переливу приладу.",
       "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe.": "Для душу з витратою 9,5–20 л/хв потрібна відвідна труба щонайменше 2 дюйми.",
@@ -12288,6 +12358,7 @@
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Отделанная стена фундамента: жёсткий пенопласт на бетоне, каркас 2x4 с минеральной ватой, затем окрашенный гипсокартон. Количество деталей каркаса — оценка для стен высотой до 2,4 м. Прежде чем закрывать стену, проверь, требуют ли нормы полиэтиленовую пароизоляцию с выбранным пенопластом.",
       "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Плавающий пол над бетонной плитой: профилированная мембрана даёт плите просыхать, шпунтованные панели распределяют нагрузку, а виниловые доски завершают покрытие.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Лучше всего работает вытяжка с выводом наружу; она должна быть не уже варочной поверхности.",
+      "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.": "В доме, построенном до 1960 года, скорее всего есть свинцовая краска, а в построенном с 1960 по 1990 год она может быть снаружи, и меньше её внутри. Отдайте кусочки краски на анализ в лабораторию или пригласите подрядчика с рентгеновским детектором. Не снимайте её шлифмашинкой, строительным феном или горелкой: используйте пасту-смывку, которую наносят кистью, отгородите комнату плёнкой, наденьте очки, перчатки и хорошую маску, держите детей и беременных подальше и убирайте в конце каждого дня.",
       "A second layer (underlayment) at least 10 mm is required.": "Нужен второй слой (подложка) толщиной не менее 10 мм.",
       "A separate vent rises above the fixture's flood level rim.": "Отдельная вентиляционная труба поднимается выше края перелива прибора.",
       "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe.": "Для душа с расходом 9,5–20 л/мин нужна отводная труба не менее 2 дюймов.",
@@ -13036,6 +13107,7 @@
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Un mur de fondation fini : mousse rigide sur le béton, un mur de 2x4 rempli de laine minérale, puis du gypse peint. Les quantités de charpente sont des estimations pour des murs d'au plus 2,4 m. Avant de fermer le mur, vérifiez si le code exige un pare-vapeur en polyéthylène avec la mousse choisie.",
       "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Un plancher flottant sur la dalle : une membrane à crampons laisse sécher la dalle, des panneaux bouvetés répartissent la charge et des lattes de vinyle font la finition.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Une hotte évacuée vers l'extérieur est la plus efficace; prenez-la au moins aussi large que la surface de cuisson.",
+      "A house built before 1960 probably has lead paint, and one built between 1960 and 1990 may have it outside, with smaller amounts inside. Have paint chips tested by a lab, or by a contractor with an X-ray detector. Don't use sanders, heat guns or torches on it: use a brush-on stripper paste, close the room off with plastic, wear goggles, gloves and a good mask, keep children and pregnant people away, and clean up at the end of each day.": "Une maison construite avant 1960 contient probablement de la peinture au plomb, et une maison construite entre 1960 et 1990 peut en avoir à l'extérieur, et en plus faible quantité à l'intérieur. Faites analyser des éclats de peinture par un laboratoire, ou par un entrepreneur muni d'un détecteur à rayons X. N'utilisez pas de ponceuse, de pistolet thermique ni de chalumeau : utilisez un décapant en pâte appliqué au pinceau, isolez la pièce avec du plastique, portez lunettes, gants et un bon masque, éloignez les enfants et les personnes enceintes, et nettoyez à la fin de chaque journée.",
       "A second layer (underlayment) at least 10 mm is required.": "Une deuxième couche (sous-couche) d'au moins 10 mm est requise.",
       "A separate vent rises above the fixture's flood level rim.": "Un évent séparé monte au-dessus du niveau de débordement de l'appareil.",
       "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe.": "Une douche débitant de 9,5 à 20 L/min exige un tuyau d'évacuation d'au moins 2 po.",
