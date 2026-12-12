@@ -190,6 +190,22 @@ test("the room shopping list counts what the bathroom needs, with store links", 
   );
 });
 
+test("a line goes to the cart, and a typed price adds Quebec's taxes", async () => {
+  renderApp();
+  await openBathroom();
+  fireEvent.click(screen.getByRole("button", { name: "Room shopping list" }));
+  const [add] = screen.getAllByRole("button", { name: "Add Bathroom exhaust fan to the cart" });
+  if (!add) throw new Error("no + button for the fan");
+  fireEvent.click(add);
+  fireEvent.click(screen.getByRole("button", { name: "Cart (1)" }));
+  expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Cart");
+  fireEvent.change(screen.getByRole("spinbutton", { name: /^Price of / }), {
+    target: { value: "100" },
+  });
+  expect(screen.getByText(/114\.98/)).toBeDefined();
+  expect(JSON.parse(localStorage.getItem("buildwise:cart") ?? "{}")).not.toEqual({});
+});
+
 test("the house shopping list is offered before a room is chosen, in Ukrainian", async () => {
   renderApp("uk");
   fireEvent.click(screen.getByRole("button", { name: "Список закупів будинку" }));

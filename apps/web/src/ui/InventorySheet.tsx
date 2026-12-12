@@ -8,6 +8,8 @@ import { ItemLine } from "./ItemLine";
 import { CodeStatus } from "./CodeStatus";
 import { BUILDING_CODE, FANS, checkLighting, checkVentilation } from "../ventilation";
 import { ProductPicker } from "./ProductPicker";
+import { AddAllToCart, AddLineToCart } from "./AddToCart";
+import { lineFromItem, lineFromPurchase } from "../cart";
 
 /** Everything a room, or the whole house, needs, counted from the model, with
  * the retailers' own search for each line. */
@@ -72,6 +74,7 @@ export function InventorySheet({
                       <span className="basis basis-estimate"> {t.basis.estimate}</span>
                     )}
                   </span>
+                  <AddLineToCart entry={lineFromPurchase(line)} name={name} />
                   <StoreLinks query={line.quantity.search} label={t.findIn(name)} />
                 </li>
               );
@@ -86,6 +89,12 @@ export function InventorySheet({
           <ItemLine key={item.id} item={item} amount={amount} picks={picks} category />
         ))}
       </ul>
+      <AddAllToCart
+        entries={[
+          ...materials.map(lineFromPurchase),
+          ...counted.map(({ item, amount }) => lineFromItem(item, amount, picks)),
+        ]}
+      />
       {RUNS.some((r) => rooms.includes(r.room as RoomId)) && (
         <>
           <p className={breaches.length ? "code-status code-breach" : "code-status code-ok"}>
