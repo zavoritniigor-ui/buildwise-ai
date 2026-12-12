@@ -281,6 +281,20 @@ const en = {
   guideBuyNote: "Add it to the cart, or open a store's search for each material.",
   guideBack: "Back",
   guideNext: "Next",
+  existingTitle: "What's inside now",
+  existingPick: "Choose when the house was built to see the layers such a house usually has.",
+  existingNote:
+    "Typical for houses built then, not checked against a source yet. Open a small hole or ask an inspector before you plan.",
+  sectionLayers: "Layers, from one face to the other",
+  sectionFaces: {
+    "exterior-wall": { top: "Inside", bottom: "Outside" },
+    floor: { top: "Room above", bottom: "Room below" },
+    attic: { top: "Attic", bottom: "Room below" },
+    roof: { top: "Outside", bottom: "Attic" },
+  },
+  thickness: (mm: string) => `about ${mm} mm`,
+  sectionTotal: (mm: string) =>
+    `About ${mm} mm in all; thin layers are drawn thicker so they show.`,
   areasIntro:
     "Choose a part of the house to see who may do the work, the permit question in Montreal and the rules that apply.",
   allAreas: "All parts of the house",
@@ -622,6 +636,21 @@ const uk: Messages = {
   guideBuyNote: "Додайте в кошик або відкрийте пошук магазину для кожного матеріалу.",
   guideBack: "Назад",
   guideNext: "Далі",
+  existingTitle: "Що всередині зараз",
+  existingPick:
+    "Виберіть, коли збудовано будинок, щоб побачити шари, які зазвичай має такий будинок.",
+  existingNote:
+    "Типово для будинків тих років, ще не звірено з джерелом. Перед плануванням відкрийте невеликий отвір або запросіть інспектора.",
+  sectionLayers: "Шари, від одного боку до іншого",
+  sectionFaces: {
+    "exterior-wall": { top: "Всередині", bottom: "Зовні" },
+    floor: { top: "Кімната вище", bottom: "Кімната нижче" },
+    attic: { top: "Горище", bottom: "Кімната нижче" },
+    roof: { top: "Зовні", bottom: "Горище" },
+  },
+  thickness: (mm: string) => `близько ${mm} мм`,
+  sectionTotal: (mm: string) =>
+    `Разом близько ${mm} мм; тонкі шари намальовано товщими, щоб їх було видно.`,
   areasIntro:
     "Оберіть частину будинку, щоб побачити, хто може робити роботу, чи потрібен дозвіл у Монреалі і які правила діють.",
   allAreas: "Усі частини будинку",
@@ -966,6 +995,21 @@ const ru: Messages = {
   guideBuyNote: "Добавьте в корзину или откройте поиск магазина для каждого материала.",
   guideBack: "Назад",
   guideNext: "Далее",
+  existingTitle: "Что внутри сейчас",
+  existingPick:
+    "Выберите, когда построен дом, чтобы увидеть слои, которые обычно есть в таком доме.",
+  existingNote:
+    "Типично для домов тех лет, ещё не сверено с источником. Перед планированием вскройте небольшое отверстие или пригласите инспектора.",
+  sectionLayers: "Слои, от одной стороны к другой",
+  sectionFaces: {
+    "exterior-wall": { top: "Внутри", bottom: "Снаружи" },
+    floor: { top: "Комната выше", bottom: "Комната ниже" },
+    attic: { top: "Чердак", bottom: "Комната ниже" },
+    roof: { top: "Снаружи", bottom: "Чердак" },
+  },
+  thickness: (mm: string) => `около ${mm} мм`,
+  sectionTotal: (mm: string) =>
+    `Всего около ${mm} мм; тонкие слои нарисованы толще, чтобы их было видно.`,
   areasIntro:
     "Выберите часть дома, чтобы увидеть, кто может делать работу, нужно ли разрешение в Монреале и какие правила действуют.",
   allAreas: "Все части дома",
@@ -1330,6 +1374,21 @@ const fr: Messages = {
   guideBuyNote: "Ajoutez au panier, ou ouvrez la recherche d'un magasin pour chaque matériau.",
   guideBack: "Retour",
   guideNext: "Suivant",
+  existingTitle: "Ce qu'il y a dedans aujourd'hui",
+  existingPick:
+    "Choisissez l'année de construction pour voir les couches qu'une telle maison a habituellement.",
+  existingNote:
+    "Typique des maisons construites à cette époque, pas encore vérifié auprès d'une source. Ouvrez un petit trou ou consultez un inspecteur avant de planifier.",
+  sectionLayers: "Couches, d'une face à l'autre",
+  sectionFaces: {
+    "exterior-wall": { top: "Intérieur", bottom: "Extérieur" },
+    floor: { top: "Pièce au-dessus", bottom: "Pièce en dessous" },
+    attic: { top: "Entretoit", bottom: "Pièce en dessous" },
+    roof: { top: "Extérieur", bottom: "Entretoit" },
+  },
+  thickness: (mm: string) => `environ ${mm} mm`,
+  sectionTotal: (mm: string) =>
+    `Environ ${mm} mm en tout; les couches minces sont dessinées plus épaisses pour être visibles.`,
   areasIntro:
     "Choisissez une partie de la maison pour voir qui peut faire les travaux, la question du permis à Montréal et les règles qui s'appliquent.",
   allAreas: "Toutes les parties de la maison",

@@ -356,6 +356,8 @@ export interface Knowledge {
   buildups: Buildup[];
   /** room id -> surface -> build-ups offered as technologies; the first is the default */
   surfaceBuildups: Record<string, Record<string, string[]>>;
+  /** the usual layers of an older house's walls, floors, attic and roof, per era */
+  existingSections: ExistingSection[];
   items: Item[];
   slots: Record<string, { name: string }>;
   products: Product[];
@@ -706,4 +708,53 @@ export function searchAreas(
     const fact = area.facts.find((f) => matches([f.text]));
     return fact === undefined ? [] : [{ area, fact: fact.kind }];
   });
+}
+
+/** The parts of a house whose usual layers in an older house the app can show. */
+export type SectionKind = "exterior-wall" | "floor" | "attic" | "roof";
+
+/** One layer of an existing assembly, with its usual thickness. */
+export interface SectionLayer {
+  role: BuildupRole;
+  label: string;
+  thicknessMm: number;
+}
+
+/**
+ * What a wall, floor, attic or roof of a house built in an era is usually made
+ * of, from one face to the other: inside to outside for a wall, top to bottom
+ * for a floor or an attic, outside to inside for a roof. Typical for the era,
+ * not a fact about one house, and not yet checked against a source.
+ */
+export interface ExistingSection {
+  era: Exclude<HouseAge, "unknown">;
+  kind: SectionKind;
+  title: string;
+  summary: string;
+  layers: SectionLayer[];
+}
+
+/** The typical assembly of a part of a house built in an era, if the app has one. */
+export function existingSection(
+  era: HouseAge,
+  kind: SectionKind,
+  knowledge: Knowledge = KNOWLEDGE,
+): ExistingSection | undefined {
+  return knowledge.existingSections.find((s) => s.era === era && s.kind === kind);
+}
+
+/** Basement rooms and the yard are left out: their walls and floors are concrete or ground. */
+const NO_SECTION = new Set(["family", "utility", "porch", "yard"]);
+
+/**
+ * Which existing assembly a room's surface shows: a room's walls are the
+ * outside walls of the house, its floor the floor between storeys, the attic's
+ * floor the insulated attic floor, and the roof the roof.
+ */
+export function sectionKindOf(room: string, surface: string): SectionKind | undefined {
+  if (surface === "roof") return "roof";
+  if (NO_SECTION.has(room)) return undefined;
+  if (surface === "walls") return room === "attic" ? undefined : "exterior-wall";
+  if (surface === "floor") return room === "attic" ? "attic" : "floor";
+  return undefined;
 }

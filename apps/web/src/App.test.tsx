@@ -942,3 +942,22 @@ test("a beginner is walked from the kitchen walls to the paint", () => {
   expect(within(guide).getByText(/the litres follow that maker's data sheet/)).toBeDefined();
   expect(within(guide).getByRole("region", { name: "Shopping list", hidden: true })).toBeDefined();
 });
+
+test("a surface shows the layers a house of its age usually has", async () => {
+  renderApp();
+  await openBathroom();
+  fireEvent.click(screen.getByRole("button", { name: "Floor" }));
+  const inside = screen.getByRole("region", { name: "What's inside now" });
+  expect(within(inside).getByText(/Choose when the house was built/)).toBeDefined();
+  fireEvent.change(within(inside).getByRole("combobox", { name: "When was the house built?" }), {
+    target: { value: "before1960" },
+  });
+  expect(
+    within(inside).getByText("Floor between storeys of a house built before 1960"),
+  ).toBeDefined();
+  const layers = within(inside).getByRole("list", { name: "Layers, from one face to the other" });
+  expect(within(layers).getAllByRole("listitem")).toHaveLength(5);
+  expect(within(layers).getByText("Plank subfloor")).toBeDefined();
+  expect(within(inside).getByText(/not checked against a source yet/)).toBeDefined();
+  expect(localStorage.getItem("buildwise:house-age")).toBe('"before1960"');
+});

@@ -195,3 +195,39 @@ def test_the_roof_counts_its_trims_along_its_edges() -> None:
     roof = next(b for b in load_buildups(DATA_DIR).buildups if b.id == "asphalt-roof")
     pers = {layer.quantity.per for layer in roof.layers if layer.quantity}
     assert {"area", "eaves", "rakes", "ridge"} <= pers
+
+
+def test_every_era_shows_the_layers_of_each_part_of_the_house() -> None:
+    existing = load_buildups(DATA_DIR).existing
+    eras = ("before1960", "from1960", "from1970", "after1990")
+    kinds = ("exterior-wall", "floor", "attic", "roof")
+    assert sorted((e.era, e.kind) for e in existing) == sorted(
+        (era, kind) for era in eras for kind in kinds
+    )
+    for section in existing:
+        # the framing is always one of the layers, as the trades draw it
+        assert [layer.role for layer in section.layers].count("structure") == 1, section.title
+
+
+def test_an_era_and_kind_has_one_existing_section() -> None:
+    data = {
+        "buildups": [
+            {"id": "x", "title": "X", "summary": "X", "layers": [{"role": "finish", "label": "X"}]}
+        ],
+        "surfaces": {},
+        "existing": [
+            {
+                "era": "from1960",
+                "kind": "roof",
+                "title": "R",
+                "summary": "R",
+                "layers": [
+                    {"role": "covering", "label": "A", "thickness_mm": 6},
+                    {"role": "structure", "label": "B", "thickness_mm": 140},
+                ],
+            }
+        ]
+        * 2,
+    }
+    with pytest.raises(ValidationError, match="one existing section"):
+        BuildupFile.model_validate(data)

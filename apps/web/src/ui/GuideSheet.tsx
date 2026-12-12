@@ -6,10 +6,12 @@ import {
   applyProducts,
   buildupForSurface,
   buildupsForSurface,
+  sectionKindOf,
 } from "../knowledge";
 import type { Measure } from "../quantities";
 import { ProductPicker } from "./ProductPicker";
 import { PurchaseList } from "./PurchaseList";
+import { ExistingSectionView } from "./ExistingSection";
 
 /** The jobs the guide walks through, each on one surface of a room. */
 export type Job = "floor" | "walls";
@@ -76,6 +78,8 @@ export function GuideSheet({
 
   const key = room ? `${room}.${job}` : "";
   const options = room ? buildupsForSurface(room, job) : [];
+  /** the layers an older house usually has here, shown beside the options */
+  const kind = room ? sectionKindOf(room, job) : undefined;
   const base = room ? buildupForSurface(room, job, choices[key]) : undefined;
   const hint = (id: RoomId) =>
     job === "floor" ? t.guideHints[floorKind(id)] : t.guideWallHints[wallKind(id)];
@@ -198,6 +202,7 @@ export function GuideSheet({
               </>
             )
           )}
+          {kind && <ExistingSectionView kind={kind} />}
         </section>
       )}
 

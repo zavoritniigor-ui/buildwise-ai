@@ -628,6 +628,19 @@ def snapshot(data_dir: Path) -> Json:
         "kits": [kit.model_dump(exclude_none=True) for kit in kits.kits],
         "requirements": [_requirement(r) for r in requirements.requirements],
         "buildups": [_buildup(b) for b in buildups.buildups],
+        "existingSections": [
+            {
+                "era": e.era,
+                "kind": e.kind,
+                "title": e.title,
+                "summary": e.summary,
+                "layers": [
+                    {"role": x.role, "label": x.label, "thicknessMm": _number(x.thickness_mm)}
+                    for x in e.layers
+                ],
+            }
+            for e in buildups.existing
+        ],
         "surfaceBuildups": {
             room: {surface: list(offered) for surface, offered in sorted(surfaces.items())}
             for room, surfaces in sorted(buildups.surfaces.items())
@@ -697,6 +710,11 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
             layer_d = _dict(layer)
             add(layer_d["label"])
             add(layer_d.get("material"))
+    for section in _list(snap["existingSections"]):
+        add(_dict(section)["title"])
+        add(_dict(section)["summary"])
+        for layer in _list(_dict(section)["layers"]):
+            add(_dict(layer)["label"])
     for slot in _dicts(snap["slots"]):
         add(slot["name"])
     for thing in _list(snap["items"]):

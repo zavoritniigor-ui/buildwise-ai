@@ -250,8 +250,36 @@ class Buildup(_Strict):
     layers: list[Layer] = Field(min_length=1)
 
 
+HouseEra = Literal["before1960", "from1960", "from1970", "after1990"]
+"""The years when the way houses were built changed, as the house-age question asks."""
+
+SectionKind = Literal["exterior-wall", "floor", "attic", "roof"]
+
+
+class SectionLayer(_Strict):
+    role: BuildupRole
+    label: str
+    thickness_mm: Decimal = Field(gt=0)
+
+
+class ExistingSection(_Strict):
+    """What a wall, floor, attic or roof of a house built in an era is usually
+    made of, layer by layer from one face to the other: inside to outside for a
+    wall, top to bottom for a floor or an attic, outside to inside for a roof.
+    These are typical assemblies for the era, not facts about one house, and
+    stay marked as not yet checked against a source."""
+
+    era: HouseEra
+    kind: SectionKind
+    title: str
+    summary: str
+    layers: list[SectionLayer] = Field(min_length=2)
+
+
 class BuildupFile(_Strict):
     buildups: list[Buildup] = Field(min_length=1)
+    existing: list[ExistingSection] = []
+    """Typical assemblies of older houses, per era and kind, to show what is inside."""
     surfaces: dict[str, dict[str, list[str]]]
     """room -> surface -> build-ups offered as technologies; the first is the default."""
 
@@ -261,6 +289,9 @@ class BuildupFile(_Strict):
             for surface, options in surfaces.items():
                 if not options or len(set(options)) != len(options):
                     raise ValueError(f"{room}.{surface} needs distinct build-ups")
+        seen = [(e.era, e.kind) for e in self.existing]
+        if len(set(seen)) != len(seen):
+            raise ValueError("each era and kind has one existing section")
         return self
 
 

@@ -1275,3 +1275,76 @@ select:focus-visible {
   gap: 10px;
   margin-top: 16px;
 }
+
+/* What's inside an older house: a cut through its layers */
+.existing {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.section-drawing {
+  margin: 8px 0;
+}
+
+.section-drawing ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.section-face {
+  margin: 4px 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.section-layer {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.section-band {
+  display: block;
+  width: 64px;
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  background: #c9c2b4;
+}
+
+.section-text {
+  display: grid;
+  gap: 1px;
+  padding: 3px 0;
+  font-size: 0.9rem;
+}
+
+.role-structure .section-band {
+  background: repeating-linear-gradient(45deg, #b98a55 0 4px, #d8b386 4px 9px);
+}
+
+.role-insulation .section-band {
+  background: radial-gradient(circle, #e7a6b4 1.5px, #f6dde3 1.5px) 0 0 / 7px 7px;
+}
+
+.role-membrane .section-band,
+.role-underlayment .section-band {
+  background: #4f6f8f;
+}
+
+.role-substrate .section-band {
+  background: #d9c39a;
+}
+
+.role-covering .section-band {
+  background: #7d8a80;
+}
+
+.role-finish .section-band {
+  background: #ece8e0;
+}
