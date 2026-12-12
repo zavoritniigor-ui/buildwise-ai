@@ -349,3 +349,10 @@ test("heating says the oil conversion grant has ended", () => {
   expect(ended?.kind).toBe("grant");
   expect(ended?.text).toContain("March 31, 2026");
 });
+
+test("heating says oil can't be replaced with another fossil fuel", () => {
+  const heating = KNOWLEDGE.areas.find((a) => a.id === "heating-ventilation");
+  const oil = heating?.facts.find((fact) => fact.sources.includes("qc-oil-heating"));
+  expect(oil?.kind).toBe("code");
+  expect(oil?.text).toContain("600 m²");
+});

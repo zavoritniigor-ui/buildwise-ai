@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 297. Checked: 0.
+To check: 298. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -354,6 +354,14 @@ Ministère de l'Environnement du Québec, <https://www.environnement.gouv.qc.ca/
 | --- | --- |
 | Refrigerant is sold only to holders of the environmental qualification attestation, so charging, line sets and repairs of a heat pump go to a qualified technician. | areas.yaml |
 | Refrigerant may not be released to the air, and units over 20 kW need a leak test every year. | areas.yaml |
+
+## Residential oil heating
+
+Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/chauffage-mazout>
+
+| Fact | Kept in |
+| --- | --- |
+| Quebec forbids oil heating in new homes, and in an existing building of up to 600 m² and three storeys an oil unit can't be replaced with another fossil-fuel unit. Qualified professionals do all work on oil heating: they take out the old system and the tank to the standards in force and declare the work online, and an undeclared job can bring a fine. | areas.yaml |
 
 ## Quebec Construction Code, Chapter III Plumbing, and National Plumbing Code of Canada 2020 (amended)
 
