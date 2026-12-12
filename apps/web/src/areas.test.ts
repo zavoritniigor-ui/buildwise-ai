@@ -335,3 +335,10 @@ test("the parts where air leaks show Rénoclimat's air sealing grant", () => {
     .map((area) => area.id);
   expect(sealing).toEqual(["basement", "attic-roof", "exterior-walls", "windows-doors"]);
 });
+
+test("Montreal's RénoPlex shows where its amounts apply", () => {
+  const renoplex = KNOWLEDGE.areas
+    .filter((area) => area.facts.some((fact) => fact.sources.includes("mtl-renoplex")))
+    .map((area) => area.id);
+  expect(renoplex).toEqual(["basement", "windows-doors", "plumbing", "heating-ventilation"]);
+});
