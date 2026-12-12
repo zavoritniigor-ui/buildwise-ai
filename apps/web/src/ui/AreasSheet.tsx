@@ -250,12 +250,12 @@ export function AreasSheet({
               )}
               <CopyTextButton
                 label={t.copyHouseList}
-                text={houseText(plans, t, d, language, feet, before)}
+                text={houseText(plans, t, d, language, feet, before, new Set(bought))}
               />
               <ShareTextButton
                 label={t.shareHouseList}
                 title={t.houseListTitle}
-                text={houseText(plans, t, d, language, feet, before)}
+                text={houseText(plans, t, d, language, feet, before, new Set(bought))}
               />
               <button type="button" className="link-button" onClick={printHouseList}>
                 {t.printHouseList}

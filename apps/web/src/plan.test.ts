@@ -108,3 +108,12 @@ test("the house list's text ends with the permits and grants given", () => {
   expect(text.slice(at)).toContain("\nGrants:\n- Basement, Attic and roof: ");
   expect(houseText(plans, MESSAGES.en, (s) => s, "en")).not.toContain("Permits and grants");
 });
+
+test("the house list's text marks what is already bought", () => {
+  localStorage.setItem(savedKey("plumbing", "counts"), JSON.stringify({ shutoff_valve: 2 }));
+  const plans = housePlan();
+  const bought = new Set(["item:shutoff_valve"]);
+  const text = houseText(plans, MESSAGES.en, (s) => s, "en", false, [], bought);
+  expect(text).toContain("- ✓ Shut-off valve: 2 pcs");
+  expect(houseText(plans, MESSAGES.en, (s) => s, "en")).toContain("- Shut-off valve: 2 pcs");
+});

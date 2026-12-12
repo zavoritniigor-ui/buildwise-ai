@@ -28,8 +28,7 @@ export const savedKey = (area: string, what: "answer" | "measures" | "counts") =
 export const BOUGHT_KEY = "buildwise:bought";
 
 /** The name a bought material or item is kept under; the same in every part of the house. */
-export const lineKey = (line: PurchaseLine) => `line:${line.quantity.search}|${line.quantity.unit}`;
-export const itemKey = (item: Item) => `item:${item.id}`;
+export { itemKey, lineKey } from "./purchaseText";
 
 export interface AreaPlan {
   area: Area;
@@ -138,6 +137,7 @@ export function houseText(
   language: string,
   feet = false,
   facts: readonly HouseFact[] = [],
+  bought: ReadonlySet<string> = new Set(),
 ): string {
   const kinds = [...new Set(facts.map(({ fact }) => fact.kind))];
   const before = facts.length
@@ -159,8 +159,8 @@ export function houseText(
   const block = (title: string, plan: Omit<AreaPlan, "area">) =>
     [
       `${title}:`,
-      ...(plan.lines.length ? [purchaseText(plan.lines, t, d, language, feet)] : []),
-      ...(plan.counted.length ? [itemsText(plan.counted, t, d, language, feet)] : []),
+      ...(plan.lines.length ? [purchaseText(plan.lines, t, d, language, feet, bought)] : []),
+      ...(plan.counted.length ? [itemsText(plan.counted, t, d, language, feet, bought)] : []),
     ].join("\n");
   return [
     ...plans.map((plan) => block(d(plan.area.name), plan)),
