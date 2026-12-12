@@ -275,6 +275,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/en/how-to/get-permit-to-install-heat-pump-or-air-conditioning-unit
     retrieved_on: 2026-12-11
+  - id: acq-egress-windows
+    title: "Fiche technique FT-9.9.10.1 : fenêtres et portes d'évacuation"
+    publisher: Association de la construction du Québec
+    url: https://www.acq.org/wp-content/uploads/2021/09/residentiel-fiches-techniques-fenetres-portes-evacuationv2.pdf
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -343,6 +348,11 @@ shared:
     kind: who
     text: "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur."
     sources: [opc-renovation-itinerant, opc-itinerant-rules, opc-cancel-renovation]
+    status: ai_extracted
+  - &bedroom-egress
+    kind: code
+    text: "Quebec's Construction Code asks every bedroom to have at least one outside window or door that people can escape through, unless the home has sprinklers. It opens from inside without a key or tool and leaves a clear opening of at least 0.35 m², with no side under 380 mm. A basement window that opens into a window well needs 760 mm of clear space in front of it; a unit of about 1325 by 760 mm usually gives enough opening, but check the clear opening with the maker."
+    sources: [acq-egress-windows]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -596,6 +606,7 @@ areas:
       - *who-electrical
       - *permit-interior
       - *code-building
+      - *bedroom-egress
       - *code-electrical
       - *asbestos-interior
       - *lead-paint
@@ -651,6 +662,7 @@ areas:
       - *permit-interior
       - *permit-trades
       - *code-building
+      - *bedroom-egress
       - *code-energy
       - *code-plumbing
       - *code-electrical
@@ -872,6 +884,7 @@ areas:
         sources: [mtl-windows-new, mtl-windows-same]
         status: ai_extracted
       - *code-building
+      - *bedroom-egress
       - *code-energy
       - *asbestos-exterior
       - *lead-paint

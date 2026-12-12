@@ -540,3 +540,14 @@ test("heating says an outdoor heat pump follows the borough's rules in Montreal"
   expect(permit?.kind).toBe("permit");
   expect(permit?.text).toContain("front yard");
 });
+
+test("rooms with bedrooms say how big an escape window must be", () => {
+  const withRule = KNOWLEDGE.areas
+    .filter((a) => a.facts.some((fact) => fact.sources.includes("acq-egress-windows")))
+    .map((a) => a.id);
+  expect(withRule).toEqual(["living-bedroom", "basement", "windows-doors"]);
+  const basement = KNOWLEDGE.areas.find((a) => a.id === "basement");
+  const rule = basement?.facts.find((fact) => fact.sources.includes("acq-egress-windows"));
+  expect(rule?.kind).toBe("code");
+  expect(rule?.text).toContain("380 mm");
+});
