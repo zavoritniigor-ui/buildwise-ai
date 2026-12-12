@@ -31,6 +31,8 @@ import {
   savedKey,
 } from "../plan";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
+import { AddAllToCart } from "./AddToCart";
+import { lineFromItem, lineFromPurchase } from "../cart";
 import {
   type Area,
   type FactKind,
@@ -232,6 +234,12 @@ export function AreasSheet({
                   </ul>
                 </div>
               )}
+              <AddAllToCart
+                entries={[
+                  ...total.lines.map(lineFromPurchase),
+                  ...total.counted.map(([item, amount]) => lineFromItem(item, amount, {})),
+                ]}
+              />
               {before.length > 0 && (
                 <div className="house-before">
                   <h3>{t.houseBeforeTitle}</h3>

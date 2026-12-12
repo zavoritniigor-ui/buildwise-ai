@@ -9,6 +9,8 @@ import { supportsWebGL } from "./house/webgl";
 import { AreasSheet } from "./ui/AreasSheet";
 import { CalculatorSheet } from "./ui/CalculatorSheet";
 import { InventorySheet } from "./ui/InventorySheet";
+import { CartSheet } from "./ui/CartSheet";
+import { CartButton, CartProvider } from "./ui/CartContext";
 import { ItemSheet, type Selection } from "./ui/ItemSheet";
 import { SurfaceSheet } from "./ui/SurfaceSheet";
 import { SystemsLegend } from "./ui/SystemsLegend";
@@ -20,7 +22,16 @@ const has3D = supportsWebGL();
 /** The storeys, top to bottom as they stand, then the outside. */
 const LEVEL_ORDER: readonly LevelId[] = ["attic", "ground", "basement", "outside"];
 
+/** The app, with the cart every shopping list can add to. */
 export function App() {
+  return (
+    <CartProvider>
+      <House />
+    </CartProvider>
+  );
+}
+
+function House() {
   const { t, d, language, setLanguage } = useI18n();
   /** the storey shown on the plan */
   const [level, setLevel] = useState<LevelId>("ground");
@@ -34,10 +45,11 @@ export function App() {
   /** the framing view, which replaces the pipe view while it is on */
   const [framing, setFraming] = useState(false);
   const [calculating, setCalculating] = useState(false);
+  const [carting, setCarting] = useState(false);
   /** the "What are we renovating?" panel is open */
   const [exploring, setExploring] = useState(false);
   /** another panel covers the room's sheets */
-  const covered = calculating || exploring;
+  const covered = calculating || exploring || carting;
   /** the product picked per slot, shared by every surface and list */
   const [picks, setPicks] = useSavedState<Record<string, string>>(
     "buildwise:planner:picks",
@@ -119,6 +131,7 @@ export function App() {
             onClick={() => {
               setExploring((open) => !open);
               setCalculating(false);
+              setCarting(false);
             }}
           >
             {t.areasButton}
@@ -130,10 +143,19 @@ export function App() {
             onClick={() => {
               setCalculating((open) => !open);
               setExploring(false);
+              setCarting(false);
             }}
           >
             {t.calculator}
           </button>
+          <CartButton
+            open={carting}
+            onToggle={() => {
+              setCarting((open) => !open);
+              setExploring(false);
+              setCalculating(false);
+            }}
+          />
           <label className="language">
             <span className="visually-hidden">{t.language}</span>
             <select value={language} onChange={(e) => setLanguage(e.target.value as Language)}>
@@ -295,6 +317,8 @@ export function App() {
       {calculating && (
         <CalculatorSheet picks={picks} onPick={pick} onClose={() => setCalculating(false)} />
       )}
+
+      {carting && <CartSheet onClose={() => setCarting(false)} />}
     </div>
   );
 }

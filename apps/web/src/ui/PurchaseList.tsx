@@ -5,6 +5,8 @@ import { unitShown } from "../purchaseText";
 import { BoughtTick, type Tick } from "./BoughtTick";
 import { StoreLinks } from "../StoreLinks";
 import { CopyListButton } from "./CopyListButton";
+import { AddAllToCart, AddLineToCart } from "./AddToCart";
+import { lineFromPurchase } from "../cart";
 
 /** Everything to buy for one surface, with the retailers' own search links. */
 export function PurchaseList({
@@ -47,6 +49,7 @@ export function PurchaseLines({
         ))}
       </ul>
       <CopyListButton lines={lines} feet={feet} />
+      <AddAllToCart entries={lines.map(lineFromPurchase)} />
       <p className="muted small">{t.purchaseNote}</p>
     </section>
   );
@@ -88,6 +91,7 @@ export function PurchaseLineRow({
         )}
       </span>
       {tick && <BoughtTick tick={tick} name={name} />}
+      <AddLineToCart entry={lineFromPurchase(line)} name={name} />
       <StoreLinks query={line.quantity.search} label={t.findIn(name)} />
     </li>
   );
