@@ -267,7 +267,9 @@ test("outside work says what Montreal's own page on that work asks", () => {
     "porches-yard": ["mtl-outdoor-stairs"],
   };
   const yard = KNOWLEDGE.areas.find((a) => a.id === "porches-yard");
-  expect(yard?.facts.map((fact) => fact.sources)).toContainEqual(["mtl-terrace"]);
+  for (const sources of [["mtl-terrace"], ["mtl-fence-hedge"], ["mtl-landscaping"]]) {
+    expect(yard?.facts.map((fact) => fact.sources)).toContainEqual(sources);
+  }
   for (const [id, sources] of Object.entries(pages)) {
     const area = KNOWLEDGE.areas.find((a) => a.id === id);
     const permits = area?.facts.filter((fact) => fact.kind === "permit") ?? [];
