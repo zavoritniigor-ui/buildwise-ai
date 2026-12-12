@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useI18n } from "../i18n";
 import { ROOMS, type RoomId } from "../house/model";
 import { StoreLinks } from "../StoreLinks";
+import { Citations, ItemPairings } from "./ItemPairings";
 import { BuildupEstimate, FEET, NO_MEASURE, isMeasured } from "./BuildupEstimate";
 import { PurchaseLineRow, PurchaseLines } from "./PurchaseList";
 import { ItemLine } from "./ItemLine";
@@ -46,7 +47,6 @@ import {
   readOn,
   requirementsFor,
   searchAreas,
-  sourceOf,
   stillHolds,
 } from "../knowledge";
 
@@ -54,28 +54,6 @@ const KINDS: readonly FactKind[] = ["who", "permit", "code", "hazard", "waste", 
 /** A kind of fact with more than this many starts folded, so a long page stays short;
  * hazards always start open. */
 const FOLD_AFTER = 3;
-
-/** Links to the pages a fact rests on. */
-function Citations({ sources }: { sources: readonly string[] }) {
-  return (
-    <>
-      {sources.map((id) => {
-        const source = sourceOf(id);
-        return (
-          <a
-            key={id}
-            className="citation"
-            href={source.url}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {source.label}
-          </a>
-        );
-      })}
-    </>
-  );
-}
 
 const roomOf = (area: Area): RoomId | undefined =>
   ROOMS.find((room) => room.id === area.module)?.id;
@@ -528,6 +506,7 @@ function AreaDetails({
                         </span>
                       </label>
                       <StoreLinks query={item.search} label={t.findIn(d(item.name))} />
+                      <ItemPairings item={item.id} folded />
                     </li>
                   );
                 })}

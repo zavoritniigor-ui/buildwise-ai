@@ -9,7 +9,8 @@
 # category: cabinetry | plumbing | electrical | lighting | heating |
 #           ventilation | door | window | hardware | trim | framing |
 #           insulation | membrane | roofing | cladding | decking | concrete |
-#           drainage | tile
+#           drainage | tile | drywall | flooring | paint | sealant |
+#           masonry | stairs | landscaping | safety
 # measure:  each (counted, the default) | length (metres, e.g. baseboard)
 # summary:  what to check before buying, in one sentence
 
@@ -633,3 +634,756 @@ items:
     category: concrete
     summary: "For patching chipped steps and slabs: remove the loose concrete and prepare the surface as the bag says."
     search: "concrete repair mortar"
+  - id: drywall_regular
+    name: "Gypsum board, 1/2 in"
+    category: drywall
+    summary: "Regular board for dry rooms; walls the code asks to be fire-rated take Type X board instead."
+    search: "1/2 in drywall sheet"
+  - id: drywall_moisture
+    name: "Moisture-resistant gypsum board"
+    category: drywall
+    summary: "For bathrooms and laundry rooms outside the shower; it is not a tile backer inside the shower."
+    search: "moisture resistant drywall"
+  - id: drywall_type_x
+    name: "Fire-rated gypsum board, Type X 5/8 in"
+    category: drywall
+    summary: "For walls and ceilings that must resist fire, such as between an attached garage and the house."
+    search: "type x drywall 5/8"
+  - id: cement_board
+    name: "Cement backer board"
+    category: drywall
+    summary: "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it."
+    search: "cement backer board"
+  - id: drywall_screw
+    name: "Drywall screws"
+    category: drywall
+    summary: "Coarse thread for wood studs, fine thread for steel studs."
+    search: "drywall screws"
+  - id: joint_compound
+    name: "Joint compound"
+    category: drywall
+    summary: "Setting-type powder for the first coat and patches, premixed lightweight for the finish coats."
+    search: "drywall joint compound"
+  - id: drywall_tape
+    name: "Drywall joint tape"
+    category: drywall
+    summary: "Paper tape is strongest in inside corners; fibreglass mesh needs setting-type compound."
+    search: "drywall tape"
+  - id: corner_bead
+    name: "Drywall corner bead"
+    category: drywall
+    summary: "Protects outside corners; paper-faced bead cracks less than bare metal."
+    search: "drywall corner bead"
+  - id: resilient_channel
+    name: "Resilient channel"
+    category: drywall
+    summary: "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it."
+    search: "resilient channel"
+  - id: drywall_primer
+    name: "Drywall primer"
+    category: paint
+    summary: "Seals new board and compound so the paint dries to one even sheen."
+    search: "drywall primer"
+  - id: interior_paint
+    name: "Interior wall paint"
+    category: paint
+    summary: "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings."
+    search: "interior wall paint"
+  - id: trim_paint
+    name: "Trim and door paint"
+    category: paint
+    summary: "Semi-gloss stands up to knocks and washing on doors, casings and baseboards."
+    search: "semi gloss trim paint"
+  - id: stain_blocking_primer
+    name: "Stain-blocking primer"
+    category: paint
+    summary: "Covers water stains, smoke and knots that bleed through ordinary paint; fix the leak first."
+    search: "stain blocking primer"
+  - id: exterior_paint
+    name: "Exterior paint"
+    category: paint
+    summary: "Paint only within the temperature range on the can, and never on damp wood."
+    search: "exterior house paint"
+  - id: deck_stain
+    name: "Deck and fence stain"
+    category: paint
+    summary: "New pressure-treated wood must dry before staining; the can says how to check."
+    search: "deck stain"
+  - id: painters_tape
+    name: "Painter's tape"
+    category: paint
+    summary: "Pull it off while the last coat is still slightly soft for a clean line."
+    search: "painters tape"
+  - id: spackle
+    name: "Spackling compound"
+    category: paint
+    summary: "For nail holes and small dents; larger holes need a drywall patch."
+    search: "spackling compound"
+  - id: wood_filler
+    name: "Wood filler"
+    category: paint
+    summary: "Check whether it takes stain or only paint, and whether it is for outdoor use."
+    search: "wood filler"
+  - id: silicone_sealant
+    name: "Kitchen and bath silicone"
+    category: sealant
+    summary: "Mould-resistant and waterproof, but paint will not stick to it."
+    search: "kitchen bath silicone sealant"
+  - id: acrylic_caulk
+    name: "Paintable acrylic caulk"
+    category: sealant
+    summary: "For gaps along trim and casings indoors that will be painted."
+    search: "paintable acrylic caulk"
+  - id: construction_adhesive
+    name: "Construction adhesive"
+    category: sealant
+    summary: "Check it is safe on foam board before gluing insulation: solvent-based glue can melt polystyrene."
+    search: "construction adhesive"
+  - id: fire_stop_sealant
+    name: "Fire-stop sealant"
+    category: sealant
+    summary: "Seals holes where pipes and cables pass through a fire-rated wall or floor."
+    search: "fire stop sealant"
+  - id: weatherstripping
+    name: "Door and window weatherstripping"
+    category: sealant
+    summary: "Match the profile to the groove in the frame, or take a piece of the old one to the store."
+    search: "door weatherstripping"
+  - id: door_sweep
+    name: "Door sweep"
+    category: sealant
+    summary: "Closes the gap under an entry door; measure the door's width and thickness."
+    search: "door sweep"
+  - id: backer_rod
+    name: "Foam backer rod"
+    category: sealant
+    summary: "Goes into deep or wide joints first so the sealant stays thin and flexible."
+    search: "foam backer rod"
+  - id: hardwood_flooring
+    name: "Solid hardwood flooring"
+    category: flooring
+    measure: length
+    summary: "Above-grade floors only; let it sit in the room to acclimate before installing."
+    search: "solid hardwood flooring"
+  - id: engineered_wood_flooring
+    name: "Engineered wood flooring"
+    category: flooring
+    measure: length
+    summary: "More stable than solid wood; some can float over a basement slab on a moisture barrier."
+    search: "engineered hardwood flooring"
+  - id: laminate_flooring
+    name: "Laminate flooring"
+    category: flooring
+    measure: length
+    summary: "Floats on its underlay; most types swell if water stands on the seams."
+    search: "laminate flooring"
+  - id: vinyl_plank_flooring
+    name: "Luxury vinyl plank"
+    category: flooring
+    measure: length
+    summary: "A waterproof core suits basements and bathrooms; a rigid core still needs a flat subfloor."
+    search: "luxury vinyl plank flooring"
+  - id: carpet
+    name: "Carpet and underpad"
+    category: flooring
+    summary: "In a basement choose a synthetic carpet and keep the slab dry first."
+    search: "carpet and underpad"
+  - id: porcelain_floor_tile
+    name: "Porcelain floor tile"
+    category: flooring
+    summary: "Check it is rated for floors; large tiles need a flatter floor and more adhesive coverage."
+    search: "porcelain floor tile"
+  - id: ceramic_wall_tile
+    name: "Ceramic wall tile"
+    category: tile
+    summary: "Wall tile is softer than floor tile: never use it on a floor."
+    search: "ceramic wall tile"
+  - id: subfloor_plywood
+    name: "Tongue-and-groove subfloor panel"
+    category: flooring
+    summary: "Its thickness depends on the joist spacing; glue and screw it to stop squeaks."
+    search: "tongue and groove plywood subfloor"
+  - id: basement_subfloor_panel
+    name: "Basement subfloor panels"
+    category: flooring
+    summary: "Raised panels leave an air gap over the slab; fix any water entry before covering the slab."
+    search: "basement subfloor panels"
+  - id: stair_nosing
+    name: "Stair nosing"
+    category: flooring
+    summary: "Order the nosing made for the exact flooring and its thickness."
+    search: "stair nosing"
+  - id: flooring_fastener
+    name: "Flooring cleats and staples"
+    category: flooring
+    summary: "Use the size the flooring maker names for your thickness."
+    search: "flooring cleats staples"
+  - id: lumber_2x6
+    name: "Lumber 2x6"
+    category: framing
+    measure: length
+    summary: "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation."
+    search: "2x6 lumber"
+  - id: floor_joist_lumber
+    name: "Joist lumber 2x8 to 2x12"
+    category: framing
+    measure: length
+    summary: "Size and spacing come from the span tables in the code or the deck plans."
+    search: "2x10 lumber"
+  - id: lvl_beam
+    name: "Laminated veneer lumber (LVL) beam"
+    category: framing
+    measure: length
+    summary: "Size it from the maker's tables or an engineer, never by eye, when a wall comes out."
+    search: "LVL beam"
+  - id: i_joist
+    name: "Engineered I-joist"
+    category: framing
+    measure: length
+    summary: "Never cut or notch the flanges; holes go only where the maker's chart allows."
+    search: "engineered I-joist"
+  - id: osb_sheathing
+    name: "OSB sheathing panel"
+    category: framing
+    summary: "Leave the gap printed on the panel between sheets; the stamped face says which side goes out."
+    search: "OSB sheathing panel"
+  - id: plywood_sheathing
+    name: "Plywood sheathing"
+    category: framing
+    summary: "Pick the grade for the job: sheathing for walls and roofs, sanded faces only where it shows."
+    search: "plywood sheathing"
+  - id: steel_stud
+    name: "Steel stud and track"
+    category: framing
+    measure: length
+    summary: "Good for basement partitions that must not rot; it takes fine-thread screws."
+    search: "steel stud"
+  - id: framing_nail
+    name: "Framing nails"
+    category: hardware
+    summary: "Galvanized nails for treated or outdoor wood; plain nails rust there."
+    search: "framing nails"
+  - id: structural_screw
+    name: "Structural screws"
+    category: hardware
+    summary: "Use them only where the maker's table gives a value; they do not replace every nail or bolt."
+    search: "structural wood screw"
+  - id: framing_connector
+    name: "Framing connector"
+    category: hardware
+    summary: "On treated wood take the maker's corrosion-rated version and its own nails."
+    search: "rafter tie framing connector"
+  - id: concrete_anchor
+    name: "Concrete anchors"
+    category: hardware
+    summary: "Drill the hole size printed on the box and keep the distance from the edge it asks for."
+    search: "concrete anchor screw"
+  - id: fibreglass_batt
+    name: "Fibreglass batt insulation"
+    category: insulation
+    summary: "Fill the cavity fully without squashing it; squeezed batts lose their R-value."
+    search: "fiberglass batt insulation"
+  - id: polyiso_board
+    name: "Foil-faced polyiso board"
+    category: insulation
+    summary: "The foil stops vapour, so check where the house's vapour barrier must be before using it."
+    search: "foil faced polyiso board"
+  - id: vapour_barrier_tape
+    name: "Vapour barrier tape"
+    category: membrane
+    summary: "Seals laps and tears in the polyethylene; laps also go over a framing member."
+    search: "vapour barrier tape"
+  - id: vapour_barrier_box
+    name: "Airtight electrical box"
+    category: electrical
+    summary: "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box."
+    search: "vapour barrier electrical box"
+  - id: pipe_insulation
+    name: "Pipe insulation"
+    category: insulation
+    measure: length
+    summary: "Wrap hot water pipes and any pipe that runs through an unheated space."
+    search: "pipe insulation foam"
+  - id: foundation_waterproofing
+    name: "Foundation waterproofing coating"
+    category: membrane
+    summary: "Goes on the outside of the foundation below grade, before backfilling."
+    search: "foundation waterproofing coating"
+  - id: metal_roofing
+    name: "Metal roofing panels"
+    category: roofing
+    summary: "Check the lowest slope the maker allows and use its own screws, trims and underlay."
+    search: "metal roofing panel"
+  - id: flat_roof_membrane
+    name: "Flat roof membrane"
+    category: roofing
+    summary: "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers."
+    search: "flat roof membrane"
+  - id: ridge_vent
+    name: "Ridge vent"
+    category: roofing
+    measure: length
+    summary: "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby."
+    search: "ridge vent"
+  - id: valley_flashing
+    name: "Valley flashing"
+    category: roofing
+    measure: length
+    summary: "Lay it over ice and water membrane where two roof slopes meet."
+    search: "roof valley flashing"
+  - id: roofing_cement
+    name: "Roofing cement"
+    category: roofing
+    summary: "For small repairs around flashings; it does not replace a flashing that is missing."
+    search: "roofing cement"
+  - id: gutter
+    name: "Eavestrough"
+    category: roofing
+    measure: length
+    summary: "Slope it toward the downspout; guards keep leaves out."
+    search: "aluminum eavestrough gutter"
+  - id: downspout
+    name: "Downspout and extension"
+    category: roofing
+    measure: length
+    summary: "Carry the water well away from the foundation, never into the sewer where the city forbids it."
+    search: "downspout extension"
+  - id: soffit
+    name: "Vented soffit"
+    category: cladding
+    measure: length
+    summary: "Keep the vents clear of insulation inside the attic so air can flow."
+    search: "vented soffit"
+  - id: fascia_cover
+    name: "Fascia cover"
+    category: cladding
+    measure: length
+    summary: "Fix rotten wood behind it first; the aluminium only hides it."
+    search: "aluminum fascia"
+  - id: skylight
+    name: "Skylight"
+    category: window
+    summary: "Use the maker's flashing kit for your roofing type."
+    search: "skylight"
+  - id: engineered_wood_siding
+    name: "Engineered wood siding"
+    category: cladding
+    measure: length
+    summary: "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends."
+    search: "engineered wood siding"
+  - id: wood_siding
+    name: "Wood siding"
+    category: cladding
+    measure: length
+    summary: "Needs a ventilated gap behind it and a finish renewed every few years."
+    search: "cedar siding"
+  - id: siding_trim
+    name: "Siding trims and corners"
+    category: cladding
+    measure: length
+    summary: "Buy the trims made for the same siding brand and profile."
+    search: "siding J channel trim"
+  - id: clay_brick
+    name: "Clay brick"
+    category: masonry
+    summary: "Brick veneer needs an air space and weep holes behind it so water can drain out."
+    search: "clay brick"
+  - id: stone_veneer
+    name: "Manufactured stone veneer"
+    category: masonry
+    summary: "Follow the maker's wall layers: barrier, lath and drainage gap behind the stone."
+    search: "manufactured stone veneer"
+  - id: mortar_mix
+    name: "Mortar mix"
+    category: masonry
+    summary: "Use the type the brick maker names; old soft brick needs a softer mortar when repointing."
+    search: "mortar mix"
+  - id: concrete_block
+    name: "Concrete block"
+    category: masonry
+    summary: "Fill the cores with concrete and rebar where the plans ask for a reinforced wall."
+    search: "concrete block"
+  - id: rebar
+    name: "Reinforcing bar (rebar)"
+    category: concrete
+    measure: length
+    summary: "Keep it inside the concrete with the cover the plans give, never touching the soil."
+    search: "rebar"
+  - id: hydraulic_cement
+    name: "Hydraulic cement"
+    category: concrete
+    summary: "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist."
+    search: "hydraulic cement"
+  - id: crack_injection_kit
+    name: "Foundation crack injection kit"
+    category: concrete
+    summary: "Polyurethane stops leaks; epoxy bonds the crack. Ask a specialist if the crack moves."
+    search: "foundation crack injection kit"
+  - id: parging_mix
+    name: "Parging mix"
+    category: concrete
+    summary: "Finishes the foundation above grade; it does not waterproof the wall below."
+    search: "parging mix"
+  - id: masonry_sealer
+    name: "Concrete and masonry sealer"
+    category: concrete
+    summary: "Breathable sealer only on brick; a film can trap water and break the face in frost."
+    search: "concrete masonry sealer"
+  - id: wire_mesh
+    name: "Welded wire mesh"
+    category: concrete
+    summary: "Lift it into the middle of the slab as you pour; mesh left on the ground does nothing."
+    search: "welded wire mesh"
+  - id: weeping_tile
+    name: "Perforated drain pipe (weeping tile)"
+    category: drainage
+    measure: length
+    summary: "Wrap it in filter sock and bed it in clean stone so soil does not clog it."
+    search: "perforated drain pipe sock"
+  - id: sump_pit_liner
+    name: "Sump pit and lid"
+    category: drainage
+    summary: "An airtight lid keeps moisture and soil gas out of the basement."
+    search: "sump pit liner basin"
+  - id: floor_drain
+    name: "Floor drain"
+    category: plumbing
+    summary: "Its trap must never dry out: pour water in now and then, or fit a trap primer."
+    search: "floor drain"
+  - id: copper_pipe
+    name: "Copper water pipe"
+    category: plumbing
+    measure: length
+    summary: "Join it to galvanized steel only through a dielectric fitting."
+    search: "copper pipe"
+  - id: dielectric_union
+    name: "Dielectric union"
+    category: plumbing
+    summary: "Separates two different metals so the joint does not corrode."
+    search: "dielectric union"
+  - id: pex_manifold
+    name: "PEX manifold"
+    category: plumbing
+    summary: "One line per fixture makes each easy to shut off; label the valves."
+    search: "PEX manifold"
+  - id: water_heater
+    name: "Electric water heater"
+    category: plumbing
+    summary: "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve."
+    search: "electric water heater"
+  - id: mixing_valve
+    name: "Thermostatic mixing valve"
+    category: plumbing
+    summary: "Lowers the water temperature that reaches the faucets after a hot tank."
+    search: "thermostatic mixing valve"
+  - id: expansion_tank
+    name: "Thermal expansion tank"
+    category: plumbing
+    summary: "Needed when a check valve or backflow device closes the water system; size it to the heater."
+    search: "thermal expansion tank"
+  - id: frost_free_hose_bib
+    name: "Frost-free outdoor faucet"
+    category: plumbing
+    summary: "Slope it down to the outside so it drains, and take the hose off before frost."
+    search: "frost free outdoor faucet"
+  - id: washer_outlet_box
+    name: "Washing machine outlet box"
+    category: plumbing
+    summary: "Keeps the valves and drain together in the wall; quarter-turn valves close fast in a leak."
+    search: "washing machine outlet box"
+  - id: laundry_sink
+    name: "Laundry sink"
+    category: plumbing
+    summary: "Free-standing tubs are the quickest to install next to the washer drain."
+    search: "laundry tub sink"
+  - id: bathtub
+    name: "Bathtub"
+    category: plumbing
+    summary: "Check the drain side, left or right, against your plumbing before ordering."
+    search: "alcove bathtub"
+  - id: shower_base
+    name: "Shower base"
+    category: plumbing
+    summary: "Its drain position must match the drain under the floor."
+    search: "shower base"
+  - id: grab_bar
+    name: "Grab bar"
+    category: hardware
+    summary: "Screw it into blocking or studs, never only into drywall anchors."
+    search: "bathroom grab bar"
+  - id: air_admittance_valve
+    name: "Air admittance valve"
+    category: plumbing
+    summary: "Only where the plumbing code accepts one, and it must stay reachable."
+    search: "air admittance valve"
+  - id: cleanout_plug
+    name: "Cleanout plug"
+    category: plumbing
+    summary: "Leave every cleanout reachable; do not close it in behind a finished wall."
+    search: "ABS cleanout plug"
+  - id: circuit_breaker
+    name: "Circuit breaker"
+    category: electrical
+    summary: "Only the breaker types listed on the panel's label fit it; work in the panel is for an electrician."
+    search: "circuit breaker"
+  - id: afci_breaker
+    name: "Arc-fault breaker (AFCI)"
+    category: electrical
+    summary: "Protects bedroom and living area circuits from arcing in damaged wire."
+    search: "arc fault breaker AFCI"
+  - id: dimmer_switch
+    name: "Dimmer switch"
+    category: electrical
+    summary: "Check it is rated for LED and that the bulbs are marked dimmable."
+    search: "LED dimmer switch"
+  - id: recessed_light
+    name: "LED recessed light"
+    category: lighting
+    summary: "Under an insulated ceiling use an IC-rated, airtight model."
+    search: "LED recessed light IC rated"
+  - id: under_cabinet_light
+    name: "Under-cabinet light"
+    category: lighting
+    summary: "Plan where its wire or plug comes out before the backsplash goes up."
+    search: "under cabinet LED light"
+  - id: ev_charger
+    name: "Level 2 EV charger"
+    category: electrical
+    summary: "Needs its own circuit installed by an electrician; check the grant before buying."
+    search: "level 2 EV charger"
+  - id: weatherproof_box
+    name: "Weatherproof box and in-use cover"
+    category: electrical
+    summary: "An in-use cover stays closed while something is plugged in outside."
+    search: "weatherproof outlet box in use cover"
+  - id: wire_connector
+    name: "Wire connectors"
+    category: electrical
+    summary: "Pick the size from the package chart by the number and gauge of wires."
+    search: "wire connectors"
+  - id: pvc_conduit
+    name: "PVC electrical conduit"
+    category: electrical
+    measure: length
+    summary: "For wire outdoors or underground; use the fittings and cement made for conduit."
+    search: "PVC electrical conduit"
+  - id: surge_protector
+    name: "Whole-house surge protector"
+    category: electrical
+    summary: "Mounts at the panel, so an electrician installs it."
+    search: "whole house surge protector"
+  - id: cold_climate_heat_pump
+    name: "Cold-climate heat pump"
+    category: heating
+    summary: "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it."
+    search: "cold climate heat pump"
+  - id: heat_pump_stand
+    name: "Heat pump stand or wall bracket"
+    category: heating
+    summary: "Lift the outdoor unit above the snow so it can defrost and drain."
+    search: "heat pump wall bracket stand"
+  - id: refrigerant_line_set
+    name: "Refrigerant line set"
+    category: heating
+    measure: length
+    summary: "Its size and length come from the heat pump's manual; only a licensed technician charges it."
+    search: "mini split line set"
+  - id: electric_furnace
+    name: "Electric furnace"
+    category: heating
+    summary: "Often paired with a heat pump coil; check the breaker size it needs at the panel."
+    search: "electric furnace"
+  - id: hrv
+    name: "Heat recovery ventilator (HRV)"
+    category: ventilation
+    summary: "Have its airflows balanced after installation, and give it a drain."
+    search: "heat recovery ventilator HRV"
+  - id: furnace_filter
+    name: "Furnace and air handler filter"
+    category: ventilation
+    summary: "Match the exact size printed on the old filter and check it every few months."
+    search: "furnace filter"
+  - id: supply_register
+    name: "Supply register"
+    category: ventilation
+    summary: "Measure the duct opening, not the old register's face."
+    search: "floor register"
+  - id: return_grille
+    name: "Return air grille"
+    category: ventilation
+    summary: "Never block returns with furniture; the system needs the air back."
+    search: "return air grille"
+  - id: sheet_metal_duct
+    name: "Sheet metal duct"
+    category: ventilation
+    measure: length
+    summary: "Seal every joint with mastic, and insulate it where it runs through cold space."
+    search: "galvanized duct pipe"
+  - id: duct_mastic
+    name: "Duct mastic"
+    category: ventilation
+    summary: "Seals duct joints for good; cloth duct tape dries out and lets go."
+    search: "duct mastic sealant"
+  - id: dryer_vent
+    name: "Dryer vent duct"
+    category: ventilation
+    measure: length
+    summary: "Use rigid or semi-rigid metal, never plastic or foil accordion duct."
+    search: "rigid dryer vent duct"
+  - id: condensate_pump
+    name: "Condensate pump"
+    category: heating
+    summary: "Needed where the heat pump or HRV drain cannot flow down to a floor drain."
+    search: "condensate pump"
+  - id: patio_door
+    name: "Sliding patio door"
+    category: door
+    summary: "Measure the rough opening and order the same flashing details as a window."
+    search: "sliding patio door"
+  - id: storm_door
+    name: "Storm door"
+    category: door
+    summary: "Check the hinge side and that the frame is square before ordering."
+    search: "storm door"
+  - id: garage_door
+    name: "Garage door"
+    category: door
+    summary: "The springs hold great force: leave spring work to a technician."
+    search: "garage door"
+  - id: basement_window
+    name: "Basement window"
+    category: window
+    summary: "A bedroom window must stay big enough to escape; check before choosing a smaller one."
+    search: "basement window"
+  - id: window_well
+    name: "Window well"
+    category: drainage
+    summary: "Drain its bottom to the weeping tile or gravel, and keep it clear of snow."
+    search: "window well"
+  - id: deadbolt
+    name: "Deadbolt"
+    category: hardware
+    summary: "Check the door's thickness and backset; long screws in the strike plate reach the stud."
+    search: "deadbolt lock"
+  - id: door_hinge
+    name: "Door hinges"
+    category: hardware
+    summary: "Match the size and corner shape of the old hinge, round or square."
+    search: "door hinges"
+  - id: closet_door
+    name: "Closet door"
+    category: door
+    summary: "Bifold or sliding: measure the finished opening, not the old door."
+    search: "bifold closet door"
+  - id: crown_moulding
+    name: "Crown moulding"
+    category: trim
+    measure: length
+    summary: "Inside corners are coped, not mitred, for a joint that stays closed."
+    search: "crown moulding"
+  - id: window_casing
+    name: "Window casing"
+    category: trim
+    measure: length
+    summary: "Match the profile of the door casing for a room that looks finished."
+    search: "window casing"
+  - id: stair_tread
+    name: "Stair tread"
+    category: stairs
+    summary: "Every step must be the same height: measure all of them before ordering."
+    search: "stair tread"
+  - id: stair_stringer
+    name: "Stair stringer"
+    category: stairs
+    summary: "Cut from the measured total rise so every step comes out equal."
+    search: "stair stringer"
+  - id: handrail
+    name: "Handrail"
+    category: stairs
+    measure: length
+    summary: "Fix its brackets into studs or blocking, at a height you can grip along the whole stair."
+    search: "stair handrail"
+  - id: baluster
+    name: "Balusters"
+    category: stairs
+    summary: "Space them so a small child's head cannot pass between them."
+    search: "stair baluster spindle"
+  - id: composite_decking
+    name: "Composite deck boards"
+    category: decking
+    measure: length
+    summary: "Use the maker's fasteners and the joist spacing it gives."
+    search: "composite deck boards"
+  - id: ledger_flashing
+    name: "Deck ledger flashing"
+    category: decking
+    measure: length
+    summary: "Keeps water from getting behind the ledger board into the house wall."
+    search: "deck ledger flashing"
+  - id: post_base
+    name: "Post base"
+    category: hardware
+    summary: "Holds the post off the concrete so its end does not rot."
+    search: "deck post base"
+  - id: fence_panel
+    name: "Fence panels and posts"
+    category: landscaping
+    measure: length
+    summary: "Check the city's height limits and where your lot line is before setting posts."
+    search: "wood fence panel"
+  - id: interlocking_paver
+    name: "Interlocking pavers"
+    category: landscaping
+    summary: "Most of the work is the compacted stone base under them."
+    search: "interlocking paver"
+  - id: crushed_stone
+    name: "Crushed stone"
+    category: landscaping
+    summary: "0-3/4 compacts into a base; clean 3/4 stone drains around pipes."
+    search: "crushed stone 0-3/4"
+  - id: polymeric_sand
+    name: "Polymeric sand"
+    category: landscaping
+    summary: "Sweep it into dry joints, then wet it as the bag says so it sets."
+    search: "polymeric sand"
+  - id: landscape_fabric
+    name: "Landscape fabric"
+    category: landscaping
+    summary: "Separates soil from stone so the base does not sink."
+    search: "landscape fabric"
+  - id: retaining_wall_block
+    name: "Retaining wall blocks"
+    category: landscaping
+    summary: "Walls taller than the maker's limit need an engineer and geogrid."
+    search: "retaining wall block"
+  - id: landscape_edging
+    name: "Landscape edging"
+    category: landscaping
+    measure: length
+    summary: "Holds pavers and beds in place; stake it below frost heave."
+    search: "landscape edging"
+  - id: respirator
+    name: "Respirator"
+    category: safety
+    summary: "P100 filters for dust and insulation; add organic-vapour cartridges for solvents and spray foam."
+    search: "half mask respirator P100"
+  - id: safety_glasses
+    name: "Safety glasses"
+    category: safety
+    summary: "Wear them for every cut, drill and overhead job."
+    search: "safety glasses"
+  - id: lead_test_kit
+    name: "Lead paint test kit"
+    category: safety
+    summary: "Paint in houses built before 1990 may hold lead; test before sanding or scraping."
+    search: "lead paint test kit"
+  - id: radon_test_kit
+    name: "Radon test kit"
+    category: safety
+    summary: "A long test of at least three months, over the cold season, gives the useful reading."
+    search: "radon test kit"
+  - id: fire_extinguisher
+    name: "Fire extinguisher"
+    category: safety
+    summary: "An ABC extinguisher near the kitchen exit, not over the stove."
+    search: "ABC fire extinguisher"

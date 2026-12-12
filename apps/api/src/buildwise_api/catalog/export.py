@@ -476,7 +476,25 @@ def snapshot(data_dir: Path) -> Json:
                 raise ValueError(f"item {item_id!r} must name slot {item_product.slot!r}")
 
     areas = schema.load_areas(data_dir)
-    known_sources = {r.id for r in areas.references} | documents.keys()
+    pairings = schema.load_pairings(data_dir)
+    shared_refs = {r.id for r in areas.references} & {r.id for r in pairings.references}
+    if shared_refs:
+        raise ValueError(f"references named in both areas and pairings: {sorted(shared_refs)}")
+    known_sources = {r.id for r in [*areas.references, *pairings.references]} | documents.keys()
+    for pairing in pairings.pairings:
+        for item_id in pairing.items:
+            if item_id not in known_items:
+                raise ValueError(f"pairing {pairing.id!r} names unknown item {item_id!r}")
+        for source_id in pairing.sources:
+            if source_id not in known_sources:
+                raise ValueError(f"pairing {pairing.id!r} cites unknown source {source_id!r}")
+    for sub in pairings.substitutes:
+        for item_id in (sub.item, sub.instead):
+            if item_id not in known_items:
+                raise ValueError(f"substitute names unknown item {item_id!r}")
+        for source_id in sub.sources:
+            if source_id not in known_sources:
+                raise ValueError(f"substitute {sub.item!r} cites unknown source {source_id!r}")
     for area in areas.areas:
         for fact in area.facts:
             for source_id in fact.sources:
@@ -559,8 +577,29 @@ def snapshot(data_dir: Path) -> Json:
                 "url": str(r.url),
                 "retrievedOn": r.retrieved_on.isoformat(),
             }
-            for r in areas.references
+            for r in [*areas.references, *pairings.references]
         },
+        "pairings": [
+            {
+                "id": p.id,
+                "kind": p.kind,
+                "items": list(p.items),
+                "text": p.text,
+                "sources": list(p.sources),
+                "status": p.status.value,
+            }
+            for p in pairings.pairings
+        ],
+        "substitutes": [
+            {
+                "item": s.item,
+                "instead": s.instead,
+                "when": s.when,
+                "sources": list(s.sources),
+                "status": s.status.value,
+            }
+            for s in pairings.substitutes
+        ],
         "areas": [_area(a) for a in areas.areas],
         "requirements": [_requirement(r) for r in requirements.requirements],
         "buildups": [_buildup(b) for b in buildups.buildups],
@@ -651,6 +690,10 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
             add(_dict(fact)["text"])
     for requirement in _list(snap["requirements"]):
         add(_dict(requirement)["text"])
+    for pairing in _list(snap["pairings"]):
+        add(_dict(pairing)["text"])
+    for sub in _list(snap["substitutes"]):
+        add(_dict(sub)["when"])
     for scenario in _list(snap["scenarios"]):
         add(_dict(scenario)["title"])
         for case in _list(_dict(scenario)["cases"]):
