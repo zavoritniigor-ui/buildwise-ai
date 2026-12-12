@@ -55,6 +55,13 @@
 # Polyblend Plus sanded grout, TDS page 9: a 25 lb (11.34 kg) bag grouts
 # 32.3 m² of 12 x 12 in tile with 1/8 in joints -> 0.36 kg per m². Durock screws are spaced 200 mm on walls and
 # floors (chapter 4, page 3); the handbook gives no count, so it is an estimate.
+# The same Polyblend Plus table grouts 8.9 m² of 2 x 2 in mosaic with 1/8 in
+# joints per 11.34 kg bag -> 1.27 kg per m².
+# LePage PL Premium, TDS page 1: a 6 mm bead (the least its subfloor
+# instructions on page 3 allow) runs about 9.3 m from a 295 ml tube; joists
+# 400 mm apart take 2.5 m of bead per m², so 2.5 / 9.3 = 0.27 tubes per m².
+# GE Advanced Silicone 2 Kitchen & Bath, TDS page 2: a 5 mm bead runs about
+# 15.5 m from a 298 ml tube -> 0.065 tubes per metre of joint.
 
 buildups:
   - id: dry-floor-wood
@@ -74,13 +81,17 @@ buildups:
           basis: geometry
           search: plywood subfloor 5/8 tongue and groove
       - role: substrate
-        label: Subfloor adhesive, a bead on every joist
+        label: Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m
+        material: LePage PL Premium
         quantity:
           per: area
-          amount: 0.2
+          amount: 0.27
           unit: pcs
-          basis: estimate
-          search: subfloor adhesive
+          basis: manufacturer
+          source:
+            document: pl-premium-tds
+            page: 1
+          search: LePage PL Premium construction adhesive
       - role: substrate
         label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
         quantity:
@@ -144,13 +155,17 @@ buildups:
           basis: geometry
           search: plywood subfloor 5/8 tongue and groove
       - role: substrate
-        label: Subfloor adhesive, a bead on every joist
+        label: Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m
+        material: LePage PL Premium
         quantity:
           per: area
-          amount: 0.2
+          amount: 0.27
           unit: pcs
-          basis: estimate
-          search: subfloor adhesive
+          basis: manufacturer
+          source:
+            document: pl-premium-tds
+            page: 1
+          search: LePage PL Premium construction adhesive
       - role: substrate
         label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
         quantity:
@@ -227,13 +242,17 @@ buildups:
         material: Custom Building Products Polyblend Plus Sanded Grout
         slot: tile-grout
       - role: finish
-        label: Silicone sealant in the movement joint at the walls, one tube for about 8 m
+        label: Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m
+        material: GE Advanced Silicone 2 Kitchen & Bath
         quantity:
           per: perimeter
-          amount: 0.12
+          amount: 0.065
           unit: pcs
-          basis: estimate
-          search: 100% silicone sealant
+          basis: manufacturer
+          source:
+            document: ge-silicone-2-kb-tds
+            page: 2
+          search: GE Silicone 2 kitchen bath
       - role: finish
         label: Tile edge profile at the doorway
         quantity:
@@ -259,13 +278,17 @@ buildups:
           basis: geometry
           search: plywood subfloor 5/8 tongue and groove
       - role: substrate
-        label: Subfloor adhesive, a bead on every joist
+        label: Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m
+        material: LePage PL Premium
         quantity:
           per: area
-          amount: 0.2
+          amount: 0.27
           unit: pcs
-          basis: estimate
-          search: subfloor adhesive
+          basis: manufacturer
+          source:
+            document: pl-premium-tds
+            page: 1
+          search: LePage PL Premium construction adhesive
       - role: substrate
         label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
         quantity:
@@ -351,13 +374,17 @@ buildups:
         material: Custom Building Products Polyblend Plus Sanded Grout
         slot: tile-grout
       - role: finish
-        label: Silicone sealant in the movement joint at the walls, one tube for about 8 m
+        label: Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m
+        material: GE Advanced Silicone 2 Kitchen & Bath
         quantity:
           per: perimeter
-          amount: 0.12
+          amount: 0.065
           unit: pcs
-          basis: estimate
-          search: 100% silicone sealant
+          basis: manufacturer
+          source:
+            document: ge-silicone-2-kb-tds
+            page: 2
+          search: GE Silicone 2 kitchen bath
       - role: finish
         label: Tile edge profile at the doorway
         quantity:
@@ -383,13 +410,17 @@ buildups:
           basis: geometry
           search: plywood subfloor 3/4 tongue and groove
       - role: substrate
-        label: Subfloor adhesive, a bead on every joist
+        label: Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m
+        material: LePage PL Premium
         quantity:
           per: area
-          amount: 0.2
+          amount: 0.27
           unit: pcs
-          basis: estimate
-          search: subfloor adhesive
+          basis: manufacturer
+          source:
+            document: pl-premium-tds
+            page: 1
+          search: LePage PL Premium construction adhesive
       - role: substrate
         label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
         quantity:
@@ -523,13 +554,17 @@ buildups:
         material: Custom Building Products Polyblend Plus Sanded Grout
         slot: tile-grout
       - role: finish
-        label: Silicone sealant in the movement joint at the walls, one tube for about 8 m
+        label: Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m
+        material: GE Advanced Silicone 2 Kitchen & Bath
         quantity:
           per: perimeter
-          amount: 0.12
+          amount: 0.065
           unit: pcs
-          basis: estimate
-          search: 100% silicone sealant
+          basis: manufacturer
+          source:
+            document: ge-silicone-2-kb-tds
+            page: 2
+          search: GE Silicone 2 kitchen bath
       - role: finish
         label: Tile edge profile at the doorway
         quantity:
@@ -589,13 +624,16 @@ buildups:
           basis: geometry
           search: porcelain mosaic tile
       - role: grout
-        label: Grout
+        label: Sanded grout, for 2 x 2 in mosaic with 1/8 in joints
+        material: Custom Building Products Polyblend Plus Sanded Grout
         quantity:
           per: area
-          amount: 1
+          amount: 1.27
           unit: kg
-          basis: estimate
-          search: sanded grout
+          basis: manufacturer
+          source: *id001
+          package: *id002
+          search: Polyblend Plus sanded grout
   - id: painted-wall
     title: Painted wall
     summary: A standard dry-room wall of gypsum board on studs, taped, finished and painted.
@@ -846,13 +884,17 @@ buildups:
           basis: geometry
           search: plywood subfloor 5/8 tongue and groove
       - role: substrate
-        label: Subfloor adhesive, a bead on every joist
+        label: Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m
+        material: LePage PL Premium
         quantity:
           per: area
-          amount: 0.2
+          amount: 0.27
           unit: pcs
-          basis: estimate
-          search: subfloor adhesive
+          basis: manufacturer
+          source:
+            document: pl-premium-tds
+            page: 1
+          search: LePage PL Premium construction adhesive
       - role: substrate
         label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
         quantity:
@@ -962,13 +1004,17 @@ buildups:
         material: Custom Building Products Polyblend Plus Sanded Grout
         slot: tile-grout
       - role: finish
-        label: Silicone sealant in the movement joint at the walls, one tube for about 8 m
+        label: Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m
+        material: GE Advanced Silicone 2 Kitchen & Bath
         quantity:
           per: perimeter
-          amount: 0.12
+          amount: 0.065
           unit: pcs
-          basis: estimate
-          search: 100% silicone sealant
+          basis: manufacturer
+          source:
+            document: ge-silicone-2-kb-tds
+            page: 2
+          search: GE Silicone 2 kitchen bath
       - role: finish
         label: Tile edge profile at the doorway
         quantity:

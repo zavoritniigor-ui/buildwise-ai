@@ -60,6 +60,11 @@
       "url": "https://www.custombuildingproducts.com/wp-content/uploads/Polyblend-Plus-TDS-8-14-26.pdf",
       "version": "8-14-26"
     },
+    "ge-silicone-2-kb-tds": {
+      "title": "GE Advanced Silicone 2 Kitchen & Bath Sealant, Technical Data Sheet",
+      "url": "https://gesealants.ca/wp-content/uploads/2020/06/TD-GE-Advanced-KB-Silicone-2-2025.08.15-EN.pdf",
+      "version": "Revision August 15, 2025"
+    },
     "ipex-plumbing-catalogue-ca": {
       "title": "IPEX Plumbing and Mechanical Product Catalogue (Canada)",
       "url": "https://ipexna.com/wp-content/uploads/2026/09/catalogue-caen-ipex-mechanical-systems.pdf",
@@ -74,6 +79,11 @@
       "title": "253 Gold Data Sheet (DS-296)",
       "url": "https://cdnmdm.laticrete.com/ProductAssets/Product%20Documents/ds-296-la-en.pdf",
       "version": "DS-296-0120"
+    },
+    "pl-premium-tds": {
+      "title": "LePage PL Premium Construction Adhesive, Technical Data Sheet",
+      "url": "https://datasheets.tdx.henkel.com/LEPAGE-PL-Premium-en_CA.pdf",
+      "version": "Ref. 379047, revised 06/24/2024"
     },
     "mapei-ultraflex-2-tds": {
       "title": "Ultraflex 2 Technical Data Sheet",
@@ -10258,14 +10268,19 @@
         },
         {
           "role": "substrate",
-          "label": "Subfloor adhesive, a bead on every joist",
+          "label": "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m",
+          "material": "LePage PL Premium",
           "quantity": {
             "per": "area",
-            "amount": 0.2,
+            "amount": 0.27,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "subfloor adhesive"
+            "basis": "manufacturer",
+            "search": "LePage PL Premium construction adhesive",
+            "source": {
+              "document": "pl-premium-tds",
+              "page": 1
+            }
           }
         },
         {
@@ -10358,14 +10373,19 @@
         },
         {
           "role": "substrate",
-          "label": "Subfloor adhesive, a bead on every joist",
+          "label": "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m",
+          "material": "LePage PL Premium",
           "quantity": {
             "per": "area",
-            "amount": 0.2,
+            "amount": 0.27,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "subfloor adhesive"
+            "basis": "manufacturer",
+            "search": "LePage PL Premium construction adhesive",
+            "source": {
+              "document": "pl-premium-tds",
+              "page": 1
+            }
           }
         },
         {
@@ -10474,14 +10494,19 @@
         },
         {
           "role": "finish",
-          "label": "Silicone sealant in the movement joint at the walls, one tube for about 8 m",
+          "label": "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m",
+          "material": "GE Advanced Silicone 2 Kitchen & Bath",
           "quantity": {
             "per": "perimeter",
-            "amount": 0.12,
+            "amount": 0.065,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "100% silicone sealant"
+            "basis": "manufacturer",
+            "search": "GE Silicone 2 kitchen bath",
+            "source": {
+              "document": "ge-silicone-2-kb-tds",
+              "page": 2
+            }
           }
         },
         {
@@ -10522,14 +10547,19 @@
         },
         {
           "role": "substrate",
-          "label": "Subfloor adhesive, a bead on every joist",
+          "label": "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m",
+          "material": "LePage PL Premium",
           "quantity": {
             "per": "area",
-            "amount": 0.2,
+            "amount": 0.27,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "subfloor adhesive"
+            "basis": "manufacturer",
+            "search": "LePage PL Premium construction adhesive",
+            "source": {
+              "document": "pl-premium-tds",
+              "page": 1
+            }
           }
         },
         {
@@ -10655,14 +10685,19 @@
         },
         {
           "role": "finish",
-          "label": "Silicone sealant in the movement joint at the walls, one tube for about 8 m",
+          "label": "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m",
+          "material": "GE Advanced Silicone 2 Kitchen & Bath",
           "quantity": {
             "per": "perimeter",
-            "amount": 0.12,
+            "amount": 0.065,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "100% silicone sealant"
+            "basis": "manufacturer",
+            "search": "GE Silicone 2 kitchen bath",
+            "source": {
+              "document": "ge-silicone-2-kb-tds",
+              "page": 2
+            }
           }
         },
         {
@@ -10703,14 +10738,19 @@
         },
         {
           "role": "substrate",
-          "label": "Subfloor adhesive, a bead on every joist",
+          "label": "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m",
+          "material": "LePage PL Premium",
           "quantity": {
             "per": "area",
-            "amount": 0.2,
+            "amount": 0.27,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "subfloor adhesive"
+            "basis": "manufacturer",
+            "search": "LePage PL Premium construction adhesive",
+            "source": {
+              "document": "pl-premium-tds",
+              "page": 1
+            }
           }
         },
         {
@@ -10900,14 +10940,19 @@
         },
         {
           "role": "finish",
-          "label": "Silicone sealant in the movement joint at the walls, one tube for about 8 m",
+          "label": "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m",
+          "material": "GE Advanced Silicone 2 Kitchen & Bath",
           "quantity": {
             "per": "perimeter",
-            "amount": 0.12,
+            "amount": 0.065,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "100% silicone sealant"
+            "basis": "manufacturer",
+            "search": "GE Silicone 2 kitchen bath",
+            "source": {
+              "document": "ge-silicone-2-kb-tds",
+              "page": 2
+            }
           }
         },
         {
@@ -10997,14 +11042,23 @@
         },
         {
           "role": "grout",
-          "label": "Grout",
+          "label": "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints",
+          "material": "Custom Building Products Polyblend Plus Sanded Grout",
           "quantity": {
             "per": "area",
-            "amount": 1,
+            "amount": 1.27,
             "unit": "kg",
             "waste": 0,
-            "basis": "estimate",
-            "search": "sanded grout"
+            "basis": "manufacturer",
+            "search": "Polyblend Plus sanded grout",
+            "source": {
+              "document": "polyblend-plus-tds",
+              "page": 9
+            },
+            "package": {
+              "size": 11.34,
+              "kind": "bag"
+            }
           }
         }
       ]
@@ -11365,14 +11419,19 @@
         },
         {
           "role": "substrate",
-          "label": "Subfloor adhesive, a bead on every joist",
+          "label": "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m",
+          "material": "LePage PL Premium",
           "quantity": {
             "per": "area",
-            "amount": 0.2,
+            "amount": 0.27,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "subfloor adhesive"
+            "basis": "manufacturer",
+            "search": "LePage PL Premium construction adhesive",
+            "source": {
+              "document": "pl-premium-tds",
+              "page": 1
+            }
           }
         },
         {
@@ -11535,14 +11594,19 @@
         },
         {
           "role": "finish",
-          "label": "Silicone sealant in the movement joint at the walls, one tube for about 8 m",
+          "label": "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m",
+          "material": "GE Advanced Silicone 2 Kitchen & Bath",
           "quantity": {
             "per": "perimeter",
-            "amount": 0.12,
+            "amount": 0.065,
             "unit": "pcs",
             "waste": 0,
-            "basis": "estimate",
-            "search": "100% silicone sealant"
+            "basis": "manufacturer",
+            "search": "GE Silicone 2 kitchen bath",
+            "source": {
+              "document": "ge-silicone-2-kb-tds",
+              "page": 2
+            }
           }
         },
         {
@@ -16502,6 +16566,7 @@
       "Fully embedded in thin-set mortar on an existing wall": "Повністю вклеєна в клейовий розчин на наявній стіні",
       "Furnace and air handler filter": "Фільтр для повітряної системи",
       "Furring strip": "Рейка обрешітки",
+      "GE Advanced Silicone 2 Kitchen & Bath": "GE Advanced Silicone 2 Kitchen & Bath",
       "GFCI receptacle": "Розетка з захистом від витоку (GFCI)",
       "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs.": "Оцинковані й досить довгі, щоб пройти крізь настил; на упаковці черепиці написано, скільки їх треба на кожну плитку.",
       "Galvanized nails for treated or outdoor wood; plain nails rust there.": "Для обробленої чи зовнішньої деревини беріть оцинковані; звичайні там іржавіють.",
@@ -16515,7 +16580,6 @@
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Кладеться під кожну дерев'яну обв'язку на бетоні, щоб волога й повітря не проходили через стик.",
       "Good for basement partitions that must not rot; it takes fine-thread screws.": "Добре для перегородок у підвалі, що не мають гнити; кріплять шурупами з дрібною різьбою.",
       "Grab bar": "Поручень для ванної",
-      "Grout": "Затирка",
       "Grout sealer": "Просочення для затирки",
       "Guard and railing kit": "Набір огорожі й поручня",
       "Guard and railing where the code asks for one": "Огорожа й поручні там, де їх вимагають норми",
@@ -16651,6 +16715,7 @@
       "Lay it over ice and water membrane where two roof slopes meet.": "Кладуть поверх мембрани від льоду й води там, де сходяться два схили даху.",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Укладіть або видуйте утеплювач рівним шаром, із мітками товщини для перевірки.",
       "Lay the underlayment, joints taped.": "Покладіть підкладку, проклеївши стики.",
+      "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Тест на свинець у фарбі",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Лишай зазор між дошками, щоб стікала вода, і кріпи їх шурупами для зовнішніх робіт.",
       "Leave every cleanout reachable; do not close it in behind a finished wall.": "Кожна ревізія має лишатися доступною; не зашивайте її за оздобленою стіною.",
@@ -16978,6 +17043,7 @@
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Суми Rénoclimat: стіни підвалу від 250 до 2 500 $, обв'язка (rim joists) від 200 до 250 $ (утеплити щонайменше 80% її довжини).",
       "Safety glasses": "Захисні окуляри",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Затирка з піском, для плитки 30 × 30 см зі швом 3 мм",
+      "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Затирка з піском, для мозаїки 5 × 5 см зі швом 3 мм",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
       "Schluter DITRA or DITRA-PS": "Schluter DITRA або DITRA-PS",
@@ -17052,7 +17118,7 @@
       "Siding starter strip along the bottom of the wall": "Стартова планка облицювання вздовж низу стіни",
       "Siding trims and corners": "Доборні елементи для обшивки",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Подивись уздовж кожної стійки й залиш рівні для стін під гіпсокартон.",
-      "Silicone sealant in the movement joint at the walls, one tube for about 8 m": "Силіконовий герметик у деформаційному шві біля стін, одна туба приблизно на 8 м",
+      "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m": "Силікон у деформаційному шві біля стін, смуга 5 мм, одна туба 298 мл на 15,5 м",
       "Single-hole or widespread: match the holes in the vanity top.": "На один отвір чи розставний: звірте з отворами в стільниці.",
       "Sister a new piece to a soft joist before laying the new board.": "Прикріпіть нову накладку до м'якої балки, перш ніж класти нову дошку.",
       "Size and spacing come from the span tables in the code or the deck plans.": "Переріз і крок беруть із таблиць прольотів у нормах або з креслень тераси.",
@@ -17099,7 +17165,7 @@
       "Storm window": "Додаткова зимова рама",
       "Structural screws": "Конструкційні шурупи",
       "Studs, 2x4, one every 400 mm": "Стійки 2x4, кожні 400 мм",
-      "Subfloor adhesive, a bead on every joist": "Клей для чорнової підлоги, смуга на кожну лагу",
+      "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Клей для чорнової підлоги, смуга 6 мм на кожну лагу, одна туба 295 мл на 9,3 м",
       "Subfloor at least 16 mm.": "Основа щонайменше 16 мм.",
       "Subfloor at least 19 mm.": "Основа щонайменше 19 мм.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Вирівнювання основи, підкладка і покриття підлоги в будь-якій кімнаті.",
@@ -17799,6 +17865,7 @@
       "Fully embedded in thin-set mortar on an existing wall": "Полностью вклеена в плиточный клей на существующей стене",
       "Furnace and air handler filter": "Фильтр для воздушной системы",
       "Furring strip": "Рейка обрешётки",
+      "GE Advanced Silicone 2 Kitchen & Bath": "GE Advanced Silicone 2 Kitchen & Bath",
       "GFCI receptacle": "Розетка с защитой от утечки (GFCI)",
       "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs.": "Оцинкованные и достаточно длинные, чтобы пройти сквозь настил; на упаковке черепицы написано, сколько их нужно на каждую плитку.",
       "Galvanized nails for treated or outdoor wood; plain nails rust there.": "Для обработанной или наружной древесины берите оцинкованные; обычные там ржавеют.",
@@ -17812,7 +17879,6 @@
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Кладётся под каждую деревянную обвязку на бетоне, чтобы влага и воздух не проходили через стык.",
       "Good for basement partitions that must not rot; it takes fine-thread screws.": "Хорош для перегородок в подвале, которые не должны гнить; крепят саморезами с мелкой резьбой.",
       "Grab bar": "Поручень для ванной",
-      "Grout": "Затирка",
       "Grout sealer": "Пропитка для затирки",
       "Guard and railing kit": "Набор ограждения и поручня",
       "Guard and railing where the code asks for one": "Ограждение и поручни там, где их требуют нормы",
@@ -17948,6 +18014,7 @@
       "Lay it over ice and water membrane where two roof slopes meet.": "Кладут поверх мембраны от льда и воды там, где сходятся два ската крыши.",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Уложите или выдуйте утеплитель ровным слоем, с метками толщины для проверки.",
       "Lay the underlayment, joints taped.": "Положите подложку, проклеив стыки.",
+      "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Тест на свинец в краске",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Оставляй зазор между досками, чтобы стекала вода, и крепи их шурупами для наружных работ.",
       "Leave every cleanout reachable; do not close it in behind a finished wall.": "Каждая ревизия должна оставаться доступной; не зашивайте её за отделанной стеной.",
@@ -18275,6 +18342,7 @@
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Суммы Rénoclimat: стены подвала от 250 до 2 500 $, обвязка (rim joists) от 200 до 250 $ (утеплить не меньше 80% её длины).",
       "Safety glasses": "Защитные очки",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Затирка с песком, для плитки 30 × 30 см со швом 3 мм",
+      "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Затирка с песком, для мозаики 5 × 5 см со швом 3 мм",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
       "Schluter DITRA or DITRA-PS": "Schluter DITRA или DITRA-PS",
@@ -18349,7 +18417,7 @@
       "Siding starter strip along the bottom of the wall": "Стартовая планка облицовки вдоль низа стены",
       "Siding trims and corners": "Доборные элементы для обшивки",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Посмотри вдоль каждой стойки и оставь ровные для стен под гипсокартон.",
-      "Silicone sealant in the movement joint at the walls, one tube for about 8 m": "Силиконовый герметик в деформационном шве у стен, один тюбик примерно на 8 м",
+      "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m": "Силикон в деформационном шве у стен, полоса 5 мм, один тюбик 298 мл на 15,5 м",
       "Single-hole or widespread: match the holes in the vanity top.": "На одно отверстие или раздельный: сверьте с отверстиями в столешнице.",
       "Sister a new piece to a soft joist before laying the new board.": "Прикрепите новую накладку к мягкой балке, прежде чем класть новую доску.",
       "Size and spacing come from the span tables in the code or the deck plans.": "Сечение и шаг берут из таблиц пролётов в нормах или из чертежей террасы.",
@@ -18396,7 +18464,7 @@
       "Storm window": "Дополнительная зимняя рама",
       "Structural screws": "Конструкционные саморезы",
       "Studs, 2x4, one every 400 mm": "Стойки 2x4, через каждые 400 мм",
-      "Subfloor adhesive, a bead on every joist": "Клей для черновой подлоги, полоса на каждую лагу",
+      "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Клей для чернового пола, полоса 6 мм на каждую лагу, один тюбик 295 мл на 9,3 м",
       "Subfloor at least 16 mm.": "Основание не менее 16 мм.",
       "Subfloor at least 19 mm.": "Основание не менее 19 мм.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Выравнивание основания, подложка и покрытие пола в любой комнате.",
@@ -19096,6 +19164,7 @@
       "Fully embedded in thin-set mortar on an existing wall": "Entièrement noyé dans le mortier-colle sur un mur existant",
       "Furnace and air handler filter": "Filtre de fournaise",
       "Furring strip": "Fourrure de bois",
+      "GE Advanced Silicone 2 Kitchen & Bath": "GE Advanced Silicone 2 Kitchen & Bath",
       "GFCI receptacle": "Prise DDFT",
       "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs.": "Galvanisés et assez longs pour traverser le platelage; l'emballage des bardeaux indique combien il en faut par bardeau.",
       "Galvanized nails for treated or outdoor wood; plain nails rust there.": "Clous galvanisés pour le bois traité ou extérieur; les clous ordinaires y rouillent.",
@@ -19109,7 +19178,6 @@
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Se pose sous toute lisse de bois posée sur le béton, pour empêcher l'humidité et l'air de passer.",
       "Good for basement partitions that must not rot; it takes fine-thread screws.": "Bon pour les cloisons du sous-sol qui ne doivent pas pourrir; il prend des vis à filet fin.",
       "Grab bar": "Barre d'appui",
-      "Grout": "Coulis",
       "Grout sealer": "Scellant à coulis",
       "Guard and railing kit": "Trousse de garde-corps",
       "Guard and railing where the code asks for one": "Garde-corps et main courante là où le code en exige",
@@ -19245,6 +19313,7 @@
       "Lay it over ice and water membrane where two roof slopes meet.": "Se pose sur la membrane de protection contre la glace là où deux versants se rencontrent.",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Posez ou soufflez l'isolant sur une épaisseur égale, avec des repères de profondeur pour la vérifier.",
       "Lay the underlayment, joints taped.": "Posez la sous-couche, joints rubanés.",
+      "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Trousse de détection du plomb",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Laissez un espace entre les planches pour que l'eau s'écoule, et fixez-les avec des vis pour l'extérieur.",
       "Leave every cleanout reachable; do not close it in behind a finished wall.": "Gardez chaque regard accessible; ne l'enfermez pas derrière un mur fini.",
@@ -19572,6 +19641,7 @@
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Montants Rénoclimat : murs du sous-sol de 250 $ à 2 500 $, solives de rive de 200 $ à 250 $ (au moins 80 % isolées).",
       "Safety glasses": "Lunettes de sécurité",
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Coulis avec sable, pour carreaux de 12 x 12 po et joints de 1/8 po",
+      "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Coulis avec sable, pour mosaïque de 2 x 2 po et joints de 1/8 po",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
       "Schluter DITRA or DITRA-PS": "Schluter DITRA ou DITRA-PS",
@@ -19646,7 +19716,7 @@
       "Siding starter strip along the bottom of the wall": "Bande de départ du revêtement le long du bas du mur",
       "Siding trims and corners": "Moulures et coins de revêtement",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Visez le long de chaque montant et gardez les plus droits pour les murs qui recevront du gypse.",
-      "Silicone sealant in the movement joint at the walls, one tube for about 8 m": "Scellant de silicone dans le joint de mouvement le long des murs, un tube pour environ 8 m",
+      "Silicone in the movement joint at the walls, a 5 mm bead, one 298 ml tube for 15.5 m": "Silicone dans le joint de mouvement le long des murs, cordon de 5 mm, un tube de 298 ml pour 15,5 m",
       "Single-hole or widespread: match the holes in the vanity top.": "Monotrou ou à trois trous : suivez les trous du dessus de meuble.",
       "Sister a new piece to a soft joist before laying the new board.": "Jumelez une pièce neuve à une solive molle avant de poser la nouvelle planche.",
       "Size and spacing come from the span tables in the code or the deck plans.": "La section et l'espacement viennent des tables de portées du code ou des plans de la terrasse.",
@@ -19693,7 +19763,7 @@
       "Storm window": "Contre-fenêtre",
       "Structural screws": "Vis structurales",
       "Studs, 2x4, one every 400 mm": "Montants de 2x4, un aux 400 mm",
-      "Subfloor adhesive, a bead on every joist": "Adhésif à sous-plancher, un cordon sur chaque solive",
+      "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Adhésif à sous-plancher, cordon de 6 mm sur chaque solive, un tube de 295 ml pour 9,3 m",
       "Subfloor at least 16 mm.": "Sous-plancher d'au moins 16 mm.",
       "Subfloor at least 19 mm.": "Sous-plancher d'au moins 19 mm.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Nivellement du sous-plancher, sous-couche et revêtements de sol dans toute pièce.",

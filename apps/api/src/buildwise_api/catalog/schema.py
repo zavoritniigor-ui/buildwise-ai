@@ -27,7 +27,8 @@ class Document(_Strict):
     url: HttpUrl
     version: str
     pages: int = Field(gt=0)
-    sha256: str = Field(pattern=r"^[0-9a-f]{64}$")
+    sha256: str | None = Field(default=None, pattern=r"^[0-9a-f]{64}$")
+    """The downloaded file's checksum; None for a document only read online."""
     retrieved_on: date
 
 

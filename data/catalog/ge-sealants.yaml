@@ -1,0 +1,21 @@
+# GE silicone sealants, from the manufacturer's own Canadian technical data
+# sheet. Cited by page of the PDF.
+#
+# Status: documents only; the build-ups in buildups.yaml cite these pages.
+# The file was read online, not downloaded, so it carries no checksum.
+
+manufacturer:
+  name: GE Sealants
+  brand: GE
+  website: https://gesealants.ca
+
+documents:
+  - id: ge-silicone-2-kb-tds
+    type: tds
+    title: GE Advanced Silicone 2 Kitchen & Bath Sealant, Technical Data Sheet
+    url: https://gesealants.ca/wp-content/uploads/2020/06/TD-GE-Advanced-KB-Silicone-2-2025.08.15-EN.pdf
+    version: Revision August 15, 2025
+    pages: 5
+    retrieved_on: 2026-12-12
+
+categories: []

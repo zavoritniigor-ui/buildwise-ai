@@ -1,0 +1,21 @@
+# LePage construction adhesives, from the manufacturer's own Canadian technical
+# data sheet. Cited by page of the PDF.
+#
+# Status: documents only; the build-ups in buildups.yaml cite these pages.
+# The file was read online, not downloaded, so it carries no checksum.
+
+manufacturer:
+  name: Henkel Canada Corporation
+  brand: LePage
+  website: https://www.lepage.ca
+
+documents:
+  - id: pl-premium-tds
+    type: tds
+    title: LePage PL Premium Construction Adhesive, Technical Data Sheet
+    url: https://datasheets.tdx.henkel.com/LEPAGE-PL-Premium-en_CA.pdf
+    version: Ref. 379047, revised 06/24/2024
+    pages: 4
+    retrieved_on: 2026-12-12
+
+categories: []
