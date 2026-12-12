@@ -34,6 +34,9 @@ import {
   type Area,
   type FactKind,
   type HouseAge,
+  HOUSE_AGE_KEY,
+  HOUSE_AGES,
+  isHouseAge,
   KNOWLEDGE,
   appliesToHouse,
   areaMaterials,
@@ -73,7 +76,6 @@ function Citations({ sources }: { sources: readonly string[] }) {
     </>
   );
 }
-const AGES: readonly HouseAge[] = ["unknown", "before1960", "from1960", "from1970", "after1990"];
 
 const roomOf = (area: Area): RoomId | undefined =>
   ROOMS.find((room) => room.id === area.module)?.id;
@@ -125,7 +127,7 @@ export function AreasSheet({
 }) {
   const { t, d, language } = useI18n();
   const [chosen, setChosen] = useState<string | null>(null);
-  const [built, setBuilt] = useState<HouseAge>("unknown");
+  const [built, setBuilt] = useSavedState<HouseAge>(HOUSE_AGE_KEY, "unknown", isHouseAge);
   const [query, setQuery] = useState("");
   const [, setCleared] = useState(0);
   const [confirming, setConfirming] = useState(false);
@@ -391,7 +393,7 @@ function AreaDetails({
         <label className="house-age">
           <span>{t.builtWhen}</span>
           <select value={built} onChange={(e) => onBuilt(e.target.value as HouseAge)}>
-            {AGES.map((age) => (
+            {HOUSE_AGES.map((age) => (
               <option key={age} value={age}>
                 {t.houseAges[age]}
               </option>
