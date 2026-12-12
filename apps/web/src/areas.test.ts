@@ -80,8 +80,9 @@ test("every answer picks something, and only its area's own build-ups and items"
     const items = area.materials?.items ?? [];
     for (const answer of area.materials?.choice?.answers ?? []) {
       const picked = answer.items ?? [];
-      expect(answer.buildups.length + picked.length).toBeGreaterThan(0);
-      for (const id of answer.buildups) expect(buildups).toContain(id);
+      const layers = answer.buildups ?? [];
+      expect(layers.length + picked.length).toBeGreaterThan(0);
+      for (const id of layers) expect(buildups).toContain(id);
       for (const id of picked) expect(items).toContain(id);
     }
   }
@@ -136,4 +137,15 @@ test("the outside walls keep only the siding being put up", () => {
   expect(ids(fibre)).toContain("fibre_cement_siding");
   expect(ids(fibre)).toContain("housewrap");
   expect(fittingBuildups(buildups, fibre)).toHaveLength(buildups.length);
+});
+
+test("a door needs no wall build-up, and a window keeps its own", () => {
+  const openings = KNOWLEDGE.areas.find((a) => a.id === "windows-doors");
+  if (!openings) throw new Error("no windows and doors");
+  const { buildups, items } = areaMaterials(openings);
+  const [window, entryDoor] = openings.materials?.choice?.answers ?? [];
+  expect(fittingBuildups(buildups, window).map((b) => b.id)).toEqual(["window-install"]);
+  expect(fittingBuildups(buildups, entryDoor)).toEqual([]);
+  expect(fittingItems(items, entryDoor).map((i) => i.id)).toContain("entry_handleset");
+  expect(fittingItems(items, entryDoor).map((i) => i.id)).not.toContain("window");
 });

@@ -357,6 +357,17 @@ test("what was counted in a part of the house shows in the whole house's list", 
   expect(within(list).getByText("2 pcs")).toBeDefined();
 });
 
+test("an interior door shows its items and no window build-up", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Windows and doors/ }));
+  expect(screen.getByText("Window installed in a wood-frame wall")).toBeDefined();
+  fireEvent.click(screen.getByRole("radio", { name: "An interior door" }));
+  expect(screen.queryByText("Window installed in a wood-frame wall")).toBeNull();
+  expect(screen.getByRole("spinbutton", { name: "How many: Door lever" })).toBeDefined();
+  expect(screen.queryByRole("spinbutton", { name: "How many: Window" })).toBeNull();
+});
+
 test("a search that finds nothing says so", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

@@ -238,8 +238,9 @@ export interface Area {
 /** A question that picks, from an area's build-ups, the ones that fit the job. */
 export interface MaterialChoice {
   question: string;
-  /** each answer keeps the build-ups and items it names; an empty or missing list keeps all */
-  answers: { label: string; buildups: string[]; items?: string[]; note?: string }[];
+  /** each answer keeps the build-ups and items it names; a missing `buildups` or an empty or
+   * missing `items` keeps them all, and `buildups: []` keeps no build-up */
+  answers: { label: string; buildups?: string[]; items?: string[]; note?: string }[];
 }
 
 /** An official web page a fact was read from. */
@@ -481,9 +482,10 @@ export function requirementsFor(area: string, knowledge: Knowledge = KNOWLEDGE):
 }
 
 /** The build-ups that fit an answer to the area's question, or all of them before any answer. */
-export function fittingBuildups(buildups: readonly Buildup[], answer?: { buildups: string[] }) {
-  if (!answer || answer.buildups.length === 0) return [...buildups];
-  return buildups.filter((b) => answer.buildups.includes(b.id));
+export function fittingBuildups(buildups: readonly Buildup[], answer?: { buildups?: string[] }) {
+  const picked = answer?.buildups;
+  if (picked === undefined) return [...buildups];
+  return buildups.filter((b) => picked.includes(b.id));
 }
 
 /** The items that fit the answer to an area's question; all of them before an answer. */

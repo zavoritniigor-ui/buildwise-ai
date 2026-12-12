@@ -435,6 +435,32 @@ areas:
         - low_expansion_foam
         - head_flashing
         - exterior_sealant
+      choice:
+        question: What are you replacing?
+        answers:
+          - label: A window
+            buildups: [window-install]
+            items:
+              - window
+              - window_sill
+              - window_flashing_tape
+              - shims
+              - low_expansion_foam
+              - head_flashing
+              - exterior_sealant
+          - label: An entry door
+            buildups: []
+            items:
+              - entry_door
+              - entry_handleset
+              - window_flashing_tape
+              - shims
+              - low_expansion_foam
+              - head_flashing
+              - exterior_sealant
+          - label: An interior door
+            buildups: []
+            items: [interior_door, door_lever, door_casing, shims]
     facts:
       - *who-yourself
       - *permit-exterior
@@ -583,6 +609,22 @@ areas:
         - concrete_mix
         - concrete_repair_mortar
         - exterior_light
+      choice:
+        question: What are you building or fixing?
+        answers:
+          - label: A deck
+            buildups: [wood-deck]
+            items:
+              - pressure_treated_lumber
+              - deck_board
+              - deck_screw
+              - joist_hanger
+              - guard_railing
+              - concrete_form_tube
+              - concrete_mix
+          - label: Concrete steps
+            buildups: []
+            items: [concrete_repair_mortar]
     facts:
       - *who-yourself
       - *permit-exterior

@@ -245,7 +245,7 @@ function AreaDetails({
               {answer?.note && <p className="choice-note">{d(answer.note)}</p>}
             </fieldset>
           )}
-          {materials.buildups.length > 0 && (
+          {buildups.length > 0 && (
             <>
               <h3>{t.buildupsTitle}</h3>
               <ul className="area-buildups">
