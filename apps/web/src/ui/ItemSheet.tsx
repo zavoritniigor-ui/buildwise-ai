@@ -2,6 +2,7 @@ import { useI18n } from "../i18n";
 import type { RoomId } from "../house/model";
 import { findItem } from "../knowledge";
 import { StoreLinks } from "../StoreLinks";
+import { ItemPairings } from "./ItemPairings";
 
 /** What a person clicked in the house, as the scene reports it. */
 export interface Selection {
@@ -40,6 +41,7 @@ export function ItemSheet({ selection, onClose }: { selection: Selection; onClos
         <h2>{t.beforeBuying}</h2>
         <p>{d(item.summary)}</p>
       </section>
+      <ItemPairings item={item.id} />
       <section className="purchase" aria-label={t.storesTitle}>
         <h2>{t.storesTitle}</h2>
         <StoreLinks query={item.search} label={t.findIn(name)} />

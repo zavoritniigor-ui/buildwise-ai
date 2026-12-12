@@ -321,6 +321,14 @@ ItemCategory = Literal[
     "concrete",
     "drainage",
     "tile",
+    "drywall",
+    "flooring",
+    "paint",
+    "sealant",
+    "masonry",
+    "stairs",
+    "landscaping",
+    "safety",
 ]
 
 
@@ -583,6 +591,58 @@ class AreaFile(_Strict):
 
 def load_areas(data_dir: Path) -> AreaFile:
     return AreaFile.model_validate(read_yaml(data_dir / "areas.yaml"))
+
+
+type PairingKind = Literal["works-with", "keep-apart", "check"]
+
+
+class Pairing(_Strict):
+    """How some materials behave together: use them together, keep them apart,
+    or combine them only as the text says."""
+
+    id: str = Field(pattern=r"^[a-z][a-z0-9-]*$")
+    kind: PairingKind
+    items: list[str] = Field(min_length=1)
+    text: str
+    sources: list[str] = Field(min_length=1)
+    status: VerificationStatus
+
+
+class Substitute(_Strict):
+    """When `instead` can take the place of `item`."""
+
+    item: str
+    instead: str
+    when: str
+    sources: list[str] = Field(min_length=1)
+    status: VerificationStatus
+
+    @model_validator(mode="after")
+    def _two_items(self) -> Self:
+        if self.item == self.instead:
+            raise ValueError(f"{self.item!r} cannot stand in for itself")
+        return self
+
+
+class PairingFile(_Strict):
+    references: list[Reference] = Field(min_length=1)
+    pairings: list[Pairing] = Field(min_length=1)
+    substitutes: list[Substitute] = []
+
+    @model_validator(mode="after")
+    def _unique(self) -> Self:
+        for name, ids in (
+            ("reference", [r.id for r in self.references]),
+            ("pairing", [p.id for p in self.pairings]),
+            ("substitute", [f"{s.item}->{s.instead}" for s in self.substitutes]),
+        ):
+            if len(ids) != len(set(ids)):
+                raise ValueError(f"duplicate {name} ids")
+        return self
+
+
+def load_pairings(data_dir: Path) -> PairingFile:
+    return PairingFile.model_validate(read_yaml(data_dir / "pairings.yaml"))
 
 
 type CheckKind = Literal["ventilation", "lighting", "plumbing"]

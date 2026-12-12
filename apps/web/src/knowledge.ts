@@ -172,7 +172,15 @@ export type ItemCategory =
   | "decking"
   | "concrete"
   | "drainage"
-  | "tile";
+  | "tile"
+  | "drywall"
+  | "flooring"
+  | "paint"
+  | "sealant"
+  | "masonry"
+  | "stairs"
+  | "landscaping"
+  | "safety";
 
 /** Something in the house a person can click and go and buy (data/items.yaml). */
 export interface Item {
@@ -275,9 +283,34 @@ export interface Requirement {
   table?: { columns: number[]; rows: Record<string, Record<string, number[]>> };
 }
 
+/** How some materials behave together (data/pairings.yaml). */
+export type PairingKind = "works-with" | "keep-apart" | "check";
+
+export interface Pairing {
+  id: string;
+  kind: PairingKind;
+  /** the items the rule is about; it is shown on each */
+  items: string[];
+  text: string;
+  /** reference or document ids */
+  sources: string[];
+  status: Status;
+}
+
+/** When `instead` can take the place of `item` (data/pairings.yaml). */
+export interface Substitute {
+  item: string;
+  instead: string;
+  when: string;
+  sources: string[];
+  status: Status;
+}
+
 export interface Knowledge {
   documents: Record<string, { title: string; url: string; version: string }>;
   references: Record<string, Reference>;
+  pairings: Pairing[];
+  substitutes: Substitute[];
   areas: Area[];
   requirements: Requirement[];
   conditions: Record<string, Condition>;
@@ -333,6 +366,23 @@ export function buildupForSurface(
 /** An item of the house by id, or undefined when the knowledge base lacks it. */
 export function findItem(id: string, knowledge: Knowledge = KNOWLEDGE): Item | undefined {
   return knowledge.items.find((item) => item.id === id);
+}
+
+/** The rules on what an item goes with, keeps apart from, or needs checking with. */
+export function pairingsFor(id: string, knowledge: Knowledge = KNOWLEDGE): Pairing[] {
+  return knowledge.pairings.filter((p) => p.items.includes(id));
+}
+
+/** What can stand in for an item, and when, with the substitute's own item. */
+export function substitutesFor(
+  id: string,
+  knowledge: Knowledge = KNOWLEDGE,
+): { substitute: Substitute; item: Item }[] {
+  return knowledge.substitutes.flatMap((substitute) => {
+    if (substitute.item !== id) return [];
+    const item = findItem(substitute.instead, knowledge);
+    return item ? [{ substitute, item }] : [];
+  });
 }
 
 /** The products that can fill a slot; the first is the default. */
