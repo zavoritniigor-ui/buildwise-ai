@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 298. Checked: 0.
+To check: 299. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -391,6 +391,14 @@ Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/salle-de-presse/les-
 | Fact | Kept in |
 | --- | --- |
 | Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version. | areas.yaml |
+
+## Check a contractor's licence
+
+Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/vous-etes/citoyen/verifier-la-licence-dun-entrepreneur>
+
+| Fact | Kept in |
+| --- | --- |
+| Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute. | areas.yaml |
 
 ## Électricité : mise à jour du Code de construction et du Code de sécurité
 

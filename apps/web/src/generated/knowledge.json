@@ -4713,6 +4713,12 @@
       "publisher": "Gouvernement du Québec",
       "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/chauffage-mazout",
       "retrievedOn": "2026-12-11"
+    },
+    "rbq-check-licence": {
+      "title": "Check a contractor's licence",
+      "publisher": "Régie du bâtiment du Québec",
+      "url": "https://www.rbq.gouv.qc.ca/vous-etes/citoyen/verifier-la-licence-dun-entrepreneur",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -4874,6 +4880,14 @@
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5039,6 +5053,14 @@
             "hq-logisvert"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5164,6 +5186,14 @@
           "text": "In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16.",
           "sources": [
             "sim-carbon-monoxide"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
           ],
           "status": "ai_extracted"
         }
@@ -5371,6 +5401,14 @@
             "mtl-renoplex-amounts"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5531,6 +5569,14 @@
             "renoclimat-air-sealing"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5658,6 +5704,14 @@
           "text": "Rénoclimat pays $400 for sealing air leaks when the blower-door test after the work reaches the air changes per hour target in your evaluation report, $600 when it beats that target by 10% and $800 when it beats it by 20%.",
           "sources": [
             "renoclimat-air-sealing"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
           ],
           "status": "ai_extracted"
         }
@@ -5798,6 +5852,14 @@
             "mtl-renoplex-amounts"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5873,6 +5935,14 @@
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5944,6 +6014,14 @@
           "text": "In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16.",
           "sources": [
             "sim-carbon-monoxide"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
           ],
           "status": "ai_extracted"
         }
@@ -6077,6 +6155,14 @@
           "sources": [
             "mtl-renoplex",
             "mtl-renoplex-amounts"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
           ],
           "status": "ai_extracted"
         }
@@ -6243,6 +6329,14 @@
             "qc-oil-heating"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6350,6 +6444,14 @@
           "sources": [
             "hq-before-you-dig",
             "hq-digging-myths"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "who",
+          "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
+          "sources": [
+            "rbq-check-licence"
           ],
           "status": "ai_extracted"
         }
@@ -10997,6 +11099,7 @@
       "Bathroom vanity": "Тумба для ванної",
       "Bathtub surround": "Стіни навколо ванни",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Перед купівлею виміряйте відстань від готової стіни до центру каналізаційного отвору в підлозі.",
+      "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Перш ніж наймати підрядника, введіть номер його ліцензії в реєстр власників ліцензій RBQ: він показує, чи ліцензія чинна, її категорії й підкатегорії та хто надає підрядникові гарантійну заставу. Найнявши підрядника з ліцензією, ви маєте доступ до фінансової гарантії в разі спору.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Перш ніж копати, навіть вручну під опори тераси, стовпи чи посадки, замовте в Info-Excavation розмітку підземних мереж; запит безкоштовний. Мережі можуть лежати близько до поверхні. Копайте лише в межах розміченої ділянки й не ближче 1,5 м від електроопори чи її розтяжки.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
@@ -11736,6 +11839,7 @@
       "Bathroom vanity": "Тумба для ванной",
       "Bathtub surround": "Стены вокруг ванны",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Перед покупкой измерьте расстояние от готовой стены до центра канализационного отверстия в полу.",
+      "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Прежде чем нанимать подрядчика, введите номер его лицензии в реестр владельцев лицензий RBQ: он показывает, действует ли лицензия, её категории и подкатегории и кто предоставляет подрядчику гарантийный залог. Наняв подрядчика с лицензией, вы получаете доступ к финансовой гарантии в случае спора.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Прежде чем копать, даже вручную под опоры террасы, столбы или посадки, закажите в Info-Excavation разметку подземных сетей; запрос бесплатный. Сети могут лежать близко к поверхности. Копайте только в пределах размеченного участка и не ближе 1,5 м от электроопоры или её растяжки.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
@@ -12475,6 +12579,7 @@
       "Bathroom vanity": "Meuble-lavabo",
       "Bathtub surround": "Pourtour de baignoire",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Avant l'achat, mesurez la distance du mur fini au centre du drain au plancher.",
+      "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Avant d'embaucher un entrepreneur, saisissez son numéro de licence dans le Registre des détenteurs de licence de la RBQ : il indique si la licence est valide, ses catégories et sous-catégories, et qui fournit le cautionnement de l'entrepreneur. Faire affaire avec un entrepreneur titulaire d'une licence vous donne accès à une garantie financière en cas de litige.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Avant de creuser, même à la main pour des pieux de terrasse, des poteaux ou des plantations, demandez à Info-Excavation de localiser les réseaux souterrains; la demande est gratuite. Les réseaux peuvent être près de la surface. Creusez seulement dans la zone marquée, et restez à 1,5 m d'un poteau ou de son hauban.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",

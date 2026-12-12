@@ -372,3 +372,13 @@ test("a fact with an end date stops showing after that day", () => {
   ).toBe(true);
   expect(today(new Date(2026, 11, 1))).toBe("2026-12-01");
 });
+
+test("every part of the house says how to check a contractor's licence", () => {
+  for (const area of KNOWLEDGE.areas) {
+    const check = area.facts.filter((fact) => fact.sources.includes("rbq-check-licence"));
+    expect(
+      check.map((fact) => fact.kind),
+      area.id,
+    ).toEqual(["who"]);
+  }
+});
