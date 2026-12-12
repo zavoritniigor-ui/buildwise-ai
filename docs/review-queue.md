@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 272. Checked: 0.
+To check: 273. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -412,6 +412,14 @@ Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-
 | [15](https://assets.schluter.com/asset/570120892212/document_i2tt9fh4sp2n562jmirhppbv4o/shower-system-installation-handbook.pdf#page=15) | reduced_max_joist_spacing_mm = 406 mm | catalog/schluter-shower-assemblies.yaml, assembly schluter-k-shcr |
 | [15](https://assets.schluter.com/asset/570120892212/document_i2tt9fh4sp2n562jmirhppbv4o/shower-system-installation-handbook.pdf#page=15) | reduced_min_subfloor_thickness_mm = 16 mm | catalog/schluter-shower-assemblies.yaml, assembly schluter-k-shcr |
 | [15](https://assets.schluter.com/asset/570120892212/document_i2tt9fh4sp2n562jmirhppbv4o/shower-system-installation-handbook.pdf#page=15) | reduced_subfloor_countries = CA | catalog/schluter-shower-assemblies.yaml, assembly schluter-k-shcr |
+
+## Protecting yourself from carbon monoxide poisoning (CO)
+
+Service de sécurité incendie de Montréal, <https://sim.montreal.ca/en/protecting-yourself-carbon-monoxide-poisoning-co>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16. | areas.yaml |
 
 ## Smoke alarm FAQs
 
