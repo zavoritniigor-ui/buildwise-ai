@@ -249,3 +249,12 @@ test("rooms with fuel-burning heating say when Montreal asks for a CO alarm", ()
     ]);
   }
 });
+
+test("the basement and plumbing say where Montreal wants check valves against sewer back-up", () => {
+  for (const id of ["basement", "plumbing"]) {
+    const area = KNOWLEDGE.areas.find((a) => a.id === id);
+    const valves = area?.facts.find((fact) => fact.text.includes("11-010"));
+    expect(valves?.kind).toBe("code");
+    expect(valves?.sources).toEqual(["mtl-backflow-valves"]);
+  }
+});
