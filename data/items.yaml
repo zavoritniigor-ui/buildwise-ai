@@ -1425,3 +1425,101 @@ items:
     category: safety
     summary: "An ABC extinguisher near the kitchen exit, not over the stove."
     search: "ABC fire extinguisher"
+  - id: tile_edge_trim
+    name: "Tile edge trim"
+    category: tile
+    measure: length
+    summary: "Pick the trim by the tile's thickness, and set it in the mortar as the tile goes down."
+    search: "tile edge trim profile"
+  - id: tile_leveling_clips
+    name: "Tile levelling clips"
+    category: tile
+    summary: "They keep the edges of large tiles flush while the mortar sets; take them out once it has cured."
+    search: "tile leveling system clips"
+  - id: grout_sealer
+    name: "Grout sealer"
+    category: tile
+    summary: "Cement grout soaks up water and stains; seal it once it has cured, as the grout's maker says."
+    search: "grout sealer"
+  - id: epoxy_grout
+    name: "Epoxy grout"
+    category: tile
+    summary: "It needs no sealer and resists stains, but it sets fast: mix small batches and clean as you go."
+    search: "epoxy grout"
+  - id: tall_pantry_cabinet
+    name: "Tall pantry cabinet"
+    category: cabinetry
+    summary: "Check the ceiling height and the swing of its doors before you order."
+    search: "pantry cabinet"
+  - id: cabinet_filler
+    name: "Cabinet filler strip"
+    category: cabinetry
+    summary: "Fills the gap between a cabinet and a wall that isn't straight; cut it to fit on site."
+    search: "cabinet filler strip"
+  - id: cabinet_hinge
+    name: "Cabinet hinge"
+    category: hardware
+    summary: "Match the hinge to the door's overlay and the cabinet's frame, and buy a soft-close one if you want quiet doors."
+    search: "cabinet hinge soft close"
+  - id: vanity_light
+    name: "Vanity light"
+    category: lighting
+    summary: "Light from both sides or above the mirror; in a bathroom choose one rated for damp locations."
+    search: "bathroom vanity light"
+  - id: pendant_light
+    name: "Pendant light"
+    category: lighting
+    summary: "Over an island or a table, hang it low enough to light the surface but high enough to see past."
+    search: "pendant light"
+  - id: closet_light
+    name: "Closet light"
+    category: lighting
+    summary: "Choose a fully enclosed fixture, kept clear of the shelves and whatever is stored on them."
+    search: "closet light enclosed LED"
+  - id: window_screen
+    name: "Window screen"
+    category: window
+    summary: "Measure the frame's opening, not the glass, and match the screen's frame to the window's make."
+    search: "window screen"
+  - id: storm_window
+    name: "Storm window"
+    category: window
+    summary: "An interior or exterior storm window over an old single-pane window cuts drafts without replacing it."
+    search: "storm window"
+  - id: door_stop_moulding
+    name: "Door stop moulding"
+    category: trim
+    measure: length
+    summary: "The strip the door closes against; set it so the closed door sits evenly along the jamb."
+    search: "door stop moulding"
+  - id: wainscoting_panel
+    name: "Wainscoting panel"
+    category: trim
+    measure: length
+    summary: "Find the studs first, and let the panels acclimatize in the room before you put them up."
+    search: "wainscoting panel"
+  - id: stair_riser
+    name: "Stair riser"
+    category: stairs
+    summary: "Every riser on a stair must be the same height: measure each step before cutting."
+    search: "stair riser"
+  - id: newel_post
+    name: "Newel post"
+    category: stairs
+    summary: "It anchors the handrail at the bottom and the turns, so it must be bolted solidly to the framing."
+    search: "newel post"
+  - id: pressure_reducing_valve
+    name: "Pressure reducing valve"
+    category: plumbing
+    summary: "Fitted after the main shut-off, it lowers high street pressure; check the house pressure with a gauge first."
+    search: "water pressure reducing valve"
+  - id: whole_house_water_filter
+    name: "Whole-house water filter"
+    category: plumbing
+    summary: "Put it after the main shut-off with a bypass, and size it for the house's flow, not just one tap."
+    search: "whole house water filter"
+  - id: cable_staple
+    name: "Cable staple"
+    category: electrical
+    summary: "Use staples sized for the cable, driven so they hold it without crushing its jacket."
+    search: "NMD90 cable staple"

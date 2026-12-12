@@ -37,6 +37,14 @@ def test_treated_wood_warns_about_its_fasteners() -> None:
     assert "hot-dip galvanized" in rule.text
 
 
+def test_insulation_is_kept_off_recessed_lights() -> None:
+    pairings = load_pairings(DATA_DIR).pairings
+    rule = next(p for p in pairings if p.id == "insulation-clear-of-hot-parts")
+    assert rule.kind == "keep-apart"
+    assert {"loose_fill_insulation", "recessed_light"} <= set(rule.items)
+    assert "fire hazard" in rule.text
+
+
 def test_an_item_cannot_stand_in_for_itself() -> None:
     with pytest.raises(ValidationError, match="itself"):
         PairingFile.model_validate(

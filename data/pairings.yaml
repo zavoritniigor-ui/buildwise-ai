@@ -53,6 +53,11 @@ references:
     url: https://www.schluter.com/schluter-us/en_US/faq/shower-system-kerdi-thin-set-mortar-type
     retrieved_on: 2026-12-12
 
+  - id: unilock-polymeric-sand
+    title: "Polymeric sand guide: installation, benefits and pro tips"
+    publisher: Unilock
+    url: https://unilock.com/material-choices/polymeric-sand/
+    retrieved_on: 2026-12-12
 pairings:
   - id: treated-wood-fasteners
     kind: check
@@ -202,6 +207,54 @@ pairings:
       - tile_adhesive
     text: A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.
     sources: [schluter-kerdi-thinset]
+    status: ai_extracted
+  - id: insulation-clear-of-hot-parts
+    kind: keep-apart
+    items:
+      - loose_fill_insulation
+      - fibreglass_batt
+      - mineral_wool_batt
+      - spray_foam_kit
+      - recessed_light
+    text: "Never let insulation touch a chimney, a combustion vent, an exposed recessed light or old knob-and-tube wiring: each is a fire hazard. Mineral fibre, which doesn't burn, may suit the space around a masonry chimney; ask the building inspector."
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: spray-foam-curing
+    kind: check
+    items:
+      - spray_foam_kit
+      - poly_vapour_barrier
+      - respirator
+    text: "Polyurethane foam gives off harmful vapours while it is sprayed or cut, and closed-cell foam needs 24 hours to cure and air out before people move back in. Open-cell foam is an air barrier but not a vapour barrier."
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: seal-still-joints-strip-moving-ones
+    kind: works-with
+    items:
+      - acrylic_caulk
+      - exterior_sealant
+      - weatherstripping
+      - door_sweep
+      - attic_hatch_weatherstrip
+    text: "Caulking, tape and gaskets seal joints that don't move; weatherstripping seals the ones that do, like the edges of doors, opening windows and the attic hatch."
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: exterior-sealant-indoors
+    kind: check
+    items:
+      - exterior_sealant
+      - acrylic_caulk
+      - silicone_sealant
+    text: "A sealant labelled for exterior use only may not suit indoor work, and every sealant needs extra ventilation in the house while it cures."
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: polymeric-sand-dry-pavers
+    kind: check
+    items:
+      - polymeric_sand
+      - interlocking_paver
+    text: "Spread polymeric sand only on a completely dry surface, in clear weather, over a stable base. Fill the joints to about 3 mm (1/8 in) below the pavers' bevel, compact, and sweep the surface clean before wetting it."
+    sources: [unilock-polymeric-sand]
     status: ai_extracted
 
 substitutes:
