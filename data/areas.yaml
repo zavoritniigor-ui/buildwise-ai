@@ -345,8 +345,21 @@ areas:
     summary: Replacing windows and exterior doors, their installation and trim.
     owner: "yes"
     materials:
+      buildups:
+        - window-install
       items:
-        [window, window_sill, entry_door, entry_handleset, interior_door, door_lever, door_casing]
+        - window
+        - window_sill
+        - entry_door
+        - entry_handleset
+        - interior_door
+        - door_lever
+        - door_casing
+        - window_flashing_tape
+        - shims
+        - low_expansion_foam
+        - head_flashing
+        - exterior_sealant
     facts:
       - *who-yourself
       - *permit-exterior

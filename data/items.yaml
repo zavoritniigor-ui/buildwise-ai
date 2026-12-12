@@ -528,6 +528,22 @@ items:
     category: cladding
     summary: "Sheds water over windows and doors; tuck its top under the housewrap above it."
     search: "window head flashing"
+  - id: window_flashing_tape
+    name: "Self-adhered window flashing tape"
+    category: membrane
+    measure: length
+    summary: "Lap it like shingles around the rough opening, sill first, so water runs out and never behind it."
+    search: "window flashing tape"
+  - id: low_expansion_foam
+    name: "Low-expansion window and door foam"
+    category: insulation
+    summary: "Only the low-expansion kind; ordinary foam can bow the frame and jam the sash."
+    search: "window and door foam"
+  - id: shims
+    name: "Shims"
+    category: framing
+    summary: "Composite shims don't rot or swell; set them at the frame's fixing points."
+    search: "shims"
   - id: exterior_sealant
     name: "Exterior sealant"
     category: cladding

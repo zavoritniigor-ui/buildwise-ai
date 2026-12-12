@@ -166,3 +166,9 @@ def test_the_deck_leaves_its_piers_to_the_design() -> None:
     assert piers.role == "structure" and piers.quantity is None
     joists = deck.layers[1]
     assert joists.quantity is not None and joists.quantity.basis == "estimate"
+
+
+def test_a_window_is_flashed_before_it_goes_in() -> None:
+    window = {b.id: b for b in load_buildups(DATA_DIR).buildups}["window-install"]
+    roles = [layer.role for layer in window.layers]
+    assert roles.index("membrane") < roles.index("insulation")
