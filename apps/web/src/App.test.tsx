@@ -749,3 +749,15 @@ test("an area shows where its debris goes", () => {
   const debris = screen.getByRole("heading", { name: "Debris and waste" });
   expect(debris.closest("details")?.textContent).toContain("12 m³");
 });
+
+test("a house from the 1970s hides the lead water line warning but keeps asbestos", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+  expect(screen.queryAllByText(/a magnet won't stick/).length).toBeGreaterThan(0);
+  fireEvent.change(screen.getByRole("combobox", { name: "When was the house built?" }), {
+    target: { value: "from1970" },
+  });
+  expect(screen.queryAllByText(/a magnet won't stick/)).toHaveLength(0);
+  expect(screen.queryAllByText(/^Asbestos may be in/).length).toBeGreaterThan(0);
+});

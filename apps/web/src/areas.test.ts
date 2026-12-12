@@ -39,8 +39,21 @@ test("asbestos warnings hide only for houses built in 1990 or later", () => {
   expect(warning).toBeDefined();
   if (!warning) return;
   expect(appliesToHouse(warning, "unknown")).toBe(true);
-  expect(appliesToHouse(warning, "before1990")).toBe(true);
+  expect(appliesToHouse(warning, "from1970")).toBe(true);
   expect(appliesToHouse(warning, "after1990")).toBe(false);
+});
+
+test("the lead water line warning hides for houses built in 1970 or later", () => {
+  const lead = KNOWLEDGE.areas
+    .flatMap((a) => a.facts)
+    .find((f) => f.sources.includes("mtl-spot-lead-line"));
+  expect(lead).toBeDefined();
+  if (!lead) return;
+  expect(appliesToHouse(lead, "unknown")).toBe(true);
+  expect(appliesToHouse(lead, "before1960")).toBe(true);
+  expect(appliesToHouse(lead, "from1960")).toBe(true);
+  expect(appliesToHouse(lead, "from1970")).toBe(false);
+  expect(appliesToHouse(lead, "after1990")).toBe(false);
 });
 
 test("every area's materials are build-ups and items of the knowledge base", () => {

@@ -449,12 +449,23 @@ export function readOn(sources: readonly string[], knowledge: Knowledge = KNOWLE
   return days.sort()[0];
 }
 
-/** When the house was built, as far as the person knows. */
-export type HouseAge = "unknown" | "before1990" | "after1990";
+/** When the house was built, as far as the person knows: the years where the
+ * hazards of older houses change (lead paint, lead water lines, asbestos). */
+export type HouseAge = "unknown" | "before1960" | "from1960" | "from1970" | "after1990";
+
+/** The first year a house of the given age may have been built. */
+const FIRST_YEAR: Record<Exclude<HouseAge, "unknown">, number> = {
+  before1960: 0,
+  from1960: 1960,
+  from1970: 1970,
+  after1990: 1990,
+};
 
 /** Whether a fact applies to a house of the given age; unknown age shows every fact. */
 export function appliesToHouse(fact: AreaFact, built: HouseAge): boolean {
-  return fact.builtBefore === undefined || built !== "after1990" || fact.builtBefore > 1990;
+  return (
+    fact.builtBefore === undefined || built === "unknown" || FIRST_YEAR[built] < fact.builtBefore
+  );
 }
 
 /** Today as YYYY-MM-DD, in the person's own time zone. */
