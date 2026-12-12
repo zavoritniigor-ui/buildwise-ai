@@ -1,0 +1,242 @@
+# Which materials go together, which to keep apart, and what can stand in
+# for what, with the pages each rule was read from.
+#
+# `pairings` name the items a rule is about; the app shows the rule on each.
+#   kind: works-with  (use them together)
+#         keep-apart  (they must not touch or be combined)
+#         check       (combine them only as the text says)
+# `substitutes` say when `instead` can take the place of `item`.
+#
+# `sources` name references below or documents in data/catalog/. Texts are
+# short summaries in our own words. Rules gathered by an AI stay
+# `ai_extracted` until a person checks them against the source.
+
+references:
+  - id: strongtie-treated-wood
+    title: Pressure-Treated Wood FAQ
+    publisher: Simpson Strong-Tie
+    url: https://www.strongtie.com/products/product-use-information/corrosion-information/pressure-treated-wood-faq
+    retrieved_on: 2026-12-12
+  - id: aga-treated-wood
+    title: Hot-Dip Galvanized Steel in Contact with Treated Wood
+    publisher: American Galvanizers Association
+    url: https://galvanizeit.org/knowledgebase/article/hot-dip-galvanized-steel-in-contact-with-treated-wood
+    retrieved_on: 2026-12-12
+  - id: ppi-pex-installation
+    title: PEX Plumbing Design and Installation Guide, third edition, chapter 9
+    publisher: Plastics Pipe Institute
+    url: https://www.plasticpipe.org/common/Uploaded%20files/Technical/PEX%20Plumbing%20Design%20Installation%20Guide%20Third%20Edition_Ch9.pdf
+    retrieved_on: 2026-12-12
+  - id: canada-keeping-heat
+    title: Keeping the heat in
+    publisher: Government of Canada
+    url: https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html
+    retrieved_on: 2026-12-12
+  - id: sim-dryers
+    title: Household dryers
+    publisher: Service de sécurité incendie de Montréal
+    url: https://sim.montreal.ca/en/household-dryers
+    retrieved_on: 2026-12-12
+  - id: iko-low-slope
+    title: "Technical bulletin TBR55: asphalt shingles on low slopes"
+    publisher: IKO
+    url: https://www.iko.com/na/wp-content/uploads/sites/8/document-library/TBR55AspShLowSlope.pdf
+    retrieved_on: 2026-12-12
+  - id: cgc-moisture-assemblies
+    title: Moisture-resistant assemblies (SA934)
+    publisher: CGC
+    url: https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/moisture-resistant-assemblies-brochure-en-sa934-can.pdf
+    retrieved_on: 2026-12-12
+  - id: schluter-kerdi-thinset
+    title: What type of thin-set mortar should I use when installing KERDI?
+    publisher: Schluter Systems
+    url: https://www.schluter.com/schluter-us/en_US/faq/shower-system-kerdi-thin-set-mortar-type
+    retrieved_on: 2026-12-12
+
+pairings:
+  - id: treated-wood-fasteners
+    kind: check
+    items:
+      - pressure_treated_lumber
+      - deck_screw
+      - framing_nail
+      - joist_hanger
+      - framing_connector
+      - structural_screw
+      - post_base
+    text: Fasteners and connectors in pressure-treated wood must be hot-dip galvanized or stainless steel; electro-galvanized and mechanically galvanized coatings don't count as hot-dip.
+    sources: [strongtie-treated-wood, aga-treated-wood]
+    status: ai_extracted
+  - id: stainless-and-galvanized
+    kind: keep-apart
+    items:
+      - joist_hanger
+      - framing_connector
+      - post_base
+      - deck_screw
+      - structural_screw
+    text: Don't mix stainless steel and galvanized steel. Stainless connectors take stainless fasteners, and the two metals shouldn't touch.
+    sources: [strongtie-treated-wood]
+    status: ai_extracted
+  - id: pex-sunlight
+    kind: check
+    items:
+      - pex_pipe_1_2
+      - pex_pipe_3_4
+      - pex_manifold
+    text: Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.
+    sources: [ppi-pex-installation]
+    status: ai_extracted
+  - id: pex-water-heater
+    kind: keep-apart
+    items:
+      - pex_pipe_1_2
+      - pex_pipe_3_4
+      - water_heater
+    text: Keep PEX at least 15 cm (6 in) from a water heater's flue pipe, and connect it through a metal connector long enough that the PEX never gets hot.
+    sources: [ppi-pex-installation]
+    status: ai_extracted
+  - id: pex-petroleum-sealants
+    kind: keep-apart
+    items:
+      - pex_pipe_1_2
+      - pex_pipe_3_4
+      - fire_stop_sealant
+      - exterior_sealant
+      - roofing_cement
+      - abs_cement
+    text: No petroleum-based caulk or sealant, and no ABS or PVC solvent cement, may touch PEX. Through a fire-rated wall use a fire-stop sealant the PEX maker approves, or a water-based gypsum caulk.
+    sources: [ppi-pex-installation]
+    status: ai_extracted
+  - id: copper-to-pex
+    kind: check
+    items:
+      - copper_pipe
+      - pex_pipe_1_2
+      - pex_pipe_3_4
+    text: Solder the copper transition fitting first and let it cool before joining the PEX; the soldering heat can damage PEX. A push-fit fitting listed to ASSE 1061 can also join the two.
+    sources: [ppi-pex-installation]
+    status: ai_extracted
+  - id: vapour-barrier-warm-side
+    kind: check
+    items:
+      - poly_vapour_barrier
+      - vapour_barrier_tape
+      - vapour_barrier_box
+      - fibreglass_batt
+      - mineral_wool_batt
+    text: The vapour barrier goes on the warm, inside face of the insulation. If it sits within the wall, at least two thirds of the insulation value must be on its cold side.
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: foam-needs-covering
+    kind: works-with
+    items:
+      - rigid_foam_board
+      - polyiso_board
+      - spray_foam_kit
+      - drywall_regular
+      - drywall_type_x
+      - drywall_moisture
+    text: Plastic foam insulation inside the house must be covered with a fire-resistant finish, usually 13 mm (1/2 in) gypsum board fastened to the framing.
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: foam-and-solvents
+    kind: keep-apart
+    items:
+      - rigid_foam_board
+      - polyiso_board
+      - exterior_insulation_board
+      - construction_adhesive
+    text: Foam boards must be kept from solvents and some sealants, and from long sun exposure. Use an adhesive whose label says it is safe on foam insulation.
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: frames-low-expansion-foam
+    kind: works-with
+    items:
+      - window
+      - basement_window
+      - entry_door
+      - patio_door
+      - low_expansion_foam
+    text: Around window and door frames use only low-expansion foam; other foam can bow the frame.
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: backer-rod-wide-joints
+    kind: works-with
+    items:
+      - backer_rod
+      - exterior_sealant
+      - acrylic_caulk
+    text: Push backer rod into joints 6 mm (1/4 in) wide or more before caulking.
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - id: dryer-vent-metal
+    kind: check
+    items:
+      - dryer_vent
+    text: A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.
+    sources: [sim-dryers]
+    status: ai_extracted
+  - id: shingles-low-slope
+    kind: check
+    items:
+      - asphalt_shingle
+      - roofing_underlayment
+      - ice_water_membrane
+    text: Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.
+    sources: [iko-low-slope]
+    status: ai_extracted
+  - id: tub-surround-backer
+    kind: keep-apart
+    items:
+      - drywall_moisture
+      - bathtub
+      - shower_base
+      - ceramic_wall_tile
+    text: Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.
+    sources: [cgc-moisture-assemblies]
+    status: ai_extracted
+  - id: kerdi-unmodified-thinset
+    kind: check
+    items:
+      - tile_adhesive
+    text: A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.
+    sources: [schluter-kerdi-thinset]
+    status: ai_extracted
+
+substitutes:
+  - item: drywall_moisture
+    instead: cement_board
+    when: Around a tub or in a shower, where tile goes.
+    sources: [cgc-moisture-assemblies]
+    status: ai_extracted
+  - item: drywall_regular
+    instead: drywall_moisture
+    when: In a bathroom outside the tub or shower, or in a basement.
+    sources: [cgc-moisture-assemblies]
+    status: ai_extracted
+  - item: fibreglass_batt
+    instead: mineral_wool_batt
+    when: In open wall or ceiling cavities; both are batts made to fill them.
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - item: mineral_wool_batt
+    instead: fibreglass_batt
+    when: In open wall or ceiling cavities; both are batts made to fill them.
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - item: polyiso_board
+    instead: rigid_foam_board
+    when: Against a foundation below grade, choose extruded polystyrene, which takes up little moisture.
+    sources: [canada-keeping-heat]
+    status: ai_extracted
+  - item: asphalt_shingle
+    instead: flat_roof_membrane
+    when: When the roof is flatter than 2:12, where shingles must not go.
+    sources: [iko-low-slope]
+    status: ai_extracted
+  - item: copper_pipe
+    instead: pex_pipe_1_2
+    when: Indoors, out of sunlight and away from heat; join it to the old copper as the copper-to-PEX rule says.
+    sources: [ppi-pex-installation]
+    status: ai_extracted

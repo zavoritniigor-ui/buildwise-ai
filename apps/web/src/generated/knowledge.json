@@ -4851,8 +4851,348 @@
       "publisher": "Régie du bâtiment du Québec",
       "url": "https://www.rbq.gouv.qc.ca/domaines-dintervention/electricite/les-formations/formations-en-ligne/formation-sur-les-principaux-changements-au-chapitre-v-electricite-du-code-de-construction-du-quebec-transcription-textuelle/",
       "retrievedOn": "2026-12-11"
+    },
+    "strongtie-treated-wood": {
+      "title": "Pressure-Treated Wood FAQ",
+      "publisher": "Simpson Strong-Tie",
+      "url": "https://www.strongtie.com/products/product-use-information/corrosion-information/pressure-treated-wood-faq",
+      "retrievedOn": "2026-12-12"
+    },
+    "aga-treated-wood": {
+      "title": "Hot-Dip Galvanized Steel in Contact with Treated Wood",
+      "publisher": "American Galvanizers Association",
+      "url": "https://galvanizeit.org/knowledgebase/article/hot-dip-galvanized-steel-in-contact-with-treated-wood",
+      "retrievedOn": "2026-12-12"
+    },
+    "ppi-pex-installation": {
+      "title": "PEX Plumbing Design and Installation Guide, third edition, chapter 9",
+      "publisher": "Plastics Pipe Institute",
+      "url": "https://www.plasticpipe.org/common/Uploaded%20files/Technical/PEX%20Plumbing%20Design%20Installation%20Guide%20Third%20Edition_Ch9.pdf",
+      "retrievedOn": "2026-12-12"
+    },
+    "canada-keeping-heat": {
+      "title": "Keeping the heat in",
+      "publisher": "Government of Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html",
+      "retrievedOn": "2026-12-12"
+    },
+    "sim-dryers": {
+      "title": "Household dryers",
+      "publisher": "Service de sécurité incendie de Montréal",
+      "url": "https://sim.montreal.ca/en/household-dryers",
+      "retrievedOn": "2026-12-12"
+    },
+    "iko-low-slope": {
+      "title": "Technical bulletin TBR55: asphalt shingles on low slopes",
+      "publisher": "IKO",
+      "url": "https://www.iko.com/na/wp-content/uploads/sites/8/document-library/TBR55AspShLowSlope.pdf",
+      "retrievedOn": "2026-12-12"
+    },
+    "cgc-moisture-assemblies": {
+      "title": "Moisture-resistant assemblies (SA934)",
+      "publisher": "CGC",
+      "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/moisture-resistant-assemblies-brochure-en-sa934-can.pdf",
+      "retrievedOn": "2026-12-12"
+    },
+    "schluter-kerdi-thinset": {
+      "title": "What type of thin-set mortar should I use when installing KERDI?",
+      "publisher": "Schluter Systems",
+      "url": "https://www.schluter.com/schluter-us/en_US/faq/shower-system-kerdi-thin-set-mortar-type",
+      "retrievedOn": "2026-12-12"
     }
   },
+  "pairings": [
+    {
+      "id": "treated-wood-fasteners",
+      "kind": "check",
+      "items": [
+        "pressure_treated_lumber",
+        "deck_screw",
+        "framing_nail",
+        "joist_hanger",
+        "framing_connector",
+        "structural_screw",
+        "post_base"
+      ],
+      "text": "Fasteners and connectors in pressure-treated wood must be hot-dip galvanized or stainless steel; electro-galvanized and mechanically galvanized coatings don't count as hot-dip.",
+      "sources": [
+        "strongtie-treated-wood",
+        "aga-treated-wood"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "stainless-and-galvanized",
+      "kind": "keep-apart",
+      "items": [
+        "joist_hanger",
+        "framing_connector",
+        "post_base",
+        "deck_screw",
+        "structural_screw"
+      ],
+      "text": "Don't mix stainless steel and galvanized steel. Stainless connectors take stainless fasteners, and the two metals shouldn't touch.",
+      "sources": [
+        "strongtie-treated-wood"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "pex-sunlight",
+      "kind": "check",
+      "items": [
+        "pex_pipe_1_2",
+        "pex_pipe_3_4",
+        "pex_manifold"
+      ],
+      "text": "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.",
+      "sources": [
+        "ppi-pex-installation"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "pex-water-heater",
+      "kind": "keep-apart",
+      "items": [
+        "pex_pipe_1_2",
+        "pex_pipe_3_4",
+        "water_heater"
+      ],
+      "text": "Keep PEX at least 15 cm (6 in) from a water heater's flue pipe, and connect it through a metal connector long enough that the PEX never gets hot.",
+      "sources": [
+        "ppi-pex-installation"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "pex-petroleum-sealants",
+      "kind": "keep-apart",
+      "items": [
+        "pex_pipe_1_2",
+        "pex_pipe_3_4",
+        "fire_stop_sealant",
+        "exterior_sealant",
+        "roofing_cement",
+        "abs_cement"
+      ],
+      "text": "No petroleum-based caulk or sealant, and no ABS or PVC solvent cement, may touch PEX. Through a fire-rated wall use a fire-stop sealant the PEX maker approves, or a water-based gypsum caulk.",
+      "sources": [
+        "ppi-pex-installation"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "copper-to-pex",
+      "kind": "check",
+      "items": [
+        "copper_pipe",
+        "pex_pipe_1_2",
+        "pex_pipe_3_4"
+      ],
+      "text": "Solder the copper transition fitting first and let it cool before joining the PEX; the soldering heat can damage PEX. A push-fit fitting listed to ASSE 1061 can also join the two.",
+      "sources": [
+        "ppi-pex-installation"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "vapour-barrier-warm-side",
+      "kind": "check",
+      "items": [
+        "poly_vapour_barrier",
+        "vapour_barrier_tape",
+        "vapour_barrier_box",
+        "fibreglass_batt",
+        "mineral_wool_batt"
+      ],
+      "text": "The vapour barrier goes on the warm, inside face of the insulation. If it sits within the wall, at least two thirds of the insulation value must be on its cold side.",
+      "sources": [
+        "canada-keeping-heat"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "foam-needs-covering",
+      "kind": "works-with",
+      "items": [
+        "rigid_foam_board",
+        "polyiso_board",
+        "spray_foam_kit",
+        "drywall_regular",
+        "drywall_type_x",
+        "drywall_moisture"
+      ],
+      "text": "Plastic foam insulation inside the house must be covered with a fire-resistant finish, usually 13 mm (1/2 in) gypsum board fastened to the framing.",
+      "sources": [
+        "canada-keeping-heat"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "foam-and-solvents",
+      "kind": "keep-apart",
+      "items": [
+        "rigid_foam_board",
+        "polyiso_board",
+        "exterior_insulation_board",
+        "construction_adhesive"
+      ],
+      "text": "Foam boards must be kept from solvents and some sealants, and from long sun exposure. Use an adhesive whose label says it is safe on foam insulation.",
+      "sources": [
+        "canada-keeping-heat"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "frames-low-expansion-foam",
+      "kind": "works-with",
+      "items": [
+        "window",
+        "basement_window",
+        "entry_door",
+        "patio_door",
+        "low_expansion_foam"
+      ],
+      "text": "Around window and door frames use only low-expansion foam; other foam can bow the frame.",
+      "sources": [
+        "canada-keeping-heat"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "backer-rod-wide-joints",
+      "kind": "works-with",
+      "items": [
+        "backer_rod",
+        "exterior_sealant",
+        "acrylic_caulk"
+      ],
+      "text": "Push backer rod into joints 6 mm (1/4 in) wide or more before caulking.",
+      "sources": [
+        "canada-keeping-heat"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "dryer-vent-metal",
+      "kind": "check",
+      "items": [
+        "dryer_vent"
+      ],
+      "text": "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.",
+      "sources": [
+        "sim-dryers"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "shingles-low-slope",
+      "kind": "check",
+      "items": [
+        "asphalt_shingle",
+        "roofing_underlayment",
+        "ice_water_membrane"
+      ],
+      "text": "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.",
+      "sources": [
+        "iko-low-slope"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "tub-surround-backer",
+      "kind": "keep-apart",
+      "items": [
+        "drywall_moisture",
+        "bathtub",
+        "shower_base",
+        "ceramic_wall_tile"
+      ],
+      "text": "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.",
+      "sources": [
+        "cgc-moisture-assemblies"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "kerdi-unmodified-thinset",
+      "kind": "check",
+      "items": [
+        "tile_adhesive"
+      ],
+      "text": "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.",
+      "sources": [
+        "schluter-kerdi-thinset"
+      ],
+      "status": "ai_extracted"
+    }
+  ],
+  "substitutes": [
+    {
+      "item": "drywall_moisture",
+      "instead": "cement_board",
+      "when": "Around a tub or in a shower, where tile goes.",
+      "sources": [
+        "cgc-moisture-assemblies"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "item": "drywall_regular",
+      "instead": "drywall_moisture",
+      "when": "In a bathroom outside the tub or shower, or in a basement.",
+      "sources": [
+        "cgc-moisture-assemblies"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "item": "fibreglass_batt",
+      "instead": "mineral_wool_batt",
+      "when": "In open wall or ceiling cavities; both are batts made to fill them.",
+      "sources": [
+        "canada-keeping-heat"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "item": "mineral_wool_batt",
+      "instead": "fibreglass_batt",
+      "when": "In open wall or ceiling cavities; both are batts made to fill them.",
+      "sources": [
+        "canada-keeping-heat"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "item": "polyiso_board",
+      "instead": "rigid_foam_board",
+      "when": "Against a foundation below grade, choose extruded polystyrene, which takes up little moisture.",
+      "sources": [
+        "canada-keeping-heat"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "item": "asphalt_shingle",
+      "instead": "flat_roof_membrane",
+      "when": "When the roof is flatter than 2:12, where shingles must not go.",
+      "sources": [
+        "iko-low-slope"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "item": "copper_pipe",
+      "instead": "pex_pipe_1_2",
+      "when": "Indoors, out of sunlight and away from heat; join it to the old copper as the copper-to-PEX rule says.",
+      "sources": [
+        "ppi-pex-installation"
+      ],
+      "status": "ai_extracted"
+    }
+  ],
   "areas": [
     {
       "id": "bathroom",
@@ -13593,6 +13933,7 @@
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 дюйма (номінально 3/4 дюйма), шпунт-паз. Для натурального каменю потрібен подвійний шар незалежно від кроку лаг.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Плита 25 мм — для перехідних кілець KERDI-DRAIN-A чи KERDI-LINE-A; плита 89 мм — для корпусу KERDI-DRAIN-H і труби під піддонами T, TS чи TT (с. 2).",
       "3 in (75 mm) waste pipe": "Каналізаційна труба 75 мм (3 дюйми)",
+      "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, разом зі швами, клеять розчином Schluter або немодифікованим клеєм для плитки, що підходить до основи. Перед купівлею перевірте, який розчин називає виробник мембрани.",
       "A basement window": "Вікно підвалу",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Стеля ванної з вологостійкого й стійкого до плісняви гіпсокартону, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
       "A bathroom fan exhausts at least 25 L/s.": "Вентилятор у ванній витягує щонайменше 25 л/с.",
@@ -13602,6 +13943,7 @@
       "A deck": "Терасу",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Стеля сухої кімнати: гіпсокартон на балках чи обрешітці, зі стрічкою на швах, шпаклюванням і фарбою.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Підлога сухої кімнати на дерев'яних лагах з інженерною дошкою.",
+      "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Повітровід сушильної машини має бути металевим, якомога коротшим і прямішим, не більше ніж із чотирма колінами, якщо виробник не вказує інакше. Перевіряйте зовнішній вихід на пух, сніг і лід.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Повітропровід у неопалюваному просторі утеплений щонайменше до RSI 0,74.",
       "A fence": "Паркан",
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Оздоблена стіна фундаменту: жорсткий пінопласт на бетоні, каркас 2x4 з мінеральною ватою, потім пофарбований гіпсокартон. Кількість деталей каркаса — оцінка для стін висотою до 2,4 м. Перш ніж закривати стіну, перевір, чи вимагають норми поліетиленову пароізоляцію з вибраним пінопластом.",
@@ -13652,6 +13994,7 @@
       "Above-grade floors only; let it sit in the room to acclimate before installing.": "Лише для підлог над рівнем землі; перед укладанням дайте їй відлежатися в кімнаті.",
       "Acoustic sealant": "Акустичний герметик",
       "Acoustic underlayment": "Акустична підкладка",
+      "Against a foundation below grade, choose extruded polystyrene, which takes up little moisture.": "На фундаменті нижче рівня землі беріть екструдований пінополістирол, який мало вбирає вологу.",
       "Air admittance valve": "Повітряний клапан каналізації",
       "Air sealing around lights, pipes, wires and the hatch": "Герметизація навколо світильників, труб, дротів і люка",
       "Airtight electrical box": "Герметична монтажна коробка",
@@ -13675,11 +14018,14 @@
       "An interior door": "Міжкімнатні двері",
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Через негерметичний люк багато теплого повітря йде на горище; ущільни його край і утепли кришку зверху.",
       "Arc-fault breaker (AFCI)": "Автомат захисту від дугового пробою (AFCI)",
+      "Around a tub or in a shower, where tile goes.": "Навколо ванни чи в душі, там, де буде плитка.",
+      "Around window and door frames use only low-expansion foam; other foam can bow the frame.": "Навколо віконних і дверних рам використовуйте лише піну з низьким розширенням; інша піна може вигнути раму.",
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Азбест може бути в азбестоцементній обшивці, штукатурці, герметику вікон і старому покрівельному толі, будівельному папері чи гонті. Здайте їх на аналіз перед демонтажем, а якщо азбест знайдуть, не робіть цю роботу самі.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "Азбест може бути в старій вініловій плитці для підлоги та її клеї, шпаклівці гіпсокартону, акустичній стельовій плитці та ізоляції труб. Перед різанням чи шліфуванням доручіть перевірку підозрілих матеріалів кваліфікованому підряднику або лабораторії, у разі сумніву вважайте, що в них є азбест, а якщо азбест знайдуть, не робіть цю роботу самі.",
       "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it.": "Беріть модель, розраховану на монреальську зиму; монтує її ліцензований холодильник.",
       "Asphalt shingle roof": "Дах із бітумної черепиці",
       "Asphalt shingles": "Бітумна черепиця",
+      "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Асфальтову черепицю ніколи не кладуть на дах, положистіший за 2:12. Від 2:12 до 4:12 решту настилу поза захистом звису вкривають двома шарами підкладки.",
       "Asphalt shingles, with drip edge, step flashing and ridge vent": "Бітумна черепиця з карнизною планкою, примикальними відливами й вентиляцією гребеня",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизі вона йде під підпокрівельний килим, а на фронтонах — поверх нього.",
       "Attached directly to the waste line with solvent cement.": "Приєднується прямо до каналізації на клей для труб.",
@@ -13839,6 +14185,7 @@
       "Dimmer switch": "Регулятор яскравості",
       "Dimpled membrane": "Профільована (шипова) мембрана",
       "Dimpled membrane, dimples down, seams taped": "Профільована мембрана, шипами вниз, шви проклеєні",
+      "Don't mix stainless steel and galvanized steel. Stainless connectors take stainless fasteners, and the two metals shouldn't touch.": "Не змішуйте нержавіючу й оцинковану сталь. До нержавіючих з'єднувачів беріть нержавіюче кріплення, і ці два метали не мають торкатися.",
       "Door and window weatherstripping": "Ущільнювач для дверей і вікон",
       "Door casing": "Лиштва",
       "Door hinges": "Дверні петлі",
@@ -13905,6 +14252,7 @@
       "Exterior walls and cladding": "Зовнішні стіни й фасад",
       "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation.": "Зовнішні стіни нових будинків у Квебеку зазвичай із 2x6, щоб умістити більше утеплювача.",
       "Fascia cover": "Лобова дошка (облицювання)",
+      "Fasteners and connectors in pressure-treated wood must be hot-dip galvanized or stainless steel; electro-galvanized and mechanically galvanized coatings don't count as hot-dip.": "Кріплення й з'єднувальні деталі в деревині, обробленій під тиском, мають бути гарячеоцинковані або з нержавіючої сталі; гальванічне й механічне цинкування не вважаються гарячим.",
       "Fence panels and posts": "Секції й стовпи паркану",
       "Fiber-cement backerboard": "Фіброцементна плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армована волокном вологостійка гіпсова плита",
@@ -13938,6 +14286,7 @@
       "Flooring cleats and staples": "Скоби й цвяхи для паркету",
       "Floors": "Підлоги",
       "Foam backer rod": "Ущільнювальний шнур",
+      "Foam boards must be kept from solvents and some sealants, and from long sun exposure. Use an adhesive whose label says it is safe on foam insulation.": "Пінні плити бережіть від розчинників, деяких герметиків і тривалого сонця. Беріть клей, на етикетці якого сказано, що він безпечний для пінного утеплювача.",
       "Foam sill gasket": "Пінна ущільнювальна стрічка під обв'язку",
       "Foam sill gasket under the bottom plate": "Пінна ущільнювальна стрічка під нижньою обв'язкою",
       "Foil duct tape": "Фольгована стрічка для повітроводів",
@@ -14028,6 +14377,9 @@
       "In Montreal, the rules for an outdoor heat pump or air-conditioning unit depend on the borough: some require a permit, others don't but still apply their zoning bylaw. Most forbid the front yard, set a distance from the lot lines of 1 to 3 m, cap the noise at the property line, often at 50 to 55 dB, and add conditions for a roof or a balcony. Ask your borough's permit counter, or call 311, before installing; a permit request usually needs a site plan and the unit's data sheet with its noise level, and the fee runs from about $70 to over $500.": "У Монреалі правила для зовнішнього блока теплового насоса чи кондиціонера залежать від району: десь потрібен дозвіл, десь ні, але все одно діють правила забудови. Більшість районів забороняють ставити блок перед фасадом, задають відстань від меж ділянки від 1 до 3 м, обмежують шум на межі ділянки, часто до 50–55 дБ, і мають окремі умови для даху чи балкона. Перед монтажем спитайте у відділі дозволів свого району або подзвоніть 311; для дозволу зазвичай потрібні план ділянки й технічний паспорт блока з рівнем шуму, а збір становить приблизно від 70 $ до понад 500 $.",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "У Квебеку вентилятор має проганяти щонайменше 25 л/с (53 cfm) через свій повітровід, вмикатися вручну в цій кімнаті й бути не гучнішим за 3,5 сона (HVI); виводьте повітровід назовні, ніколи не на горище.",
       "In a basement choose a synthetic carpet and keep the slab dry first.": "У підвалі беріть синтетичний ковролін і спершу подбайте, щоб плита була сухою.",
+      "In a bathroom outside the tub or shower, or in a basement.": "У ванній поза ванною чи душем, або в підвалі.",
+      "In open wall or ceiling cavities; both are batts made to fill them.": "У відкритих порожнинах стін чи стелі: обидва види матів зроблені, щоб їх заповнювати.",
+      "Indoors, out of sunlight and away from heat; join it to the old copper as the copper-to-PEX rule says.": "У приміщенні, подалі від сонця й тепла; з'єднуйте зі старою міддю, як сказано в правилі про перехід з міді на PEX.",
       "Inside corners are coped, not mitred, for a joint that stays closed.": "Внутрішні кути підрізають по профілю, а не під 45°, тоді стик лишається щільним.",
       "Insulated attic floor": "Утеплене перекриття горища",
       "Insulated basement wall": "Утеплена стіна підвалу",
@@ -14063,6 +14415,8 @@
       "KERDI-DRAIN kit when the pipe arrives from the side": "Комплект KERDI-DRAIN, коли труба підходить збоку",
       "KERDI-DRAIN kit with the pipe straight below": "Комплект KERDI-DRAIN, коли труба прямо знизу",
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H, коли труба підходить збоку",
+      "Keep PEX at least 15 cm (6 in) from a water heater's flue pipe, and connect it through a metal connector long enough that the PEX never gets hot.": "Тримайте PEX щонайменше за 15 см (6 дюймів) від димової труби водонагрівача і підключайте через металеву підводку такої довжини, щоб PEX ніколи не нагрівався.",
+      "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Тримайте PEX подалі від сонця. Надворі його кладуть лише в землю або під захистом, а там, куди падає денне світло, як у неоздобленому підвалі, потрібен чохол чи ізоляція, схвалені виробником PEX.",
       "Keep it inside the concrete with the cover the plans give, never touching the soil.": "Тримайте її всередині бетону з захисним шаром за кресленнями, щоб вона не торкалася ґрунту.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Тримайте відступ від землі й дахів, який вимагає виробник, і ґрунтуйте зрізи.",
       "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve.": "Тримайте в баку 60 °C проти легіонели, а температуру в кранах обмежуйте змішувальним клапаном.",
@@ -14182,6 +14536,7 @@
       "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers.": "Більшість плоских дахів у Монреалі робить покрівельник; запитайте, яка це система і що покриває гарантія.",
       "Most of the work is the compacted stone base under them.": "Основна робота — ущільнена щебенева основа під нею.",
       "Mould-resistant and waterproof, but paint will not stick to it.": "Стійкий до плісняви й водонепроникний, але фарба на ньому не тримається.",
+      "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Стійкий до плісняви гіпсокартон підходить для ванних кімнат, але не для облицювання навколо ванни. Плитку навколо ванни чи в душі кладуть на цементну плиту або основу під плитку для мокрих зон.",
       "Mounts at the panel, so an electrician installs it.": "Ставиться біля щита, тому монтує його електрик.",
       "NMD90 cable": "Кабель NMD90",
       "NMD90 cable 14/2": "Кабель NMD90 14/2",
@@ -14197,6 +14552,7 @@
       "Never block returns with furniture; the system needs the air back.": "Не закривайте її меблями: системі потрібне повітря назад.",
       "Never cut or notch the flanges; holes go only where the maker's chart allows.": "Ніколи не врізайте полиці; отвори робіть лише там, де дозволяє таблиця виробника.",
       "New pressure-treated wood must dry before staining; the can says how to check.": "Нову оброблену під тиском деревину фарбують лише після висихання; на банці сказано, як це перевірити.",
+      "No petroleum-based caulk or sealant, and no ABS or PVC solvent cement, may touch PEX. Through a fire-rated wall use a fire-stop sealant the PEX maker approves, or a water-based gypsum caulk.": "PEX не мають торкатися герметики на нафтовій основі, а також клей-розчинник для ABS чи ПВХ. Крізь вогнестійку стіну використовуйте протипожежний герметик, схвалений виробником PEX, або водний гіпсовий герметик.",
       "No, it stays dry": "Ні, там сухо",
       "No-hub outlets use a mechanical coupling; the threaded outlet uses thread sealant or tape.": "Виходи без розтруба з'єднують механічною муфтою; різьбовий — з герметиком чи стрічкою для різьби.",
       "Non-bearing partition wall": "Ненесуча перегородка",
@@ -14260,6 +14616,7 @@
       "Pick them for the joint width the tile's maker recommends.": "Обирайте їх під ширину шва, яку радить виробник плитки.",
       "Pipe insulation": "Ізоляція для труб",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Сплануйте вихід проводу чи вилки ще до облицювання фартуха.",
+      "Plastic foam insulation inside the house must be covered with a fire-resistant finish, usually 13 mm (1/2 in) gypsum board fastened to the framing.": "Пластиковий пінний утеплювач усередині будинку треба закрити вогнестійким оздобленням, зазвичай гіпсокартоном 13 мм (1/2 дюйма), прикріпленим до каркаса.",
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Затикає активну течу у фундаменті; тріщина, що росте, потребує фахівця.",
       "Plumbing": "Сантехніка",
       "Plywood": "Фанера",
@@ -14291,6 +14648,7 @@
       "Protects bedroom and living area circuits from arcing in damaged wire.": "Захищає лінії спалень і житлових кімнат від іскріння в пошкодженому проводі.",
       "Protects outside corners; paper-faced bead cracks less than bare metal.": "Захищає зовнішні кути; профіль із паперовим покриттям тріскається рідше за голий метал.",
       "Pull it off while the last coat is still slightly soft for a clean line.": "Знімайте її, поки останній шар ще трохи м'який, тоді лінія буде чистою.",
+      "Push backer rod into joints 6 mm (1/4 in) wide or more before caulking.": "У шви завширшки 6 мм (1/4 дюйма) і більше спершу заведіть ущільнювальний шнур, а потім герметик.",
       "Quarter round moulding": "Чверть-валик (галтель)",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Кульові вентилі на чверть оберту дають змогу перекрити окремий прилад, не вимикаючи воду в домі.",
       "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Будівельний кодекс Квебеку, розділ I (Будівля), чинний з 17 квітня 2025 року; роботи, розпочаті до 17 жовтня 2027 року, ще можуть іти за попередньою редакцією.",
@@ -14426,6 +14784,7 @@
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Малі житлові будівлі, як-от будинок, мають відповідати правилам енергоефективності частини 11 розділу I.",
       "Smaller formats need Schluter technical services (page 21).": "Для менших форматів зверніться до технічної служби Schluter (с. 21).",
       "Smoke and CO alarm": "Датчик диму та CO",
+      "Solder the copper transition fitting first and let it cool before joining the PEX; the soldering heat can damage PEX. A push-fit fitting listed to ASSE 1061 can also join the two.": "Спершу припаяйте перехідник до міді й дайте йому охолонути, а тоді під'єднуйте PEX: жар паяння може пошкодити PEX. З'єднати їх можна й push-фітингом за стандартом ASSE 1061.",
       "Solid hardwood flooring": "Масивна паркетна дошка",
       "Space them so a small child's head cannot pass between them.": "Ставте їх так, щоб голова малої дитини не пролазила між ними.",
       "Spackling compound": "Шпаклівка для дрібного ремонту",
@@ -14504,6 +14863,7 @@
       "The thinner subfloor option is allowed in Canada only.": "Варіант із тоншою основою дозволено лише в Канаді.",
       "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it.": "Основа під плитку в душі й на підлозі; там, куди потрапляє вода, її все одно вкривають гідроізоляцією.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Піддон розрахований на один тип трапа: T, TS і TT — на точковий KERDI-DRAIN, LT і LTS — на лінійний KERDI-LINE.",
+      "The vapour barrier goes on the warm, inside face of the insulation. If it sits within the wall, at least two thirds of the insulation value must be on its cold side.": "Пароізоляція йде з теплого, внутрішнього боку утеплювача. Якщо вона всередині стіни, щонайменше дві третини теплоопору мають бути з її холодного боку.",
       "The whole bathroom": "Всю ванну кімнату",
       "The whole kitchen": "Всю кухню",
       "The whole room": "Всю кімнату",
@@ -14603,6 +14963,7 @@
       "What are you redoing?": "Що саме ви переробляєте?",
       "What are you replacing?": "Що ви міняєте?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Замінюючи ручки, звірте відстань між отворами (від центру до центру).",
+      "When the roof is flatter than 2:12, where shingles must not go.": "Коли дах положистіший за 2:12, де черепицю класти не можна.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Де відгалуження 1/2 дюйма відходить від лінії 3/4 дюйма, потрібен перехідний трійник.",
       "Where the material is used": "Де застосовується матеріал",
       "Which part of the bathroom are you redoing?": "Яку частину ванної ви переробляєте?",
@@ -14648,6 +15009,7 @@
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 дюйма (номинально 3/4 дюйма), шпунт-паз. Для натурального камня нужен двойной слой независимо от шага лаг.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Плита 25 мм — для переходных колец KERDI-DRAIN-A или KERDI-LINE-A; плита 89 мм — для корпуса KERDI-DRAIN-H и трубы под поддонами T, TS или TT (с. 2).",
       "3 in (75 mm) waste pipe": "Канализационная труба 75 мм (3 дюйма)",
+      "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, вместе со швами, клеят раствором Schluter или немодифицированным плиточным клеем, подходящим к основанию. Перед покупкой проверьте, какой раствор называет производитель мембраны.",
       "A basement window": "Окно подвала",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Потолок ванной из влагостойкого и устойчивого к плесени гипсокартона, с лентой на швах, шпаклёвкой и краской для ванных.",
       "A bathroom fan exhausts at least 25 L/s.": "Вентилятор в ванной вытягивает не менее 25 л/с.",
@@ -14657,6 +15019,7 @@
       "A deck": "Террасу",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Потолок сухой комнаты: гипсокартон на балках или обрешётке, с лентой на швах, шпаклёвкой и краской.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Пол сухой комнаты на деревянных лагах с инженерной доской.",
+      "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Воздуховод сушильной машины должен быть металлическим, как можно короче и прямее, не более чем с четырьмя коленами, если производитель не указывает иное. Проверяйте наружный выход на пух, снег и лёд.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Воздуховод в неотапливаемом пространстве утеплён не менее чем до RSI 0,74.",
       "A fence": "Забор",
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Отделанная стена фундамента: жёсткий пенопласт на бетоне, каркас 2x4 с минеральной ватой, затем окрашенный гипсокартон. Количество деталей каркаса — оценка для стен высотой до 2,4 м. Прежде чем закрывать стену, проверь, требуют ли нормы полиэтиленовую пароизоляцию с выбранным пенопластом.",
@@ -14707,6 +15070,7 @@
       "Above-grade floors only; let it sit in the room to acclimate before installing.": "Только для полов выше уровня земли; перед укладкой дайте ей отлежаться в комнате.",
       "Acoustic sealant": "Акустический герметик",
       "Acoustic underlayment": "Акустическая подложка",
+      "Against a foundation below grade, choose extruded polystyrene, which takes up little moisture.": "На фундаменте ниже уровня земли берите экструдированный пенополистирол, который мало впитывает влагу.",
       "Air admittance valve": "Воздушный клапан канализации",
       "Air sealing around lights, pipes, wires and the hatch": "Герметизация вокруг светильников, труб, проводов и люка",
       "Airtight electrical box": "Герметичная монтажная коробка",
@@ -14730,11 +15094,14 @@
       "An interior door": "Межкомнатную дверь",
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Через негерметичный люк много тёплого воздуха уходит на чердак; уплотни его край и утепли крышку сверху.",
       "Arc-fault breaker (AFCI)": "Автомат защиты от дугового пробоя (AFCI)",
+      "Around a tub or in a shower, where tile goes.": "Вокруг ванны или в душе, там, где будет плитка.",
+      "Around window and door frames use only low-expansion foam; other foam can bow the frame.": "Вокруг оконных и дверных рам используйте только пену с низким расширением; другая пена может выгнуть раму.",
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "Асбест может быть в асбестоцементной обшивке, штукатурке, герметике окон и старом кровельном толе, строительной бумаге или гонте. Сдайте их на анализ перед демонтажем, а если асбест найдут, не делайте эту работу сами.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "Асбест может быть в старой виниловой напольной плитке и её клее, шпаклёвке гипсокартона, акустической потолочной плитке и изоляции труб. Перед резкой или шлифовкой поручите проверку подозрительных материалов квалифицированному подрядчику или лаборатории, при сомнении считайте, что в них есть асбест, а если асбест найдут, не делайте эту работу сами.",
       "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it.": "Берите модель, рассчитанную на монреальскую зиму; монтирует её лицензированный холодильщик.",
       "Asphalt shingle roof": "Крыша из битумной черепицы",
       "Asphalt shingles": "Битумная черепица",
+      "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Асфальтовую черепицу никогда не кладут на крышу более пологую, чем 2:12. От 2:12 до 4:12 остальной настил за защитой свеса покрывают двумя слоями подложки.",
       "Asphalt shingles, with drip edge, step flashing and ridge vent": "Битумная черепица с карнизной планкой, примыкающими отливами и вентиляцией конька",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизе она идёт под подкровельный ковёр, а на фронтонах — поверх него.",
       "Attached directly to the waste line with solvent cement.": "Присоединяется прямо к канализации на клей для труб.",
@@ -14894,6 +15261,7 @@
       "Dimmer switch": "Регулятор яркости",
       "Dimpled membrane": "Профилированная (шиповидная) мембрана",
       "Dimpled membrane, dimples down, seams taped": "Профилированная мембрана, шипами вниз, швы проклеены",
+      "Don't mix stainless steel and galvanized steel. Stainless connectors take stainless fasteners, and the two metals shouldn't touch.": "Не смешивайте нержавеющую и оцинкованную сталь. К нержавеющим соединителям берите нержавеющий крепёж, и эти два металла не должны касаться.",
       "Door and window weatherstripping": "Уплотнитель для дверей и окон",
       "Door casing": "Наличник",
       "Door hinges": "Дверные петли",
@@ -14960,6 +15328,7 @@
       "Exterior walls and cladding": "Наружные стены и фасад",
       "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation.": "Наружные стены новых домов в Квебеке обычно из 2x6, чтобы вместить больше утеплителя.",
       "Fascia cover": "Лобовая доска (облицовка)",
+      "Fasteners and connectors in pressure-treated wood must be hot-dip galvanized or stainless steel; electro-galvanized and mechanically galvanized coatings don't count as hot-dip.": "Крепёж и соединители в древесине, обработанной под давлением, должны быть горячеоцинкованными или из нержавеющей стали; гальваническое и механическое цинкование не считаются горячим.",
       "Fence panels and posts": "Секции и столбы забора",
       "Fiber-cement backerboard": "Фиброцементная плита",
       "Fiber-reinforced water-resistant gypsum backerboard": "Армированная волокном влагостойкая гипсовая плита",
@@ -14993,6 +15362,7 @@
       "Flooring cleats and staples": "Скобы и гвозди для паркета",
       "Floors": "Полы",
       "Foam backer rod": "Уплотнительный шнур",
+      "Foam boards must be kept from solvents and some sealants, and from long sun exposure. Use an adhesive whose label says it is safe on foam insulation.": "Пенные плиты берегите от растворителей, некоторых герметиков и долгого солнца. Берите клей, на этикетке которого сказано, что он безопасен для пенного утеплителя.",
       "Foam sill gasket": "Пенная уплотнительная лента под обвязку",
       "Foam sill gasket under the bottom plate": "Пенная уплотнительная лента под нижней обвязкой",
       "Foil duct tape": "Фольгированная лента для воздуховодов",
@@ -15083,6 +15453,9 @@
       "In Montreal, the rules for an outdoor heat pump or air-conditioning unit depend on the borough: some require a permit, others don't but still apply their zoning bylaw. Most forbid the front yard, set a distance from the lot lines of 1 to 3 m, cap the noise at the property line, often at 50 to 55 dB, and add conditions for a roof or a balcony. Ask your borough's permit counter, or call 311, before installing; a permit request usually needs a site plan and the unit's data sheet with its noise level, and the fee runs from about $70 to over $500.": "В Монреале правила для наружного блока теплового насоса или кондиционера зависят от района: где-то нужно разрешение, где-то нет, но всё равно действуют правила застройки. Большинство районов запрещают ставить блок перед фасадом, задают расстояние от границ участка от 1 до 3 м, ограничивают шум на границе участка, часто до 50–55 дБ, и ставят отдельные условия для крыши или балкона. Перед монтажом спросите в отделе разрешений своего района или позвоните 311; для разрешения обычно нужны план участка и технический паспорт блока с уровнем шума, а сбор составляет примерно от 70 $ до более чем 500 $.",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "В Квебеке вентилятор должен прогонять не менее 25 л/с (53 cfm) через свой воздуховод, включаться вручную в этой комнате и быть не громче 3,5 сона (HVI); выводите воздуховод наружу, никогда не на чердак.",
       "In a basement choose a synthetic carpet and keep the slab dry first.": "В подвале берите синтетический ковролин и сначала позаботьтесь, чтобы плита была сухой.",
+      "In a bathroom outside the tub or shower, or in a basement.": "В ванной вне ванны или душа, или в подвале.",
+      "In open wall or ceiling cavities; both are batts made to fill them.": "В открытых полостях стен или потолка: оба вида матов сделаны, чтобы их заполнять.",
+      "Indoors, out of sunlight and away from heat; join it to the old copper as the copper-to-PEX rule says.": "В помещении, вдали от солнца и тепла; соединяйте со старой медью, как сказано в правиле о переходе с меди на PEX.",
       "Inside corners are coped, not mitred, for a joint that stays closed.": "Внутренние углы подрезают по профилю, а не под 45°, тогда стык остаётся плотным.",
       "Insulated attic floor": "Утеплённое перекрытие чердака",
       "Insulated basement wall": "Утеплённая стена подвала",
@@ -15118,6 +15491,8 @@
       "KERDI-DRAIN kit when the pipe arrives from the side": "Комплект KERDI-DRAIN, когда труба подходит сбоку",
       "KERDI-DRAIN kit with the pipe straight below": "Комплект KERDI-DRAIN, когда труба прямо снизу",
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H, когда труба подходит сбоку",
+      "Keep PEX at least 15 cm (6 in) from a water heater's flue pipe, and connect it through a metal connector long enough that the PEX never gets hot.": "Держите PEX минимум в 15 см (6 дюймах) от дымовой трубы водонагревателя и подключайте через металлическую подводку такой длины, чтобы PEX никогда не нагревался.",
+      "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Держите PEX подальше от солнца. Снаружи его кладут только в землю или под защитой, а там, куда падает дневной свет, как в неотделанном подвале, нужен чехол или изоляция, одобренные производителем PEX.",
       "Keep it inside the concrete with the cover the plans give, never touching the soil.": "Держите её внутри бетона с защитным слоем по чертежам, чтобы она не касалась грунта.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Соблюдайте отступ от земли и крыш, который требует производитель, и грунтуйте срезы.",
       "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve.": "Держите в баке 60 °C против легионеллы, а температуру в кранах ограничивайте смесительным клапаном.",
@@ -15237,6 +15612,7 @@
       "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers.": "Большинство плоских крыш в Монреале делает кровельщик; спросите, какая это система и что покрывает гарантия.",
       "Most of the work is the compacted stone base under them.": "Основная работа — уплотнённое щебёночное основание под ней.",
       "Mould-resistant and waterproof, but paint will not stick to it.": "Устойчив к плесени и водонепроницаем, но краска на нём не держится.",
+      "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Устойчивый к плесени гипсокартон подходит для ванных комнат, но не для облицовки вокруг ванны. Плитку вокруг ванны или в душе кладут на цементную плиту или основу под плитку для мокрых зон.",
       "Mounts at the panel, so an electrician installs it.": "Ставится у щита, поэтому монтирует её электрик.",
       "NMD90 cable": "Кабель NMD90",
       "NMD90 cable 14/2": "Кабель NMD90 14/2",
@@ -15252,6 +15628,7 @@
       "Never block returns with furniture; the system needs the air back.": "Не закрывайте её мебелью: системе нужен воздух обратно.",
       "Never cut or notch the flanges; holes go only where the maker's chart allows.": "Никогда не врезайте полки; отверстия делайте только там, где разрешает таблица производителя.",
       "New pressure-treated wood must dry before staining; the can says how to check.": "Новую обработанную под давлением древесину красят только после высыхания; на банке сказано, как это проверить.",
+      "No petroleum-based caulk or sealant, and no ABS or PVC solvent cement, may touch PEX. Through a fire-rated wall use a fire-stop sealant the PEX maker approves, or a water-based gypsum caulk.": "PEX не должны касаться герметики на нефтяной основе, а также клей-растворитель для ABS или ПВХ. Сквозь огнестойкую стену используйте противопожарный герметик, одобренный производителем PEX, или водный гипсовый герметик.",
       "No, it stays dry": "Нет, там сухо",
       "No-hub outlets use a mechanical coupling; the threaded outlet uses thread sealant or tape.": "Выходы без раструба соединяют механической муфтой; резьбовой — с герметиком или лентой для резьбы.",
       "Non-bearing partition wall": "Ненесущая перегородка",
@@ -15315,6 +15692,7 @@
       "Pick them for the joint width the tile's maker recommends.": "Выбирайте их под ширину шва, которую советует производитель плитки.",
       "Pipe insulation": "Изоляция для труб",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Спланируйте выход провода или вилки ещё до облицовки фартука.",
+      "Plastic foam insulation inside the house must be covered with a fire-resistant finish, usually 13 mm (1/2 in) gypsum board fastened to the framing.": "Пластиковый пенный утеплитель внутри дома нужно закрыть огнестойкой отделкой, обычно гипсокартоном 13 мм (1/2 дюйма), прикреплённым к каркасу.",
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Затыкает активную течь в фундаменте; растущая трещина требует специалиста.",
       "Plumbing": "Сантехника",
       "Plywood": "Фанера",
@@ -15346,6 +15724,7 @@
       "Protects bedroom and living area circuits from arcing in damaged wire.": "Защищает линии спален и жилых комнат от искрения в повреждённом проводе.",
       "Protects outside corners; paper-faced bead cracks less than bare metal.": "Защищает внешние углы; профиль с бумажным покрытием трескается реже голого металла.",
       "Pull it off while the last coat is still slightly soft for a clean line.": "Снимайте её, пока последний слой ещё немного мягкий, тогда линия будет чистой.",
+      "Push backer rod into joints 6 mm (1/4 in) wide or more before caulking.": "В швы шириной 6 мм (1/4 дюйма) и больше сначала заведите уплотнительный шнур, а потом герметик.",
       "Quarter round moulding": "Галтель (четвертной валик)",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Шаровые вентили на четверть оборота позволяют перекрыть отдельный прибор, не отключая воду в доме.",
       "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Строительный кодекс Квебека, глава I (Здание), действует с 17 апреля 2025 года; работы, начатые до 17 октября 2027 года, ещё могут идти по прежней редакции.",
@@ -15481,6 +15860,7 @@
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Малые жилые здания, например дом, должны соответствовать правилам энергоэффективности части 11 главы I.",
       "Smaller formats need Schluter technical services (page 21).": "Для меньших форматов обратитесь в техническую службу Schluter (с. 21).",
       "Smoke and CO alarm": "Датчик дыма и CO",
+      "Solder the copper transition fitting first and let it cool before joining the PEX; the soldering heat can damage PEX. A push-fit fitting listed to ASSE 1061 can also join the two.": "Сначала припаяйте переходник к меди и дайте ему остыть, а потом подключайте PEX: жар пайки может повредить PEX. Соединить их можно и push-фитингом по стандарту ASSE 1061.",
       "Solid hardwood flooring": "Массивная паркетная доска",
       "Space them so a small child's head cannot pass between them.": "Ставьте их так, чтобы голова маленького ребёнка не пролезала между ними.",
       "Spackling compound": "Шпаклёвка для мелкого ремонта",
@@ -15559,6 +15939,7 @@
       "The thinner subfloor option is allowed in Canada only.": "Вариант с более тонким основанием разрешён только в Канаде.",
       "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it.": "Основа под плитку в душе и на полу; там, куда попадает вода, её всё равно покрывают гидроизоляцией.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Поддон рассчитан на один тип трапа: T, TS и TT — на точечный KERDI-DRAIN, LT и LTS — на линейный KERDI-LINE.",
+      "The vapour barrier goes on the warm, inside face of the insulation. If it sits within the wall, at least two thirds of the insulation value must be on its cold side.": "Пароизоляция идёт с тёплой, внутренней стороны утеплителя. Если она внутри стены, минимум две трети теплосопротивления должны быть с её холодной стороны.",
       "The whole bathroom": "Всю ванную",
       "The whole kitchen": "Всю кухню",
       "The whole room": "Всю комнату",
@@ -15658,6 +16039,7 @@
       "What are you redoing?": "Что именно вы переделываете?",
       "What are you replacing?": "Что вы меняете?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Заменяя ручки, сверьте расстояние между отверстиями (от центра до центра).",
+      "When the roof is flatter than 2:12, where shingles must not go.": "Когда крыша более пологая, чем 2:12, где черепицу класть нельзя.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Где ответвление 1/2 дюйма отходит от линии 3/4 дюйма, нужен переходной тройник.",
       "Where the material is used": "Где применяется материал",
       "Which part of the bathroom are you redoing?": "Какую часть ванной вы переделываете?",
@@ -15703,6 +16085,7 @@
       "23/32 in (3/4 in nominal) tongue-and-groove. Natural stone needs a double layer regardless of joist spacing.": "23/32 po (3/4 po nominal), bouveté. La pierre naturelle exige une double couche, quel que soit l'espacement des solives.",
       "25 mm board for KERDI-DRAIN-A or KERDI-LINE-A adaptor rings; 89 mm board for KERDI-DRAIN-H drain body and pipe under T, TS or TT trays (page 2).": "Panneau de 25 mm pour les bagues d'adaptation KERDI-DRAIN-A ou KERDI-LINE-A; panneau de 89 mm pour le corps du KERDI-DRAIN-H et le tuyau sous les receveurs T, TS ou TT (p. 2).",
       "3 in (75 mm) waste pipe": "Tuyau d'évacuation de 75 mm (3 po)",
+      "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "La membrane KERDI, joints compris, se colle avec le mortier de Schluter ou un mortier-colle non modifié adapté au support. Vérifiez quel mortier le fabricant de la membrane indique avant d'acheter.",
       "A basement window": "Une fenêtre de sous-sol",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Plafond de salle de bain en panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
       "A bathroom fan exhausts at least 25 L/s.": "Un ventilateur de salle de bain extrait au moins 25 L/s.",
@@ -15712,6 +16095,7 @@
       "A deck": "Une terrasse",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Plafond de pièce sèche : panneaux de gypse sur solives ou fourrures, tirés à joints et peints.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Un plancher de pièce sèche sur solives de bois, fini en bois d'ingénierie.",
+      "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Le conduit d'une sécheuse doit être en métal, le plus court et le plus droit possible, avec quatre coudes au plus sauf indication du fabricant. Vérifiez la sortie extérieure pour la charpie, la neige et la glace.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Un conduit dans un espace non chauffé est isolé à au moins RSI 0,74.",
       "A fence": "Une clôture",
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Un mur de fondation fini : mousse rigide sur le béton, un mur de 2x4 rempli de laine minérale, puis du gypse peint. Les quantités de charpente sont des estimations pour des murs d'au plus 2,4 m. Avant de fermer le mur, vérifiez si le code exige un pare-vapeur en polyéthylène avec la mousse choisie.",
@@ -15762,6 +16146,7 @@
       "Above-grade floors only; let it sit in the room to acclimate before installing.": "Seulement au-dessus du niveau du sol; laissez-le s'acclimater dans la pièce avant la pose.",
       "Acoustic sealant": "Scellant acoustique",
       "Acoustic underlayment": "Sous-couche acoustique",
+      "Against a foundation below grade, choose extruded polystyrene, which takes up little moisture.": "Contre une fondation sous le niveau du sol, prenez du polystyrène extrudé, qui absorbe peu d'humidité.",
       "Air admittance valve": "Clapet d'admission d'air",
       "Air sealing around lights, pipes, wires and the hatch": "Étanchéité à l'air autour des luminaires, des tuyaux, des fils et de la trappe",
       "Airtight electrical box": "Boîte électrique étanche",
@@ -15785,11 +16170,14 @@
       "An interior door": "Une porte intérieure",
       "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too.": "Une trappe mal scellée laisse passer beaucoup d'air chaud au grenier; posez un coupe-froid sur son pourtour et isolez aussi son dessus.",
       "Arc-fault breaker (AFCI)": "Disjoncteur anti-arc (AFCI)",
+      "Around a tub or in a shower, where tile goes.": "Autour d'une baignoire ou dans une douche, là où va le carrelage.",
+      "Around window and door frames use only low-expansion foam; other foam can bow the frame.": "Autour des cadres de fenêtres et de portes, utilisez seulement une mousse à faible expansion; une autre peut déformer le cadre.",
       "Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans le parement d'amiante-ciment, le stuc, le calfeutrage des fenêtres et les anciens feutres, papiers de construction ou bardeaux de toiture. Faites-les analyser avant de les enlever, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
       "Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.": "L'amiante peut se trouver dans les anciennes tuiles de vinyle et leurs adhésifs, le remplissage des panneaux de gypse, les tuiles acoustiques de plafond et l'isolant des tuyaux. Faites vérifier les matériaux suspects par un entrepreneur qualifié ou un laboratoire avant de couper ou de poncer, traitez-les comme de l'amiante en cas de doute, et ne faites pas les travaux vous-même si de l'amiante est trouvée.",
       "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it.": "Demandez un modèle conçu pour les hivers de Montréal; un frigoriste licencié l'installe.",
       "Asphalt shingle roof": "Toit en bardeaux d'asphalte",
       "Asphalt shingles": "Bardeaux d'asphalte",
+      "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Les bardeaux d'asphalte ne vont jamais sur un toit de pente inférieure à 2:12. De 2:12 à 4:12, le reste du platelage au-delà de la protection d'avant-toit reçoit deux couches de sous-couche.",
       "Asphalt shingles, with drip edge, step flashing and ridge vent": "Bardeaux d'asphalte, avec larmier, solins en gradins et évent de faîte",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "Aux avant-toits, il passe sous la sous-couche; le long des pignons, il passe par-dessus.",
       "Attached directly to the waste line with solvent cement.": "Raccordé directement à la conduite d'évacuation avec de la colle à solvant.",
@@ -15949,6 +16337,7 @@
       "Dimmer switch": "Gradateur",
       "Dimpled membrane": "Membrane à crampons",
       "Dimpled membrane, dimples down, seams taped": "Membrane à crampons, crampons vers le bas, joints rubanés",
+      "Don't mix stainless steel and galvanized steel. Stainless connectors take stainless fasteners, and the two metals shouldn't touch.": "Ne mélangez pas l'acier inoxydable et l'acier galvanisé. Les connecteurs inoxydables prennent des fixations inoxydables, et les deux métaux ne doivent pas se toucher.",
       "Door and window weatherstripping": "Coupe-froid de porte et fenêtre",
       "Door casing": "Moulure de porte",
       "Door hinges": "Charnières de porte",
@@ -16015,6 +16404,7 @@
       "Exterior walls and cladding": "Murs extérieurs et revêtement",
       "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation.": "Les murs extérieurs des maisons neuves au Québec sont souvent en 2x6 pour plus d'isolant.",
       "Fascia cover": "Revêtement de fascia",
+      "Fasteners and connectors in pressure-treated wood must be hot-dip galvanized or stainless steel; electro-galvanized and mechanically galvanized coatings don't count as hot-dip.": "Les fixations et connecteurs dans le bois traité doivent être galvanisés à chaud ou en acier inoxydable; l'électrozingage et la galvanisation mécanique ne valent pas la galvanisation à chaud.",
       "Fence panels and posts": "Panneaux et poteaux de clôture",
       "Fiber-cement backerboard": "Panneau de fibrociment",
       "Fiber-reinforced water-resistant gypsum backerboard": "Panneau de gypse hydrofuge renforcé de fibres",
@@ -16048,6 +16438,7 @@
       "Flooring cleats and staples": "Clous et agrafes à plancher",
       "Floors": "Planchers",
       "Foam backer rod": "Boudin de mousse",
+      "Foam boards must be kept from solvents and some sealants, and from long sun exposure. Use an adhesive whose label says it is safe on foam insulation.": "Gardez les panneaux de mousse loin des solvants, de certains scellants et du soleil prolongé. Prenez un adhésif dont l'étiquette dit qu'il convient à l'isolant de mousse.",
       "Foam sill gasket": "Joint de lisse en mousse",
       "Foam sill gasket under the bottom plate": "Joint de lisse en mousse sous la lisse basse",
       "Foil duct tape": "Ruban d’aluminium pour conduits",
@@ -16138,6 +16529,9 @@
       "In Montreal, the rules for an outdoor heat pump or air-conditioning unit depend on the borough: some require a permit, others don't but still apply their zoning bylaw. Most forbid the front yard, set a distance from the lot lines of 1 to 3 m, cap the noise at the property line, often at 50 to 55 dB, and add conditions for a roof or a balcony. Ask your borough's permit counter, or call 311, before installing; a permit request usually needs a site plan and the unit's data sheet with its noise level, and the fee runs from about $70 to over $500.": "À Montréal, les règles pour l'unité extérieure d'une thermopompe ou d'un climatiseur dépendent de l'arrondissement : certains exigent un permis, d'autres non, mais leur règlement d'urbanisme s'applique quand même. La plupart interdisent la cour avant, fixent une distance des limites du terrain de 1 à 3 m, plafonnent le bruit à la limite de la propriété, souvent à 50 à 55 dB, et ajoutent des conditions pour un toit ou un balcon. Avant l'installation, demandez au comptoir des permis de votre arrondissement ou composez le 311 ; une demande de permis exige généralement un plan d'implantation et la fiche technique de l'appareil avec son niveau sonore, et les frais vont d'environ 70 $ à plus de 500 $.",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "Au Québec, il doit évacuer au moins 25 L/s (53 pi³/min) dans son conduit, être commandé manuellement dans la pièce et ne pas dépasser 3,5 sones (HVI); raccordez-le à l’extérieur, jamais dans l’entretoit.",
       "In a basement choose a synthetic carpet and keep the slab dry first.": "Au sous-sol, prenez un tapis synthétique et assurez-vous d'abord que la dalle est sèche.",
+      "In a bathroom outside the tub or shower, or in a basement.": "Dans une salle de bain hors de la baignoire ou de la douche, ou au sous-sol.",
+      "In open wall or ceiling cavities; both are batts made to fill them.": "Dans les cavités ouvertes des murs ou plafonds; les deux nattes sont faites pour les remplir.",
+      "Indoors, out of sunlight and away from heat; join it to the old copper as the copper-to-PEX rule says.": "À l'intérieur, à l'abri du soleil et de la chaleur; raccordez-le au vieux cuivre comme le dit la règle cuivre-PEX.",
       "Inside corners are coped, not mitred, for a joint that stays closed.": "Les coins intérieurs se chantournent plutôt que de se couper à onglet, pour un joint qui reste fermé.",
       "Insulated attic floor": "Plancher de grenier isolé",
       "Insulated basement wall": "Mur de sous-sol isolé",
@@ -16173,6 +16567,8 @@
       "KERDI-DRAIN kit when the pipe arrives from the side": "Ensemble KERDI-DRAIN quand le tuyau arrive de côté",
       "KERDI-DRAIN kit with the pipe straight below": "Ensemble KERDI-DRAIN avec le tuyau juste en dessous",
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H quand le tuyau arrive de côté",
+      "Keep PEX at least 15 cm (6 in) from a water heater's flue pipe, and connect it through a metal connector long enough that the PEX never gets hot.": "Gardez le PEX à au moins 15 cm (6 po) du conduit de fumée d'un chauffe-eau, et raccordez-le par un raccord métallique assez long pour que le PEX ne chauffe jamais.",
+      "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Gardez le PEX à l'abri du soleil. Dehors, il va seulement enterré ou protégé, et là où la lumière du jour l'atteint, comme dans un sous-sol non fini, il faut une gaine ou un isolant approuvé par le fabricant.",
       "Keep it inside the concrete with the cover the plans give, never touching the soil.": "Gardez-la dans le béton avec le recouvrement des plans, jamais en contact avec le sol.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Gardez le dégagement du sol et des toits exigé par le fabricant et apprêtez les coupes.",
       "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve.": "Gardez le réservoir à 60 °C contre la légionelle et limitez la température aux robinets par un mitigeur.",
@@ -16292,6 +16688,7 @@
       "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers.": "La plupart des toits plats à Montréal sont faits par un couvreur; demandez quel système et ce que couvre la garantie.",
       "Most of the work is the compacted stone base under them.": "L'essentiel du travail est la fondation de pierre compactée en dessous.",
       "Mould-resistant and waterproof, but paint will not stick to it.": "Résiste à la moisissure et à l'eau, mais la peinture n'y adhère pas.",
+      "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Le gypse résistant à la moisissure convient aux salles de bain, mais pas au pourtour de baignoire. Le carrelage autour d'une baignoire ou dans une douche va sur un panneau de ciment ou un support fait pour les zones mouillées.",
       "Mounts at the panel, so an electrician installs it.": "Il se monte au panneau, donc un électricien l'installe.",
       "NMD90 cable": "Câble NMD90",
       "NMD90 cable 14/2": "Câble NMD90 14/2",
@@ -16307,6 +16704,7 @@
       "Never block returns with furniture; the system needs the air back.": "Ne bloquez jamais les retours avec des meubles; le système a besoin de l'air.",
       "Never cut or notch the flanges; holes go only where the maker's chart allows.": "Ne coupez jamais les membrures; les trous se font seulement où la charte du fabricant le permet.",
       "New pressure-treated wood must dry before staining; the can says how to check.": "Le bois traité neuf doit sécher avant la teinture; le contenant explique comment le vérifier.",
+      "No petroleum-based caulk or sealant, and no ABS or PVC solvent cement, may touch PEX. Through a fire-rated wall use a fire-stop sealant the PEX maker approves, or a water-based gypsum caulk.": "Aucun calfeutrant ou scellant à base de pétrole, ni colle à solvant ABS ou PVC, ne doit toucher le PEX. Dans un mur coupe-feu, utilisez un scellant coupe-feu approuvé par le fabricant du PEX, ou un calfeutrant de gypse à l'eau.",
       "No, it stays dry": "Non, il reste sec",
       "No-hub outlets use a mechanical coupling; the threaded outlet uses thread sealant or tape.": "Les sorties sans emboîtement se raccordent avec un raccord mécanique; la sortie filetée avec de la pâte ou du ruban d'étanchéité.",
       "Non-bearing partition wall": "Cloison non porteuse",
@@ -16370,6 +16768,7 @@
       "Pick them for the joint width the tile's maker recommends.": "Choisissez-les selon la largeur de joint que recommande le fabricant des carreaux.",
       "Pipe insulation": "Isolant pour tuyaux",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Prévoyez la sortie du fil ou de la fiche avant de poser le dosseret.",
+      "Plastic foam insulation inside the house must be covered with a fire-resistant finish, usually 13 mm (1/2 in) gypsum board fastened to the framing.": "Un isolant de mousse plastique à l'intérieur de la maison doit être couvert d'un fini résistant au feu, habituellement du gypse de 13 mm (1/2 po) fixé à l'ossature.",
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Bouche une fuite active dans une fondation; une fissure qui s'agrandit demande un spécialiste.",
       "Plumbing": "Plomberie",
       "Plywood": "Contreplaqué",
@@ -16401,6 +16800,7 @@
       "Protects bedroom and living area circuits from arcing in damaged wire.": "Protège les circuits des chambres et pièces de séjour contre les arcs dans un fil abîmé.",
       "Protects outside corners; paper-faced bead cracks less than bare metal.": "Protège les coins extérieurs; la cornière à face de papier fissure moins que le métal nu.",
       "Pull it off while the last coat is still slightly soft for a clean line.": "Retirez-le pendant que la dernière couche est encore un peu molle pour une ligne nette.",
+      "Push backer rod into joints 6 mm (1/4 in) wide or more before caulking.": "Insérez un boudin de mousse dans les joints de 6 mm (1/4 po) ou plus avant de calfeutrer.",
       "Quarter round moulding": "Quart-de-rond",
       "Quarter-turn valves let you close each fixture without shutting off the house.": "Un robinet quart de tour permet de fermer chaque appareil sans couper l'eau de la maison.",
       "Quebec Construction Code, Chapter I (Building), in force since April 17, 2025; work started before October 17, 2027 may still follow the earlier version.": "Code de construction du Québec, chapitre I (Bâtiment), en vigueur depuis le 17 avril 2025; les travaux commencés avant le 17 octobre 2027 peuvent encore suivre la version précédente.",
@@ -16536,6 +16936,7 @@
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Les petits bâtiments d'habitation, comme une maison, doivent respecter les règles d'efficacité énergétique de la partie 11 du chapitre I.",
       "Smaller formats need Schluter technical services (page 21).": "Les formats plus petits exigent l'avis du service technique de Schluter (p. 21).",
       "Smoke and CO alarm": "Avertisseur de fumée et de CO",
+      "Solder the copper transition fitting first and let it cool before joining the PEX; the soldering heat can damage PEX. A push-fit fitting listed to ASSE 1061 can also join the two.": "Soudez d'abord le raccord de transition sur le cuivre et laissez-le refroidir avant de raccorder le PEX; la chaleur du soudage peut l'abîmer. Un raccord à enfoncer homologué ASSE 1061 peut aussi les joindre.",
       "Solid hardwood flooring": "Plancher de bois franc massif",
       "Space them so a small child's head cannot pass between them.": "Espacez-les pour qu'une tête de jeune enfant ne puisse passer entre eux.",
       "Spackling compound": "Pâte à reboucher",
@@ -16614,6 +17015,7 @@
       "The thinner subfloor option is allowed in Canada only.": "L'option de sous-plancher plus mince n'est permise qu'au Canada.",
       "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it.": "Le support de carrelage des douches et des planchers; il faut quand même une membrane là où l'eau l'atteint.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Le receveur est conçu pour un seul type de drain : T, TS et TT reçoivent le drain ponctuel KERDI-DRAIN, LT et LTS le drain linéaire KERDI-LINE.",
+      "The vapour barrier goes on the warm, inside face of the insulation. If it sits within the wall, at least two thirds of the insulation value must be on its cold side.": "Le pare-vapeur va sur la face chaude, intérieure, de l'isolant. S'il est dans le mur, au moins les deux tiers de la valeur isolante doivent être de son côté froid.",
       "The whole bathroom": "Toute la salle de bain",
       "The whole kitchen": "Toute la cuisine",
       "The whole room": "Toute la pièce",
@@ -16713,6 +17115,7 @@
       "What are you redoing?": "Que refaites-vous?",
       "What are you replacing?": "Que remplacez-vous?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Pour remplacer une poignée, respectez l'entraxe des trous.",
+      "When the roof is flatter than 2:12, where shingles must not go.": "Quand le toit est moins pentu que 2:12, où les bardeaux ne doivent pas aller.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Là où une dérivation de 1/2 po quitte une ligne de 3/4 po, prenez un té de réduction.",
       "Where the material is used": "Où le matériau est utilisé",
       "Which part of the bathroom are you redoing?": "Quelle partie de la salle de bain refaites-vous?",
