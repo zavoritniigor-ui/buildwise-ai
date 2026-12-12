@@ -145,6 +145,11 @@ references:
     publisher: Hydro-Québec
     url: https://www.hydroquebec.com/residential/energy-wise/financial-assistance/logisvert/residential.html
     retrieved_on: 2026-12-11
+  - id: renoclimat-doors-windows
+    title: Rénoclimat grant to replace doors and windows
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-porte-fenetres
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -625,6 +630,10 @@ areas:
       - *code-building
       - *code-energy
       - *asbestos-exterior
+      - kind: grant
+        text: "Rénoclimat pays $150 per rough opening when an existing door or window in a wall or roof is replaced with an ENERGY STAR model; a bay of three windows in one opening counts once. A new pane, sash or door without its frame doesn't count, the home's ÉnerGuide rating has to improve, and the advisor asks to see the invoices and ENERGY STAR labels."
+        sources: [renoclimat-doors-windows]
+        status: ai_extracted
 
   - id: floors
     name: Floors
