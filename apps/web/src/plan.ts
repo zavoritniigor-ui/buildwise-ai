@@ -102,7 +102,7 @@ export function houseText(
   const block = (title: string, plan: Omit<AreaPlan, "area">) =>
     [
       `${title}:`,
-      ...(plan.lines.length ? [purchaseText(plan.lines, t, d, language)] : []),
+      ...(plan.lines.length ? [purchaseText(plan.lines, t, d, language, feet)] : []),
       ...(plan.counted.length ? [itemsText(plan.counted, t, d, language, feet)] : []),
     ].join("\n");
   return [

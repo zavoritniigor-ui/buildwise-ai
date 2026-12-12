@@ -519,6 +519,18 @@ test("with feet chosen, the whole house's list says lengths in feet", () => {
   expect(within(list).getByText("32.81 ft")).toBeDefined();
 });
 
+test("with feet chosen, materials for a surface are said in feet too", () => {
+  localStorage.setItem(
+    "buildwise:area:porches-yard:measures",
+    JSON.stringify({ "wood-deck": { area: 20, perimeter: 0 } }),
+  );
+  localStorage.setItem("buildwise:units", JSON.stringify("imperial"));
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  const list = screen.getByRole("region", { name: "Your list for the whole house" });
+  expect(within(list).getByText("236.81 ft²")).toBeDefined();
+});
+
 test("a length to buy can be typed in feet", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

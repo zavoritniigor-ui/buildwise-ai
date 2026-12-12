@@ -59,7 +59,7 @@ export function BuildupEstimate({
         {asks.area && field("area", feet ? t.estimateAreaFt : t.estimateArea)}
         {asks.perimeter && field("perimeter", feet ? t.estimatePerimeterFt : t.estimatePerimeter)}
       </div>
-      {isMeasured(measure) && <PurchaseList buildup={buildup} measure={measure} />}
+      {isMeasured(measure) && <PurchaseList buildup={buildup} measure={measure} feet={feet} />}
     </div>
   );
 }
