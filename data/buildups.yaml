@@ -1499,6 +1499,36 @@ buildups:
       - role: finish
         label: Flashing over windows and doors, exterior sealant at the joints
 
+  - id: wood-deck
+    title: Wood deck on concrete piers
+    summary: >-
+      Pressure-treated joists hung from a beam on concrete piers that go below the frost line,
+      deck boards screwed across them with a gap for water, and a guard wherever the deck is high
+      enough for the code to ask for one. The number and depth of the piers come from the design
+      and the city's permit, so they are not counted here.
+    layers:
+      - role: structure
+        label: Concrete piers poured in form tubes, below the frost line
+      - role: structure
+        label: Pressure-treated joists, 400 mm apart, in joist hangers
+        quantity:
+          per: area
+          amount: 2.5
+          unit: m
+          waste: 0.1
+          basis: estimate
+          search: pressure treated 2x8
+      - role: covering
+        label: Deck boards, screwed to every joist with a small gap between boards
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.1
+          basis: geometry
+          search: deck boards
+      - role: finish
+        label: Guard and railing where the code asks for one
 surfaces:
   living:
     floor:

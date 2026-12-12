@@ -454,6 +454,8 @@ areas:
     summary: Porches, balconies, exterior steps, guards and concrete repairs.
     owner: "yes"
     materials:
+      buildups:
+        - wood-deck
       items:
         - pressure_treated_lumber
         - deck_board
