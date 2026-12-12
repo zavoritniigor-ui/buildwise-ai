@@ -68,6 +68,7 @@ test("choosing the bathroom offers its floor, shower and walls", async () => {
     "Walls",
     "Ceiling",
     "Show pipes and wiring",
+    "Show framing",
     "Room shopping list",
   ]);
 });
@@ -824,7 +825,7 @@ test("the outside offers the walls and roof, the porch and the yard", async () =
     within(picker)
       .getAllByRole("button")
       .map((b) => b.textContent),
-  ).toEqual(["Walls", "Roof", "Show pipes and wiring", "Room shopping list"]);
+  ).toEqual(["Walls", "Roof", "Show pipes and wiring", "Show framing", "Room shopping list"]);
 });
 
 test("the whole storey can be seen in 3D and back on the plan", async () => {

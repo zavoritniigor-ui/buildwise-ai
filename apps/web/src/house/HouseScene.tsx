@@ -57,6 +57,8 @@ export interface HouseSceneProps {
   selected: string | null;
   /** Lower every wall and see through the floors, to show the pipes. */
   xray?: boolean;
+  /** Take the walls away and see through the floors, to show the framing. */
+  framing?: boolean;
   onRoom: (room: RoomId) => void;
   onSurface: (surface: SurfaceId) => void;
   onItem: (selection: Selection) => void;
@@ -139,6 +141,7 @@ function moveCuts(
   overview: boolean,
   outside: boolean,
   xray: boolean,
+  framing: boolean,
   delta: number,
 ) {
   const step = Math.min(1, delta * 6);
@@ -155,7 +158,8 @@ function moveCuts(
     // outside walls stay up, so every room shows
     // from outside the house every wall stands
     const keep = outside ? true : xray ? false : overview ? far && isOutside(wall) : !between;
-    const target = keep ? wall.high : wall.low;
+    // the framing view takes the walls away entirely, so the studs show
+    const target = framing ? wall.low - CUT_HEIGHT - 0.05 : keep ? wall.high : wall.low;
     wall.plane.constant += (target - wall.plane.constant) * step;
   }
 }
@@ -238,16 +242,33 @@ function seeThrough(floors: Material[], pipes: MeshStandardMaterial[], on: boole
   }
 }
 
+/** The attic's rafters are structure too, drawn with the roof. */
+const isRafter = (node: Object3D) => /__rafters_/.test(node.name);
+
+/** The storey under each one: the framing view shows its structure too, as the
+ * floor joists and beam that carry the storey in view. */
+const BELOW: Partial<Record<LevelId, LevelId>> = { ground: "basement", attic: "ground" };
+
 /** Shows the objects of the storeys in view and hides the rest. Pipes live inside
- * walls and floors, so they show only in the pipe view. */
+ * walls and floors, so they show only in the pipe view; the framing shows only in
+ * the framing view, which hides the finished fixtures so the structure stands
+ * bare. */
 function showLevels(
   tagged: { node: Object3D; level: LevelId }[],
   pipeNodes: ReadonlySet<Object3D>,
-  shown: ReadonlySet<LevelId>,
+  structureNodes: ReadonlySet<Object3D>,
+  view: LevelId,
   xray: boolean,
+  framing: boolean,
 ) {
-  for (const { node, level } of tagged)
-    node.visible = shown.has(level) && (xray || !pipeNodes.has(node));
+  const shown = levelsShown(view);
+  const below = BELOW[view];
+  for (const { node, level } of tagged) {
+    if (structureNodes.has(node)) node.visible = framing && (shown.has(level) || level === below);
+    else if (!shown.has(level)) node.visible = false;
+    else if (pipeNodes.has(node)) node.visible = xray && !framing;
+    else node.visible = !framing || !/^(fixture|shower)__/.test(node.name) || isRafter(node);
+  }
 }
 
 /** In the attic, hides the roof slope between the camera and the ridge, so the
@@ -342,6 +363,7 @@ function Model({
   focus,
   selected,
   xray,
+  framing,
   onRoom,
   onSurface,
   onItem,
@@ -353,103 +375,112 @@ function Model({
   selected: string | null;
   /** lower every wall and see through the floors, to show the pipes */
   xray: boolean;
+  /** take the walls away and see through the floors, to show the framing */
+  framing: boolean;
   onRoom: (room: RoomId) => void;
   onSurface: (surface: SurfaceId) => void;
   onItem: (selection: Selection) => void;
 }) {
   const { scene } = useGLTF(houseUrl);
   const [hovered, setHovered] = useState<string | null>(null);
-  const { model, walls, items, floors, pipes, pipeNodes, tagged, slopes } = useMemo(() => {
-    const clone = scene.clone(true);
-    const pieces: WallPiece[] = [];
-    const floorMaterials: Material[] = [];
-    const pipeMaterials: MeshStandardMaterial[] = [];
-    const pipeNodes = new Set<Object3D>();
-    const levelNodes: { node: Object3D; level: LevelId }[] = [];
-    const slopeNodes: Object3D[] = [];
-    const isItem = (n: Object3D | null): boolean =>
-      !!n && (typeof n.userData.item === "string" || isItem(n.parent));
-    clone.traverse((node) => {
-      const mesh = node as Mesh;
-      if (!mesh.isMesh) return;
-      mesh.castShadow = true;
-      mesh.receiveShadow = true;
-      if (/^(floor|shower)__/.test(mesh.name)) {
+  const { model, walls, items, floors, pipes, pipeNodes, structureNodes, tagged, slopes } =
+    useMemo(() => {
+      const clone = scene.clone(true);
+      const pieces: WallPiece[] = [];
+      const floorMaterials: Material[] = [];
+      const pipeMaterials: MeshStandardMaterial[] = [];
+      const pipeNodes = new Set<Object3D>();
+      const structureNodes = new Set<Object3D>();
+      const levelNodes: { node: Object3D; level: LevelId }[] = [];
+      const slopeNodes: Object3D[] = [];
+      const isItem = (n: Object3D | null): boolean =>
+        !!n && (typeof n.userData.item === "string" || isItem(n.parent));
+      clone.traverse((node) => {
+        const mesh = node as Mesh;
+        if (!mesh.isMesh) return;
+        mesh.castShadow = true;
+        mesh.receiveShadow = true;
+        if (/^(floor|shower)__/.test(mesh.name)) {
+          const own = (m: Material) => {
+            const copy = m.clone();
+            floorMaterials.push(copy);
+            return copy;
+          };
+          mesh.material = Array.isArray(mesh.material)
+            ? mesh.material.map(own)
+            : own(mesh.material);
+          return;
+        }
+        const line = wallLine(mesh);
+        if (!line && !isItem(mesh)) return;
+        const range = line ? cutRange(line.level) : null;
+        const plane = range ? new Plane(new Vector3(0, -1, 0), range.high) : null;
+        // each object gets its own materials so it can be cut or tinted alone
         const own = (m: Material) => {
           const copy = m.clone();
-          floorMaterials.push(copy);
+          if (plane) {
+            copy.clippingPlanes = [plane];
+            copy.clipShadows = true;
+            copy.side = DoubleSide;
+          }
           return copy;
         };
         mesh.material = Array.isArray(mesh.material) ? mesh.material.map(own) : own(mesh.material);
-        return;
-      }
-      const line = wallLine(mesh);
-      if (!line && !isItem(mesh)) return;
-      const range = line ? cutRange(line.level) : null;
-      const plane = range ? new Plane(new Vector3(0, -1, 0), range.high) : null;
-      // each object gets its own materials so it can be cut or tinted alone
-      const own = (m: Material) => {
-        const copy = m.clone();
-        if (plane) {
-          copy.clippingPlanes = [plane];
-          copy.clipShadows = true;
-          copy.side = DoubleSide;
+        if (
+          mesh.parent &&
+          /__(plumbing|ventilation|services)_/.test(`${mesh.name} ${mesh.parent.name}`)
+        )
+          pipeMaterials.push(...([mesh.material].flat() as MeshStandardMaterial[]));
+        if (line && plane && range) {
+          mesh.userData.cut = plane;
+          pieces.push({ ...line, plane, ...range });
         }
-        return copy;
-      };
-      mesh.material = Array.isArray(mesh.material) ? mesh.material.map(own) : own(mesh.material);
-      if (
-        mesh.parent &&
-        /__(plumbing|ventilation|services)_/.test(`${mesh.name} ${mesh.parent.name}`)
-      )
-        pipeMaterials.push(...([mesh.material].flat() as MeshStandardMaterial[]));
-      if (line && plane && range) {
-        mesh.userData.cut = plane;
-        pieces.push({ ...line, plane, ...range });
-      }
-    });
-    const found: ItemNode[] = [];
-    clone.traverse((node) => {
-      if (typeof node.userData.level === "string" && levelOf(node.parent) === null)
-        levelNodes.push({ node, level: node.userData.level as LevelId });
-      if (typeof node.userData.slope === "string") slopeNodes.push(node);
-      if (
-        /__(plumbing|ventilation|services)_/.test(node.name) &&
-        typeof node.userData.item === "string"
-      )
-        pipeNodes.add(node);
-      if (typeof node.userData.item !== "string") return;
-      const materials: MeshStandardMaterial[] = [];
-      node.traverse((n) => {
-        const mesh = n as Mesh;
-        if (mesh.isMesh) materials.push(...([mesh.material].flat() as MeshStandardMaterial[]));
       });
-      found.push({ node, item: node.userData.item, rooms: itemRooms(node.userData), materials });
-    });
-    return {
-      model: clone,
-      walls: pieces,
-      items: found,
-      floors: floorMaterials,
-      pipes: pipeMaterials,
-      pipeNodes,
-      tagged: levelNodes,
-      slopes: slopeNodes,
-    };
-  }, [scene]);
+      const found: ItemNode[] = [];
+      clone.traverse((node) => {
+        if (typeof node.userData.level === "string" && levelOf(node.parent) === null)
+          levelNodes.push({ node, level: node.userData.level as LevelId });
+        if (typeof node.userData.slope === "string") slopeNodes.push(node);
+        if (
+          /__(plumbing|ventilation|services)_/.test(node.name) &&
+          typeof node.userData.item === "string"
+        )
+          pipeNodes.add(node);
+        if (/__structure_/.test(node.name) && typeof node.userData.item === "string")
+          structureNodes.add(node);
+        if (typeof node.userData.item !== "string") return;
+        const materials: MeshStandardMaterial[] = [];
+        node.traverse((n) => {
+          const mesh = n as Mesh;
+          if (mesh.isMesh) materials.push(...([mesh.material].flat() as MeshStandardMaterial[]));
+        });
+        found.push({ node, item: node.userData.item, rooms: itemRooms(node.userData), materials });
+      });
+      return {
+        model: clone,
+        walls: pieces,
+        items: found,
+        floors: floorMaterials,
+        pipes: pipeMaterials,
+        pipeNodes,
+        structureNodes,
+        tagged: levelNodes,
+        slopes: slopeNodes,
+      };
+    }, [scene]);
   const byNode = useMemo(() => new Map(items.map((i) => [i.node, i])), [items]);
 
   const outside = view === "outside";
   const bounds = clipRect(room);
   useFrame(({ camera }, delta) => {
-    moveCuts(walls, camera.position, focus, !room, outside, xray, delta);
+    moveCuts(walls, camera.position, focus, !room, outside, xray, framing, delta);
     if (view === "attic") openRoof(slopes, camera.position);
   });
   useEffect(() => paint(items, hovered, selected), [items, hovered, selected]);
-  useEffect(() => seeThrough(floors, pipes, xray), [floors, pipes, xray]);
+  useEffect(() => seeThrough(floors, pipes, xray || framing), [floors, pipes, xray, framing]);
   useEffect(
-    () => showLevels(tagged, pipeNodes, levelsShown(view), xray),
-    [tagged, pipeNodes, view, xray],
+    () => showLevels(tagged, pipeNodes, structureNodes, view, xray, framing),
+    [tagged, pipeNodes, structureNodes, view, xray, framing],
   );
   useEffect(() => () => cursor(false), []);
 
@@ -688,6 +719,7 @@ export default function HouseScene({
   surface,
   selected,
   xray = false,
+  framing = false,
   onRoom,
   onSurface,
   onItem,
@@ -719,6 +751,7 @@ export default function HouseScene({
               focus={room ? centre(findRoom(room).rect) : centre(FOOTPRINT)}
               selected={selected}
               xray={xray}
+              framing={framing}
               onRoom={onRoom}
               onSurface={onSurface}
               onItem={onItem}

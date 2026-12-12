@@ -854,6 +854,11 @@ items:
     measure: length
     summary: "Size it from the maker's tables or an engineer, never by eye, when a wall comes out."
     search: "LVL beam"
+  - id: adjustable_steel_post
+    name: "Adjustable steel post (teleposte)"
+    category: framing
+    summary: "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends."
+    search: "adjustable steel post"
   - id: i_joist
     name: "Engineered I-joist"
     category: framing

@@ -124,6 +124,7 @@ const en = {
     safety: "Safety",
   },
   showPipes: "Show pipes and wiring",
+  showFraming: "Show framing",
   legendTitle: "Colours in the pipe view",
   systems: {
     cold: "Cold water",
@@ -367,6 +368,7 @@ const uk: Messages = {
     safety: "Безпека",
   },
   showPipes: "Показати труби й проводку",
+  showFraming: "Показати каркас",
   legendTitle: "Кольори в режимі труб",
   systems: {
     cold: "Холодна вода",
@@ -618,6 +620,7 @@ const ru: Messages = {
     safety: "Безопасность",
   },
   showPipes: "Показать трубы и проводку",
+  showFraming: "Показать каркас",
   legendTitle: "Цвета в режиме труб",
   systems: {
     cold: "Холодная вода",
@@ -879,6 +882,7 @@ const fr: Messages = {
     safety: "Sécurité",
   },
   showPipes: "Afficher la tuyauterie et le câblage",
+  showFraming: "Afficher la charpente",
   legendTitle: "Couleurs de la vue tuyauterie",
   systems: {
     cold: "Eau froide",

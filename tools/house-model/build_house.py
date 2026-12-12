@@ -33,6 +33,10 @@ Each surface a person can click is a separately named mesh:
     fixture__<room>__services_<run>__<item>
                                      electrical circuits, HRV ducts and the
                                      heat pump's line set (services.json)
+    fixture__<room>__structure_<kind>__<item>
+                                     footings, sill, joists, beam and posts,
+                                     studs, plates and headers, ceiling
+                                     joists (structure.json)
 
 The web app treats the model as a picture only and places invisible hit-planes
 from the same layout.json, so this script never has to know about clicks. It
@@ -784,6 +788,37 @@ def build_services(layout: dict, services: dict) -> None:
         )
 
 
+def build_structure(structure: dict) -> None:
+    """The framing and foundation (structure.json): every member a box along
+    its own axis, one object per room, kind and item, tagged with the item.
+    The app shows them only in its framing view."""
+    mats = {
+        name: flat_material(f"mat_structure_{name}", {"color": spec["color"], "roughness": 0.8})
+        for name, spec in structure["materials"].items()
+    }
+    groups: dict[tuple[str, str, str], tuple[Parts, str]] = {}
+    for m in structure["members"]:
+        key = (m["room"], m["kind"], m["item"])
+        if key not in groups:
+            groups[key] = (Parts(), m["level"])
+        a, b = m["a"], m["b"]
+        along = max(range(3), key=lambda i: abs(b[i] - a[i]))
+        across = 0 if m["across"] == "x" else 2
+        extent = [0.0, 0.0, 0.0]
+        extent[along] = abs(b[along] - a[along])
+        extent[across] = m["size"][0]
+        extent[3 - along - across] = m["size"][1]
+        x, y, z = ((a[i] + b[i]) / 2 for i in range(3))
+        groups[key][0].add(
+            "box", to_blender(x, z, y), (extent[0], extent[2], extent[1]), mats[m["material"]]
+        )
+    for (room, kind, item), (parts, level) in groups.items():
+        parts.object(
+            f"fixture__{room}__structure_{kind}__{item}",
+            extras={"item": item, "room": room, "level": level},
+        )
+
+
 def build_ventilation(ventilation: dict) -> None:
     """Exhaust ducts as silver tubes, one object per fan, and a wall cap on the
     outside face of the wall where each duct ends; tagged with their items."""
@@ -1134,7 +1169,14 @@ def build_outside(layout: dict, flat: dict) -> None:
     lawn.object("floor__grade", extras={"level": "outside"})
 
 
-def build(layout: dict, fixtures: dict, plumbing: dict, ventilation: dict, services: dict) -> None:
+def build(
+    layout: dict,
+    fixtures: dict,
+    plumbing: dict,
+    ventilation: dict,
+    services: dict,
+    structure: dict,
+) -> None:
     materials = {role: textured_material(role) for role in TEXTURES["sets"]}
     flat = {
         name: flat_material(f"mat_{name}", spec)
@@ -1157,6 +1199,7 @@ def build(layout: dict, fixtures: dict, plumbing: dict, ventilation: dict, servi
     build_plumbing(layout, plumbing)
     build_ventilation(ventilation)
     build_services(layout, services)
+    build_structure(structure)
     if "attic" in levels(layout):
         build_attic(layout, materials[TEXTURES["walls"]], flat)
     if "outside" in levels(layout):
@@ -1180,9 +1223,10 @@ def main() -> None:
         options.layout.with_name("ventilation.json").read_text(encoding="utf-8")
     )
     services = json.loads(options.layout.with_name("services.json").read_text(encoding="utf-8"))
+    structure = json.loads(options.layout.with_name("structure.json").read_text(encoding="utf-8"))
 
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    build(layout, fixtures, plumbing, ventilation, services)
+    build(layout, fixtures, plumbing, ventilation, services, structure)
 
     options.out.parent.mkdir(parents=True, exist_ok=True)
     bpy.ops.export_scene.gltf(
