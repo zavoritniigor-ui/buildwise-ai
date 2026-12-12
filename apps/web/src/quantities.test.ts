@@ -154,7 +154,8 @@ test("a floor counts what fastens its subfloor and finishes its edges", () => {
   const line = (search: string) => lines.find((l) => l.quantity.search === search);
   // 5.5 x 4.5 m: 24.75 m² of floor, 20 m of wall
   expect(line("subfloor screws")?.need.total).toBe(248);
-  expect(line("subfloor adhesive")?.need.total).toBe(5);
+  // a 6 mm bead on joists 400 mm apart, 9.3 m a tube: 0.27 tubes per m²
+  expect(line("LePage PL Premium construction adhesive")?.need.total).toBe(7);
   // 20 m + 10 % in 2.44 m lengths
   expect(line("shoe moulding")?.need.packages).toBe(10);
   expect(line("floor transition strip")?.need.total).toBe(1);

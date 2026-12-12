@@ -134,10 +134,22 @@ def test_grout_and_mortar_rates_follow_their_data_sheets() -> None:
     assert mortar.basis == "manufacturer"
 
 
+def test_adhesive_sealant_and_mosaic_grout_follow_their_data_sheets() -> None:
+    adhesive = _rate("dry-floor-wood", "LePage PL Premium construction adhesive")
+    # a 6 mm bead runs 9.3 m from a 295 ml tube; joists 400 mm apart: 2.5 m per m2
+    assert adhesive.amount == Decimal("0.27")
+    assert adhesive.source is not None and adhesive.source.document == "pl-premium-tds"
+    silicone = _rate("wet-floor-wood", "GE Silicone 2 kitchen bath")
+    # a 5 mm bead runs 15.5 m from a 298 ml tube
+    assert silicone.amount == Decimal("0.065")
+    assert silicone.source is not None and silicone.source.page == 2
+    mosaic = _rate("curbless-shower-floor", "Polyblend Plus sanded grout")
+    # 11.34 kg bag grouts 8.9 m2 of 2 x 2 in mosaic with 1/8 in joints
+    assert mosaic.amount == Decimal("1.27")
+
+
 def test_no_tile_build_up_estimates_its_grout_any_more() -> None:
     for buildup in load_buildups(DATA_DIR).buildups:
-        if buildup.id == "curbless-shower-floor":
-            continue
         for layer in buildup.layers:
             if layer.role == "grout" and layer.quantity is not None:
                 assert layer.quantity.basis == "manufacturer", buildup.id
