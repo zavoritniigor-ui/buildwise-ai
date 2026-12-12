@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useI18n } from "../i18n";
 import { ROOMS, type RoomId } from "../house/model";
 import { StoreLinks } from "../StoreLinks";
@@ -87,6 +87,29 @@ function printHouseList() {
     once: true,
   });
   window.print();
+}
+
+/** Opens the folded fact sections while the page prints, and folds them back after. */
+function useUnfoldForPrint() {
+  useEffect(() => {
+    let folded: HTMLDetailsElement[] = [];
+    const unfold = () => {
+      folded = [...document.querySelectorAll<HTMLDetailsElement>("details.area-facts")].filter(
+        (section) => !section.open,
+      );
+      for (const section of folded) section.open = true;
+    };
+    const fold = () => {
+      for (const section of folded) section.open = false;
+      folded = [];
+    };
+    window.addEventListener("beforeprint", unfold);
+    window.addEventListener("afterprint", fold);
+    return () => {
+      window.removeEventListener("beforeprint", unfold);
+      window.removeEventListener("afterprint", fold);
+    };
+  }, []);
 }
 
 /** "What are we renovating?": every part of the house, and for the chosen one
@@ -321,6 +344,7 @@ function AreaDetails({
   onPlan: (room: RoomId) => void;
 }) {
   const { t, d, language } = useI18n();
+  useUnfoldForPrint();
   const room = roomOf(area);
   const askAge = area.facts.some((fact) => fact.builtBefore !== undefined);
   const facts = area.facts.filter((fact) => appliesToHouse(fact, built) && stillHolds(fact));
