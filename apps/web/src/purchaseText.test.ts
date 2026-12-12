@@ -15,6 +15,7 @@ test("the shopping list copies as one line per material", () => {
     [
       "- Pressure-treated joists, 400 mm apart, in joist hangers: 55 m, estimate",
       "- Deck boards, screwed to every joist with a small gap between boards: 22 m²",
+      "- Deck screws, two at every joist: 700 pcs, estimate",
     ].join("\n"),
   );
 });
@@ -24,6 +25,7 @@ test("the shopping list copies in feet when the person works in feet", () => {
     [
       "- Pressure-treated joists, 400 mm apart, in joist hangers: 180.45 ft, estimate",
       "- Deck boards, screwed to every joist with a small gap between boards: 236.81 ft²",
+      "- Deck screws, two at every joist: 700 pcs, estimate",
     ].join("\n"),
   );
 });

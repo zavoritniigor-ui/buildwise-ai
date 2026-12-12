@@ -97,8 +97,9 @@ test("a build-up asks only for the measures its quantities use", () => {
     ridge: false,
   });
   const deck = purchaseList(byId("wood-deck"), { area: 20, perimeter: 0 });
-  // joists at 2.5 m per m² with 10 % waste, boards at 1 m² per m² with 10 % waste
-  expect(deck.map((line) => line.need.total)).toEqual([55, 22]);
+  // joists at 2.5 m per m² with 10 % waste, boards at 1 m² per m² with 10 % waste,
+  // and 35 deck screws per m²
+  expect(deck.map((line) => line.need.total)).toEqual([55, 22, 700]);
 });
 
 test("the roof counts its trims, vents and eavestroughs along its edges", () => {
@@ -143,4 +144,18 @@ test("an exterior wall counts its insulation, vapour barrier and sheathing", () 
     "siding starter strip",
   ])
     expect(searches).toContain(search);
+});
+
+test("a floor counts what fastens its subfloor and finishes its edges", () => {
+  const living = findRoom("living");
+  const floor = buildupForSurface("living", "floor", "dry-floor-wood");
+  if (!floor) throw new Error("no floor build-up");
+  const lines = purchaseList(floor, surfaceMeasure(living, "floor"));
+  const line = (search: string) => lines.find((l) => l.quantity.search === search);
+  // 5.5 x 4.5 m: 24.75 m² of floor, 20 m of wall
+  expect(line("subfloor screws")?.need.total).toBe(248);
+  expect(line("subfloor adhesive")?.need.total).toBe(5);
+  // 20 m + 10 % in 2.44 m lengths
+  expect(line("shoe moulding")?.need.packages).toBe(10);
+  expect(line("floor transition strip")?.need.total).toBe(1);
 });

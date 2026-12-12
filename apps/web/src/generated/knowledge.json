@@ -10257,6 +10257,30 @@
           }
         },
         {
+          "role": "substrate",
+          "label": "Subfloor adhesive, a bead on every joist",
+          "quantity": {
+            "per": "area",
+            "amount": 0.2,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor adhesive"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Subfloor screws, about every 150 mm at the panel edges and 300 mm across it",
+          "quantity": {
+            "per": "area",
+            "amount": 10,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor screws"
+          }
+        },
+        {
           "role": "underlayment",
           "label": "Acoustic underlayment",
           "quantity": {
@@ -10278,6 +10302,34 @@
             "waste": 0.08,
             "basis": "geometry",
             "search": "engineered hardwood flooring"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Shoe moulding over the expansion gap at the walls",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "shoe moulding",
+            "package": {
+              "size": 2.44,
+              "kind": "length"
+            }
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Transition strip at the doorway",
+          "quantity": {
+            "per": "each",
+            "amount": 1,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "floor transition strip"
           }
         }
       ]
@@ -10302,6 +10354,30 @@
             "waste": 0.1,
             "basis": "geometry",
             "search": "plywood subfloor 5/8 tongue and groove"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Subfloor adhesive, a bead on every joist",
+          "quantity": {
+            "per": "area",
+            "amount": 0.2,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor adhesive"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Subfloor screws, about every 150 mm at the panel edges and 300 mm across it",
+          "quantity": {
+            "per": "area",
+            "amount": 10,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor screws"
           }
         },
         {
@@ -10395,6 +10471,30 @@
             }
           },
           "slot": "tile-grout"
+        },
+        {
+          "role": "finish",
+          "label": "Silicone sealant in the movement joint at the walls, one tube for about 8 m",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 0.12,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "100% silicone sealant"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Tile edge profile at the doorway",
+          "quantity": {
+            "per": "each",
+            "amount": 1,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "tile edge trim"
+          }
         }
       ]
     },
@@ -10418,6 +10518,30 @@
             "waste": 0.1,
             "basis": "geometry",
             "search": "plywood subfloor 5/8 tongue and groove"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Subfloor adhesive, a bead on every joist",
+          "quantity": {
+            "per": "area",
+            "amount": 0.2,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor adhesive"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Subfloor screws, about every 150 mm at the panel edges and 300 mm across it",
+          "quantity": {
+            "per": "area",
+            "amount": 10,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor screws"
           }
         },
         {
@@ -10528,6 +10652,30 @@
             }
           },
           "slot": "tile-grout"
+        },
+        {
+          "role": "finish",
+          "label": "Silicone sealant in the movement joint at the walls, one tube for about 8 m",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 0.12,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "100% silicone sealant"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Tile edge profile at the doorway",
+          "quantity": {
+            "per": "each",
+            "amount": 1,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "tile edge trim"
+          }
         }
       ]
     },
@@ -10551,6 +10699,30 @@
             "waste": 0.1,
             "basis": "geometry",
             "search": "plywood subfloor 3/4 tongue and groove"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Subfloor adhesive, a bead on every joist",
+          "quantity": {
+            "per": "area",
+            "amount": 0.2,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor adhesive"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Subfloor screws, about every 150 mm at the panel edges and 300 mm across it",
+          "quantity": {
+            "per": "area",
+            "amount": 10,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor screws"
           }
         },
         {
@@ -10725,6 +10897,30 @@
             }
           },
           "slot": "tile-grout"
+        },
+        {
+          "role": "finish",
+          "label": "Silicone sealant in the movement joint at the walls, one tube for about 8 m",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 0.12,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "100% silicone sealant"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Tile edge profile at the doorway",
+          "quantity": {
+            "per": "each",
+            "amount": 1,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "tile edge trim"
+          }
         }
       ]
     },
@@ -11168,6 +11364,30 @@
           }
         },
         {
+          "role": "substrate",
+          "label": "Subfloor adhesive, a bead on every joist",
+          "quantity": {
+            "per": "area",
+            "amount": 0.2,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor adhesive"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Subfloor screws, about every 150 mm at the panel edges and 300 mm across it",
+          "quantity": {
+            "per": "area",
+            "amount": 10,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "subfloor screws"
+          }
+        },
+        {
           "role": "mortar",
           "label": "Modified thin-set mortar bed under the cement board, 1/4 in square-notch trowel",
           "material": "Custom Building Products VersaBond Professional Thin-Set Mortar",
@@ -11312,6 +11532,30 @@
             }
           },
           "slot": "tile-grout"
+        },
+        {
+          "role": "finish",
+          "label": "Silicone sealant in the movement joint at the walls, one tube for about 8 m",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 0.12,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "100% silicone sealant"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Tile edge profile at the doorway",
+          "quantity": {
+            "per": "each",
+            "amount": 1,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "tile edge trim"
+          }
         }
       ]
     },
@@ -12150,6 +12394,34 @@
             "basis": "geometry",
             "search": "vinyl plank flooring"
           }
+        },
+        {
+          "role": "finish",
+          "label": "Shoe moulding over the expansion gap at the walls",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "shoe moulding",
+            "package": {
+              "size": 2.44,
+              "kind": "length"
+            }
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Transition strip at the doorway",
+          "quantity": {
+            "per": "each",
+            "amount": 1,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "floor transition strip"
+          }
         }
       ]
     },
@@ -12521,6 +12793,18 @@
             "waste": 0.1,
             "basis": "geometry",
             "search": "deck boards"
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Deck screws, two at every joist",
+          "quantity": {
+            "per": "area",
+            "amount": 35,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "deck screws"
           }
         },
         {
@@ -16036,6 +16320,7 @@
       "Deck boards, screwed to every joist with a small gap between boards": "Терасна дошка, прикручена до кожної балки з невеликим зазором між дошками",
       "Deck ledger flashing": "Фартух для опорної дошки тераси",
       "Deck screws": "Шурупи для терас",
+      "Deck screws, two at every joist": "Шурупи для терасної дошки, по два на кожну лагу",
       "Dehumidifier": "Осушувач повітря",
       "Dielectric union": "Діелектричне з'єднання",
       "Dig the footings to the depth your city asks for, and pour them.": "Викопайте ями під опори на глибину, якої вимагає ваше місто, і залийте їх.",
@@ -16754,6 +17039,7 @@
       "Sheet waterproofing membrane, seams and corners overlapped by 2 in (5 cm)": "Листова гідроізоляційна мембрана, шви й кути внапуск 5 см (2 дюйми)",
       "Sheet-applied waterproofing membrane": "Рулонна гідроізоляційна мембрана",
       "Shims": "Монтажні клини",
+      "Shoe moulding over the expansion gap at the walls": "Галтель над компенсаційним зазором біля стін",
       "Shortest tile side": "Найкоротша сторона плитки",
       "Shower base": "Основа душової",
       "Shower ceiling": "Стеля душової",
@@ -16766,6 +17052,7 @@
       "Siding starter strip along the bottom of the wall": "Стартова планка облицювання вздовж низу стіни",
       "Siding trims and corners": "Доборні елементи для обшивки",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Подивись уздовж кожної стійки й залиш рівні для стін під гіпсокартон.",
+      "Silicone sealant in the movement joint at the walls, one tube for about 8 m": "Силіконовий герметик у деформаційному шві біля стін, одна туба приблизно на 8 м",
       "Single-hole or widespread: match the holes in the vanity top.": "На один отвір чи розставний: звірте з отворами в стільниці.",
       "Sister a new piece to a soft joist before laying the new board.": "Прикріпіть нову накладку до м'якої балки, перш ніж класти нову дошку.",
       "Size and spacing come from the span tables in the code or the deck plans.": "Переріз і крок беруть із таблиць прольотів у нормах або з креслень тераси.",
@@ -16812,12 +17099,14 @@
       "Storm window": "Додаткова зимова рама",
       "Structural screws": "Конструкційні шурупи",
       "Studs, 2x4, one every 400 mm": "Стійки 2x4, кожні 400 мм",
+      "Subfloor adhesive, a bead on every joist": "Клей для чорнової підлоги, смуга на кожну лагу",
       "Subfloor at least 16 mm.": "Основа щонайменше 16 мм.",
       "Subfloor at least 19 mm.": "Основа щонайменше 19 мм.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Вирівнювання основи, підкладка і покриття підлоги в будь-якій кімнаті.",
       "Subfloor material": "Матеріал основи підлоги",
       "Subfloor panel edges": "Крайки плит основи",
       "Subfloor panels must be tongue-and-groove.": "Плити основи мають бути з шпунтом і пазом.",
+      "Subfloor screws, about every 150 mm at the panel edges and 300 mm across it": "Шурупи для чорнової підлоги, приблизно кожні 150 мм по краях плити й 300 мм по її площі",
       "Subfloor thickness": "Товщина основи підлоги",
       "Substrate": "Основа",
       "Sump pit and lid": "Приямок для дренажного насоса з кришкою",
@@ -16893,6 +17182,7 @@
       "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.": "На неопалюваному горищі повітровід має бути утеплений щонайменше до RSI 0,74 (R-4,2); робіть його коротким і натягнутим та закріплюйте, щоб не провисав.",
       "Tighten the slip nuts by hand; plastic cracks if forced.": "Підтягніть гайки рукою: пластик тріскає від надмірного зусилля.",
       "Tile adhesive (thin-set mortar)": "Клей для плитки (тонкошаровий розчин)",
+      "Tile edge profile at the doorway": "Окантовочний профіль плитки біля дверей",
       "Tile edge trim": "Профіль для краю плитки",
       "Tile from the floor up, grout, and seal the corners with silicone, not grout.": "Кладіть плитку знизу вгору, затріть шви, а кути закрийте силіконом, не затиркою.",
       "Tile grout": "Затирка для плитки",
@@ -16921,6 +17211,7 @@
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Розшийте шви під старі, коли розчин затвердіє так, що лишає лише слід пальця.",
       "Top plate, 2x4": "Верхня обв'язка, брус 2x4",
       "Towel bar": "Тримач для рушника",
+      "Transition strip at the doorway": "Поріг-перехід біля дверей",
       "Trim and door paint": "Фарба для дверей і лиштви",
       "Turn the unit off and unplug it.": "Вимкніть пристрій і витягніть вилку з розетки.",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Розподільна й гідроізоляційна мембрана, рулони шириною 1 м укладені встик",
@@ -17326,6 +17617,7 @@
       "Deck boards, screwed to every joist with a small gap between boards": "Террасная доска, прикрученная к каждой балке с небольшим зазором между досками",
       "Deck ledger flashing": "Фартук для опорной доски террасы",
       "Deck screws": "Шурупы для террас",
+      "Deck screws, two at every joist": "Саморезы для террасной доски, по два на каждую лагу",
       "Dehumidifier": "Осушитель воздуха",
       "Dielectric union": "Диэлектрическое соединение",
       "Dig the footings to the depth your city asks for, and pour them.": "Выкопайте ямы под опоры на глубину, которую требует ваш город, и залейте их.",
@@ -18044,6 +18336,7 @@
       "Sheet waterproofing membrane, seams and corners overlapped by 2 in (5 cm)": "Листовая гидроизоляционная мембрана, швы и углы внахлёст 5 см (2 дюйма)",
       "Sheet-applied waterproofing membrane": "Рулонная гидроизоляционная мембрана",
       "Shims": "Монтажные клинья",
+      "Shoe moulding over the expansion gap at the walls": "Галтель над компенсационным зазором у стен",
       "Shortest tile side": "Самая короткая сторона плитки",
       "Shower base": "Основание душевой",
       "Shower ceiling": "Потолок душевой",
@@ -18056,6 +18349,7 @@
       "Siding starter strip along the bottom of the wall": "Стартовая планка облицовки вдоль низа стены",
       "Siding trims and corners": "Доборные элементы для обшивки",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Посмотри вдоль каждой стойки и оставь ровные для стен под гипсокартон.",
+      "Silicone sealant in the movement joint at the walls, one tube for about 8 m": "Силиконовый герметик в деформационном шве у стен, один тюбик примерно на 8 м",
       "Single-hole or widespread: match the holes in the vanity top.": "На одно отверстие или раздельный: сверьте с отверстиями в столешнице.",
       "Sister a new piece to a soft joist before laying the new board.": "Прикрепите новую накладку к мягкой балке, прежде чем класть новую доску.",
       "Size and spacing come from the span tables in the code or the deck plans.": "Сечение и шаг берут из таблиц пролётов в нормах или из чертежей террасы.",
@@ -18102,12 +18396,14 @@
       "Storm window": "Дополнительная зимняя рама",
       "Structural screws": "Конструкционные саморезы",
       "Studs, 2x4, one every 400 mm": "Стойки 2x4, через каждые 400 мм",
+      "Subfloor adhesive, a bead on every joist": "Клей для черновой подлоги, полоса на каждую лагу",
       "Subfloor at least 16 mm.": "Основание не менее 16 мм.",
       "Subfloor at least 19 mm.": "Основание не менее 19 мм.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Выравнивание основания, подложка и покрытие пола в любой комнате.",
       "Subfloor material": "Материал основания пола",
       "Subfloor panel edges": "Кромки плит основания",
       "Subfloor panels must be tongue-and-groove.": "Плиты основания должны быть со шпунтом и пазом.",
+      "Subfloor screws, about every 150 mm at the panel edges and 300 mm across it": "Саморезы для черновой подлоги, примерно каждые 150 мм по краям плиты и 300 мм по её площади",
       "Subfloor thickness": "Толщина основания пола",
       "Substrate": "Основание",
       "Sump pit and lid": "Приямок для дренажного насоса с крышкой",
@@ -18183,6 +18479,7 @@
       "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.": "На неотапливаемом чердаке воздуховод должен быть утеплён не менее чем до RSI 0,74 (R-4,2); делайте его коротким и натянутым и крепите, чтобы не провисал.",
       "Tighten the slip nuts by hand; plastic cracks if forced.": "Подтяните гайки рукой: пластик трескается от чрезмерного усилия.",
       "Tile adhesive (thin-set mortar)": "Клей для плитки (тонкослойный раствор)",
+      "Tile edge profile at the doorway": "Окантовочный профиль плитки у двери",
       "Tile edge trim": "Профиль для края плитки",
       "Tile from the floor up, grout, and seal the corners with silicone, not grout.": "Кладите плитку снизу вверх, затрите швы, а углы закройте силиконом, не затиркой.",
       "Tile grout": "Затирка для плитки",
@@ -18211,6 +18508,7 @@
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Расшейте швы под старые, когда раствор затвердеет так, что оставляет лишь след пальца.",
       "Top plate, 2x4": "Верхняя обвязка, брус 2x4",
       "Towel bar": "Держатель для полотенца",
+      "Transition strip at the doorway": "Порог-переход у двери",
       "Trim and door paint": "Краска для дверей и наличников",
       "Turn the unit off and unplug it.": "Выключите устройство и выньте вилку из розетки.",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Разделительная и гидроизоляционная мембрана, рулоны шириной 1 м уложены встык",
@@ -18616,6 +18914,7 @@
       "Deck boards, screwed to every joist with a small gap between boards": "Planches de terrasse vissées à chaque solive, avec un petit espace entre les planches",
       "Deck ledger flashing": "Solin de lambourde",
       "Deck screws": "Vis à terrasse",
+      "Deck screws, two at every joist": "Vis à terrasse, deux à chaque solive",
       "Dehumidifier": "Déshumidificateur",
       "Dielectric union": "Raccord diélectrique",
       "Dig the footings to the depth your city asks for, and pour them.": "Creusez les semelles à la profondeur que demande votre ville et coulez-les.",
@@ -19334,6 +19633,7 @@
       "Sheet waterproofing membrane, seams and corners overlapped by 2 in (5 cm)": "Membrane d'étanchéité en feuille, joints et coins chevauchés de 5 cm (2 po)",
       "Sheet-applied waterproofing membrane": "Membrane d'imperméabilisation en feuille",
       "Shims": "Cales",
+      "Shoe moulding over the expansion gap at the walls": "Quart-de-rond sur le joint de dilatation le long des murs",
       "Shortest tile side": "Plus petit côté du carreau",
       "Shower base": "Base de douche",
       "Shower ceiling": "Plafond de douche",
@@ -19346,6 +19646,7 @@
       "Siding starter strip along the bottom of the wall": "Bande de départ du revêtement le long du bas du mur",
       "Siding trims and corners": "Moulures et coins de revêtement",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Visez le long de chaque montant et gardez les plus droits pour les murs qui recevront du gypse.",
+      "Silicone sealant in the movement joint at the walls, one tube for about 8 m": "Scellant de silicone dans le joint de mouvement le long des murs, un tube pour environ 8 m",
       "Single-hole or widespread: match the holes in the vanity top.": "Monotrou ou à trois trous : suivez les trous du dessus de meuble.",
       "Sister a new piece to a soft joist before laying the new board.": "Jumelez une pièce neuve à une solive molle avant de poser la nouvelle planche.",
       "Size and spacing come from the span tables in the code or the deck plans.": "La section et l'espacement viennent des tables de portées du code ou des plans de la terrasse.",
@@ -19392,12 +19693,14 @@
       "Storm window": "Contre-fenêtre",
       "Structural screws": "Vis structurales",
       "Studs, 2x4, one every 400 mm": "Montants de 2x4, un aux 400 mm",
+      "Subfloor adhesive, a bead on every joist": "Adhésif à sous-plancher, un cordon sur chaque solive",
       "Subfloor at least 16 mm.": "Sous-plancher d'au moins 16 mm.",
       "Subfloor at least 19 mm.": "Sous-plancher d'au moins 19 mm.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Nivellement du sous-plancher, sous-couche et revêtements de sol dans toute pièce.",
       "Subfloor material": "Matériau du sous-plancher",
       "Subfloor panel edges": "Rives des panneaux de sous-plancher",
       "Subfloor panels must be tongue-and-groove.": "Les panneaux de sous-plancher doivent être bouvetés.",
+      "Subfloor screws, about every 150 mm at the panel edges and 300 mm across it": "Vis à sous-plancher, environ tous les 150 mm aux rives du panneau et 300 mm au centre",
       "Subfloor thickness": "Épaisseur du sous-plancher",
       "Substrate": "Support",
       "Sump pit and lid": "Puisard et couvercle",
@@ -19473,6 +19776,7 @@
       "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.": "Dans un entretoit non chauffé, le conduit doit être isolé à au moins RSI 0,74 (R-4,2); gardez-le court et tendu, et supportez-le pour qu’il ne s’affaisse pas.",
       "Tighten the slip nuts by hand; plastic cracks if forced.": "Serrez les écrous coulissants à la main ; le plastique fend si on force.",
       "Tile adhesive (thin-set mortar)": "Mortier-colle pour carreaux",
+      "Tile edge profile at the doorway": "Profilé de bordure de carrelage à la porte",
       "Tile edge trim": "Profilé de finition pour carrelage",
       "Tile from the floor up, grout, and seal the corners with silicone, not grout.": "Posez la céramique du plancher vers le haut, jointoyez, et scellez les coins au silicone, pas au coulis.",
       "Tile grout": "Coulis pour carreaux",
@@ -19501,6 +19805,7 @@
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Façonnez les joints comme les anciens quand le mortier garde à peine l'empreinte du pouce.",
       "Top plate, 2x4": "Sablière, 2x4",
       "Towel bar": "Porte-serviettes",
+      "Transition strip at the doorway": "Seuil de transition à la porte",
       "Trim and door paint": "Peinture pour boiseries et portes",
       "Turn the unit off and unplug it.": "Arrêtez l'appareil et débranchez-le.",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Membrane de désolidarisation et d'étanchéité, rouleaux de 1 m de large posés bord à bord",
