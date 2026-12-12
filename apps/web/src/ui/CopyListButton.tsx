@@ -6,14 +6,21 @@ import type { PurchaseLine } from "../quantities";
 /** Copies the shopping list as text, for a message to a store or a contractor. */
 export function CopyListButton({ lines }: { lines: readonly PurchaseLine[] }) {
   const { t, d, language } = useI18n();
+  if (lines.length === 0) return null;
+  return <CopyTextButton text={purchaseText(lines, t, d, language)} />;
+}
+
+/** Copies a ready list as text; hidden where the browser has no clipboard. */
+export function CopyTextButton({ text }: { text: string }) {
+  const { t } = useI18n();
   const [copied, setCopied] = useState(false);
-  if (lines.length === 0 || typeof navigator === "undefined" || !navigator.clipboard) return null;
+  if (text === "" || typeof navigator === "undefined" || !navigator.clipboard) return null;
   return (
     <button
       type="button"
       className="copy-list"
       onClick={() => {
-        void navigator.clipboard.writeText(purchaseText(lines, t, d, language)).then(
+        void navigator.clipboard.writeText(text).then(
           () => setCopied(true),
           () => setCopied(false),
         );

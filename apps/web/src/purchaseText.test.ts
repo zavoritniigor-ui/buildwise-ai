@@ -1,8 +1,8 @@
 import { expect, test } from "vitest";
 import { MESSAGES, translateData } from "./i18n";
-import { KNOWLEDGE } from "./knowledge";
+import { KNOWLEDGE, findItem } from "./knowledge";
 import { purchaseList } from "./quantities";
-import { purchaseText } from "./purchaseText";
+import { itemsText, purchaseText } from "./purchaseText";
 
 const deck = () => {
   const buildup = KNOWLEDGE.buildups.find((b) => b.id === "wood-deck");
@@ -23,4 +23,16 @@ test("the copied list is in the person's language", () => {
   const text = purchaseText(deck(), MESSAGES.uk, (s) => translateData(s, "uk"), "uk");
   expect(text).toContain("Терасна дошка");
   expect(text).toContain("оцінка");
+});
+
+test("counted items copy with their pieces or metres", () => {
+  const item = (id: string) => {
+    const found = findItem(id);
+    if (!found) throw new Error(`no item ${id}`);
+    return found;
+  };
+  const counted = [[item("shutoff_valve"), 2] as const, [item("pex_pipe_3_4"), 12.5] as const];
+  expect(itemsText(counted, MESSAGES.en, (s) => s, "en")).toBe(
+    "- Shut-off valve: 2 pcs\n- PEX pipe, 3/4 in: 12.5 m",
+  );
 });

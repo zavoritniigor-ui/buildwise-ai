@@ -4,6 +4,9 @@ import { ROOMS, type RoomId } from "../house/model";
 import { StoreLinks } from "../StoreLinks";
 import { BuildupEstimate, NO_MEASURE, isMeasured } from "./BuildupEstimate";
 import { PurchaseLines } from "./PurchaseList";
+import { ItemLine } from "./ItemLine";
+import { CopyTextButton } from "./CopyListButton";
+import { itemsText } from "../purchaseText";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
   type Area,
@@ -106,7 +109,7 @@ function AreaDetails({
   onBuilt: (age: HouseAge) => void;
   onPlan: (room: RoomId) => void;
 }) {
-  const { t, d } = useI18n();
+  const { t, d, language } = useI18n();
   const room = roomOf(area);
   const askAge = area.facts.some((fact) => fact.builtBefore !== undefined);
   const facts = area.facts.filter((fact) => appliesToHouse(fact, built));
@@ -117,6 +120,11 @@ function AreaDetails({
   const answer = answered === null ? undefined : choice?.answers[answered];
   const buildups = fittingBuildups(materials.buildups, answer);
   const [measures, setMeasures] = useState<Record<string, Measure>>({});
+  const [counts, setCounts] = useState<Record<string, number>>({});
+  const counted = materials.items.flatMap((item) => {
+    const amount = counts[item.id] ?? 0;
+    return amount > 0 ? [[item, amount] as const] : [];
+  });
   const sized = buildups.filter((buildup) => isMeasured(measures[buildup.id]));
   const total = mergePurchases(
     sized.map((buildup) => purchaseList(buildup, measures[buildup.id] ?? NO_MEASURE)),
@@ -220,15 +228,45 @@ function AreaDetails({
             </>
           )}
           <h3>{t.itemsTitle}</h3>
+          <p className="muted small">{t.itemCountIntro}</p>
           <ul className="purchase-lines">
             {materials.items.map((item) => (
               <li key={item.id} className="purchase-line">
                 <span className="purchase-name">{d(item.name)}</span>
                 <span className="muted small">{d(item.summary)}</span>
+                <label className="item-count">
+                  <input
+                    type="number"
+                    min={0}
+                    step={item.measure === "length" ? 0.1 : 1}
+                    inputMode="decimal"
+                    value={(counts[item.id] ?? 0) > 0 ? counts[item.id] : ""}
+                    aria-label={t.itemCountLabel(d(item.name))}
+                    onChange={(e) => {
+                      const amount = Number(e.target.value);
+                      setCounts((all) => ({
+                        ...all,
+                        [item.id]: Number.isFinite(amount) && amount > 0 ? amount : 0,
+                      }));
+                    }}
+                  />
+                  <span>{item.measure === "length" ? t.units.m : t.units.pcs}</span>
+                </label>
                 <StoreLinks query={item.search} label={t.findIn(d(item.name))} />
               </li>
             ))}
           </ul>
+          {counted.length > 0 && (
+            <section className="item-list">
+              <h3>{t.itemListTitle}</h3>
+              <ul className="purchase-lines">
+                {counted.map(([item, amount]) => (
+                  <ItemLine key={item.id} item={item} amount={amount} picks={{}} />
+                ))}
+              </ul>
+              <CopyTextButton text={itemsText(counted, t, d, language)} />
+            </section>
+          )}
         </section>
       )}
       {checks.length > 0 && (
