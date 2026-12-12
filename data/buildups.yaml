@@ -21,7 +21,7 @@
 #           packages (kind: bag | roll | box | pail | can | sheet | coil |
 #           length | bundle); asphalt shingles come about three bundles to
 #           100 ft² (3.1 m² a bundle), metal trims and eavestroughs in 10 ft
-#           (3.05 m) lengths
+#           (3.05 m) lengths, mouldings in 8 ft (2.44 m) lengths
 #   search: the query opened in the retailers' own search
 # slot: optional; names a product slot in products.yaml, so the person can
 #   swap the layer's product (and its rate) for another sold in Canada
@@ -73,6 +73,22 @@ buildups:
           waste: 0.1
           basis: geometry
           search: plywood subfloor 5/8 tongue and groove
+      - role: substrate
+        label: Subfloor adhesive, a bead on every joist
+        quantity:
+          per: area
+          amount: 0.2
+          unit: pcs
+          basis: estimate
+          search: subfloor adhesive
+      - role: substrate
+        label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
+        quantity:
+          per: area
+          amount: 10
+          unit: pcs
+          basis: estimate
+          search: subfloor screws
       - role: underlayment
         label: Acoustic underlayment
         quantity:
@@ -91,6 +107,26 @@ buildups:
           waste: 0.08
           basis: geometry
           search: engineered hardwood flooring
+      - role: finish
+        label: Shoe moulding over the expansion gap at the walls
+        quantity:
+          per: perimeter
+          amount: 1
+          unit: m
+          waste: 0.1
+          basis: geometry
+          package:
+            size: 2.44
+            kind: length
+          search: shoe moulding
+      - role: finish
+        label: Transition strip at the doorway
+        quantity:
+          per: each
+          amount: 1
+          unit: pcs
+          basis: estimate
+          search: floor transition strip
   - id: tiled-floor-wood
     title: Tiled floor on wood
     summary: Tile over an uncoupling membrane, so the tile does not crack as the wood moves.
@@ -107,6 +143,22 @@ buildups:
           waste: 0.1
           basis: geometry
           search: plywood subfloor 5/8 tongue and groove
+      - role: substrate
+        label: Subfloor adhesive, a bead on every joist
+        quantity:
+          per: area
+          amount: 0.2
+          unit: pcs
+          basis: estimate
+          search: subfloor adhesive
+      - role: substrate
+        label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
+        quantity:
+          per: area
+          amount: 10
+          unit: pcs
+          basis: estimate
+          search: subfloor screws
       - role: mortar
         label: Modified thin-set mortar under the membrane
         material: Modified thin-set mortar
@@ -174,6 +226,22 @@ buildups:
           search: Polyblend Plus sanded grout
         material: Custom Building Products Polyblend Plus Sanded Grout
         slot: tile-grout
+      - role: finish
+        label: Silicone sealant in the movement joint at the walls, one tube for about 8 m
+        quantity:
+          per: perimeter
+          amount: 0.12
+          unit: pcs
+          basis: estimate
+          search: 100% silicone sealant
+      - role: finish
+        label: Tile edge profile at the doorway
+        quantity:
+          per: each
+          amount: 1
+          unit: pcs
+          basis: estimate
+          search: tile edge trim
   - id: wet-floor-wood
     title: Waterproof bathroom floor on wood
     summary: A tiled, waterproofed floor for a bathroom over a wood subfloor.
@@ -190,6 +258,22 @@ buildups:
           waste: 0.1
           basis: geometry
           search: plywood subfloor 5/8 tongue and groove
+      - role: substrate
+        label: Subfloor adhesive, a bead on every joist
+        quantity:
+          per: area
+          amount: 0.2
+          unit: pcs
+          basis: estimate
+          search: subfloor adhesive
+      - role: substrate
+        label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
+        quantity:
+          per: area
+          amount: 10
+          unit: pcs
+          basis: estimate
+          search: subfloor screws
       - role: mortar
         label: Modified thin-set mortar under the membrane
         material: Modified thin-set mortar
@@ -266,6 +350,22 @@ buildups:
           search: Polyblend Plus sanded grout
         material: Custom Building Products Polyblend Plus Sanded Grout
         slot: tile-grout
+      - role: finish
+        label: Silicone sealant in the movement joint at the walls, one tube for about 8 m
+        quantity:
+          per: perimeter
+          amount: 0.12
+          unit: pcs
+          basis: estimate
+          search: 100% silicone sealant
+      - role: finish
+        label: Tile edge profile at the doorway
+        quantity:
+          per: each
+          amount: 1
+          unit: pcs
+          basis: estimate
+          search: tile edge trim
   - id: wet-floor-mapeguard
     title: Waterproof bathroom floor on wood, MAPEI Mapeguard UM
     summary: A tiled floor over a wood subfloor on an uncoupling membrane made waterproof by taping its seams and the floor-wall joints.
@@ -282,6 +382,22 @@ buildups:
           waste: 0.1
           basis: geometry
           search: plywood subfloor 3/4 tongue and groove
+      - role: substrate
+        label: Subfloor adhesive, a bead on every joist
+        quantity:
+          per: area
+          amount: 0.2
+          unit: pcs
+          basis: estimate
+          search: subfloor adhesive
+      - role: substrate
+        label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
+        quantity:
+          per: area
+          amount: 10
+          unit: pcs
+          basis: estimate
+          search: subfloor screws
       - role: mortar
         label: Modified thin-set mortar under the membrane
         material: MAPEI Keraflex Super
@@ -406,6 +522,22 @@ buildups:
           search: Polyblend Plus sanded grout
         material: Custom Building Products Polyblend Plus Sanded Grout
         slot: tile-grout
+      - role: finish
+        label: Silicone sealant in the movement joint at the walls, one tube for about 8 m
+        quantity:
+          per: perimeter
+          amount: 0.12
+          unit: pcs
+          basis: estimate
+          search: 100% silicone sealant
+      - role: finish
+        label: Tile edge profile at the doorway
+        quantity:
+          per: each
+          amount: 1
+          unit: pcs
+          basis: estimate
+          search: tile edge trim
   - id: curbless-shower-floor
     title: Curbless shower floor
     summary: A sloped tray drained to a point drain, waterproofed and tiled.
@@ -713,6 +845,22 @@ buildups:
           waste: 0.1
           basis: geometry
           search: plywood subfloor 5/8 tongue and groove
+      - role: substrate
+        label: Subfloor adhesive, a bead on every joist
+        quantity:
+          per: area
+          amount: 0.2
+          unit: pcs
+          basis: estimate
+          search: subfloor adhesive
+      - role: substrate
+        label: Subfloor screws, about every 150 mm at the panel edges and 300 mm across it
+        quantity:
+          per: area
+          amount: 10
+          unit: pcs
+          basis: estimate
+          search: subfloor screws
       - role: mortar
         label: Modified thin-set mortar bed under the cement board, 1/4 in square-notch trowel
         material: Custom Building Products VersaBond Professional Thin-Set Mortar
@@ -813,6 +961,22 @@ buildups:
           search: Polyblend Plus sanded grout
         material: Custom Building Products Polyblend Plus Sanded Grout
         slot: tile-grout
+      - role: finish
+        label: Silicone sealant in the movement joint at the walls, one tube for about 8 m
+        quantity:
+          per: perimeter
+          amount: 0.12
+          unit: pcs
+          basis: estimate
+          search: 100% silicone sealant
+      - role: finish
+        label: Tile edge profile at the doorway
+        quantity:
+          per: each
+          amount: 1
+          unit: pcs
+          basis: estimate
+          search: tile edge trim
   - id: tiled-wall-cement-board
     title: Cement board wall with liquid waterproofing
     summary: A tiled shower or wet-area wall of cement board painted with a liquid waterproofing membrane.
@@ -1403,6 +1567,26 @@ buildups:
           waste: 0.1
           basis: geometry
           search: vinyl plank flooring
+      - role: finish
+        label: Shoe moulding over the expansion gap at the walls
+        quantity:
+          per: perimeter
+          amount: 1
+          unit: m
+          waste: 0.1
+          basis: geometry
+          package:
+            size: 2.44
+            kind: length
+          search: shoe moulding
+      - role: finish
+        label: Transition strip at the doorway
+        quantity:
+          per: each
+          amount: 1
+          unit: pcs
+          basis: estimate
+          search: floor transition strip
   - id: attic-floor-loose-fill
     title: Insulated attic floor
     summary: >-
@@ -1680,6 +1864,14 @@ buildups:
           waste: 0.1
           basis: geometry
           search: deck boards
+      - role: covering
+        label: Deck screws, two at every joist
+        quantity:
+          per: area
+          amount: 35
+          unit: pcs
+          basis: estimate
+          search: deck screws
       - role: finish
         label: Guard and railing where the code asks for one
   - id: window-install
