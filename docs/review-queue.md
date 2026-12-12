@@ -191,8 +191,8 @@ Gouvernement du Québec, <https://www.quebec.ca/sante/conseils-et-prevention/san
 
 | Fact | Kept in |
 | --- | --- |
-| Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found. | areas.yaml |
-| Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found. | areas.yaml |
+| Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found. | areas.yaml |
+| Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found. | areas.yaml |
 | Vermiculite insulation in the attic may contain asbestos; do not disturb it and have it tested. | areas.yaml |
 
 ## Quebec Construction Code, Chapter I Building, and National Building Code of Canada 2020 (amended)
@@ -277,7 +277,7 @@ Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/domaines-dinterventi
 
 | Fact | Kept in |
 | --- | --- |
-| Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I. | areas.yaml |
+| Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I. | areas.yaml |
 
 ## Prolongation de la période transitoire en bâtiment et en électricité
 

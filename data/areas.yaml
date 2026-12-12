@@ -105,7 +105,7 @@ shared:
     status: ai_extracted
   - &code-energy
     kind: code
-    text: Insulation, air tightness and windows of a house must meet the energy-efficiency rules of Part 11 of Chapter I.
+    text: Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.
     sources: [rbq-part11]
     status: ai_extracted
   - &code-plumbing
@@ -120,13 +120,13 @@ shared:
     status: ai_extracted
   - &asbestos-interior
     kind: hazard
-    text: Asbestos may be in old floor tiles, their adhesives, joint compound, ceiling texture and pipe insulation. Have suspect materials tested before cutting or sanding, and do not do the work yourself if asbestos is found.
+    text: Asbestos may be in old vinyl floor tiles and their adhesives, drywall filler, acoustic ceiling tiles and pipe insulation. Have suspect materials checked by a qualified contractor or a lab before cutting or sanding, treat them as asbestos when in doubt, and do not do the work yourself if asbestos is found.
     sources: [qc-asbestos]
     status: ai_extracted
     built_before: 1990
   - &asbestos-exterior
     kind: hazard
-    text: Asbestos may be in asbestos-cement siding, stucco, soffits, window caulking and old roofing felt or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.
+    text: Asbestos may be in asbestos-cement siding, stucco, window caulking and old roofing felt, building paper or shingles. Have them tested before removing, and do not do the work yourself if asbestos is found.
     sources: [qc-asbestos]
     status: ai_extracted
     built_before: 1990
