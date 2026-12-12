@@ -250,8 +250,9 @@ class Buildup(_Strict):
     layers: list[Layer] = Field(min_length=1)
 
 
-HouseEra = Literal["before1960", "from1960", "from1970", "after1990"]
-"""The years when the way houses were built changed, as the house-age question asks."""
+HouseEra = Literal["before1960", "from1960", "from1970", "after1990", "new"]
+"""The years when the way houses were built changed, as the start menu asks, and a
+new house built now to today's standards."""
 
 SectionKind = Literal["exterior-wall", "floor", "attic", "roof"]
 

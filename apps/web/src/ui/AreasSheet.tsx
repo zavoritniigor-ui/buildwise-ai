@@ -32,14 +32,13 @@ import {
 } from "../plan";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import { AddAllToCart } from "./AddToCart";
+import { useHouseAge } from "../houseAge";
 import { lineFromItem, lineFromPurchase } from "../cart";
 import {
   type Area,
   type FactKind,
   type HouseAge,
-  HOUSE_AGE_KEY,
   HOUSE_AGES,
-  isHouseAge,
   KNOWLEDGE,
   appliesToHouse,
   areaMaterials,
@@ -109,7 +108,8 @@ export function AreasSheet({
 }) {
   const { t, d, language } = useI18n();
   const [chosen, setChosen] = useState<string | null>(null);
-  const [built, setBuilt] = useSavedState<HouseAge>(HOUSE_AGE_KEY, "unknown", isHouseAge);
+  const [answer, setBuilt] = useHouseAge();
+  const built: HouseAge = answer ?? "unknown";
   const [query, setQuery] = useState("");
   const [, setCleared] = useState(0);
   const [confirming, setConfirming] = useState(false);
