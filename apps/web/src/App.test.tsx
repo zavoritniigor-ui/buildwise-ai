@@ -387,6 +387,29 @@ test("what was counted in a part of the house shows in the whole house's list", 
   expect(screen.queryByRole("button", { name: /^Bathroom.*In your list/ })).toBeNull();
 });
 
+test("the whole house's list can be sent where the phone can share", () => {
+  localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
+  const send = { name: "Send the list" };
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  expect(screen.queryByRole("button", send)).toBeNull();
+  cleanup();
+
+  const share = vi.fn(() => Promise.resolve());
+  Object.defineProperty(navigator, "share", { value: share, configurable: true });
+  try {
+    renderApp();
+    fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+    fireEvent.click(screen.getByRole("button", send));
+    expect(share).toHaveBeenCalledWith({
+      title: "Your list for the whole house",
+      text: expect.stringContaining("Shut-off valve: 2 pcs") as unknown,
+    });
+  } finally {
+    Reflect.deleteProperty(navigator, "share");
+  }
+});
+
 test("the whole house's list can be printed", () => {
   localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
   const print = vi.spyOn(window, "print").mockImplementation(() => undefined);

@@ -30,3 +30,28 @@ export function CopyTextButton({ text, label }: { text: string; label?: string }
     </button>
   );
 }
+
+/** Opens the phone's share sheet with a ready list; hidden where the browser can't share. */
+export function ShareTextButton({
+  text,
+  title,
+  label,
+}: {
+  text: string;
+  title: string;
+  label: string;
+}) {
+  if (text === "" || typeof navigator === "undefined" || !("share" in navigator)) return null;
+  return (
+    <button
+      type="button"
+      className="copy-list"
+      onClick={() => {
+        // A closed share sheet rejects; nothing to do then.
+        navigator.share({ title, text }).catch(() => undefined);
+      }}
+    >
+      {label}
+    </button>
+  );
+}

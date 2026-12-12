@@ -5,7 +5,7 @@ import { StoreLinks } from "../StoreLinks";
 import { BuildupEstimate, NO_MEASURE, isMeasured } from "./BuildupEstimate";
 import { PurchaseLines } from "./PurchaseList";
 import { ItemLine } from "./ItemLine";
-import { CopyTextButton } from "./CopyListButton";
+import { CopyTextButton, ShareTextButton } from "./CopyListButton";
 import { itemsText, purchaseText } from "../purchaseText";
 import { isAmounts, isAnswer, isMeasures, useSavedState } from "../saved";
 import { clearHouse, housePlan, houseText, savedKey } from "../plan";
@@ -117,6 +117,11 @@ export function AreasSheet({
                 </div>
               ))}
               <CopyTextButton label={t.copyHouseList} text={houseText(plans, t, d, language)} />
+              <ShareTextButton
+                label={t.shareHouseList}
+                title={t.houseListTitle}
+                text={houseText(plans, t, d, language)}
+              />
               <button type="button" className="link-button" onClick={() => window.print()}>
                 {t.printHouseList}
               </button>
