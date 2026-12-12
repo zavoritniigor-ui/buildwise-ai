@@ -47,6 +47,9 @@ import {
 } from "../knowledge";
 
 const KINDS: readonly FactKind[] = ["who", "permit", "code", "hazard", "grant"];
+/** A kind of fact with more than this many starts folded, so a long page stays short;
+ * hazards always start open. */
+const FOLD_AFTER = 3;
 /** What the whole house's list reminds a person to settle before buying. */
 const BEFORE: readonly FactKind[] = ["permit", "grant"];
 
@@ -377,8 +380,15 @@ function AreaDetails({
         const ofKind = facts.filter((fact) => fact.kind === kind);
         if (!ofKind.length) return null;
         return (
-          <section key={kind} className={`area-facts facts-${kind}`}>
-            <h2>{t.factKinds[kind]}</h2>
+          <details
+            key={kind}
+            className={`area-facts facts-${kind}`}
+            open={kind === "hazard" || ofKind.length <= FOLD_AFTER}
+          >
+            <summary>
+              <h2>{t.factKinds[kind]}</h2>
+              <span className="fact-count">{ofKind.length}</span>
+            </summary>
             <ul>
               {ofKind.map((fact) => (
                 <li key={fact.text}>
@@ -386,7 +396,7 @@ function AreaDetails({
                 </li>
               ))}
             </ul>
-          </section>
+          </details>
         );
       })}
       {materials.items.length > 0 && (

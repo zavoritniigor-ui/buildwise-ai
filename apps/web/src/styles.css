@@ -799,6 +799,22 @@ select:focus-visible {
   color: #b23a3a;
 }
 
+.area-facts > summary {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.area-facts > summary h2 {
+  display: inline;
+}
+
+.fact-count {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
 .area-facts h2 {
   font-size: 0.8rem;
   text-transform: uppercase;
