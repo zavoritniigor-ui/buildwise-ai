@@ -260,6 +260,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/services/demandes-et-autorisations-pour-des-travaux-de-plomberie-et-degout
     retrieved_on: 2026-12-11
+  - id: mtl-lead-service-line
+    title: Replacing your water service line is your responsibility
+    publisher: Ville de Montréal
+    url: https://montreal.ca/en/articles/replacing-your-water-service-line-your-responsibility-53006
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -991,6 +996,10 @@ areas:
         sources: [mtl-plumbing-sewer]
         status: ai_extracted
       - *code-plumbing
+      - kind: code
+        text: "In Montreal, a lead water service line must be replaced, its private part included, under the bylaw on water and sewer connections that has applied since 2021; after a notice of non-compliance the owner has 24 months. You may hire your own contractor before the city reaches your street: ask your borough which permit you need, then declare the new pipe's material to the city with an invoice or photos. If the city replaces the private part, it bills the owner, on average $1,200 to $1,400 per metre."
+        sources: [mtl-lead-service-line]
+        status: ai_extracted
       - *asbestos-interior
       - *mould
       - kind: grant

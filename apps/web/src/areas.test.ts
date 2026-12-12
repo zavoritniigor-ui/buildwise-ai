@@ -505,3 +505,10 @@ test("plumbing says a change to the sewer connection needs a city permit", () =>
   expect(sewer?.kind).toBe("permit");
   expect(sewer?.text).toContain("sewer connection");
 });
+
+test("plumbing says a lead water service line must be replaced in Montreal", () => {
+  const plumbing = KNOWLEDGE.areas.find((a) => a.id === "plumbing");
+  const lead = plumbing?.facts.find((fact) => fact.sources.includes("mtl-lead-service-line"));
+  expect(lead?.kind).toBe("code");
+  expect(lead?.text).toContain("24 months");
+});

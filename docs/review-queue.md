@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 315. Checked: 0.
+To check: 316. Checked: 0.
 
 ## Canada Greener Homes Initiative
 
@@ -268,6 +268,14 @@ Ville de Montréal, <https://montreal.ca/en/how-to/create-or-change-landscaping-
 | Fact | Kept in |
 | --- | --- |
 | Montreal: planting needs no permit in most cases, but the front, side and back yards must keep grass or plants. Changing a driveway, building a pool, or cutting down or trimming more than half of a tree needs a permit. | areas.yaml |
+
+## Replacing your water service line is your responsibility
+
+Ville de Montréal, <https://montreal.ca/en/articles/replacing-your-water-service-line-your-responsibility-53006>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal, a lead water service line must be replaced, its private part included, under the bylaw on water and sewer connections that has applied since 2021; after a notice of non-compliance the owner has 24 months. You may hire your own contractor before the city reaches your street: ask your borough which permit you need, then declare the new pipe's material to the city with an invoice or photos. If the city replaces the private part, it bills the owner, on average $1,200 to $1,400 per metre. | areas.yaml |
 
 ## Build or replace an outdoor staircase
 
