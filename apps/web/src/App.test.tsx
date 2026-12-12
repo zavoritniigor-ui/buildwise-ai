@@ -359,6 +359,19 @@ test("what was counted in a part of the house shows in the whole house's list", 
   expect(screen.queryByRole("button", { name: /^Bathroom.*In your list/ })).toBeNull();
 });
 
+test("the whole house's list can be printed", () => {
+  localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
+  const print = vi.spyOn(window, "print").mockImplementation(() => undefined);
+  try {
+    renderApp();
+    fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+    fireEvent.click(screen.getByRole("button", { name: "Print the list" }));
+    expect(print).toHaveBeenCalledOnce();
+  } finally {
+    print.mockRestore();
+  }
+});
+
 test("the whole house's list is cleared only after a second press", () => {
   localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
   renderApp();

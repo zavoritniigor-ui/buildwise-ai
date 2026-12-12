@@ -920,3 +920,27 @@ select:focus-visible {
   flex-wrap: wrap;
   gap: 1rem;
 }
+
+/* Printing from the house list prints only the list, for the store. */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .house-list,
+  .house-list * {
+    visibility: visible;
+  }
+
+  .house-list {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    color: #000;
+    background: #fff;
+  }
+
+  .house-list button {
+    display: none;
+  }
+}
