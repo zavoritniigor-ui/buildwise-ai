@@ -170,7 +170,7 @@ export function App() {
         )}
       </nav>
 
-      {!room && (
+      {!room && !covered && (
         <div className="levels" role="group" aria-label={t.levelsLabel}>
           {LEVEL_ORDER.filter((l) => roomsOn(l).length > 0).map((l) => (
             <button
