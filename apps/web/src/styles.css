@@ -1039,3 +1039,43 @@ select:focus-visible {
 .pairing-keep-apart strong {
   color: #a1362b;
 }
+
+/* The storey switcher beside the plan: attic, main floor, basement, outside. */
+.levels {
+  position: absolute;
+  top: 124px;
+  left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 6px;
+  box-shadow: var(--shadow);
+}
+
+.levels button {
+  border: 0;
+  background: none;
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+}
+
+.levels button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .levels {
+    top: 116px;
+    right: 16px;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

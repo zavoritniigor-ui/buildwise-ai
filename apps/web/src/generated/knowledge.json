@@ -5966,6 +5966,7 @@
       "name": "Basement",
       "summary": "Foundation wall and slab insulation, framing, finishes and drainage.",
       "owner": "partly",
+      "module": "family",
       "materials": {
         "buildups": [
           "basement-wall-foam",
@@ -6318,6 +6319,7 @@
       "name": "Attic and roof",
       "summary": "Attic insulation and ventilation, the roof deck, roofing and flashing.",
       "owner": "yes",
+      "module": "attic",
       "materials": {
         "buildups": [
           "attic-floor-loose-fill",
@@ -6595,6 +6597,7 @@
       "name": "Exterior walls and cladding",
       "summary": "Wall insulation, the air barrier, the rainscreen, cladding and flashing.",
       "owner": "yes",
+      "module": "facade",
       "materials": {
         "buildups": [
           "exterior-wall-rainscreen"
@@ -7972,6 +7975,7 @@
       "name": "Porches, steps and yard",
       "summary": "Porches, balconies, exterior steps, guards and concrete repairs.",
       "owner": "yes",
+      "module": "porch",
       "materials": {
         "buildups": [
           "wood-deck"
@@ -10980,6 +10984,11 @@
     }
   ],
   "surfaceBuildups": {
+    "attic": {
+      "floor": [
+        "attic-floor-loose-fill"
+      ]
+    },
     "bathroom": {
       "ceiling": [
         "painted-moisture-ceiling"
@@ -11007,6 +11016,22 @@
         "painted-wall"
       ]
     },
+    "facade": {
+      "roof": [
+        "asphalt-roof"
+      ],
+      "walls": [
+        "exterior-wall-rainscreen"
+      ]
+    },
+    "family": {
+      "floor": [
+        "basement-floor-dimpled"
+      ],
+      "walls": [
+        "basement-wall-foam"
+      ]
+    },
     "hallway": {
       "floor": [
         "dry-floor-wood"
@@ -11029,6 +11054,19 @@
       ],
       "walls": [
         "painted-wall"
+      ]
+    },
+    "porch": {
+      "floor": [
+        "wood-deck"
+      ]
+    },
+    "utility": {
+      "floor": [
+        "basement-floor-dimpled"
+      ],
+      "walls": [
+        "basement-wall-foam"
       ]
     }
   },

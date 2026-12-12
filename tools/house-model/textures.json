@@ -15,7 +15,8 @@
     "kitchen": "tile_floor",
     "bedroom": "wood",
     "hallway": "wood",
-    "bathroom": "tile_bath"
+    "bathroom": "tile_bath",
+    "family": "wood"
   },
   "shower": "tile_bath",
   "walls": "wall"

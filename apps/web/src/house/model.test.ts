@@ -7,6 +7,7 @@ import { electrical } from "../calculator";
 import fixtures from "./fixtures.json";
 import {
   FOOTPRINT,
+  LEVELS,
   OPENINGS,
   ROOMS,
   WALL_THICKNESS,
@@ -16,8 +17,10 @@ import {
   findRoom,
   openingLine,
   roomOpenings,
+  roomsOn,
   sideLine,
   surfaceArea,
+  wallHeightOf,
 } from "./model";
 
 test("the bathroom is the BW-001 bathroom", () => {
@@ -28,9 +31,27 @@ test("the bathroom is the BW-001 bathroom", () => {
   expect(surfaceArea(bathroom, "shower")).toBe(1.08);
 });
 
-test("rooms fill the footprint without overlapping", () => {
-  const total = ROOMS.reduce((sum, r) => sum + area(r.rect), 0);
-  expect(total).toBeCloseTo(FOOTPRINT.width * FOOTPRINT.depth);
+test("each storey's rooms fill the footprint without overlapping", () => {
+  for (const level of ["basement", "ground", "attic"] as const) {
+    const rooms = roomsOn(level);
+    const total = rooms.reduce((sum, r) => sum + area(r.rect), 0);
+    expect(total, level).toBeCloseTo(FOOTPRINT.width * FOOTPRINT.depth);
+    for (const r of rooms) {
+      expect(r.rect.x, r.id).toBeGreaterThanOrEqual(FOOTPRINT.x);
+      expect(r.rect.z, r.id).toBeGreaterThanOrEqual(FOOTPRINT.z);
+      expect(r.rect.x + r.rect.width, r.id).toBeLessThanOrEqual(FOOTPRINT.x + FOOTPRINT.width);
+      expect(r.rect.z + r.rect.depth, r.id).toBeLessThanOrEqual(FOOTPRINT.z + FOOTPRINT.depth);
+    }
+  }
+});
+
+test("every room sits on a known level, the basement below the main floor", () => {
+  const ids = new Set(LEVELS.map((l) => l.id));
+  for (const room of ROOMS) expect(ids.has(room.level), room.id).toBe(true);
+  const elevation = (id: string) => LEVELS.find((l) => l.id === id)?.elevation ?? NaN;
+  expect(elevation("basement")).toBeLessThan(elevation("ground"));
+  expect(elevation("attic")).toBeGreaterThan(elevation("ground"));
+  expect(roomsOn("basement").map((r) => r.id)).toEqual(["family", "utility"]);
 });
 
 test("the shower lies inside the bathroom", () => {
@@ -56,15 +77,18 @@ test("a shared opening counts in both rooms", () => {
 });
 
 test("every opening fits its wall, below the ceiling, without overlapping another", () => {
+  const levelOf = (o: (typeof OPENINGS)[number]) => findRoom(o.room).level;
   for (const o of OPENINGS) {
-    const side = sideLine(findRoom(o.room).rect, o.side);
+    const room = findRoom(o.room);
+    const side = sideLine(room.rect, o.side);
     const at = openingLine(o);
     expect(at.from, o.id).toBeGreaterThanOrEqual(side.from + WALL_THICKNESS / 2);
     expect(at.to, o.id).toBeLessThanOrEqual(side.to - WALL_THICKNESS / 2);
-    expect(o.sill + o.height, o.id).toBeLessThan(2.6);
+    expect(o.sill + o.height, o.id).toBeLessThan(wallHeightOf(room));
     for (const other of OPENINGS) {
       const b = openingLine(other);
-      if (other === o || b.orient !== at.orient || b.coord !== at.coord) continue;
+      if (other === o || levelOf(other) !== levelOf(o)) continue;
+      if (b.orient !== at.orient || b.coord !== at.coord) continue;
       expect(at.to <= b.from || b.to <= at.from, `${o.id} / ${other.id}`).toBe(true);
     }
   }
@@ -127,7 +151,7 @@ test("every object in the 3D model is an item of the knowledge base", () => {
   expect(tagged.length).toBeGreaterThan(50);
   for (const node of gltf.nodes) {
     // only floors, the shower zone and plain walls are surfaces rather than items
-    if (/^(floor|shower)__|^wall__[hv]_\d+__\d+$/.test(node.name)) continue;
+    if (/^(floor|shower)__|^wall__[hv]_\d+(_[a-z]+)?__\d+$/.test(node.name)) continue;
     expect(node.extras?.item, node.name).toBeDefined();
     expect(known.has(node.extras?.item ?? ""), node.name).toBe(true);
     const where = node.extras?.room ?? node.extras?.opening;

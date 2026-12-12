@@ -1,9 +1,36 @@
 {
   "wallHeight": 2.6,
   "wallThickness": 0.12,
+  "levels": [
+    {
+      "id": "basement",
+      "elevation": -2.45,
+      "wallHeight": 2.3
+    },
+    {
+      "id": "ground",
+      "elevation": 0,
+      "wallHeight": 2.6
+    },
+    {
+      "id": "attic",
+      "elevation": 2.6,
+      "wallHeight": 0
+    },
+    {
+      "id": "outside",
+      "elevation": -0.6,
+      "wallHeight": 0
+    }
+  ],
+  "roof": {
+    "pitch": 0.5,
+    "overhang": 0.3
+  },
   "rooms": [
     {
       "id": "living",
+      "level": "ground",
       "x": 0,
       "z": 0,
       "width": 5.5,
@@ -13,6 +40,7 @@
     },
     {
       "id": "kitchen",
+      "level": "ground",
       "x": 5.5,
       "z": 0,
       "width": 3.5,
@@ -22,6 +50,7 @@
     },
     {
       "id": "bedroom",
+      "level": "ground",
       "x": 0,
       "z": 4.5,
       "width": 4,
@@ -31,6 +60,7 @@
     },
     {
       "id": "hallway",
+      "level": "ground",
       "x": 4,
       "z": 4.5,
       "width": 2,
@@ -40,6 +70,7 @@
     },
     {
       "id": "bathroom",
+      "level": "ground",
       "x": 6,
       "z": 4.5,
       "width": 3,
@@ -52,6 +83,76 @@
         "width": 0.9,
         "depth": 1.2
       }
+    },
+    {
+      "id": "family",
+      "level": "basement",
+      "x": 0,
+      "z": 0,
+      "width": 5.5,
+      "depth": 7,
+      "color": "#e6ded2",
+      "surfaces": ["floor", "walls"]
+    },
+    {
+      "id": "utility",
+      "level": "basement",
+      "x": 5.5,
+      "z": 0,
+      "width": 3.5,
+      "depth": 7,
+      "color": "#dcdad4",
+      "surfaces": ["floor", "walls"],
+      "baseboard": false
+    },
+    {
+      "id": "attic",
+      "level": "attic",
+      "x": 0,
+      "z": 0,
+      "width": 9,
+      "depth": 7,
+      "color": "#efe2c8",
+      "surfaces": ["floor"],
+      "floorLift": 0.25,
+      "baseboard": false
+    },
+    {
+      "id": "facade",
+      "level": "outside",
+      "x": 0,
+      "z": 0,
+      "width": 9,
+      "depth": 7,
+      "color": "#d8d2c8",
+      "surfaces": ["walls", "roof"],
+      "shell": "ground",
+      "floor": false,
+      "baseboard": false
+    },
+    {
+      "id": "porch",
+      "level": "outside",
+      "x": 3.6,
+      "z": 7,
+      "width": 2.8,
+      "depth": 2.3,
+      "color": "#c9b49a",
+      "surfaces": ["floor"],
+      "floorLift": 0.55,
+      "floor": false,
+      "baseboard": false
+    },
+    {
+      "id": "yard",
+      "level": "outside",
+      "x": -1,
+      "z": -6,
+      "width": 11,
+      "depth": 6,
+      "color": "#cfe0bd",
+      "surfaces": [],
+      "baseboard": false
     }
   ],
   "openings": [
@@ -168,6 +269,50 @@
       "width": 0.8,
       "sill": 1.4,
       "height": 0.6
+    },
+    {
+      "kind": "door",
+      "height": 2.03,
+      "id": "utility_door",
+      "room": "utility",
+      "side": "west",
+      "centre": 5.6,
+      "width": 0.76,
+      "swing": "utility",
+      "hinge": "start"
+    },
+    {
+      "kind": "window",
+      "id": "family_west",
+      "room": "family",
+      "side": "west",
+      "centre": 3.5,
+      "width": 0.9,
+      "sill": 1.85,
+      "height": 0.4,
+      "style": "basement"
+    },
+    {
+      "kind": "window",
+      "id": "family_north",
+      "room": "family",
+      "side": "north",
+      "centre": 2.5,
+      "width": 0.9,
+      "sill": 1.85,
+      "height": 0.4,
+      "style": "basement"
+    },
+    {
+      "kind": "window",
+      "id": "utility_east",
+      "room": "utility",
+      "side": "east",
+      "centre": 2.0,
+      "width": 0.8,
+      "sill": 1.85,
+      "height": 0.4,
+      "style": "basement"
     }
   ]
 }

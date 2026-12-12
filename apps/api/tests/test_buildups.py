@@ -1,5 +1,6 @@
 """Surface build-ups and their per-surface quantities (data/buildups.yaml)."""
 
+import json
 from decimal import Decimal
 from pathlib import Path
 
@@ -20,7 +21,11 @@ def test_a_manufacturer_rate_must_cite_its_page() -> None:
 
 def test_every_surface_of_the_demo_house_has_a_build_up() -> None:
     buildups = load_buildups(DATA_DIR)
-    assert set(buildups.surfaces) == {"living", "kitchen", "bedroom", "hallway", "bathroom"}
+    layout = json.loads((DATA_DIR.parent / "apps/web/src/house/layout.json").read_text())
+    offered = {(room["id"], surface) for room in layout["rooms"] for surface in room["surfaces"]}
+    assert offered == {
+        (room, surface) for room, surfaces in buildups.surfaces.items() for surface in surfaces
+    }
     assert buildups.surfaces["bathroom"] == {
         "floor": ["wet-floor-wood", "wet-floor-cement-board", "wet-floor-mapeguard"],
         "walls": [

@@ -45,10 +45,10 @@ test("kitchen cabinets and counter are measured in metres, pulls counted", () =>
 
 test("a door between two rooms is bought once for the whole house", () => {
   const house = amounts(ROOMS.map((r) => r.id));
-  expect(house.interior_door).toBe(3);
+  expect(house.interior_door).toBe(4);
   expect(house.entry_door).toBe(1);
   expect(house.window).toBe(6);
-  expect(house.smoke_co_alarm).toBe(2);
+  expect(house.smoke_co_alarm).toBe(4);
 });
 
 test("the bathroom list includes the plumbing rough-in", () => {

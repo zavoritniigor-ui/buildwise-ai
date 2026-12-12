@@ -45,6 +45,10 @@ def test_the_rooms_of_the_3d_house_have_planners() -> None:
         "bathroom": "bathroom",
         "kitchen": "kitchen",
         "living-bedroom": "living",
+        "basement": "family",
+        "attic-roof": "attic",
+        "exterior-walls": "facade",
+        "porches-yard": "porch",
     }
 
 

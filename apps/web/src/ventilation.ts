@@ -11,7 +11,7 @@
 import fixtures from "./house/fixtures.json";
 import layout from "./house/layout.json";
 import ventilation from "./house/ventilation.json";
-import type { RoomId } from "./house/model";
+import { FOOTPRINT, ROOMS, type RoomId } from "./house/model";
 import {
   type ItemProduct,
   type ProductPicks,
@@ -137,13 +137,13 @@ function sonesAt(ratings: readonly FanRating[], rating: FanRating): number | und
 }
 
 /** The house's outer walls, from the rooms' extent. */
+/** The outline of the house's walls: the main floor, which the basement and attic follow. */
 function houseBounds() {
-  const rooms = layout.rooms;
   return {
-    minX: Math.min(...rooms.map((r) => r.x)),
-    maxX: Math.max(...rooms.map((r) => r.x + r.width)),
-    minZ: Math.min(...rooms.map((r) => r.z)),
-    maxZ: Math.max(...rooms.map((r) => r.z + r.depth)),
+    minX: FOOTPRINT.x,
+    maxX: FOOTPRINT.x + FOOTPRINT.width,
+    minZ: FOOTPRINT.z,
+    maxZ: FOOTPRINT.z + FOOTPRINT.depth,
   };
 }
 
@@ -242,7 +242,8 @@ export function checkLighting(placements: readonly Placement[] = fixtures.placem
     const item = fixtures.pieces[piece as keyof typeof fixtures.pieces]?.item;
     return item !== undefined && findItem(item)?.category === "lighting";
   };
-  for (const room of layout.rooms) {
+  // the rooms of the dwelling: the basement and the main floor, not the attic or outside
+  for (const room of ROOMS.filter((r) => r.level === "basement" || r.level === "ground")) {
     const here = placements.filter((p) => p.room === room.id);
     const lights = here.filter((p) => isLight(p.piece) && !p.exterior);
     const switches = here.filter((p) => p.piece === "switch" && !p.controls);

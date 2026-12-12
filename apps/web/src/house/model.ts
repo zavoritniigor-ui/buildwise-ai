@@ -4,11 +4,35 @@
  * and the areas measured here never diverge. Sizes are in metres; x runs east
  * and z south. The bathroom matches scenario BW-001: 3 x 2.5 m with a
  * 0.9 x 1.2 m curbless shower in the corner.
+ *
+ * The house has storeys (levels): the basement, the main floor, the attic and
+ * the outside, which holds the outside walls and roof, the porch and the yard.
+ * Each room sits on one level; heights are measured from its level's floor.
  */
 import layout from "./layout.json";
 
-export type RoomId = "living" | "kitchen" | "bedroom" | "hallway" | "bathroom";
-export type SurfaceId = "floor" | "walls" | "shower" | "ceiling";
+export type LevelId = "basement" | "ground" | "attic" | "outside";
+export type RoomId =
+  | "living"
+  | "kitchen"
+  | "bedroom"
+  | "hallway"
+  | "bathroom"
+  | "family"
+  | "utility"
+  | "attic"
+  | "facade"
+  | "porch"
+  | "yard";
+export type SurfaceId = "floor" | "walls" | "shower" | "ceiling" | "roof";
+
+export interface Level {
+  id: LevelId;
+  /** Height of the level's floor; the outside's is the ground around the house. */
+  elevation: number;
+  /** Height of its walls; 0 where it has none of its own. */
+  wallHeight: number;
+}
 
 export interface Rect {
   x: number;
@@ -19,8 +43,15 @@ export interface Rect {
 
 export interface Room {
   id: RoomId;
+  level: LevelId;
   rect: Rect;
   color: string;
+  /** Height of the walking surface above the level's floor (a porch deck, attic insulation). */
+  floorLift: number;
+  /** For the outside walls: the level whose outer face they are. */
+  shell?: LevelId;
+  /** Whether baseboard runs along its walls. */
+  baseboard: boolean;
   /** Surfaces a person can work on in this room, in the order offered. */
   surfaces: readonly SurfaceId[];
   /** A zone inside the room, such as the shower area. */
@@ -58,13 +89,52 @@ export interface Line {
 export const WALL_HEIGHT = layout.wallHeight;
 export const WALL_THICKNESS = layout.wallThickness;
 
-export const ROOMS: readonly Room[] = layout.rooms.map((r) => ({
+export const LEVELS: readonly Level[] = layout.levels as Level[];
+
+/** The roof over the main floor: rise per metre of run, and how far the eaves reach out. */
+export const ROOF = layout.roof;
+
+interface RawRoom extends Rect {
+  id: string;
+  level?: string;
+  color: string;
+  surfaces: string[];
+  shower?: Rect;
+  floorLift?: number;
+  shell?: string;
+  baseboard?: boolean;
+}
+
+export const ROOMS: readonly Room[] = (layout.rooms as RawRoom[]).map((r) => ({
   id: r.id as RoomId,
+  level: (r.level ?? "ground") as LevelId,
   rect: { x: r.x, z: r.z, width: r.width, depth: r.depth },
   color: r.color,
+  floorLift: r.floorLift ?? 0,
+  ...(r.shell ? { shell: r.shell as LevelId } : {}),
+  baseboard: r.baseboard ?? true,
   surfaces: r.surfaces as readonly SurfaceId[],
-  shower: r.shower,
+  ...(r.shower ? { shower: r.shower } : {}),
 }));
+
+export function findLevel(id: LevelId): Level {
+  const level = LEVELS.find((l) => l.id === id);
+  if (!level) throw new Error(`Unknown level ${id}`);
+  return level;
+}
+
+/** The rooms on a level, in layout order. */
+export const roomsOn = (level: LevelId): Room[] => ROOMS.filter((r) => r.level === level);
+
+/** The level whose walls a room's walls are: its own, or for the outside walls the main floor. */
+export const wallLevel = (room: Room): LevelId => room.shell ?? room.level;
+
+/** Height of a room's walls. */
+export const wallHeightOf = (room: Room): number => findLevel(wallLevel(room)).wallHeight;
+
+/** Height of a room's walking surface above the main floor. */
+export const floorHeightOf = (room: Room): number =>
+  findLevel(room.level).elevation + room.floorLift;
 
 type RawOpening = Omit<Opening, "sill"> & { sill?: number };
 
@@ -72,6 +142,10 @@ export const OPENINGS: readonly Opening[] = (layout.openings as RawOpening[]).ma
   ...o,
   sill: o.sill ?? 0,
 }));
+
+/** The doors and windows in a level's walls. */
+export const openingsOn = (level: LevelId): Opening[] =>
+  OPENINGS.filter((o) => findRoom(o.room).level === level);
 
 /** One side of a room as a wall line. */
 export function sideLine(rect: Rect, side: Side): Line {
@@ -101,9 +175,12 @@ export function openingLine(opening: Opening): Line {
   };
 }
 
-/** The openings in a room's walls, including those it shares with a neighbour. */
+/** The openings in a room's walls, including those it shares with a neighbour on
+ * the same level. The outside walls take the openings in the main floor's. */
 export function roomOpenings(room: Room): Opening[] {
+  const level = wallLevel(room);
   return OPENINGS.filter((o) => {
+    if (findRoom(o.room).level !== level) return false;
     const at = openingLine(o);
     return SIDES.some((side) => {
       const line = sideLine(room.rect, side);
@@ -124,12 +201,26 @@ export const centre = (rect: Rect): [number, number] => [
   rect.z + rect.depth / 2,
 ];
 
+/** The main floor's outline, which the basement, attic and roof follow. */
 export const FOOTPRINT: Rect = {
   x: 0,
   z: 0,
-  width: Math.max(...ROOMS.map((r) => r.rect.x + r.rect.width)),
-  depth: Math.max(...ROOMS.map((r) => r.rect.z + r.rect.depth)),
+  width: Math.max(...roomsOn("ground").map((r) => r.rect.x + r.rect.width)),
+  depth: Math.max(...roomsOn("ground").map((r) => r.rect.z + r.rect.depth)),
 };
+
+/** The outline of a level on the plan: the footprint, widened outside to the porch and yard. */
+export function levelBounds(level: LevelId): Rect {
+  const rects = [FOOTPRINT, ...roomsOn(level).map((r) => r.rect)];
+  const x = Math.min(...rects.map((r) => r.x));
+  const z = Math.min(...rects.map((r) => r.z));
+  return {
+    x,
+    z,
+    width: Math.max(...rects.map((r) => r.x + r.width)) - x,
+    depth: Math.max(...rects.map((r) => r.z + r.depth)) - z,
+  };
+}
 
 function findRoomIn(id: RoomId): Rect {
   const r = layout.rooms.find((room) => room.id === id);
@@ -145,16 +236,22 @@ export function findRoom(id: RoomId): Room {
 
 /**
  * Area a surface covers, in square metres. The shower is cut out of the floor;
- * walls are the full room height less the doors, windows and passages in them.
+ * walls are the full room height less the doors, windows and passages in them;
+ * the roof is the room's outline out to the eaves, sloped.
  */
 export function surfaceArea(room: Room, surface: SurfaceId): number {
   if (surface === "shower") return room.shower ? area(room.shower) : 0;
   if (surface === "floor")
     return Math.round((area(room.rect) - (room.shower ? area(room.shower) : 0)) * 100) / 100;
   if (surface === "ceiling") return area(room.rect);
+  if (surface === "roof") {
+    const o = ROOF.overhang;
+    const flat = (room.rect.width + 2 * o) * (room.rect.depth + 2 * o);
+    return Math.round(flat * Math.sqrt(1 + ROOF.pitch ** 2) * 100) / 100;
+  }
   const perimeter = 2 * (room.rect.width + room.rect.depth);
   const holes = roomOpenings(room).reduce((sum, o) => sum + o.width * o.height, 0);
-  return Math.round((perimeter * WALL_HEIGHT - holes) * 100) / 100;
+  return Math.round((perimeter * wallHeightOf(room) - holes) * 100) / 100;
 }
 
 /** Length of the floor/wall joint a surface runs along, in metres. */
@@ -176,11 +273,14 @@ export interface Run {
  * tools/house-model/build_house.py, which builds them in 3D.
  */
 export function baseboardRuns(room: Room): Run[] {
+  if (!room.baseboard) return [];
   const t = WALL_THICKNESS;
   const runs: Run[] = [];
   for (const side of SIDES) {
     const line = sideLine(room.rect, side);
-    const gaps: [number, number][] = OPENINGS.filter((o) => o.kind !== "window")
+    const gaps: [number, number][] = OPENINGS.filter(
+      (o) => o.kind !== "window" && findRoom(o.room).level === room.level,
+    )
       .map(openingLine)
       .filter((o) => o.orient === line.orient && close(o.coord, line.coord))
       .map((o) => [o.from, o.to]);
@@ -209,7 +309,8 @@ export function baseboardRuns(room: Room): Run[] {
 /** The items (data/items.yaml) an opening is bought as. Mirrors
  * opening_items() in tools/house-model/build_house.py. */
 export function openingItems(opening: Opening): string[] {
-  if (opening.kind === "window") return ["window", "window_sill"];
+  if (opening.kind === "window")
+    return [opening.style === "basement" ? "basement_window" : "window", "window_sill"];
   if (opening.kind === "opening") return ["door_casing"];
   return opening.style === "entry"
     ? ["entry_door", "entry_handleset"]
