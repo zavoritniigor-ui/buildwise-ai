@@ -551,3 +551,14 @@ test("rooms with bedrooms say how big an escape window must be", () => {
   expect(rule?.kind).toBe("code");
   expect(rule?.text).toContain("380 mm");
 });
+
+test("bathroom and plumbing say how hot a shower or tub faucet may run", () => {
+  const withRule = KNOWLEDGE.areas
+    .filter((a) => a.facts.some((fact) => fact.sources.includes("rbq-hot-water-faucets")))
+    .map((a) => a.id);
+  expect(withRule).toEqual(["bathroom", "plumbing"]);
+  const bathroom = KNOWLEDGE.areas.find((a) => a.id === "bathroom");
+  const rule = bathroom?.facts.find((fact) => fact.sources.includes("rbq-hot-water-faucets"));
+  expect(rule?.kind).toBe("code");
+  expect(rule?.text).toContain("49 °C");
+});

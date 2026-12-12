@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 319. Checked: 0.
+To check: 321. Checked: 0.
 
 ## Fiche technique FT-9.9.10.1 : fenêtres et portes d'évacuation
 
@@ -553,6 +553,14 @@ Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/salle-de-presse/les-
 | --- | --- |
 | Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging. | areas.yaml |
 
+## Code de construction, chapitre III Plomberie : article 2.2.10.7 (décret 1202-2012)
+
+Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/fileadmin/medias/pdf/Publications/francais/article-chapitre-plomberie-decret1202-2012_.pdf>
+
+| Fact | Kept in |
+| --- | --- |
+| Quebec's plumbing code asks for a shower or bathtub faucet that is pressure-balancing, thermostatic or both, set so the water comes out at 49 °C at most, or 43 °C in care homes and seniors' residences. A tub-only or shower-only faucet can be another kind if a CSA B125.3 mixing valve or temperature limiter controls the hot water. Keep the water heater itself at 60 °C or more: cooler stored water lets Legionella bacteria grow. | areas.yaml |
+
 ## Work you can do yourself
 
 Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/en/you-are/citizen/renovation-work/work-you-can-do-yourself>
@@ -579,6 +587,14 @@ Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/en/vous-etes/citoyen
 | Fact | Kept in |
 | --- | --- |
 | Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit. | areas.yaml |
+
+## Précisions : la température de l'eau des réservoirs non visée par la nouvelle réglementation
+
+Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/salle-de-presse/les-nouvelles/nouvelles-detail/item/2013-01-11-precisions-la-temperature-de-leau-des-reservoirs-non-visee-par-la-nouvelle-reglementation/>
+
+| Fact | Kept in |
+| --- | --- |
+| Quebec's plumbing code asks for a shower or bathtub faucet that is pressure-balancing, thermostatic or both, set so the water comes out at 49 °C at most, or 43 °C in care homes and seniors' residences. A tub-only or shower-only faucet can be another kind if a CSA B125.3 mixing valve or temperature limiter controls the hot water. Keep the water heater itself at 60 °C or more: cooler stored water lets Legionella bacteria grow. | areas.yaml |
 
 ## Prolongation de la période transitoire en bâtiment et en électricité
 
