@@ -1,5 +1,5 @@
 import { afterEach, expect, test } from "vitest";
-import { isAmounts, isAnswer, isMeasures, readSaved } from "./saved";
+import { isAmounts, isAnswer, isMeasures, isTexts, readSaved } from "./saved";
 
 afterEach(() => {
   localStorage.clear();
@@ -24,4 +24,10 @@ test("the checks accept only what the panel saves", () => {
   expect(isAnswer(null)).toBe(true);
   expect(isAnswer(1)).toBe(true);
   expect(isAnswer(1.5)).toBe(false);
+});
+
+test("picked ids must all be text", () => {
+  expect(isTexts({ "bathroom.walls": "painted-wall" })).toBe(true);
+  expect(isTexts({ "bathroom.walls": 3 })).toBe(false);
+  expect(isTexts(["painted-wall"])).toBe(false);
 });

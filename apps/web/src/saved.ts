@@ -53,3 +53,7 @@ export const isMeasures = (
 
 export const isAnswer = (value: unknown): value is number | null =>
   value === null || (typeof value === "number" && Number.isInteger(value) && value >= 0);
+
+/** Ids picked per slot or per "room.surface"; an id the data no longer has falls back to the default. */
+export const isTexts = (value: unknown): value is Record<string, string> =>
+  isRecord(value) && Object.values(value).every((text) => typeof text === "string");
