@@ -150,9 +150,19 @@ references:
     publisher: Gouvernement du Québec
     url: https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-porte-fenetres
     retrieved_on: 2026-12-11
+  - id: renoclimat-flood
+    title: "Rénoclimat: new flood adaptation measures"
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/nouveautes-adaptation-inondations
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
+  - &grant-flood
+    kind: grant
+    text: "For work done since October 1, 2026, Rénoclimat's flood measures pay up to $1,000 for a sump pump with a battery, $700 for a backwater valve and $800 for a removable flood barrier. A home in a flood zone can get a resilience diagnostic (up to $1,000), then up to $35,000 or 75% of the work. A licensed contractor does the work and signs a compliance form; keep the invoices and proof of payment, as the page said online applications would open later."
+    sources: [renoclimat-flood]
+    status: ai_extracted
   - &backflow-valves
     kind: code
     text: Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.
@@ -450,6 +460,7 @@ areas:
       - *smoke-alarms
       - *co-alarms
       - *backflow-valves
+      - *grant-flood
       - kind: grant
         text: "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated)."
         sources: [renoclimat-insulation]
@@ -727,6 +738,7 @@ areas:
               - abs_cement
     facts:
       - *backflow-valves
+      - *grant-flood
       - kind: who
         text: RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.
         sources: [rbq-own-house, caa-licences]

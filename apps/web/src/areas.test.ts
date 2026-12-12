@@ -305,3 +305,11 @@ test("windows and doors show Rénoclimat's grant per opening", () => {
   expect(grants.map((fact) => fact.sources)).toEqual([["renoclimat-doors-windows"]]);
   expect(grants[0]?.text).toContain("$150 per rough opening");
 });
+
+test("the basement and plumbing show Rénoclimat's flood grants", () => {
+  for (const id of ["basement", "plumbing"]) {
+    const area = KNOWLEDGE.areas.find((a) => a.id === id);
+    const flood = area?.facts.filter((fact) => fact.sources.includes("renoclimat-flood")) ?? [];
+    expect(flood.map((fact) => fact.kind)).toEqual(["grant"]);
+  }
+});

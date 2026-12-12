@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 290. Checked: 0.
+To check: 291. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -401,6 +401,14 @@ Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-
 | Fact | Kept in |
 | --- | --- |
 | Rénoclimat pays $150 per rough opening when an existing door or window in a wall or roof is replaced with an ENERGY STAR model; a bay of three windows in one opening counts once. A new pane, sash or door without its frame doesn't count, the home's ÉnerGuide rating has to improve, and the advisor asks to see the invoices and ENERGY STAR labels. | areas.yaml |
+
+## Rénoclimat: new flood adaptation measures
+
+Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/nouveautes-adaptation-inondations>
+
+| Fact | Kept in |
+| --- | --- |
+| For work done since October 1, 2026, Rénoclimat's flood measures pay up to $1,000 for a sump pump with a battery, $700 for a backwater valve and $800 for a removable flood barrier. A home in a flood zone can get a resilience diagnostic (up to $1,000), then up to $35,000 or 75% of the work. A licensed contractor does the work and signs a compliance form; keep the invoices and proof of payment, as the page said online applications would open later. | areas.yaml |
 
 ## Rénoclimat : subvention pour l'isolation
 
