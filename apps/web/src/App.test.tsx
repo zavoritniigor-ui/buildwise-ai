@@ -34,6 +34,10 @@ afterEach(() => {
  * mode that keeps every hint and step on screen. */
 const renderApp = (language: Language = "en") => {
   localStorage.setItem("buildwise:mode", JSON.stringify("beginner"));
+  // the start menu has already asked the year, unless a test chose one
+  if (localStorage.getItem("buildwise:house-age") === null) {
+    localStorage.setItem("buildwise:house-age", JSON.stringify("unknown"));
+  }
   return render(
     <I18nProvider language={language}>
       <App />
@@ -881,12 +885,17 @@ test("the first visit asks how the app will be used", () => {
   const chooser = screen.getByRole("dialog", { name: "How will you use BuildWise?" });
   fireEvent.click(within(chooser).getByRole("button", { name: /I'm a tradesperson/ }));
   expect(screen.queryByRole("dialog", { name: "How will you use BuildWise?" })).toBeNull();
+  const year = screen.getByRole("dialog", { name: "When was the house built?" });
+  fireEvent.click(within(year).getByRole("button", { name: "New house, to today's standards" }));
+  expect(screen.queryByRole("dialog")).toBeNull();
   expect(localStorage.getItem("buildwise:mode")).toBe('"pro"');
+  expect(localStorage.getItem("buildwise:house-age")).toBe('"new"');
   expect((screen.getByRole("combobox", { name: "Mode" }) as HTMLSelectElement).value).toBe("pro");
 });
 
 test("a tradesperson goes from the surface straight to the list", async () => {
   localStorage.setItem("buildwise:mode", JSON.stringify("pro"));
+  localStorage.setItem("buildwise:house-age", JSON.stringify("unknown"));
   render(
     <I18nProvider language="en">
       <App />
@@ -907,6 +916,7 @@ test("a beginner is walked from the floor to what to buy", () => {
     </I18nProvider>,
   );
   fireEvent.click(screen.getByRole("button", { name: /I'm planning my first renovation/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Not sure" }));
   const guide = screen.getByRole("complementary", { name: "Your renovation, step by step" });
   expect(within(guide).getByText("Step 1 of 5")).toBeDefined();
   fireEvent.click(within(guide).getByRole("button", { name: /^Floor/ }));
@@ -928,6 +938,7 @@ test("a beginner is walked from the kitchen walls to the paint", () => {
     </I18nProvider>,
   );
   fireEvent.click(screen.getByRole("button", { name: /I'm planning my first renovation/ }));
+  fireEvent.click(screen.getByRole("button", { name: "Not sure" }));
   const guide = screen.getByRole("complementary", { name: "Your renovation, step by step" });
   fireEvent.click(within(guide).getByRole("button", { name: /^Walls and paint/ }));
   const kitchen = within(guide).getByRole("button", { name: /^Kitchen/ });
@@ -943,13 +954,14 @@ test("a beginner is walked from the kitchen walls to the paint", () => {
   expect(within(guide).getByRole("region", { name: "Shopping list", hidden: true })).toBeDefined();
 });
 
-test("a surface shows the layers a house of its age usually has", async () => {
+test("a surface shows the layers only once the start menu knows the year", async () => {
   renderApp();
   await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Floor" }));
   const inside = screen.getByRole("region", { name: "What's inside now" });
-  expect(within(inside).getByText(/Choose when the house was built/)).toBeDefined();
-  fireEvent.change(within(inside).getByRole("combobox", { name: "When was the house built?" }), {
+  expect(within(inside).getByText(/in the menu at the top/)).toBeDefined();
+  expect(within(inside).queryByRole("combobox")).toBeNull();
+  fireEvent.change(screen.getByRole("combobox", { name: "Year built" }), {
     target: { value: "before1960" },
   });
   expect(
@@ -960,4 +972,21 @@ test("a surface shows the layers a house of its age usually has", async () => {
   expect(within(layers).getByText("Plank subfloor")).toBeDefined();
   expect(within(inside).getByText(/not checked against a source yet/)).toBeDefined();
   expect(localStorage.getItem("buildwise:house-age")).toBe('"before1960"');
+});
+
+test("a new house shows today's layers", async () => {
+  localStorage.setItem("buildwise:mode", JSON.stringify("beginner"));
+  localStorage.setItem("buildwise:house-age", JSON.stringify("new"));
+  render(
+    <I18nProvider language="en">
+      <App />
+    </I18nProvider>,
+  );
+  await openBathroom();
+  fireEvent.click(screen.getByRole("button", { name: "Floor" }));
+  const inside = screen.getByRole("region", { name: "Layers of a new house" });
+  expect(
+    within(inside).getByText("Floor between storeys of a new house built to today's standards"),
+  ).toBeDefined();
+  expect(within(inside).getByText(/not checked against the code yet/)).toBeDefined();
 });

@@ -199,7 +199,7 @@ def test_the_roof_counts_its_trims_along_its_edges() -> None:
 
 def test_every_era_shows_the_layers_of_each_part_of_the_house() -> None:
     existing = load_buildups(DATA_DIR).existing
-    eras = ("before1960", "from1960", "from1970", "after1990")
+    eras = ("before1960", "from1960", "from1970", "after1990", "new")
     kinds = ("exterior-wall", "floor", "attic", "roof")
     assert sorted((e.era, e.kind) for e in existing) == sorted(
         (era, kind) for era in eras for kind in kinds

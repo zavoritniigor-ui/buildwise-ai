@@ -1,14 +1,6 @@
 import { useI18n } from "../i18n";
-import {
-  HOUSE_AGES,
-  HOUSE_AGE_KEY,
-  type HouseAge,
-  type SectionKind,
-  type SectionLayer,
-  existingSection,
-  isHouseAge,
-} from "../knowledge";
-import { useSavedState } from "../saved";
+import { useHouseAge } from "../houseAge";
+import { type SectionKind, type SectionLayer, existingSection } from "../knowledge";
 
 /** Pixels per millimetre of the drawing, and the thinnest band that still reads. */
 const SCALE = 0.9;
@@ -55,33 +47,25 @@ export function SectionDrawing({
 }
 
 /**
- * What is usually inside this wall, floor, attic or roof, for the years the
- * house was built. The answer is kept with the house-age question elsewhere
- * in the app, so it is asked once.
+ * What is inside this wall, floor, attic or roof, for the year the house was
+ * built as the start menu asked it: the typical layers of that era, or for a
+ * new house the layers of today's standards. Nothing is drawn until the year
+ * is known; it is changed in the menu at the top, not here.
  */
 export function ExistingSectionView({ kind }: { kind: SectionKind }) {
   const { t, d } = useI18n();
-  const [built, setBuilt] = useSavedState<HouseAge>(HOUSE_AGE_KEY, "unknown", isHouseAge);
-  const section = existingSection(built, kind);
+  const [built] = useHouseAge();
+  const section = built === null ? undefined : existingSection(built, kind);
+  const fresh = built === "new";
   return (
-    <section className="existing" aria-label={t.existingTitle}>
-      <h2>{t.existingTitle}</h2>
-      <label className="calc-field">
-        <span>{t.builtWhen}</span>
-        <select value={built} onChange={(e) => setBuilt(e.target.value as HouseAge)}>
-          {HOUSE_AGES.map((age) => (
-            <option key={age} value={age}>
-              {t.houseAges[age]}
-            </option>
-          ))}
-        </select>
-      </label>
+    <section className="existing" aria-label={fresh ? t.newSectionTitle : t.existingTitle}>
+      <h2>{fresh ? t.newSectionTitle : t.existingTitle}</h2>
       {section ? (
         <>
           <p className="buildup-title">{d(section.title)}</p>
           <p className="muted small">{d(section.summary)}</p>
           <SectionDrawing layers={section.layers} faces={t.sectionFaces[kind]} />
-          <p className="guide-hint">{t.existingNote}</p>
+          <p className="guide-hint">{fresh ? t.newSectionNote : t.existingNote}</p>
         </>
       ) : (
         <p className="muted small">{t.existingPick}</p>

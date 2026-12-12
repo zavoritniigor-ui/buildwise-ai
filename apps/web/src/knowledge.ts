@@ -542,8 +542,9 @@ export function readOn(sources: readonly string[], knowledge: Knowledge = KNOWLE
 }
 
 /** When the house was built, as far as the person knows: the years where the
- * hazards of older houses change (lead paint, lead water lines, asbestos). */
-export type HouseAge = "unknown" | "before1960" | "from1960" | "from1970" | "after1990";
+ * hazards of older houses change (lead paint, lead water lines, asbestos), and
+ * a new house being built now, to today's standards. */
+export type HouseAge = "unknown" | "before1960" | "from1960" | "from1970" | "after1990" | "new";
 
 /** Every house age the question offers, in its order. */
 export const HOUSE_AGES: readonly HouseAge[] = [
@@ -552,13 +553,15 @@ export const HOUSE_AGES: readonly HouseAge[] = [
   "from1960",
   "from1970",
   "after1990",
+  "new",
 ];
 
 /** Whether a saved value is one of the house ages. */
 export const isHouseAge = (value: unknown): value is HouseAge =>
   typeof value === "string" && (HOUSE_AGES as readonly string[]).includes(value);
 
-/** Where the browser keeps the house's age between visits. */
+/** Where the browser keeps the house's age between visits. Nothing kept means
+ * the start menu has not asked yet. */
 export const HOUSE_AGE_KEY = "buildwise:house-age";
 
 /** The first year a house of the given age may have been built. */
@@ -567,6 +570,8 @@ const FIRST_YEAR: Record<Exclude<HouseAge, "unknown">, number> = {
   from1960: 1960,
   from1970: 1970,
   after1990: 1990,
+  // a house built now has none of the hazards of older houses
+  new: Number.POSITIVE_INFINITY,
 };
 
 /** Whether a fact applies to a house of the given age; unknown age shows every fact. */

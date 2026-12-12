@@ -282,9 +282,12 @@ const en = {
   guideBack: "Back",
   guideNext: "Next",
   existingTitle: "What's inside now",
-  existingPick: "Choose when the house was built to see the layers such a house usually has.",
+  existingPick: "Choose when the house was built in the menu at the top to see what is inside.",
   existingNote:
     "Typical for houses built then, not checked against a source yet. Open a small hole or ask an inspector before you plan.",
+  newSectionTitle: "Layers of a new house",
+  newSectionNote:
+    "Typical for a house built to today's standards, not checked against the code yet. Follow your plans and the code before you build.",
   sectionLayers: "Layers, from one face to the other",
   sectionFaces: {
     "exterior-wall": { top: "Inside", bottom: "Outside" },
@@ -302,12 +305,17 @@ const en = {
   areasNoMatch:
     "Nothing found. Try another word, or clear the search to see every part of the house.",
   builtWhen: "When was the house built?",
+  builtIntro:
+    "The app shows the layers inside the walls, floors and roof as houses were built in those years. For a new house it shows today's standards.",
+  builtLater: "You can change this later in the menu at the top.",
+  builtLabel: "Year built",
   houseAges: {
     unknown: "Not sure",
     before1960: "Before 1960",
     from1960: "1960 to 1969",
     from1970: "1970 to 1989",
     after1990: "1990 or later",
+    new: "New house, to today's standards",
   },
   owner: {
     yes: "You may do it yourself",
@@ -637,10 +645,12 @@ const uk: Messages = {
   guideBack: "Назад",
   guideNext: "Далі",
   existingTitle: "Що всередині зараз",
-  existingPick:
-    "Виберіть, коли збудовано будинок, щоб побачити шари, які зазвичай має такий будинок.",
+  existingPick: "Виберіть, коли збудовано будинок, у меню вгорі, щоб побачити, що всередині.",
   existingNote:
     "Типово для будинків тих років, ще не звірено з джерелом. Перед плануванням відкрийте невеликий отвір або запросіть інспектора.",
+  newSectionTitle: "Шари нового будинку",
+  newSectionNote:
+    "Типово для будинку за сучасними стандартами, ще не звірено з кодексом. Перед будівництвом звіряйтеся з проєктом і кодексом.",
   sectionLayers: "Шари, від одного боку до іншого",
   sectionFaces: {
     "exterior-wall": { top: "Всередині", bottom: "Зовні" },
@@ -658,12 +668,17 @@ const uk: Messages = {
   areasNoMatch:
     "Нічого не знайдено. Спробуйте інше слово або очистіть пошук, щоб побачити всі частини будинку.",
   builtWhen: "Коли збудовано будинок?",
+  builtIntro:
+    "Застосунок показує шари всередині стін, підлог і даху такими, як будували в ті роки. Для нового будинку він показує сучасні стандарти.",
+  builtLater: "Це можна змінити пізніше в меню вгорі.",
+  builtLabel: "Рік будинку",
   houseAges: {
     unknown: "Не знаю",
     before1960: "До 1960 року",
     from1960: "З 1960 по 1969 рік",
     from1970: "З 1970 по 1989 рік",
     after1990: "1990 рік або пізніше",
+    new: "Новий будинок, за сучасними стандартами",
   },
   owner: {
     yes: "Можна зробити самому",
@@ -996,10 +1011,12 @@ const ru: Messages = {
   guideBack: "Назад",
   guideNext: "Далее",
   existingTitle: "Что внутри сейчас",
-  existingPick:
-    "Выберите, когда построен дом, чтобы увидеть слои, которые обычно есть в таком доме.",
+  existingPick: "Выберите, когда построен дом, в меню вверху, чтобы увидеть, что внутри.",
   existingNote:
     "Типично для домов тех лет, ещё не сверено с источником. Перед планированием вскройте небольшое отверстие или пригласите инспектора.",
+  newSectionTitle: "Слои нового дома",
+  newSectionNote:
+    "Типично для дома по современным стандартам, ещё не сверено с кодексом. Перед строительством сверяйтесь с проектом и кодексом.",
   sectionLayers: "Слои, от одной стороны к другой",
   sectionFaces: {
     "exterior-wall": { top: "Внутри", bottom: "Снаружи" },
@@ -1017,12 +1034,17 @@ const ru: Messages = {
   areasNoMatch:
     "Ничего не найдено. Попробуйте другое слово или очистите поиск, чтобы увидеть все части дома.",
   builtWhen: "Когда построен дом?",
+  builtIntro:
+    "Приложение показывает слои внутри стен, полов и крыши такими, как строили в те годы. Для нового дома оно показывает современные стандарты.",
+  builtLater: "Это можно изменить позже в меню вверху.",
+  builtLabel: "Год постройки",
   houseAges: {
     unknown: "Не знаю",
     before1960: "До 1960 года",
     from1960: "С 1960 по 1969 год",
     from1970: "С 1970 по 1989 год",
     after1990: "1990 год или позже",
+    new: "Новый дом, по современным стандартам",
   },
   owner: {
     yes: "Можно сделать самому",
@@ -1376,9 +1398,12 @@ const fr: Messages = {
   guideNext: "Suivant",
   existingTitle: "Ce qu'il y a dedans aujourd'hui",
   existingPick:
-    "Choisissez l'année de construction pour voir les couches qu'une telle maison a habituellement.",
+    "Choisissez l'année de construction dans le menu en haut pour voir ce qu'il y a à l'intérieur.",
   existingNote:
     "Typique des maisons construites à cette époque, pas encore vérifié auprès d'une source. Ouvrez un petit trou ou consultez un inspecteur avant de planifier.",
+  newSectionTitle: "Couches d'une maison neuve",
+  newSectionNote:
+    "Typique d'une maison construite selon les normes d'aujourd'hui, pas encore vérifié avec le code. Suivez vos plans et le code avant de construire.",
   sectionLayers: "Couches, d'une face à l'autre",
   sectionFaces: {
     "exterior-wall": { top: "Intérieur", bottom: "Extérieur" },
@@ -1396,12 +1421,17 @@ const fr: Messages = {
   areasNoMatch:
     "Aucun résultat. Essayez un autre mot, ou effacez la recherche pour voir toutes les parties de la maison.",
   builtWhen: "Quand la maison a-t-elle été construite?",
+  builtIntro:
+    "L'application montre les couches des murs, des planchers et du toit telles qu'on les construisait à ces années. Pour une maison neuve, elle montre les normes d'aujourd'hui.",
+  builtLater: "Vous pourrez changer ce choix plus tard dans le menu en haut.",
+  builtLabel: "Année de construction",
   houseAges: {
     unknown: "Je ne sais pas",
     before1960: "Avant 1960",
     from1960: "De 1960 à 1969",
     from1970: "De 1970 à 1989",
     after1990: "En 1990 ou après",
+    new: "Maison neuve, selon les normes d'aujourd'hui",
   },
   owner: {
     yes: "Vous pouvez le faire vous-même",

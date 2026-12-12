@@ -2219,3 +2219,66 @@ existing:
         }
       - { role: substrate, label: "OSB roof deck", thickness_mm: 11 }
       - { role: structure, label: "Roof trusses, 2x4 top chords, 600 mm apart", thickness_mm: 89 }
+  # A new house, built now: today's usual assemblies, still typical and not
+  # yet checked against the Quebec code, so the app says to follow the plans.
+  - era: new
+    kind: exterior-wall
+    title: Outside wall of a new house built to today's standards
+    summary: "Like a 1990s wall, but with rigid insulation over the sheathing so the studs don't leak heat, a taped weather barrier and a drained air space behind the siding."
+    layers:
+      - { role: finish, label: "Gypsum board, 12.7 mm", thickness_mm: 12.7 }
+      - { role: membrane, label: "Vapour barrier, sealed at every joint", thickness_mm: 1 }
+      - {
+          role: structure,
+          label: "2x6 studs, 400 mm apart, with mineral wool or glass-fibre batts",
+          thickness_mm: 140,
+        }
+      - { role: substrate, label: "OSB or plywood sheathing", thickness_mm: 11 }
+      - { role: insulation, label: "Rigid insulation board over the sheathing", thickness_mm: 38 }
+      - { role: membrane, label: "Weather barrier with taped seams", thickness_mm: 1 }
+      - { role: substrate, label: "Strapping that leaves a drained air space", thickness_mm: 19 }
+      - { role: covering, label: "Siding", thickness_mm: 20 }
+  - era: new
+    kind: floor
+    title: Floor between storeys of a new house built to today's standards
+    summary: "A thick glued and screwed subfloor on engineered wood I-joists or open-web trusses, often with insulation between the joists for sound."
+    layers:
+      - { role: covering, label: "Hardwood, laminate or tile", thickness_mm: 15 }
+      - {
+          role: substrate,
+          label: "Tongue-and-groove OSB or plywood subfloor, glued and screwed",
+          thickness_mm: 19,
+        }
+      - {
+          role: structure,
+          label: "Wood I-joists or open-web floor trusses, 400 mm apart",
+          thickness_mm: 302,
+        }
+      - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+  - era: new
+    kind: attic
+    title: Attic floor of a new house built to today's standards
+    summary: "A deeper layer of blown insulation that reaches the outside walls over raised-heel trusses, a sealed vapour barrier and strapping that leaves room for wiring."
+    layers:
+      - { role: insulation, label: "Blown cellulose or glass-fibre loose fill", thickness_mm: 400 }
+      - {
+          role: structure,
+          label: "Raised-heel roof trusses, 2x4 bottom chords, 600 mm apart",
+          thickness_mm: 89,
+        }
+      - { role: membrane, label: "Vapour barrier, sealed at every joint", thickness_mm: 1 }
+      - { role: substrate, label: "Strapping that leaves room for wiring", thickness_mm: 19 }
+      - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+  - era: new
+    kind: roof
+    title: Roof of a new house built to today's standards
+    summary: "Asphalt shingles over a synthetic underlayment, with a self-adhered ice and water membrane at the eaves and in the valleys, on OSB and trusses over a vented attic."
+    layers:
+      - { role: covering, label: "Asphalt shingles", thickness_mm: 6 }
+      - {
+          role: membrane,
+          label: "Synthetic underlayment, ice and water membrane at the eaves and valleys",
+          thickness_mm: 1,
+        }
+      - { role: substrate, label: "OSB roof deck", thickness_mm: 11 }
+      - { role: structure, label: "Roof trusses, 2x4 top chords, 600 mm apart", thickness_mm: 89 }

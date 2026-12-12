@@ -17,7 +17,8 @@ import { SystemsLegend } from "./ui/SystemsLegend";
 import { ModeChooser } from "./ui/ModeChooser";
 import { GuideSheet } from "./ui/GuideSheet";
 import { MODES, MODE_KEY, type Mode, isMode } from "./mode";
-import { findItem } from "./knowledge";
+import { useHouseAge } from "./houseAge";
+import { HOUSE_AGES, type HouseAge, findItem } from "./knowledge";
 
 const HouseScene = lazy(() => import("./house/HouseScene"));
 const has3D = supportsWebGL();
@@ -58,6 +59,7 @@ function House() {
   /** tradesperson or beginner, chosen on the first visit; null until then */
   const [mode, setMode] = useSavedState<Mode | null>(MODE_KEY, null, isMode);
   const pro = mode === "pro";
+  const [built, setBuilt] = useHouseAge();
   /** the product picked per slot, shared by every surface and list */
   const [picks, setPicks] = useSavedState<Record<string, string>>(
     "buildwise:planner:picks",
@@ -196,6 +198,22 @@ function House() {
                 {MODES.map((m) => (
                   <option key={m} value={m}>
                     {t.modes[m]}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+          {built !== null && (
+            <label className="language">
+              <span className="visually-hidden">{t.builtLabel}</span>
+              <select
+                aria-label={t.builtLabel}
+                value={built}
+                onChange={(e) => setBuilt(e.target.value as HouseAge)}
+              >
+                {HOUSE_AGES.map((age) => (
+                  <option key={age} value={age}>
+                    {t.houseAges[age]}
                   </option>
                 ))}
               </select>
@@ -376,11 +394,16 @@ function House() {
         />
       )}
 
-      {mode === null && (
+      {(mode === null || built === null) && (
         <ModeChooser
-          onChoose={(next) => {
-            setMode(next);
-            setGuiding(next === "beginner");
+          askMode={mode === null}
+          askYear={built === null}
+          onDone={(answers) => {
+            if (answers.built) setBuilt(answers.built);
+            if (answers.mode) {
+              setMode(answers.mode);
+              setGuiding(answers.mode === "beginner");
+            }
           }}
         />
       )}
