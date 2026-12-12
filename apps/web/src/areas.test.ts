@@ -398,4 +398,10 @@ test("electrical shows the home charging station grant", () => {
   const charger = electrical?.facts.find((fact) => fact.sources.includes("qc-ev-home-charger"));
   expect(charger?.kind).toBe("grant");
   expect(charger?.text).toContain("$600");
+  expect(charger?.text).toContain("Level 2");
+  expect(charger?.sources).toEqual([
+    "qc-ev-home-charger",
+    "qc-ev-charger-when",
+    "qc-ev-charger-install",
+  ]);
 });
