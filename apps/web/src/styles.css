@@ -947,7 +947,8 @@ select:focus-visible {
     background: #fff;
   }
 
-  body.print-house-list .house-list button:not(.house-area-link) {
+  body.print-house-list .house-list button:not(.house-area-link),
+  body.print-house-list .house-list .store-links {
     display: none;
   }
 
