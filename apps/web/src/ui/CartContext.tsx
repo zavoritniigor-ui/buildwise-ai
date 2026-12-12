@@ -61,11 +61,11 @@ export function CartProvider({ children }: { children: ReactNode }) {
       setStore,
       setPrice: (at, key, price) =>
         setPrices((p) => {
-          const next = { ...p };
-          if (price === null || !Number.isFinite(price) || price < 0)
-            delete next[priceKey(at, key)];
-          else next[priceKey(at, key)] = price;
-          return next;
+          const id = priceKey(at, key);
+          const rest = Object.fromEntries(Object.entries(p).filter(([k]) => k !== id));
+          return price === null || !Number.isFinite(price) || price < 0
+            ? rest
+            : { ...rest, [id]: price };
         }),
       remove: (key) =>
         setCart((c) => Object.fromEntries(Object.entries(c).filter(([k]) => k !== key))),
