@@ -171,7 +171,8 @@ export type ItemCategory =
   | "cladding"
   | "decking"
   | "concrete"
-  | "drainage";
+  | "drainage"
+  | "tile";
 
 /** Something in the house a person can click and go and buy (data/items.yaml). */
 export interface Item {

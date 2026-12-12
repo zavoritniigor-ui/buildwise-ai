@@ -205,3 +205,17 @@ test("an area says when its official pages were read", () => {
   expect(readOn(["rbq-own-house", "mtl-interior"])).toBe("2026-12-11");
   expect(readOn(["aura-bath-spa-tds"])).toBeUndefined();
 });
+
+test("the kitchen backsplash takes tile, adhesive, grout and spacers, and no build-up", () => {
+  const kitchen = KNOWLEDGE.areas.find((a) => a.id === "kitchen");
+  if (!kitchen) throw new Error("no kitchen");
+  const { buildups, items } = areaMaterials(kitchen);
+  const backsplash = kitchen.materials?.choice?.answers.find((a) => a.label === "The backsplash");
+  expect(fittingBuildups(buildups, backsplash)).toEqual([]);
+  expect(fittingItems(items, backsplash).map((i) => i.category)).toEqual([
+    "tile",
+    "tile",
+    "tile",
+    "tile",
+  ]);
+});

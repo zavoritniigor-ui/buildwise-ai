@@ -99,6 +99,7 @@ const en = {
     decking: "Decks and railings",
     concrete: "Concrete",
     drainage: "Drainage",
+    tile: "Tile",
   },
   showPipes: "Show pipes",
   plumbingNote:
@@ -284,6 +285,7 @@ const uk: Messages = {
     decking: "Тераси й огорожі",
     concrete: "Бетон",
     drainage: "Водовідведення",
+    tile: "Плитка",
   },
   showPipes: "Показати труби",
   plumbingNote:
@@ -477,6 +479,7 @@ const ru: Messages = {
     decking: "Террасы и ограждения",
     concrete: "Бетон",
     drainage: "Водоотвод",
+    tile: "Плитка",
   },
   showPipes: "Показать трубы",
   plumbingNote:
@@ -669,6 +672,7 @@ const fr: Messages = {
     decking: "Terrasses et garde-corps",
     concrete: "Béton",
     drainage: "Drainage",
+    tile: "Carrelage",
   },
   showPipes: "Afficher la tuyauterie",
   plumbingNote:

@@ -298,6 +298,7 @@ ItemCategory = Literal[
     "decking",
     "concrete",
     "drainage",
+    "tile",
 ]
 
 
