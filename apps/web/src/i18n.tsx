@@ -170,6 +170,7 @@ const en = {
   estimateIntro: "Type the size of the surface to see what it needs.",
   estimateArea: "Area, m²",
   estimatePerimeter: "Length along the floor, m",
+  areaTotalTitle: "Everything for this part of the house",
   itemsTitle: "Items to buy",
   inDevelopment: "The material planner for this part of the house is in development.",
   areasNote:
@@ -335,6 +336,7 @@ const uk: Messages = {
   estimateIntro: "Введіть розмір поверхні, щоб побачити, що для неї потрібно.",
   estimateArea: "Площа, м²",
   estimatePerimeter: "Довжина по підлозі, м",
+  areaTotalTitle: "Усе разом для цієї частини будинку",
   itemsTitle: "Що купити",
   inDevelopment: "Підбір матеріалів для цієї частини будинку ще в розробці.",
   areasNote:
@@ -502,6 +504,7 @@ const ru: Messages = {
   estimateIntro: "Введите размер поверхности, чтобы увидеть, что для неё нужно.",
   estimateArea: "Площадь, м²",
   estimatePerimeter: "Длина по полу, м",
+  areaTotalTitle: "Всё вместе для этой части дома",
   itemsTitle: "Что купить",
   inDevelopment: "Подбор материалов для этой части дома ещё в разработке.",
   areasNote:
@@ -673,6 +676,7 @@ const fr: Messages = {
   estimateIntro: "Entrez la taille de la surface pour voir ce qu'il lui faut.",
   estimateArea: "Surface, m²",
   estimatePerimeter: "Longueur au sol, m",
+  areaTotalTitle: "Tout pour cette partie de la maison",
   itemsTitle: "À acheter",
   inDevelopment: "Le choix des matériaux pour cette partie de la maison est en développement.",
   areasNote:
