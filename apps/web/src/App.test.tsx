@@ -264,6 +264,23 @@ test("the bathroom opens its 3D planner", () => {
   );
 });
 
+test("the renovation panel finds a part of the house by what the work takes", () => {
+  renderApp("uk");
+  fireEvent.click(screen.getByRole("button", { name: "Що ремонтуємо?" }));
+  const search = screen.getByRole("searchbox", { name: "Пошук: душ, тераса, утеплення…" });
+  fireEvent.change(search, { target: { value: "тераса" } });
+  expect(screen.queryByRole("button", { name: /^Ванна/ })).toBeNull();
+  fireEvent.click(screen.getByRole("button", { name: /^Ґанок, сходи і двір/ }));
+  expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Ґанок, сходи і двір");
+});
+
+test("a search that finds nothing says so", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "xyzzy" } });
+  expect(screen.getByText(/^Nothing found/)).toBeDefined();
+});
+
 test("the renovation panel speaks Ukrainian", () => {
   renderApp("uk");
   fireEvent.click(screen.getByRole("button", { name: "Що ремонтуємо?" }));

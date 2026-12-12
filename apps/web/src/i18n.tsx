@@ -149,6 +149,9 @@ const en = {
   areasIntro:
     "Choose a part of the house to see who may do the work, the permit question in Montreal and the rules that apply.",
   allAreas: "All parts of the house",
+  areasSearch: "Find: shower, deck, insulation…",
+  areasNoMatch:
+    "Nothing found. Try another word, or clear the search to see every part of the house.",
   builtWhen: "When was the house built?",
   houseAges: { unknown: "Not sure", before1990: "Before 1990", after1990: "1990 or later" },
   owner: {
@@ -315,6 +318,9 @@ const uk: Messages = {
   areasIntro:
     "Оберіть частину будинку, щоб побачити, хто може робити роботу, чи потрібен дозвіл у Монреалі і які правила діють.",
   allAreas: "Усі частини будинку",
+  areasSearch: "Пошук: душ, тераса, утеплення…",
+  areasNoMatch:
+    "Нічого не знайдено. Спробуйте інше слово або очистіть пошук, щоб побачити всі частини будинку.",
   builtWhen: "Коли збудовано будинок?",
   houseAges: { unknown: "Не знаю", before1990: "До 1990 року", after1990: "1990 рік або пізніше" },
   owner: {
@@ -483,6 +489,9 @@ const ru: Messages = {
   areasIntro:
     "Выберите часть дома, чтобы увидеть, кто может делать работу, нужно ли разрешение в Монреале и какие правила действуют.",
   allAreas: "Все части дома",
+  areasSearch: "Поиск: душ, терраса, утепление…",
+  areasNoMatch:
+    "Ничего не найдено. Попробуйте другое слово или очистите поиск, чтобы увидеть все части дома.",
   builtWhen: "Когда построен дом?",
   houseAges: { unknown: "Не знаю", before1990: "До 1990 года", after1990: "1990 год или позже" },
   owner: {
@@ -655,6 +664,9 @@ const fr: Messages = {
   areasIntro:
     "Choisissez une partie de la maison pour voir qui peut faire les travaux, la question du permis à Montréal et les règles qui s'appliquent.",
   allAreas: "Toutes les parties de la maison",
+  areasSearch: "Chercher : douche, terrasse, isolation…",
+  areasNoMatch:
+    "Aucun résultat. Essayez un autre mot, ou effacez la recherche pour voir toutes les parties de la maison.",
   builtWhen: "Quand la maison a-t-elle été construite?",
   houseAges: { unknown: "Je ne sais pas", before1990: "Avant 1990", after1990: "En 1990 ou après" },
   owner: {

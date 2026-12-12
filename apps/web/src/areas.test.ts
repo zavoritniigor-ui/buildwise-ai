@@ -1,6 +1,13 @@
 import { expect, test } from "vitest";
 import { ROOMS } from "./house/model";
-import { KNOWLEDGE, appliesToHouse, areaMaterials, fittingBuildups, sourceOf } from "./knowledge";
+import {
+  KNOWLEDGE,
+  appliesToHouse,
+  areaMaterials,
+  fittingBuildups,
+  searchAreas,
+  sourceOf,
+} from "./knowledge";
 
 test("the whole house is offered, the bathroom first", () => {
   expect(KNOWLEDGE.areas).toHaveLength(12);
@@ -74,4 +81,30 @@ test("every answer picks at least one of its area's build-ups", () => {
       for (const id of answer.buildups) expect(offered).toContain(id);
     }
   }
+});
+
+const inLanguage = (language: "uk" | "fr") => (text: string) =>
+  KNOWLEDGE.translations[language]?.[text] ?? text;
+const english = (text: string) => text;
+
+test("an empty search offers every part of the house", () => {
+  expect(searchAreas("  ", english)).toHaveLength(KNOWLEDGE.areas.length);
+});
+
+test("a search finds the part of the house by what the work takes", () => {
+  expect(searchAreas("shower", english)).toEqual([
+    { area: expect.objectContaining({ id: "bathroom" }), via: "Curbless shower floor" },
+  ]);
+  expect(searchAreas("deck screws", english).map((hit) => hit.area.id)).toEqual(["porches-yard"]);
+  expect(searchAreas("xyzzy", english)).toEqual([]);
+});
+
+test("a search works in the person's language, whatever the case and accents", () => {
+  expect(searchAreas("тераса", inLanguage("uk"))[0]?.via).toBe(
+    "Дерев'яна тераса на бетонних опорах",
+  );
+  expect(searchAreas("TERRASSE", inLanguage("fr")).map((hit) => hit.area.id)).toEqual([
+    "porches-yard",
+  ]);
+  expect(searchAreas("beton", inLanguage("fr")).length).toBeGreaterThan(0);
 });
