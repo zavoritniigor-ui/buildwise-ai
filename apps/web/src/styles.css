@@ -927,18 +927,19 @@ select:focus-visible {
   gap: 1rem;
 }
 
-/* Printing from the house list prints only the list, for the store. */
+/* "Print the list" prints only the house list, for the store; printing the page
+ * any other way prints it as it is. */
 @media print {
-  body * {
+  body.print-house-list * {
     visibility: hidden;
   }
 
-  .house-list,
-  .house-list * {
+  body.print-house-list .house-list,
+  body.print-house-list .house-list * {
     visibility: visible;
   }
 
-  .house-list {
+  body.print-house-list .house-list {
     position: absolute;
     inset: 0 auto auto 0;
     width: 100%;
@@ -946,7 +947,7 @@ select:focus-visible {
     background: #fff;
   }
 
-  .house-list button:not(.house-area-link) {
+  body.print-house-list .house-list button:not(.house-area-link) {
     display: none;
   }
 

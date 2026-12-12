@@ -431,8 +431,13 @@ test("the whole house's list can be printed", () => {
   try {
     renderApp();
     fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+    print.mockImplementation(() => {
+      expect(document.body.classList.contains("print-house-list")).toBe(true);
+    });
     fireEvent.click(screen.getByRole("button", { name: "Print the list" }));
     expect(print).toHaveBeenCalledOnce();
+    window.dispatchEvent(new Event("afterprint"));
+    expect(document.body.classList.contains("print-house-list")).toBe(false);
   } finally {
     print.mockRestore();
   }
