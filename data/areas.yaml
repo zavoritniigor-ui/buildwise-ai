@@ -245,6 +245,13 @@ areas:
         - baseboard
         - ceiling_light
         - smoke_co_alarm
+      choice:
+        question: What are you redoing?
+        answers:
+          - label: The floor
+            buildups: [dry-floor-wood]
+          - label: Walls and ceiling
+            buildups: [painted-wall, painted-ceiling]
     facts:
       - *who-yourself
       - *who-electrical
@@ -372,6 +379,29 @@ areas:
         - head_flashing
         - exterior_sealant
         - exterior_light
+      choice:
+        question: Which siding are you putting up?
+        answers:
+          - label: Vinyl siding
+            items:
+              - exterior_insulation_board
+              - housewrap
+              - housewrap_tape
+              - furring_strip
+              - vinyl_siding
+              - head_flashing
+              - exterior_sealant
+              - exterior_light
+          - label: Fibre cement siding
+            items:
+              - exterior_insulation_board
+              - housewrap
+              - housewrap_tape
+              - furring_strip
+              - fibre_cement_siding
+              - head_flashing
+              - exterior_sealant
+              - exterior_light
     facts:
       - *who-yourself
       - *permit-exterior
