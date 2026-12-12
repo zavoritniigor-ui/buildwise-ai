@@ -232,12 +232,11 @@ test("the kitchen backsplash takes tile, adhesive, grout and spacers, and no bui
   const { buildups, items } = areaMaterials(kitchen);
   const backsplash = kitchen.materials?.choice?.answers.find((a) => a.label === "The backsplash");
   expect(fittingBuildups(buildups, backsplash)).toEqual([]);
-  expect(fittingItems(items, backsplash).map((i) => i.category)).toEqual([
-    "tile",
-    "tile",
-    "tile",
-    "tile",
-  ]);
+  const tile = fittingItems(items, backsplash);
+  expect(new Set(tile.map((i) => i.category))).toEqual(new Set(["tile"]));
+  const ids = tile.map((i) => i.id);
+  for (const id of ["backsplash_tile", "tile_adhesive", "tile_grout", "tile_edge_trim"])
+    expect(ids).toContain(id);
 });
 
 test("the yard warns to have buried lines located before digging", () => {
