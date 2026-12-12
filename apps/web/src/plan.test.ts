@@ -1,6 +1,7 @@
 import { afterEach, expect, test } from "vitest";
 import { MESSAGES } from "./i18n";
-import { clearHouse, housePlan, houseText, houseTotal, savedKey } from "./plan";
+import { KNOWLEDGE } from "./knowledge";
+import { clearHouse, houseFacts, housePlan, houseText, houseTotal, savedKey } from "./plan";
 
 afterEach(() => {
   localStorage.clear();
@@ -72,4 +73,26 @@ test("the same item and material from two parts of the house are added up", () =
 test("one part of the house gives no total", () => {
   localStorage.setItem(savedKey("plumbing", "counts"), JSON.stringify({ shutoff_valve: 2 }));
   expect(houseText(housePlan(), MESSAGES.en, (s) => s, "en")).not.toContain("All together");
+});
+
+test("permits and grants shared by parts of the list show once, naming each part", () => {
+  const plans = ["basement", "attic-roof"].map((id) => {
+    const area = KNOWLEDGE.areas.find((a) => a.id === id);
+    if (!area) throw new Error(id);
+    return { area, lines: [], counted: [] };
+  });
+  const facts = houseFacts(plans, ["permit", "grant"]);
+  expect(facts.every(({ fact }) => fact.kind === "permit" || fact.kind === "grant")).toBe(true);
+  const row = facts.filter(({ fact }) => fact.text.includes("row houses"));
+  expect(row.length).toBe(1);
+  expect(row[0]?.areas.map((a) => a.id)).toEqual(["basement", "attic-roof"]);
+  const all = plans.flatMap(({ area }) =>
+    area.facts.filter((fact) => fact.kind === "permit" || fact.kind === "grant"),
+  );
+  expect(facts.length).toBeLessThan(all.length);
+  expect(new Set(facts.map(({ fact }) => fact.text)).size).toBe(facts.length);
+});
+
+test("no parts in the list give no permits or grants", () => {
+  expect(houseFacts([], ["permit", "grant"])).toEqual([]);
 });

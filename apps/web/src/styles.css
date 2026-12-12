@@ -958,6 +958,20 @@ select:focus-visible {
   }
 }
 
+.house-before {
+  border-top: 1px solid var(--border);
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.house-before h4 {
+  margin: 0.5rem 0 0.25rem;
+}
+
+.fact-areas {
+  font-weight: 600;
+}
+
 .house-total {
   border-top: 1px solid var(--border);
   margin-top: 0.75rem;

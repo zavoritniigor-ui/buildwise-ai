@@ -5,9 +5,13 @@
 import type { Messages } from "./i18n";
 import {
   type Area,
+  type AreaFact,
+  type FactKind,
+  type HouseAge,
   type Item,
   type Knowledge,
   KNOWLEDGE,
+  appliesToHouse,
   areaMaterials,
   fittingBuildups,
   fittingItems,
@@ -97,6 +101,33 @@ export function houseTotal(plans: readonly AreaPlan[]): Omit<AreaPlan, "area"> {
     lines: mergePurchases(plans.map((plan) => plan.lines)),
     counted: [...counted.values()],
   };
+}
+
+/** A fact to settle before the work, with the parts of the house in the list it concerns. */
+export interface HouseFact {
+  fact: AreaFact;
+  areas: Area[];
+}
+
+/**
+ * The facts of the given kinds for the parts of the house in the list, in the
+ * data's order; a fact several parts share shows once, naming each part.
+ */
+export function houseFacts(
+  plans: readonly AreaPlan[],
+  kinds: readonly FactKind[],
+  built: HouseAge = "unknown",
+): HouseFact[] {
+  const byText = new Map<string, HouseFact>();
+  for (const { area } of plans) {
+    for (const fact of area.facts) {
+      if (!kinds.includes(fact.kind) || !appliesToHouse(fact, built)) continue;
+      const seen = byText.get(fact.text);
+      if (seen) seen.areas.push(area);
+      else byText.set(fact.text, { fact, areas: [area] });
+    }
+  }
+  return [...byText.values()];
 }
 
 /** The whole house's list as text, one block per part of the house. */
