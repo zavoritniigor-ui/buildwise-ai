@@ -3,6 +3,10 @@ import type { RoomId } from "../house/model";
 import { findItem } from "../knowledge";
 import { StoreLinks } from "../StoreLinks";
 import { ItemPairings } from "./ItemPairings";
+import { ItemLine } from "./ItemLine";
+import { AddAllToCart } from "./AddToCart";
+import { lineFromItem } from "../cart";
+import { findKit, kitLines } from "../kits";
 
 /** What a person clicked in the house, as the scene reports it. */
 export interface Selection {
@@ -23,6 +27,9 @@ export function ItemSheet({ selection, onClose }: { selection: Selection; onClos
   if (!item) return null;
   const name = d(item.name);
   const dims = selection.size.map((n) => n.toLocaleString(language)).join(" × ");
+  const [width, depth, height] = selection.size.map((n) => n / 100);
+  const kit = findKit(item.id);
+  const parts = kitLines(item.id, { width: width ?? 0, depth: depth ?? 0, height: height ?? 0 });
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
       <header>
@@ -41,6 +48,19 @@ export function ItemSheet({ selection, onClose }: { selection: Selection; onClos
         <h2>{t.beforeBuying}</h2>
         <p>{d(item.summary)}</p>
       </section>
+      {parts.length > 0 && (
+        <section className="item-kit" aria-labelledby="kit-title">
+          <h2 id="kit-title">{t.kitTitle}</h2>
+          {kit?.note && <p className="muted small">{d(kit.note)}</p>}
+          <ul className="purchase-lines">
+            {parts.map((line) => (
+              <ItemLine key={line.item.id} item={line.item} amount={line.amount} picks={{}} />
+            ))}
+          </ul>
+          <AddAllToCart entries={parts.map((l) => lineFromItem(l.item, l.amount, {}))} />
+          <p className="muted small">{t.kitEstimate}</p>
+        </section>
+      )}
       <ItemPairings item={item.id} />
       <section className="purchase" aria-label={t.storesTitle}>
         <h2>{t.storesTitle}</h2>

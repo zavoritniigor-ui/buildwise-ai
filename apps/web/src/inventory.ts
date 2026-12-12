@@ -7,6 +7,7 @@
 import fixtures from "./house/fixtures.json";
 import {
   OPENINGS,
+  ROOMS,
   type RoomId,
   baseboardRuns,
   findRoom,
@@ -30,6 +31,7 @@ import { servicesAmounts } from "./services";
 import { structureAmounts } from "./structure";
 import { ventilationAmounts } from "./ventilation";
 import { type PurchaseLine, mergePurchases, purchaseList } from "./quantities";
+import { type ObjectSize, kitLines } from "./kits";
 
 export interface InventoryLine {
   item: Item;
@@ -40,8 +42,40 @@ export interface InventoryLine {
 interface Part {
   item?: string;
   size: number[];
+  y?: number;
   unit?: boolean;
   length?: boolean;
+}
+
+const ALL_ROOMS = ROOMS.map((r) => r.id);
+
+/**
+ * Items the house counts on their own: objects placed in the rooms, and what
+ * the pipes, ducts, wiring and framing take. A kit adds only the other parts,
+ * so nothing is bought twice.
+ */
+const COUNTED_ELSEWHERE: ReadonlySet<string> = new Set([
+  ...Object.values(fixtures.pieces).flatMap((piece) => [
+    piece.item,
+    ...(piece.parts as Part[]).flatMap((part) => (part.item ? [part.item] : [])),
+  ]),
+  ...plumbingAmounts(ALL_ROOMS).keys(),
+  ...ventilationAmounts(ALL_ROOMS).keys(),
+  ...servicesAmounts(ALL_ROOMS).keys(),
+  ...structureAmounts(ALL_ROOMS).keys(),
+]);
+
+/** The size of an object made of these parts, in metres. */
+function sizeOf(parts: readonly Part[], length: boolean): ObjectSize {
+  const bottoms = parts.map((p) => p.y ?? 0);
+  const tops = parts.map((p) => (p.y ?? 0) + (p.size[2] ?? 0));
+  return {
+    width: length
+      ? parts.filter((p) => p.length).reduce((sum, p) => sum + (p.size[0] ?? 0), 0)
+      : Math.max(...parts.map((p) => p.size[0] ?? 0)),
+    depth: Math.max(...parts.map((p) => p.size[1] ?? 0)),
+    height: Math.max(...tops) - Math.min(...bottoms),
+  };
 }
 
 const CATEGORY_ORDER: readonly ItemCategory[] = [
@@ -78,6 +112,10 @@ export function inventory(rooms: readonly RoomId[], picks: ProductPicks = {}): I
   const amounts = new Map<string, number>();
   const add = (id: string, n: number) => amounts.set(id, (amounts.get(id) ?? 0) + n);
   const measure = (id: string) => findItem(id)?.measure ?? "each";
+  const addKit = (id: string, size: ObjectSize) => {
+    for (const line of kitLines(id, size))
+      if (!COUNTED_ELSEWHERE.has(line.item.id)) add(line.item.id, line.amount);
+  };
 
   for (const place of fixtures.placements) {
     if (!rooms.includes(place.room as RoomId)) continue;
@@ -89,6 +127,7 @@ export function inventory(rooms: readonly RoomId[], picks: ProductPicks = {}): I
       byItem.set(id, [...(byItem.get(id) ?? []), part]);
     }
     for (const [id, group] of byItem) {
+      addKit(id, sizeOf(group, measure(id) === "length"));
       if (measure(id) === "length") {
         add(
           id,
@@ -103,7 +142,11 @@ export function inventory(rooms: readonly RoomId[], picks: ProductPicks = {}): I
 
   const openings = new Set(rooms.flatMap((r) => roomOpenings(findRoom(r))));
   for (const opening of OPENINGS) {
-    if (openings.has(opening)) for (const id of openingItems(opening)) add(id, 1);
+    if (!openings.has(opening)) continue;
+    for (const id of openingItems(opening)) {
+      add(id, 1);
+      addKit(id, { width: opening.width, depth: 0, height: opening.height });
+    }
   }
 
   for (const [id, n] of plumbingAmounts(rooms)) add(id, n);

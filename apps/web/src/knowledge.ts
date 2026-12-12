@@ -318,6 +318,24 @@ export interface Procedure {
   items: string[];
 }
 
+/** One part of a kit: an item and how much of it one object takes. */
+export interface KitPart {
+  item: string;
+  /** each: per object; width: per metre across it; perimeter: per metre round
+   * its front; area: per m² of its front */
+  per: "each" | "width" | "perimeter" | "area";
+  amount: number;
+  /** extra fraction for cuts and overlaps */
+  waste: number;
+}
+
+/** What it takes to install or replace one kind of object, beyond the object. */
+export interface Kit {
+  item: string;
+  note?: string;
+  parts: KitPart[];
+}
+
 export interface Knowledge {
   documents: Record<string, { title: string; url: string; version: string }>;
   references: Record<string, Reference>;
@@ -325,6 +343,7 @@ export interface Knowledge {
   substitutes: Substitute[];
   areas: Area[];
   procedures: Procedure[];
+  kits: Kit[];
   requirements: Requirement[];
   conditions: Record<string, Condition>;
   vocabulary: Record<string, Record<string, string>>;
