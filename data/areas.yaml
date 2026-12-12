@@ -279,6 +279,9 @@ areas:
     summary: Attic insulation and ventilation, the roof deck, roofing and flashing.
     owner: "yes"
     materials:
+      buildups:
+        - attic-floor-loose-fill
+        - asphalt-roof
       items:
         - loose_fill_insulation
         - rafter_vent
@@ -313,6 +316,8 @@ areas:
     summary: Wall insulation, the air barrier, the rainscreen, cladding and flashing.
     owner: "yes"
     materials:
+      buildups:
+        - exterior-wall-rainscreen
       items:
         - exterior_insulation_board
         - housewrap

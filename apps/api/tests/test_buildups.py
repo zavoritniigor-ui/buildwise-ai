@@ -148,3 +148,13 @@ def test_basement_build_ups_insulate_the_wall_and_let_the_slab_dry() -> None:
     assert all(layer.quantity and layer.quantity.basis == "estimate" for layer in framing)
     floor = by_id["basement-floor-dimpled"]
     assert floor.layers[1].role == "membrane"
+
+
+def test_the_roof_and_the_outside_walls_are_built_up_in_order() -> None:
+    by_id = {b.id: b for b in load_buildups(DATA_DIR).buildups}
+    roof = [layer.role for layer in by_id["asphalt-roof"].layers]
+    assert roof.index("membrane") < roof.index("covering")
+    attic = by_id["attic-floor-loose-fill"]
+    assert any(layer.role == "insulation" for layer in attic.layers)
+    wall = [layer.role for layer in by_id["exterior-wall-rainscreen"].layers]
+    assert wall[0] == "structure" and wall.index("membrane") < wall.index("covering")
