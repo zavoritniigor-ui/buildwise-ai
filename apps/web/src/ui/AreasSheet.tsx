@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useI18n } from "../i18n";
 import { ROOMS, type RoomId } from "../house/model";
 import { StoreLinks } from "../StoreLinks";
+import { BuildupEstimate } from "./BuildupEstimate";
 import {
   type Area,
   type FactKind,
@@ -160,6 +161,7 @@ function AreaDetails({
                           </li>
                         ))}
                       </ol>
+                      <BuildupEstimate buildup={buildup} />
                     </details>
                   </li>
                 ))}

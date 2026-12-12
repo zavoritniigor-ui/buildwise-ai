@@ -165,6 +165,9 @@ const en = {
   checksTitle: "What the app checks",
   needTitle: "What you'll need",
   buildupsTitle: "How the surfaces are built",
+  estimateIntro: "Type the size of the surface to see what it needs.",
+  estimateArea: "Area, m²",
+  estimatePerimeter: "Length along the floor, m",
   itemsTitle: "Items to buy",
   inDevelopment: "The material planner for this part of the house is in development.",
   areasNote:
@@ -325,6 +328,9 @@ const uk: Messages = {
   checksTitle: "Що перевіряє застосунок",
   needTitle: "Що знадобиться",
   buildupsTitle: "З чого складаються поверхні",
+  estimateIntro: "Введіть розмір поверхні, щоб побачити, що для неї потрібно.",
+  estimateArea: "Площа, м²",
+  estimatePerimeter: "Довжина по підлозі, м",
   itemsTitle: "Що купити",
   inDevelopment: "Підбір матеріалів для цієї частини будинку ще в розробці.",
   areasNote:
@@ -487,6 +493,9 @@ const ru: Messages = {
   checksTitle: "Что проверяет приложение",
   needTitle: "Что понадобится",
   buildupsTitle: "Из чего состоят поверхности",
+  estimateIntro: "Введите размер поверхности, чтобы увидеть, что для неё нужно.",
+  estimateArea: "Площадь, м²",
+  estimatePerimeter: "Длина по полу, м",
   itemsTitle: "Что купить",
   inDevelopment: "Подбор материалов для этой части дома ещё в разработке.",
   areasNote:
@@ -653,6 +662,9 @@ const fr: Messages = {
   checksTitle: "Ce que l'application vérifie",
   needTitle: "Ce qu'il vous faut",
   buildupsTitle: "Comment les surfaces sont construites",
+  estimateIntro: "Entrez la taille de la surface pour voir ce qu'il lui faut.",
+  estimateArea: "Surface, m²",
+  estimatePerimeter: "Longueur au sol, m",
   itemsTitle: "À acheter",
   inDevelopment: "Le choix des matériaux pour cette partie de la maison est en développement.",
   areasNote:

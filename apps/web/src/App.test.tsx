@@ -121,7 +121,7 @@ test("collecting the purchase lists each material with store search links", asyn
   fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
   fireEvent.click(screen.getByRole("button", { name: "Floor" }));
   fireEvent.click(screen.getByRole("button", { name: "Collect purchase" }));
-  const list = screen.getByRole("region", { name: "Shopping list" });
+  const list = screen.getByRole("region", { name: "Shopping list", hidden: true });
   expect(within(list).getByText("39.4 kg · 2 × bag of 22.68 kg")).toBeDefined();
   const ditra = within(list).getByRole("list", { name: "Find Schluter DITRA in stores" });
   const rona = within(ditra).getByRole("link", { name: "RONA" });
@@ -290,4 +290,20 @@ test("the kitchen lists what it takes and opens its 3D planner", () => {
   expect(screen.getByRole("list", { name: "Find Kitchen sink in stores" })).toBeDefined();
   fireEvent.click(screen.getByRole("button", { name: "Plan it in 3D" }));
   expect(screen.queryByRole("complementary")).toBeNull();
+});
+
+test("the roof works out its shingles from the slope's area", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Attic and roof/ }));
+  expect(screen.queryByRole("region", { name: "Shopping list", hidden: true })).toBeNull();
+  const roof = screen.getByText("Asphalt shingle roof").closest("details");
+  if (!roof) throw new Error("no roof build-up");
+  const area = within(roof).getByRole("spinbutton", { name: "Area, m²", hidden: true });
+  fireEvent.change(area, { target: { value: "100" } });
+  const list = screen.getByRole("region", { name: "Shopping list", hidden: true });
+  const shingles = within(list)
+    .getByText("Asphalt shingles, with drip edge, step flashing and ridge vent")
+    .closest("li");
+  expect(shingles?.textContent).toContain("110 m²");
 });

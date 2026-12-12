@@ -88,3 +88,9 @@ export function mergePurchases(lists: readonly PurchaseLine[][]): PurchaseLine[]
   }
   return [...lines.values()];
 }
+
+/** Which measures a build-up's quantities depend on, so a form asks only for those. */
+export function measuresOf(buildup: Buildup): { area: boolean; perimeter: boolean } {
+  const pers = buildup.layers.flatMap((layer) => (layer.quantity ? [layer.quantity.per] : []));
+  return { area: pers.includes("area"), perimeter: pers.includes("perimeter") };
+}

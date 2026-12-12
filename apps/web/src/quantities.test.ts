@@ -1,7 +1,7 @@
 import { expect, test } from "vitest";
 import { findRoom, surfaceArea, surfacePerimeter } from "./house/model";
-import { buildupForSurface } from "./knowledge";
-import { mergePurchases, need, purchaseList } from "./quantities";
+import { KNOWLEDGE, buildupForSurface } from "./knowledge";
+import { measuresOf, mergePurchases, need, purchaseList } from "./quantities";
 
 const bathroom = findRoom("bathroom");
 const floor = {
@@ -74,4 +74,17 @@ test("the same product on several surfaces is bought once, packages on the total
   // (26.58 + 7.5) m² x 0.23 L = 7.84 L, that is 2.07 cans of 3.79 L, so 3 cans
   expect(paint[0]?.need.total).toBe(7.9);
   expect(paint[0]?.need.packages).toBe(3);
+});
+
+test("a build-up asks only for the measures its quantities use", () => {
+  const byId = (id: string) => {
+    const buildup = KNOWLEDGE.buildups.find((b) => b.id === id);
+    if (!buildup) throw new Error(`no build-up ${id}`);
+    return buildup;
+  };
+  expect(measuresOf(byId("asphalt-roof"))).toEqual({ area: true, perimeter: false });
+  expect(measuresOf(byId("basement-wall-foam"))).toEqual({ area: true, perimeter: true });
+  const deck = purchaseList(byId("wood-deck"), { area: 20, perimeter: 0 });
+  // joists at 2.5 m per m² with 10 % waste, boards at 1 m² per m² with 10 % waste
+  expect(deck.map((line) => line.need.total)).toEqual([55, 22]);
 });
