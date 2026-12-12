@@ -258,6 +258,11 @@ shared:
     text: "In Montreal, residents can leave renovation debris such as wood, drywall, ceramic, metal and asphalt shingles at an ecocentre: up to 12 m³ a year is free, then $31 for each extra m³, and every visit counts as at least 1 m³. Bring photo ID and a proof of address. Ecocentres refuse asbestos, which goes to a technical landfill."
     sources: [mtl-ecocentre]
     status: ai_extracted
+  - &hazardous-ecocentre
+    kind: waste
+    text: "Leftover paint, stain, solvents and other household hazardous products go to an ecocentre too, in their original labelled containers; liquids are taken in containers of 20 litres or less."
+    sources: [mtl-ecocentre]
+    status: ai_extracted
   - &backflow-valves
     kind: code
     text: Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.
@@ -403,6 +408,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: kitchen
     name: Kitchen
@@ -469,6 +475,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: living-bedroom
     name: Living rooms and bedrooms
@@ -513,6 +520,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: basement
     name: Basement
@@ -578,6 +586,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: attic-roof
     name: Attic and roof
@@ -648,6 +657,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: exterior-walls
     name: Exterior walls and cladding
@@ -709,6 +719,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: windows-doors
     name: Windows and doors
@@ -775,6 +786,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: floors
     name: Floors
@@ -809,6 +821,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: electrical
     name: Electrical
@@ -836,6 +849,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
       - kind: grant
         text: "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger."
         sources: [qc-ev-home-charger, qc-ev-charger-when, qc-ev-charger-install]
@@ -897,6 +911,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: heating-ventilation
     name: Heating, ventilation and air conditioning
@@ -962,6 +977,7 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
 
   - id: porches-yard
     name: Porches, steps and yard
@@ -1023,3 +1039,4 @@ areas:
       - *written-contract
       - *permit-street
       - *debris-ecocentre
+      - *hazardous-ecocentre
