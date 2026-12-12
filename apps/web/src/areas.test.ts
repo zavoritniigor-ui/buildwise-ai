@@ -498,3 +498,10 @@ test("areas that door-to-door sellers target say a contract signed at home can b
     "heating-ventilation",
   ]);
 });
+
+test("plumbing says a change to the sewer connection needs a city permit", () => {
+  const plumbing = KNOWLEDGE.areas.find((a) => a.id === "plumbing");
+  const sewer = plumbing?.facts.find((fact) => fact.sources.includes("mtl-plumbing-sewer"));
+  expect(sewer?.kind).toBe("permit");
+  expect(sewer?.text).toContain("sewer connection");
+});

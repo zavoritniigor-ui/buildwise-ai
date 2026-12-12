@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 314. Checked: 0.
+To check: 315. Checked: 0.
 
 ## Canada Greener Homes Initiative
 
@@ -276,6 +276,14 @@ Ville de Montréal, <https://montreal.ca/en/how-to/build-or-replace-outdoor-stai
 | Fact | Kept in |
 | --- | --- |
 | Montreal: building, changing or replacing an outdoor staircase or one of its parts needs a permit; repairing it, such as a step, doesn't. In general a staircase stands at least 1.2 m from the property line, its treads and risers follow the Quebec Construction Code, and a change must not make it less safe. Ask your borough's permit counter about materials and heritage rules. | areas.yaml |
+
+## Requests and authorizations for plumbing and sewer work
+
+Ville de Montréal, <https://montreal.ca/services/demandes-et-autorisations-pour-des-travaux-de-plomberie-et-degout>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal, cutting or digging to change the water or sewer connection needs a permit from the city. Before plumbing work you can ask the city to close the water valve outside, and the city repairs the public part of a broken sewer line on request; the private part is yours. The steps differ by borough. | areas.yaml |
 
 ## RénoPlex: renovation grants for buildings of 1 to 5 dwellings
 
