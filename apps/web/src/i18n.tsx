@@ -185,6 +185,7 @@ const en = {
   houseListTitle: "Your list for the whole house",
   houseListIntro: "What you sized or counted in each part of the house, gathered in one place.",
   copyHouseList: "Copy the whole list",
+  houseTotalTitle: "All together",
   shareHouseList: "Send the list",
   printHouseList: "Print the list",
   inYourList: "In your list",
@@ -377,6 +378,7 @@ const uk: Messages = {
   houseListIntro:
     "Усе, що ви виміряли чи порахували в кожній частині будинку, зібране в одному місці.",
   copyHouseList: "Скопіювати весь список",
+  houseTotalTitle: "Усе разом",
   shareHouseList: "Надіслати список",
   printHouseList: "Надрукувати список",
   inYourList: "У вашому списку",
@@ -570,6 +572,7 @@ const ru: Messages = {
   houseListTitle: "Ваш список для всего дома",
   houseListIntro: "Всё, что вы измерили или посчитали в каждой части дома, собрано в одном месте.",
   copyHouseList: "Скопировать весь список",
+  houseTotalTitle: "Всё вместе",
   shareHouseList: "Отправить список",
   printHouseList: "Распечатать список",
   inYourList: "В вашем списке",
@@ -768,6 +771,7 @@ const fr: Messages = {
   houseListIntro:
     "Ce que vous avez mesuré ou compté dans chaque partie de la maison, réuni au même endroit.",
   copyHouseList: "Copier toute la liste",
+  houseTotalTitle: "Tout ensemble",
   shareHouseList: "Envoyer la liste",
   printHouseList: "Imprimer la liste",
   inYourList: "Dans votre liste",

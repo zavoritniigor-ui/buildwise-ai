@@ -956,3 +956,9 @@ select:focus-visible {
     text-decoration: none;
   }
 }
+
+.house-total {
+  border-top: 1px solid var(--border);
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+}
