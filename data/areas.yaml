@@ -818,6 +818,7 @@ areas:
     name: Basement
     summary: Foundation wall and slab insulation, framing, finishes and drainage.
     owner: partly
+    module: family
     materials:
       buildups:
         - basement-wall-foam
@@ -946,6 +947,7 @@ areas:
     name: Attic and roof
     summary: Attic insulation and ventilation, the roof deck, roofing and flashing.
     owner: "yes"
+    module: attic
     materials:
       buildups:
         - attic-floor-loose-fill
@@ -1069,6 +1071,7 @@ areas:
     name: Exterior walls and cladding
     summary: Wall insulation, the air barrier, the rainscreen, cladding and flashing.
     owner: "yes"
+    module: facade
     materials:
       buildups:
         - exterior-wall-rainscreen
@@ -1672,6 +1675,7 @@ areas:
     name: Porches, steps and yard
     summary: Porches, balconies, exterior steps, guards and concrete repairs.
     owner: "yes"
+    module: porch
     materials:
       buildups:
         - wood-deck

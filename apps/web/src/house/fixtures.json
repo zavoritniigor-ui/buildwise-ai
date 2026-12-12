@@ -1,5 +1,5 @@
 {
-  "_comment": "What the builder installs in the example house, beyond walls and floors: kitchen cabinets and sink, bathroom fixtures, electrical devices, heating and ventilation. No loose furniture: the app is for building and renovating. Built by tools/house-model/build_house.py; every object is clickable and opens the item (data/items.yaml) it is sold as. A piece names its item, and a part may name its own. Parts are in local metres: at = [u, v] centre on the plan, y = bottom height, size = [width u, depth v, height]. For counting, a part with unit: true is one unit of its item (else one per placement), and an item measured by length sums the widths of its parts with length: true. A piece's front faces +v; a placement turns it by rotate degrees (0 front south, 90 west, 180 north, 270 east) and puts its origin at plan [x, z]; wall devices have their origin on the wall face. A switch placement may name the piece it controls (controls); otherwise it controls the room's lights. A placement marked exterior sits on the outer face of its room's exterior wall.",
+  "_comment": "What the builder installs in the example house, beyond walls and floors: kitchen cabinets and sink, bathroom fixtures, electrical devices, heating and ventilation. No loose furniture: the app is for building and renovating. Built by tools/house-model/build_house.py; every object is clickable and opens the item (data/items.yaml) it is sold as. A piece names its item, and a part may name its own. Parts are in local metres: at = [u, v] centre on the plan, y = bottom height, size = [width u, depth v, height]. For counting, a part with unit: true is one unit of its item (else one per placement), and an item measured by length sums the widths of its parts with length: true. A piece's front faces +v; a placement turns it by rotate degrees (0 front south, 90 west, 180 north, 270 east) and puts its origin at plan [x, z]; wall devices have their origin on the wall face. A switch placement may name the piece it controls (controls); otherwise it controls the room's lights. A placement marked exterior sits on the outer face of its room's exterior wall. Heights are from the floor of the room's level (layout.json levels); outside, from the ground.",
   "materials": {
     "walnut": {
       "color": "#6b4a33",
@@ -56,6 +56,34 @@
     "diffuser": {
       "color": "#fbfaf5",
       "roughness": 0.3
+    },
+    "treated_wood": {
+      "color": "#9c8a68",
+      "roughness": 0.8
+    },
+    "deck_wood": {
+      "color": "#8b6b4b",
+      "roughness": 0.7
+    },
+    "concrete": {
+      "color": "#b5b1a9",
+      "roughness": 0.9
+    },
+    "paver": {
+      "color": "#a99486",
+      "roughness": 0.85
+    },
+    "fence_wood": {
+      "color": "#bda27e",
+      "roughness": 0.8
+    },
+    "stair_wood": {
+      "color": "#c9a77c",
+      "roughness": 0.5
+    },
+    "tank_white": {
+      "color": "#ecebe6",
+      "roughness": 0.35
     }
   },
   "pieces": {
@@ -591,6 +619,1092 @@
           "material": "black"
         }
       ]
+    },
+    "basement_ceiling_light": {
+      "item": "ceiling_light",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "at": [0, 0],
+          "y": 2.22,
+          "size": [0.36, 0.36, 0.08],
+          "material": "diffuser"
+        }
+      ]
+    },
+    "basement_smoke_co_alarm": {
+      "item": "smoke_co_alarm",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "at": [0, 0],
+          "y": 2.25,
+          "size": [0.13, 0.13, 0.045],
+          "material": "plate"
+        }
+      ]
+    },
+    "basement_stairs": {
+      "item": "stair_tread",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 1.375],
+          "y": 0.158,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 1.125],
+          "y": 0.346,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.875],
+          "y": 0.534,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.625],
+          "y": 0.722,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.375],
+          "y": 0.91,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.125],
+          "y": 1.098,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.125],
+          "y": 1.286,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.375],
+          "y": 1.474,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.625],
+          "y": 1.662,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.875],
+          "y": 1.85,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -1.125],
+          "y": 2.038,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -1.375],
+          "y": 2.226,
+          "size": [0.86, 0.28, 0.03],
+          "material": "stair_wood",
+          "bevel": 0.004,
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, 1.375],
+          "y": 0,
+          "size": [0.04, 0.25, 0.158],
+          "material": "treated_wood",
+          "item": "stair_stringer",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0.41, 1.375],
+          "y": 0,
+          "size": [0.04, 0.25, 0.158],
+          "material": "treated_wood",
+          "item": "stair_stringer",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, 1.125],
+          "y": 0,
+          "size": [0.04, 0.25, 0.346],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, 1.125],
+          "y": 0,
+          "size": [0.04, 0.25, 0.346],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, 0.875],
+          "y": 0,
+          "size": [0.04, 0.25, 0.534],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, 0.875],
+          "y": 0,
+          "size": [0.04, 0.25, 0.534],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, 0.625],
+          "y": 0,
+          "size": [0.04, 0.25, 0.722],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, 0.625],
+          "y": 0,
+          "size": [0.04, 0.25, 0.722],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, 0.375],
+          "y": 0,
+          "size": [0.04, 0.25, 0.91],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, 0.375],
+          "y": 0,
+          "size": [0.04, 0.25, 0.91],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, 0.125],
+          "y": 0,
+          "size": [0.04, 0.25, 1.098],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, 0.125],
+          "y": 0,
+          "size": [0.04, 0.25, 1.098],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, -0.125],
+          "y": 0,
+          "size": [0.04, 0.25, 1.286],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, -0.125],
+          "y": 0,
+          "size": [0.04, 0.25, 1.286],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, -0.375],
+          "y": 0,
+          "size": [0.04, 0.25, 1.474],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, -0.375],
+          "y": 0,
+          "size": [0.04, 0.25, 1.474],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, -0.625],
+          "y": 0,
+          "size": [0.04, 0.25, 1.662],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, -0.625],
+          "y": 0,
+          "size": [0.04, 0.25, 1.662],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, -0.875],
+          "y": 0,
+          "size": [0.04, 0.25, 1.85],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, -0.875],
+          "y": 0,
+          "size": [0.04, 0.25, 1.85],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, -1.125],
+          "y": 0,
+          "size": [0.04, 0.25, 2.038],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, -1.125],
+          "y": 0,
+          "size": [0.04, 0.25, 2.038],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [-0.41, -1.375],
+          "y": 0,
+          "size": [0.04, 0.25, 2.226],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        },
+        {
+          "shape": "box",
+          "at": [0.41, -1.375],
+          "y": 0,
+          "size": [0.04, 0.25, 2.226],
+          "material": "treated_wood",
+          "item": "stair_stringer"
+        }
+      ]
+    },
+    "water_heater": {
+      "item": "water_heater",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "at": [0, 0],
+          "y": 0,
+          "size": [0.56, 0.56, 1.45],
+          "material": "tank_white"
+        },
+        {
+          "shape": "cylinder",
+          "at": [0, 0],
+          "y": 1.45,
+          "size": [0.5, 0.5, 0.04],
+          "material": "device_grey"
+        },
+        {
+          "shape": "cylinder",
+          "at": [0.12, 0.05],
+          "y": 1.49,
+          "size": [0.03, 0.03, 0.35],
+          "material": "chrome"
+        },
+        {
+          "shape": "cylinder",
+          "at": [-0.12, 0.05],
+          "y": 1.49,
+          "size": [0.03, 0.03, 0.12],
+          "material": "chrome"
+        },
+        {
+          "shape": "cylinder",
+          "at": [-0.12, 0.05],
+          "y": 1.61,
+          "size": [0.2, 0.2, 0.28],
+          "material": "device_grey",
+          "item": "expansion_tank"
+        }
+      ]
+    },
+    "laundry_sink": {
+      "item": "laundry_sink",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [-0.26, -0.2],
+          "y": 0,
+          "size": [0.04, 0.04, 0.75],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.26, -0.2],
+          "y": 0,
+          "size": [0.04, 0.04, 0.75],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [-0.26, 0.2],
+          "y": 0,
+          "size": [0.04, 0.04, 0.75],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.26, 0.2],
+          "y": 0,
+          "size": [0.04, 0.04, 0.75],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0.62,
+          "size": [0.6, 0.5, 0.3],
+          "material": "plate",
+          "bevel": 0.02
+        },
+        {
+          "shape": "cylinder",
+          "at": [0, -0.2],
+          "y": 0.92,
+          "size": [0.04, 0.04, 0.25],
+          "material": "chrome",
+          "item": "kitchen_faucet"
+        }
+      ]
+    },
+    "washer_box": {
+      "item": "washer_outlet_box",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0.02],
+          "y": 1.05,
+          "size": [0.22, 0.04, 0.26],
+          "material": "plate",
+          "bevel": 0.005
+        }
+      ]
+    },
+    "sump": {
+      "item": "sump_pump",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "at": [0, 0],
+          "y": 0,
+          "size": [0.55, 0.55, 0.02],
+          "material": "black",
+          "item": "sump_pit_liner"
+        },
+        {
+          "shape": "cylinder",
+          "at": [0, 0],
+          "y": 0.02,
+          "size": [0.2, 0.2, 0.32],
+          "material": "device_grey"
+        },
+        {
+          "shape": "cylinder",
+          "at": [0, 0],
+          "y": 0.34,
+          "size": [0.05, 0.05, 0.6],
+          "material": "black",
+          "item": "abs_pipe_1_1_2"
+        }
+      ]
+    },
+    "floor_drain": {
+      "item": "floor_drain",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "at": [0, 0],
+          "y": 0,
+          "size": [0.15, 0.15, 0.008],
+          "material": "chrome"
+        }
+      ]
+    },
+    "backwater_valve": {
+      "item": "backwater_valve",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0,
+          "size": [0.36, 0.26, 0.02],
+          "material": "black",
+          "bevel": 0.005
+        }
+      ]
+    },
+    "dehumidifier": {
+      "item": "dehumidifier",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0,
+          "size": [0.38, 0.28, 0.58],
+          "material": "plate",
+          "bevel": 0.03
+        }
+      ]
+    },
+    "hrv": {
+      "item": "hrv",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 1.75,
+          "size": [0.8, 0.5, 0.4],
+          "material": "plate",
+          "bevel": 0.01
+        },
+        {
+          "shape": "cylinder",
+          "at": [-0.3, 0],
+          "y": 2.15,
+          "size": [0.15, 0.15, 0.15],
+          "material": "steel",
+          "item": "insulated_flex_duct_6"
+        },
+        {
+          "shape": "cylinder",
+          "at": [0.3, 0],
+          "y": 2.15,
+          "size": [0.15, 0.15, 0.15],
+          "material": "steel",
+          "item": "insulated_flex_duct_6"
+        }
+      ]
+    },
+    "attic_hatch": {
+      "item": "attic_hatch_weatherstrip",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0,
+          "size": [0.62, 0.72, 0.3],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0.3,
+          "size": [0.56, 0.66, 0.03],
+          "material": "treated_wood",
+          "item": "rigid_foam_board"
+        }
+      ]
+    },
+    "rafter_vent": {
+      "item": "rafter_vent",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0.25,
+          "size": [0.55, 0.6, 0.02],
+          "material": "plate"
+        }
+      ]
+    },
+    "porch": {
+      "item": "deck_board",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, -0.97],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.83],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.69],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.55],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.41],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.27],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.13],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.01],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.15],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.29],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.43],
+          "y": 0.52,
+          "size": [2.66, 0.13, 0.03],
+          "material": "deck_wood",
+          "item": "deck_board",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, -1.0],
+          "y": 0.33,
+          "size": [2.66, 0.04, 0.19],
+          "material": "treated_wood",
+          "item": "pressure_treated_lumber",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.46],
+          "y": 0.33,
+          "size": [2.66, 0.04, 0.19],
+          "material": "treated_wood",
+          "item": "pressure_treated_lumber",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [-1.31, -0.27],
+          "y": 0.33,
+          "size": [0.04, 1.42, 0.19],
+          "material": "treated_wood",
+          "item": "pressure_treated_lumber"
+        },
+        {
+          "shape": "box",
+          "at": [-0.65, -0.27],
+          "y": 0.33,
+          "size": [0.04, 1.42, 0.19],
+          "material": "treated_wood",
+          "item": "pressure_treated_lumber"
+        },
+        {
+          "shape": "box",
+          "at": [0, -0.27],
+          "y": 0.33,
+          "size": [0.04, 1.42, 0.19],
+          "material": "treated_wood",
+          "item": "pressure_treated_lumber"
+        },
+        {
+          "shape": "box",
+          "at": [0.65, -0.27],
+          "y": 0.33,
+          "size": [0.04, 1.42, 0.19],
+          "material": "treated_wood",
+          "item": "pressure_treated_lumber"
+        },
+        {
+          "shape": "box",
+          "at": [1.31, -0.27],
+          "y": 0.33,
+          "size": [0.04, 1.42, 0.19],
+          "material": "treated_wood",
+          "item": "pressure_treated_lumber"
+        },
+        {
+          "shape": "cylinder",
+          "at": [-1.1, -0.85],
+          "y": 0,
+          "size": [0.25, 0.25, 0.28],
+          "material": "concrete",
+          "item": "concrete_form_tube",
+          "unit": true
+        },
+        {
+          "shape": "cylinder",
+          "at": [-1.1, 0.3],
+          "y": 0,
+          "size": [0.25, 0.25, 0.28],
+          "material": "concrete",
+          "item": "concrete_form_tube",
+          "unit": true
+        },
+        {
+          "shape": "cylinder",
+          "at": [1.1, -0.85],
+          "y": 0,
+          "size": [0.25, 0.25, 0.28],
+          "material": "concrete",
+          "item": "concrete_form_tube",
+          "unit": true
+        },
+        {
+          "shape": "cylinder",
+          "at": [1.1, 0.3],
+          "y": 0,
+          "size": [0.25, 0.25, 0.28],
+          "material": "concrete",
+          "item": "concrete_form_tube",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [-1.1, -0.85],
+          "y": 0.28,
+          "size": [0.1, 0.1, 0.05],
+          "material": "steel",
+          "item": "post_base",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [-1.1, 0.3],
+          "y": 0.28,
+          "size": [0.1, 0.1, 0.05],
+          "material": "steel",
+          "item": "post_base",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [1.1, -0.85],
+          "y": 0.28,
+          "size": [0.1, 0.1, 0.05],
+          "material": "steel",
+          "item": "post_base",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [1.1, 0.3],
+          "y": 0.28,
+          "size": [0.1, 0.1, 0.05],
+          "material": "steel",
+          "item": "post_base",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.66],
+          "y": 0.33,
+          "size": [1.2, 0.28, 0.03],
+          "material": "deck_wood",
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.92],
+          "y": 0.15,
+          "size": [1.2, 0.28, 0.03],
+          "material": "deck_wood",
+          "item": "stair_tread",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [-0.58, 0.79],
+          "y": 0,
+          "size": [0.04, 0.5, 0.36],
+          "material": "treated_wood",
+          "item": "stair_stringer",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0.58, 0.79],
+          "y": 0,
+          "size": [0.04, 0.5, 0.36],
+          "material": "treated_wood",
+          "item": "stair_stringer",
+          "unit": true
+        }
+      ]
+    },
+    "porch_rail": {
+      "item": "guard_railing",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 1.39,
+          "size": [1.5, 0.05, 0.05],
+          "material": "plate",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [-0.7, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [-0.6, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [-0.5, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [-0.4, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [-0.3, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [-0.2, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [-0.1, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.0, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.1, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.2, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.3, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.4, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.5, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.6, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        },
+        {
+          "shape": "box",
+          "at": [0.7, 0],
+          "y": 0.55,
+          "size": [0.03, 0.03, 0.84],
+          "material": "plate"
+        }
+      ]
+    },
+    "heat_pump": {
+      "item": "cold_climate_heat_pump",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0.4,
+          "size": [0.95, 0.36, 0.72],
+          "material": "plate",
+          "bevel": 0.02
+        },
+        {
+          "shape": "cylinder",
+          "at": [0.12, 0.18],
+          "y": 0.55,
+          "size": [0.5, 0.01, 0.5],
+          "material": "black"
+        },
+        {
+          "shape": "box",
+          "at": [-0.3, 0],
+          "y": 0,
+          "size": [0.06, 0.45, 0.4],
+          "material": "black",
+          "item": "heat_pump_stand",
+          "unit": true
+        },
+        {
+          "shape": "box",
+          "at": [0.3, 0],
+          "y": 0,
+          "size": [0.06, 0.45, 0.4],
+          "material": "black",
+          "item": "heat_pump_stand"
+        },
+        {
+          "shape": "box",
+          "at": [-0.2, 0.41],
+          "y": 0.6,
+          "size": [0.9, 0.04, 0.04],
+          "material": "chrome",
+          "item": "refrigerant_line_set",
+          "length": true
+        }
+      ]
+    },
+    "hose_bib": {
+      "item": "frost_free_hose_bib",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0.03],
+          "y": 0.75,
+          "size": [0.08, 0.06, 0.08],
+          "material": "chrome",
+          "bevel": 0.005
+        }
+      ]
+    },
+    "patio": {
+      "item": "interlocking_paver",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0,
+          "size": [4.0, 3.0, 0.06],
+          "material": "paver"
+        },
+        {
+          "shape": "box",
+          "at": [0, -1.52],
+          "y": 0,
+          "size": [4.0, 0.04, 0.08],
+          "material": "black",
+          "item": "landscape_edging",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [0, 1.52],
+          "y": 0,
+          "size": [4.0, 0.04, 0.08],
+          "material": "black",
+          "item": "landscape_edging",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [-2.02, 0],
+          "y": 0,
+          "size": [0.04, 3.08, 0.08],
+          "material": "black",
+          "item": "landscape_edging"
+        },
+        {
+          "shape": "box",
+          "at": [2.02, 0],
+          "y": 0,
+          "size": [0.04, 3.08, 0.08],
+          "material": "black",
+          "item": "landscape_edging"
+        }
+      ]
+    },
+    "fence_panel": {
+      "item": "fence_panel",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0],
+          "y": 0.05,
+          "size": [2.08, 0.03, 1.75],
+          "material": "fence_wood",
+          "length": true
+        },
+        {
+          "shape": "box",
+          "at": [-1.04, 0],
+          "y": 0,
+          "size": [0.09, 0.09, 1.85],
+          "material": "fence_wood"
+        }
+      ]
     }
   },
   "placements": [
@@ -901,6 +2015,240 @@
       "room": "bathroom",
       "piece": "ceiling_light",
       "at": [7.0, 5.95],
+      "rotate": 0
+    },
+    {
+      "room": "family",
+      "piece": "basement_stairs",
+      "at": [4.85, 5.4],
+      "rotate": 0
+    },
+    {
+      "room": "family",
+      "piece": "receptacle",
+      "at": [1.5, 0.06],
+      "rotate": 0
+    },
+    {
+      "room": "family",
+      "piece": "receptacle",
+      "at": [0.06, 5.2],
+      "rotate": 270
+    },
+    {
+      "room": "family",
+      "piece": "receptacle",
+      "at": [2.6, 6.94],
+      "rotate": 180
+    },
+    {
+      "room": "family",
+      "piece": "switch",
+      "at": [5.44, 3.6],
+      "rotate": 90
+    },
+    {
+      "room": "family",
+      "piece": "thermostat",
+      "at": [0.06, 2.6],
+      "rotate": 270
+    },
+    {
+      "room": "family",
+      "piece": "baseboard_heater",
+      "at": [0.06, 1.4],
+      "rotate": 270
+    },
+    {
+      "room": "family",
+      "piece": "baseboard_heater",
+      "at": [1.2, 6.94],
+      "rotate": 180
+    },
+    {
+      "room": "family",
+      "piece": "basement_ceiling_light",
+      "at": [2.5, 3.5],
+      "rotate": 0
+    },
+    {
+      "room": "family",
+      "piece": "basement_smoke_co_alarm",
+      "at": [2.5, 5.2],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "water_heater",
+      "at": [8.55, 0.5],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "laundry_sink",
+      "at": [6.2, 0.4],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "washer_box",
+      "at": [7.1, 0.06],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "gfci_receptacle",
+      "at": [6.65, 0.06],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "receptacle",
+      "at": [8.94, 4.2],
+      "rotate": 90
+    },
+    {
+      "room": "utility",
+      "piece": "sump",
+      "at": [8.4, 6.4],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "floor_drain",
+      "at": [7.1, 3.5],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "backwater_valve",
+      "at": [6.2, 6.6],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "dehumidifier",
+      "at": [8.7, 3.0],
+      "rotate": 90
+    },
+    {
+      "room": "utility",
+      "piece": "hrv",
+      "at": [7.4, 1.6],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "switch",
+      "at": [5.56, 6.25],
+      "rotate": 270
+    },
+    {
+      "room": "utility",
+      "piece": "basement_ceiling_light",
+      "at": [7.25, 3.5],
+      "rotate": 0
+    },
+    {
+      "room": "utility",
+      "piece": "basement_smoke_co_alarm",
+      "at": [7.25, 5.2],
+      "rotate": 0
+    },
+    {
+      "room": "attic",
+      "piece": "attic_hatch",
+      "at": [5.0, 6.0],
+      "rotate": 0
+    },
+    {
+      "room": "attic",
+      "piece": "rafter_vent",
+      "at": [2.0, 0.45],
+      "rotate": 0
+    },
+    {
+      "room": "attic",
+      "piece": "rafter_vent",
+      "at": [7.0, 0.45],
+      "rotate": 0
+    },
+    {
+      "room": "attic",
+      "piece": "rafter_vent",
+      "at": [2.0, 6.55],
+      "rotate": 0
+    },
+    {
+      "room": "attic",
+      "piece": "rafter_vent",
+      "at": [7.0, 6.55],
+      "rotate": 0
+    },
+    {
+      "room": "porch",
+      "piece": "porch",
+      "at": [5.0, 8.1],
+      "rotate": 0
+    },
+    {
+      "room": "porch",
+      "piece": "porch_rail",
+      "at": [3.69, 7.86],
+      "rotate": 90
+    },
+    {
+      "room": "porch",
+      "piece": "porch_rail",
+      "at": [6.31, 7.86],
+      "rotate": 90
+    },
+    {
+      "room": "yard",
+      "piece": "heat_pump",
+      "at": [7.5, -0.55],
+      "rotate": 0
+    },
+    {
+      "room": "yard",
+      "piece": "hose_bib",
+      "at": [2.0, -0.12],
+      "rotate": 0
+    },
+    {
+      "room": "yard",
+      "piece": "patio",
+      "at": [2.6, -1.9],
+      "rotate": 0
+    },
+    {
+      "room": "yard",
+      "piece": "fence_panel",
+      "at": [0.21, -5.88],
+      "rotate": 0
+    },
+    {
+      "room": "yard",
+      "piece": "fence_panel",
+      "at": [2.29, -5.88],
+      "rotate": 0
+    },
+    {
+      "room": "yard",
+      "piece": "fence_panel",
+      "at": [4.37, -5.88],
+      "rotate": 0
+    },
+    {
+      "room": "yard",
+      "piece": "fence_panel",
+      "at": [6.45, -5.88],
+      "rotate": 0
+    },
+    {
+      "room": "yard",
+      "piece": "fence_panel",
+      "at": [8.53, -5.88],
       "rotate": 0
     }
   ]

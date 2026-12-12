@@ -1,7 +1,7 @@
 import { Suspense, lazy, useState } from "react";
 import { isTexts, useSavedState } from "./saved";
 import { LANGUAGES, type Language, useI18n } from "./i18n";
-import { ROOMS, type RoomId, type SurfaceId, findRoom } from "./house/model";
+import { type LevelId, ROOMS, type RoomId, type SurfaceId, findRoom, roomsOn } from "./house/model";
 
 import PlanView from "./house/PlanView";
 import { supportsWebGL } from "./house/webgl";
@@ -16,8 +16,15 @@ import { findItem } from "./knowledge";
 const HouseScene = lazy(() => import("./house/HouseScene"));
 const has3D = supportsWebGL();
 
+/** The storeys, top to bottom as they stand, then the outside. */
+const LEVEL_ORDER: readonly LevelId[] = ["attic", "ground", "basement", "outside"];
+
 export function App() {
   const { t, d, language, setLanguage } = useI18n();
+  /** the storey shown on the plan */
+  const [level, setLevel] = useState<LevelId>("ground");
+  /** the whole storey is shown in 3D rather than as a plan */
+  const [floor3D, setFloor3D] = useState(false);
   const [room, setRoom] = useState<RoomId | null>(null);
   const [surface, setSurface] = useState<SurfaceId | null>(null);
   const [selection, setSelection] = useState<Selection | null>(null);
@@ -43,6 +50,7 @@ export function App() {
   );
 
   const selectRoom = (next: RoomId | null) => {
+    if (next) setLevel(findRoom(next).level);
     setRoom(next);
     setSurface(null);
     setSelection(null);
@@ -54,6 +62,7 @@ export function App() {
     setListing(false);
   };
   const selectItem = (next: Selection) => {
+    setLevel(findRoom(next.room).level);
     setRoom(next.room);
     setSurface(null);
     setSelection(next);
@@ -66,8 +75,10 @@ export function App() {
     <div className="app">
       <Suspense fallback={<div className="scene-loading" aria-hidden="true" />}>
         <div className="scene">
-          {has3D ? (
+          {/* the house opens on the plan; a room, or the whole storey on request, opens in 3D */}
+          {has3D && (room || floor3D) ? (
             <HouseScene
+              level={level}
               room={room}
               surface={surface}
               selected={selection?.object ?? null}
@@ -78,6 +89,7 @@ export function App() {
             />
           ) : (
             <PlanView
+              level={level}
               room={room}
               surface={surface}
               selected={null}
@@ -158,9 +170,27 @@ export function App() {
         )}
       </nav>
 
+      {!room && !covered && (
+        <div className="levels" role="group" aria-label={t.levelsLabel}>
+          {LEVEL_ORDER.filter((l) => roomsOn(l).length > 0).map((l) => (
+            <button
+              key={l}
+              type="button"
+              aria-pressed={l === level}
+              onClick={() => {
+                setLevel(l);
+                setListing(false);
+              }}
+            >
+              {t.levels[l]}
+            </button>
+          ))}
+        </div>
+      )}
+
       {!leaf && (
         <p className="hint" role="status">
-          {room ? t.chooseSurface : t.chooseRoom}
+          {room ? t.chooseSurface : has3D && !floor3D ? t.tapRoom : t.chooseRoom}
         </p>
       )}
 
@@ -172,7 +202,17 @@ export function App() {
                 {t.surfaces[s]}
               </button>
             ))}
-          {has3D && (
+          {has3D && !room && (
+            <button
+              type="button"
+              className="list-button"
+              aria-pressed={floor3D}
+              onClick={() => setFloor3D((on) => !on)}
+            >
+              {floor3D ? t.planView : t.wholeFloor3D}
+            </button>
+          )}
+          {has3D && (room || floor3D) && (
             <button
               type="button"
               className="list-button"

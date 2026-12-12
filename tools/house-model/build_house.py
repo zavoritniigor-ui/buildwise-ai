@@ -44,7 +44,9 @@ so the repeat is at real-world scale and survives the glTF export as plain UVs.
 from __future__ import annotations
 
 import argparse
+import itertools
 import json
+import math
 import subprocess
 import sys
 import zipfile
@@ -164,6 +166,7 @@ def box(
     centre: tuple[float, float, float],
     size: tuple[float, float, float],
     mat: bpy.types.Material,
+    extras: dict[str, str] | None = None,
 ):
     """A box mesh whose vertices carry its size (clean identity transform), with
     metre-scaled UVs and the given material."""
@@ -181,11 +184,44 @@ def box(
     bm.free()
     obj.location = centre
     mesh.materials.append(mat)
+    for key, value in (extras or {}).items():
+        obj[key] = value
     return obj
 
 
 def rect_centre(rect: dict[str, float]) -> tuple[float, float]:
     return rect["x"] + rect["width"] / 2, rect["z"] + rect["depth"] / 2
+
+
+GROUND = "ground"
+
+
+def levels(layout: dict) -> dict[str, dict]:
+    """The storeys by id: elevation of their floor and height of their walls.
+    A layout without levels is one storey."""
+    found = layout.get("levels") or [
+        {"id": GROUND, "elevation": 0.0, "wallHeight": layout["wallHeight"]}
+    ]
+    return {level["id"]: level for level in found}
+
+
+def level_of(room: dict) -> str:
+    return room.get("level", GROUND)
+
+
+def elevation_of(layout: dict, room: dict) -> float:
+    return float(levels(layout)[level_of(room)]["elevation"])
+
+
+def footprint(layout: dict) -> tuple[float, float, float, float]:
+    """x0, x1, z0, z1 of the main floor, which the roof and the outside walls wrap."""
+    ground = [r for r in layout["rooms"] if level_of(r) == GROUND]
+    return (
+        min(r["x"] for r in ground),
+        max(r["x"] + r["width"] for r in ground),
+        min(r["z"] for r in ground),
+        max(r["z"] + r["depth"] for r in ground),
+    )
 
 
 FRAME = 0.05  # window and door frame profile
@@ -272,6 +308,21 @@ class Parts:
             face.material_index = slot
             face.smooth = shape != "box"
 
+    def add_prism(self, profile, x0: float, x1: float, mat: bpy.types.Material) -> None:
+        """A prism along Blender x from x0 to x1 whose cross-section is the
+        polygon profile, given as (y, up) points: a gable end or a roof slope."""
+        a = [self.bm.verts.new((x0, y, up)) for y, up in profile]
+        b = [self.bm.verts.new((x1, y, up)) for y, up in profile]
+        faces = [self.bm.faces.new(list(reversed(a))), self.bm.faces.new(b)]
+        n = len(profile)
+        for i in range(n):
+            j = (i + 1) % n
+            faces.append(self.bm.faces.new((a[i], a[j], b[j], b[i])))
+        bmesh.ops.recalc_face_normals(self.bm, faces=faces)
+        slot = self._slot(mat)
+        for face in faces:
+            face.material_index = slot
+
     def object(
         self,
         name: str,
@@ -354,23 +405,37 @@ def line_box(parts: Parts, line, a0, a1, y0, y1, n0, n1, mat, bevel: float = 0.0
         plan_box(parts, coord + n0, coord + n1, a0, a1, y0, y1, mat, bevel)
 
 
-def line_name(line) -> str:
-    """Names carry the wall line in millimetres (glTF names drop dots); the web
-    app reads it to cut away the walls between the camera and the room."""
+def line_name(line, level: str = GROUND) -> str:
+    """Names carry the wall line in millimetres (glTF names drop dots), and the
+    storey when it is not the main floor; the web app reads it to cut away the
+    walls between the camera and the room."""
     orient, coord = line
-    return f"wall__{orient}_{round(coord * 1000)}"
+    suffix = "" if level == GROUND else f"_{level}"
+    return f"wall__{orient}_{round(coord * 1000)}{suffix}"
 
 
 def build_walls(layout: dict, wall_mat, mats: dict) -> None:
-    height = layout["wallHeight"]
+    """The walls of every storey that has them, each storey on its own."""
+    for level in levels(layout).values():
+        if level.get("wallHeight", 0) > 0:
+            build_level_walls(layout, level, wall_mat, mats)
+
+
+def build_level_walls(layout: dict, level: dict, wall_mat, mats: dict) -> None:
+    height = level["wallHeight"]
+    base = float(level["elevation"])
     t = layout["wallThickness"]
     rooms = {room["id"]: room for room in layout["rooms"]}
+    here = [room for room in layout["rooms"] if level_of(room) == level["id"]]
     openings: dict[tuple[str, float], list[dict]] = {}
     for opening in layout.get("openings", []):
+        if level_of(rooms[opening["room"]]) != level["id"]:
+            continue
         orient, coord = side_line(rooms[opening["room"]], opening["side"])
         openings.setdefault((orient, round(coord, 3)), []).append(opening)
+    extras = {"level": level["id"]}
 
-    for line, spans in wall_lines(layout["rooms"]).items():
+    for line, spans in wall_lines(here).items():
         holes = sorted(openings.get(line, []), key=lambda o: o["centre"])
         for index, (start, end) in enumerate(spans):
             parts = Parts()
@@ -381,22 +446,24 @@ def build_walls(layout: dict, wall_mat, mats: dict) -> None:
                     continue
                 sill = o.get("sill", 0.0)
                 head = sill + o["height"]
-                line_box(parts, line, cursor, a0, 0, height, -t / 2, t / 2, wall_mat)
+                top = base + height
+                line_box(parts, line, cursor, a0, base, top, -t / 2, t / 2, wall_mat)
                 if sill > 0:
-                    line_box(parts, line, a0, a1, 0, sill, -t / 2, t / 2, wall_mat)
-                line_box(parts, line, a0, a1, head, height, -t / 2, t / 2, wall_mat)
+                    line_box(parts, line, a0, a1, base, base + sill, -t / 2, t / 2, wall_mat)
+                line_box(parts, line, a0, a1, base + head, top, -t / 2, t / 2, wall_mat)
                 cursor = a1
-            line_box(parts, line, cursor, end + t / 2, 0, height, -t / 2, t / 2, wall_mat)
-            parts.object(f"{line_name(line)}__{index}")
+            line_box(parts, line, cursor, end + t / 2, base, base + height, -t / 2, t / 2, wall_mat)
+            parts.object(f"{line_name(line, level['id'])}__{index}", extras=extras)
 
         for o in holes:
-            build_opening(line, o, rooms, t, mats)
+            build_opening(line, o, rooms, t, mats, level["id"], base)
 
 
 def opening_items(o: dict) -> dict[str, str]:
     """The items (data/items.yaml) an opening is bought as, by part."""
     if o["kind"] == "window":
-        return {"frame": "window", "sill": "window_sill"}
+        frame = "basement_window" if o.get("style") == "basement" else "window"
+        return {"frame": frame, "sill": "window_sill"}
     if o["kind"] == "opening":
         return {"frame": "door_casing"}
     if o.get("style") == "entry":
@@ -404,17 +471,21 @@ def opening_items(o: dict) -> dict[str, str]:
     return {"frame": "interior_door", "leaf": "interior_door", "handle": "door_lever"}
 
 
-def joinery_object(parts: Parts, line, o: dict, item: str, part: str, **placement) -> None:
+def joinery_object(
+    parts: Parts, line, o: dict, item: str, part: str, level: str = GROUND, **placement
+) -> None:
     parts.object(
-        f"{line_name(line)}__{o['id']}__{part}",
-        extras={"item": item, "opening": o["id"]},
+        f"{line_name(line, level)}__{o['id']}__{part}",
+        extras={"item": item, "opening": o["id"], "level": level},
         **placement,
     )
 
 
-def build_opening(line, o: dict, rooms: dict, t: float, mats: dict) -> None:
+def build_opening(
+    line, o: dict, rooms: dict, t: float, mats: dict, level: str = GROUND, base: float = 0.0
+) -> None:
     a0, a1 = o["centre"] - o["width"] / 2, o["centre"] + o["width"] / 2
-    sill = o.get("sill", 0.0)
+    sill = base + o.get("sill", 0.0)
     head = sill + o["height"]
     items = opening_items(o)
     frame = Parts()
@@ -451,20 +522,31 @@ def build_opening(line, o: dict, rooms: dict, t: float, mats: dict) -> None:
             t / 2 + 0.035,
             trim,
         )
-        joinery_object(board, line, o, items["sill"], "sill")
+        joinery_object(board, line, o, items["sill"], "sill", level)
     else:
         # door and open passage: two jambs and a head, wrapped around the wall
         n0, n1 = -t / 2 - 0.012, t / 2 + 0.012
-        line_box(frame, line, a0, a0 + 0.03, 0, head, n0, n1, trim)
-        line_box(frame, line, a1 - 0.03, a1, 0, head, n0, n1, trim)
+        line_box(frame, line, a0, a0 + 0.03, base, head, n0, n1, trim)
+        line_box(frame, line, a1 - 0.03, a1, base, head, n0, n1, trim)
         line_box(frame, line, a0, a1, head - 0.03, head, n0, n1, trim)
-    joinery_object(frame, line, o, items["frame"], "frame")
+    joinery_object(frame, line, o, items["frame"], "frame", level)
     if o["kind"] == "door":
-        build_leaf(line, o, rooms, a0 + 0.03, a1 - 0.03, head - 0.03, mats, items)
+        build_leaf(
+            line, o, rooms, a0 + 0.03, a1 - 0.03, head - 0.03 - base, mats, items, level, base
+        )
 
 
 def build_leaf(
-    line, o: dict, rooms: dict, a0: float, a1: float, head: float, mats: dict, items: dict
+    line,
+    o: dict,
+    rooms: dict,
+    a0: float,
+    a1: float,
+    head: float,
+    mats: dict,
+    items: dict,
+    level: str = GROUND,
+    base: float = 0.0,
 ) -> None:
     """The door leaf, standing open into the room it swings into, and its
     handles as a separate object so they can be clicked on their own."""
@@ -484,7 +566,7 @@ def build_leaf(
     length = abs(a1 - a0) - 0.005
     leaf_mat = mats["door_entry"] if o.get("style") == "entry" else mats["door_white"]
     # plan direction (dx, dz) is Blender (dx, -dz); local x runs from the hinge
-    placement = {"location": to_blender(hx, hz, 0.0), "rotation_z": math.atan2(-dz, dx)}
+    placement = {"location": to_blender(hx, hz, base), "rotation_z": math.atan2(-dz, dx)}
 
     leaf = Parts()
     leaf.add(
@@ -494,7 +576,7 @@ def build_leaf(
         leaf_mat,
         0.004,
     )
-    joinery_object(leaf, line, o, items["leaf"], "leaf", **placement)
+    joinery_object(leaf, line, o, items["leaf"], "leaf", level, **placement)
 
     handles = Parts()
     for side in (-1, 1):
@@ -502,17 +584,19 @@ def build_leaf(
         handles.add(
             "cylinder", (length - 0.07, side * 0.025, 1.0), (0.05, 0.02, 0.05), mats["chrome"]
         )
-    joinery_object(handles, line, o, items["handle"], "handle", **placement)
+    joinery_object(handles, line, o, items["handle"], "handle", level, **placement)
 
 
 # ---- fixtures --------------------------------------------------------------------
 
 
-def build_fixtures(fixtures: dict, mats: dict) -> None:
+def build_fixtures(layout: dict, fixtures: dict, mats: dict) -> None:
     """One object per item in each placement, so a faucet is clicked apart
-    from the sink cabinet it stands on."""
+    from the sink cabinet it stands on. Heights are from the floor of the
+    room's storey."""
     import math
 
+    rooms = {room["id"]: room for room in layout["rooms"]}
     counts: dict[str, int] = {}
     for place in fixtures["placements"]:
         piece = fixtures["pieces"][place["piece"]]
@@ -533,12 +617,13 @@ def build_fixtures(fixtures: dict, mats: dict) -> None:
                 part.get("bevel", 0.0),
             )
         x, z = place["at"]
+        room = rooms[place["room"]]
         for item, parts in by_item.items():
             parts.object(
                 f"fixture__{place['room']}__{place['piece']}_{n}__{item}",
-                location=to_blender(x, z, 0.0),
+                location=to_blender(x, z, elevation_of(layout, room)),
                 rotation_z=-math.radians(place["rotate"]),
-                extras={"item": item, "room": place["room"]},
+                extras={"item": item, "room": place["room"], "level": level_of(room)},
             )
 
 
@@ -564,7 +649,7 @@ def baseboard_runs(room: dict, layout: dict) -> list[tuple[str, float, float, fl
     for side, (orient, coord, face, lo, hi) in sides.items():
         gaps = []
         for o in layout.get("openings", []):
-            if o["kind"] == "window":
+            if o["kind"] == "window" or level_of(rooms[o["room"]]) != level_of(room):
                 continue
             o_orient, o_coord = side_line(rooms[o["room"]], o["side"])
             if o_orient == orient and abs(o_coord - coord) < 1e-6:
@@ -592,17 +677,21 @@ def baseboard_runs(room: dict, layout: dict) -> list[tuple[str, float, float, fl
 
 def build_baseboards(layout: dict, mats: dict) -> None:
     for room in layout["rooms"]:
+        if not room.get("baseboard", True):
+            continue
+        base = elevation_of(layout, room)
+        top = base + BASEBOARD_HEIGHT
         parts = Parts()
         for side, face, a0, a1 in baseboard_runs(room, layout):
             inward = BASEBOARD_THICKNESS if side in ("north", "west") else -BASEBOARD_THICKNESS
             n0, n1 = sorted((face, face + inward))
             if side in ("north", "south"):
-                plan_box(parts, a0, a1, n0, n1, 0, BASEBOARD_HEIGHT, mats["frame_white"])
+                plan_box(parts, a0, a1, n0, n1, base, top, mats["frame_white"])
             else:
-                plan_box(parts, n0, n1, a0, a1, 0, BASEBOARD_HEIGHT, mats["frame_white"])
+                plan_box(parts, n0, n1, a0, a1, base, top, mats["frame_white"])
         parts.object(
             f"fixture__{room['id']}__baseboard_0__baseboard",
-            extras={"item": "baseboard", "room": room["id"]},
+            extras={"item": "baseboard", "room": room["id"], "level": level_of(room)},
         )
 
 
@@ -620,7 +709,7 @@ def build_plumbing(plumbing: dict) -> None:
         mat = mats[run["system"]]
         parts = Parts()
         points = [to_blender(x, z, y) for x, y, z in run["points"]]
-        for a, b in zip(points, points[1:], strict=False):
+        for a, b in itertools.pairwise(points):
             delta = [b[i] - a[i] for i in range(3)]
             length = math.sqrt(sum(c * c for c in delta))
             if length < 1e-6:
@@ -637,7 +726,7 @@ def build_plumbing(plumbing: dict) -> None:
             parts.add("sphere", point, (2.2 * radius, 2.2 * radius, 2.2 * radius), mat)
         parts.object(
             f"fixture__{run['room']}__plumbing_{run['id']}__{run['pipe']}",
-            extras={"item": run["pipe"], "room": run["room"]},
+            extras={"item": run["pipe"], "room": run["room"], "level": GROUND},
         )
 
 
@@ -652,7 +741,7 @@ def build_ventilation(ventilation: dict) -> None:
         radius = 0.055
         parts = Parts()
         points = [to_blender(x, z, y) for x, y, z in fan["duct"]["points"]]
-        for a, b in zip(points, points[1:], strict=False):
+        for a, b in itertools.pairwise(points):
             delta = [b[i] - a[i] for i in range(3)]
             length = math.sqrt(sum(c * c for c in delta))
             if length < 1e-6:
@@ -671,7 +760,7 @@ def build_ventilation(ventilation: dict) -> None:
             parts.add("sphere", point, (2.2 * radius, 2.2 * radius, 2.2 * radius), duct_mat)
         parts.object(
             f"fixture__{fan['room']}__ventilation_{fan['id']}__{fan['duct']['item']}",
-            extras={"item": fan["duct"]["item"], "room": fan["room"]},
+            extras={"item": fan["duct"]["item"], "room": fan["room"], "level": GROUND},
         )
         # the cap: a hood on the outside face, facing the direction the duct runs
         a, b = points[-2], points[-1]
@@ -686,7 +775,7 @@ def build_ventilation(ventilation: dict) -> None:
         cap.add("box", tuple(centre), tuple(size), cap_mat)
         cap.object(
             f"fixture__{fan['room']}__wall_cap_{fan['id']}__{fan['outlet']['item']}",
-            extras={"item": fan["outlet"]["item"], "room": fan["room"]},
+            extras={"item": fan["outlet"]["item"], "room": fan["room"], "level": GROUND},
         )
 
 
@@ -697,38 +786,326 @@ JOINERY = {
 }
 
 
-def build(layout: dict, fixtures: dict, plumbing: dict, ventilation: dict) -> None:
-    rooms = layout["rooms"]
-    materials = {role: textured_material(role) for role in TEXTURES["sets"]}
-    flat = {
-        name: flat_material(f"mat_{name}", spec)
-        for name, spec in {**fixtures["materials"], **JOINERY}.items()
-    }
+# Floors without a photo texture: bare concrete, loose-fill insulation, lawn
+FLAT_FLOORS = {
+    "utility": {"color": "#a9a69f", "roughness": 0.9},
+    "attic": {"color": "#e6cf9c", "roughness": 1.0},
+    "yard": {"color": "#7f9f5c", "roughness": 1.0},
+}
+OUTSIDE = {
+    "siding": {"color": "#e2ded3", "roughness": 0.6},
+    "trim": {"color": "#f3f2ee", "roughness": 0.5},
+    "shingle": {"color": "#4b4c50", "roughness": 0.9},
+    "parging": {"color": "#a7a39b", "roughness": 0.95},
+    "sheathing": {"color": "#c9ab7a", "roughness": 0.85},
+    "rafter": {"color": "#d2b48a", "roughness": 0.8},
+    "metal": {"color": "#eeeeea", "roughness": 0.4, "metallic": 0.3},
+    "glass": {"color": "#2e3a40", "roughness": 0.1},
+    "lawn": {"color": "#86a565", "roughness": 1.0},
+}
 
-    for room in rooms:
+
+def build_floors(layout: dict, materials: dict, flat: dict) -> None:
+    for room in layout["rooms"]:
+        if not room.get("floor", True):
+            continue
+        base = elevation_of(layout, room)
+        lift = room.get("floorLift", 0.0)
         rect = {"x": room["x"], "z": room["z"], "width": room["width"], "depth": room["depth"]}
         cx, cz = rect_centre(rect)
+        texture = TEXTURES["rooms"].get(room["id"])
+        mat = materials[texture] if texture else flat[f"floor_{room['id']}"]
+        thickness = FLOOR_THICKNESS + lift
         box(
             f"floor__{room['id']}",
-            to_blender(cx, cz, -FLOOR_THICKNESS / 2),
-            (rect["width"], rect["depth"], FLOOR_THICKNESS),
-            materials[TEXTURES["rooms"][room["id"]]],
+            to_blender(cx, cz, base + lift - thickness / 2),
+            (rect["width"], rect["depth"], thickness),
+            mat,
+            extras={"level": level_of(room)},
         )
         shower = room.get("shower")
         if shower:
             sx, sz = rect_centre(shower)
             box(
                 f"shower__{room['id']}",
-                to_blender(sx, sz, SHOWER_THICKNESS / 2),
+                to_blender(sx, sz, base + SHOWER_THICKNESS / 2),
                 (shower["width"], shower["depth"], SHOWER_THICKNESS),
                 materials[TEXTURES["shower"]],
+                extras={"level": level_of(room)},
             )
 
+
+class Roof:
+    """A gable roof over the main floor, its ridge running east-west.
+
+    Plan z and height are mapped onto each slope: `along` runs from the eave
+    edge up to the ridge, `out` is measured off the top of the rafters."""
+
+    RAFTER = 0.14  # 2x6 on edge
+    HEEL = 0.3  # raised heel: room for the attic insulation over the walls
+
+    def __init__(self, layout: dict) -> None:
+        self.x0, self.x1, self.z0, self.z1 = footprint(layout)
+        ground = levels(layout)[GROUND]
+        self.top = float(ground["elevation"]) + float(ground["wallHeight"])
+        roof = layout.get("roof", {"pitch": 0.5, "overhang": 0.3})
+        self.pitch = float(roof["pitch"])
+        self.overhang = float(roof["overhang"])
+        self.ridge_z = (self.z0 + self.z1) / 2
+        self.angle = math.atan(self.pitch)
+
+    def deck_y(self, z: float) -> float:
+        """Height of the top of the rafters above plan z."""
+        run = min(z - self.z0, self.z1 - z)
+        return self.top + self.HEEL + self.pitch * run
+
+    @property
+    def ridge_y(self) -> float:
+        return self.deck_y(self.ridge_z)
+
+    def slope(self, parts: Parts, side: str, x0, x1, out0, out1, mat, along=None) -> None:
+        """A layer on one slope, out0..out1 off the top of the rafters, along
+        the slope over along = (from, to) metres from the eave edge (all of it
+        when omitted)."""
+        run = self.ridge_z - self.z0 + self.overhang
+        full = run / math.cos(self.angle)
+        a0, a1 = along or (0.0, full)
+        mid = (a0 + a1) / 2
+        out = (out0 + out1) / 2
+        dz, dy = math.cos(self.angle), math.sin(self.angle)
+        if side == "north":
+            ez, ey = self.z0 - self.overhang, self.deck_y(self.z0) - self.pitch * self.overhang
+            cz, cy = ez + dz * mid - dy * out, ey + dy * mid + dz * out
+            theta = -self.angle
+        else:
+            ez, ey = self.z1 + self.overhang, self.deck_y(self.z1) - self.pitch * self.overhang
+            cz, cy = ez - dz * mid + dy * out, ey + dy * mid + dz * out
+            theta = self.angle
+        parts.add(
+            "box",
+            to_blender((x0 + x1) / 2, cz, cy),
+            (x1 - x0, a1 - a0, out1 - out0),
+            mat,
+            rotation=Matrix.Rotation(theta, 4, "X"),
+        )
+
+    def gable(self, top_offset: float = 0.0) -> list[tuple[float, float]]:
+        """The triangle between the wall plate and the roof deck, as Blender
+        (y, up) points, for a gable end wall."""
+        return [
+            (-self.z0, self.top),
+            (-self.z1, self.top),
+            (-self.ridge_z, self.ridge_y + top_offset),
+        ]
+
+
+def build_attic(layout: dict, wall_mat, flat: dict) -> None:
+    """Rafters, the roof sheathing seen from inside, and the gable end walls."""
+    roof = Roof(layout)
+    t = layout["wallThickness"]
+    o = roof.overhang
+    attic = {"room": "attic", "level": "attic"}
+    # each slope is its own object, so the app can lift away the one nearer the camera
+    for side in ("north", "south"):
+        rafters = Parts()
+        x = roof.x0 + 0.02
+        while x < roof.x1:
+            roof.slope(rafters, side, x, x + 0.04, -Roof.RAFTER, 0.0, flat["out_rafter"])
+            x += 0.6
+        rafters.object(
+            f"fixture__attic__rafters_{side}__lumber_2x6",
+            extras={**attic, "item": "lumber_2x6", "slope": side},
+        )
+        deck = Parts()
+        roof.slope(deck, side, roof.x0 - o, roof.x1 + o, 0.0, 0.016, flat["out_sheathing"])
+        deck.object(
+            f"fixture__attic__roof_deck_{side}__osb_sheathing",
+            extras={**attic, "item": "osb_sheathing", "slope": side},
+        )
+    ridge = Parts()
+    plan_box(
+        ridge,
+        roof.x0,
+        roof.x1,
+        roof.ridge_z - 0.02,
+        roof.ridge_z + 0.02,
+        roof.ridge_y - 0.2,
+        roof.ridge_y,
+        flat["out_rafter"],
+    )
+    ridge.object("fixture__attic__ridge_board_0__lvl_beam", extras={**attic, "item": "lvl_beam"})
+    for index, x in enumerate((roof.x0, roof.x1)):
+        gable = Parts()
+        gable.add_prism(roof.gable(), x - t / 2, x + t / 2, wall_mat)
+        gable.object(f"wall__v_{round(x * 1000)}_attic__{index}", extras={"level": "attic"})
+
+
+def build_outside(layout: dict, flat: dict) -> None:
+    """The outside of the house: siding, the parged foundation, the roof with
+    its shingles, ridge vent, soffit, fascia, gutters and downspouts, and the
+    lawn around it. Everything here belongs to the outside walls and roof."""
+    roof = Roof(layout)
+    t = layout["wallThickness"]
+    o = roof.overhang
+    x0, x1, z0, z1 = roof.x0, roof.x1, roof.z0, roof.z1
+    grade = float(levels(layout)["outside"]["elevation"])
+    rooms = {room["id"]: room for room in layout["rooms"]}
+    facade = {"room": "facade", "level": "outside"}
+
+    def tagged(parts: Parts, name: str, item: str) -> None:
+        parts.object(f"fixture__facade__{name}__{item}", extras={**facade, "item": item})
+
+    # openings on the outside wall lines of each storey, as (line, from, to, bottom, top)
+    holes: list[tuple[tuple[str, float], float, float, float, float]] = []
+    for opening in layout.get("openings", []):
+        room = rooms[opening["room"]]
+        line = side_line(room, opening["side"])
+        if not (
+            (line[0] == "h" and line[1] in (z0, z1)) or (line[0] == "v" and line[1] in (x0, x1))
+        ):
+            continue
+        base = elevation_of(layout, room) + opening.get("sill", 0.0)
+        a0, a1 = opening["centre"] - opening["width"] / 2, opening["centre"] + opening["width"] / 2
+        holes.append(((line[0], round(line[1], 3)), a0, a1, base, base + opening["height"]))
+
+    sides = {
+        "north": (("h", z0), -1, x0, x1),
+        "south": (("h", z1), 1, x0, x1),
+        "west": (("v", x0), -1, z0, z1),
+        "east": (("v", x1), 1, z0, z1),
+    }
+
+    def clad(parts: Parts, side: str, bottom: float, top: float, depth: float, mat) -> None:
+        """A skin on the outer face of one wall from bottom to top, with holes."""
+        line, outward, lo, hi = sides[side]
+        n0, n1 = sorted((outward * t / 2, outward * (t / 2 + depth)))
+        lo, hi = lo - t / 2 - depth, hi + t / 2 + depth
+        cuts = sorted(
+            (a0, a1, b, c)
+            for (ln, a0, a1, b, c) in holes
+            if ln == (line[0], round(line[1], 3)) and c > bottom and b < top
+        )
+        cursor = lo
+        for a0, a1, b, c in cuts:
+            line_box(parts, line, cursor, a0, bottom, top, n0, n1, mat)
+            if b > bottom:
+                line_box(parts, line, a0, a1, bottom, b, n0, n1, mat)
+            if c < top:
+                line_box(parts, line, a0, a1, c, top, n0, n1, mat)
+            cursor = a1
+        line_box(parts, line, cursor, hi, bottom, top, n0, n1, mat)
+
+    siding = Parts()
+    parging = Parts()
+    for side in sides:
+        clad(siding, side, 0.0, roof.top, 0.02, flat["out_siding"])
+        clad(parging, side, grade - 0.02, 0.0, 0.03, flat["out_parging"])
+    for x, outward in ((x0, -1), (x1, 1)):
+        a, b = sorted((x + outward * t / 2, x + outward * (t / 2 + 0.02)))
+        siding.add_prism(roof.gable(-0.02), a, b, flat["out_siding"])
+    tagged(siding, "siding_0", "vinyl_siding")
+    tagged(parging, "foundation_0", "parging_mix")
+
+    # the basement windows, seen from outside: their glass in the foundation
+    wells = Parts()
+    for line, a0, a1, b, c in holes:
+        if c > 0.0:
+            continue
+        side = next(k for k, v in sides.items() if (v[0][0], round(v[0][1], 3)) == line)
+        outward = sides[side][1]
+        n0, n1 = sorted((outward * (t / 2 + 0.031), outward * (t / 2 + 0.035)))
+        line_box(wells, line, a0, a1, b, c, n0, n1, flat["out_glass"])
+        n0, n1 = sorted((outward * (t / 2 + 0.03), outward * (t / 2 + 0.06)))
+        line_box(wells, line, a0 - 0.04, a1 + 0.04, b - 0.04, b, n0, n1, flat["out_trim"])
+    tagged(wells, "basement_windows_0", "basement_window")
+
+    shingles = Parts()
+    for side in ("north", "south"):
+        roof.slope(shingles, side, x0 - o - 0.02, x1 + o + 0.02, 0.016, 0.028, flat["out_shingle"])
+    tagged(shingles, "roof_0", "asphalt_shingle")
+    ridge = Parts()
+    plan_box(
+        ridge,
+        x0 + 0.4,
+        x1 - 0.4,
+        roof.ridge_z - 0.16,
+        roof.ridge_z + 0.16,
+        roof.ridge_y + 0.02,
+        roof.ridge_y + 0.07,
+        flat["out_shingle"],
+    )
+    tagged(ridge, "ridge_vent_0", "ridge_vent")
+
+    edge = roof.deck_y(z0) - roof.pitch * o  # top of the rafters at the eave edge
+    eave = edge - 0.2
+    soffit, fascia, gutters = Parts(), Parts(), Parts()
+    for z_wall, outward in ((z0, -1), (z1, 1)):
+        za, zb = sorted((z_wall + outward * t / 2, z_wall + outward * o))
+        plan_box(soffit, x0 - o, x1 + o, za, zb, eave - 0.01, eave, flat["out_trim"])
+        zf = z_wall + outward * o
+        fa, fb = sorted((zf, zf + outward * 0.02))
+        plan_box(fascia, x0 - o, x1 + o, fa, fb, eave - 0.01, edge + 0.02, flat["out_trim"])
+        ga, gb = sorted((zf + outward * 0.02, zf + outward * 0.14))
+        plan_box(gutters, x0 - o, x1 + o, ga, gb, eave, eave + 0.1, flat["out_metal"])
+    for x, outward in ((x0, -1), (x1, 1)):
+        xa, xb = sorted((x + outward * t / 2, x + outward * o))
+        plan_box(soffit, xa, xb, z0 - o, z1 + o, eave - 0.01, eave, flat["out_trim"])
+    tagged(soffit, "soffit_0", "soffit")
+    tagged(fascia, "fascia_0", "fascia_cover")
+    tagged(gutters, "gutter_0", "gutter")
+
+    for index, (x, z_wall, outward) in enumerate(
+        ((x0 + 0.25, z0, -1), (x1 - 0.25, z0, -1), (x0 + 0.25, z1, 1), (x1 - 0.25, z1, 1))
+    ):
+        pipe = Parts()
+        zd = z_wall + outward * (t / 2 + 0.06)
+        zg = z_wall + outward * (o + 0.08)
+        a, b = sorted((zd, zg))
+        plan_box(pipe, x - 0.035, x + 0.035, a, b, eave - 0.05, eave + 0.02, flat["out_metal"])
+        plan_box(
+            pipe, x - 0.035, x + 0.035, zd - 0.035, zd + 0.035, grade + 0.1, eave, flat["out_metal"]
+        )
+        a, b = sorted((zd, zd + outward * 0.9))
+        plan_box(pipe, x - 0.035, x + 0.035, a, b, grade, grade + 0.07, flat["out_metal"])
+        tagged(pipe, f"downspout_{index}", "downspout")
+
+    vent = Parts()
+    vz = roof.z0 + 1.6
+    low = roof.deck_y(vz - 0.12) + 0.02
+    plan_box(vent, x0 + 2.0, x0 + 2.3, vz - 0.12, vz + 0.12, low, low + 0.28, flat["out_shingle"])
+    tagged(vent, "roof_vent_0", "roof_vent")
+
+    lawn = Parts()
+    plan_box(lawn, x0 - 6, x1 + 6, z0 - 8, z1 + 6, grade - 0.06, grade - 0.005, flat["out_lawn"])
+    lawn.object("floor__grade", extras={"level": "outside"})
+
+
+def build(layout: dict, fixtures: dict, plumbing: dict, ventilation: dict) -> None:
+    materials = {role: textured_material(role) for role in TEXTURES["sets"]}
+    flat = {
+        name: flat_material(f"mat_{name}", spec)
+        for name, spec in {**fixtures["materials"], **JOINERY}.items()
+    }
+    flat.update(
+        {
+            f"floor_{room}": flat_material(f"mat_floor_{room}", spec)
+            for room, spec in FLAT_FLOORS.items()
+        }
+    )
+    flat.update(
+        {f"out_{name}": flat_material(f"mat_out_{name}", spec) for name, spec in OUTSIDE.items()}
+    )
+
+    build_floors(layout, materials, flat)
     build_walls(layout, materials[TEXTURES["walls"]], flat)
-    build_fixtures(fixtures, flat)
+    build_fixtures(layout, fixtures, flat)
     build_baseboards(layout, flat)
     build_plumbing(plumbing)
     build_ventilation(ventilation)
+    if "attic" in levels(layout):
+        build_attic(layout, materials[TEXTURES["walls"]], flat)
+    if "outside" in levels(layout):
+        build_outside(layout, flat)
 
 
 def main() -> None:

@@ -1582,3 +1582,24 @@ surfaces:
       - curbless-shower-floor
     ceiling:
       - painted-moisture-ceiling
+  family:
+    floor:
+      - basement-floor-dimpled
+    walls:
+      - basement-wall-foam
+  utility:
+    floor:
+      - basement-floor-dimpled
+    walls:
+      - basement-wall-foam
+  attic:
+    floor:
+      - attic-floor-loose-fill
+  facade:
+    walls:
+      - exterior-wall-rainscreen
+    roof:
+      - asphalt-roof
+  porch:
+    floor:
+      - wood-deck

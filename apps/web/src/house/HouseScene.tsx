@@ -29,20 +29,28 @@ import type { Selection } from "../ui/ItemSheet";
 import houseUrl from "./house.glb?url";
 import {
   FOOTPRINT,
+  type LevelId,
   OPENINGS,
   ROOMS,
   type Rect,
   type Room,
   type RoomId,
   type SurfaceId,
+  WALL_THICKNESS,
   area,
   centre,
+  findLevel,
   findRoom,
+  floorHeightOf,
   roomOpenings,
+  roomsOn,
   sideLine,
+  wallLevel,
 } from "./model";
 
 export interface HouseSceneProps {
+  /** The storey shown when no room is open. */
+  level: LevelId;
   room: RoomId | null;
   surface: SurfaceId | null;
   /** The model object of the selected item, highlighted in the scene. */
@@ -70,22 +78,53 @@ function cursor(over: boolean) {
  */
 const LabelLayer = createContext<RefObject<HTMLDivElement | null> | null>(null);
 
-/** Height walls are cut down to when they stand between the camera and the room. */
+/** Height above its level's floor a wall is cut down to when it stands between
+ * the camera and the room. */
 const CUT_HEIGHT = 0.3;
-const FULL_HEIGHT = 2.7;
 
-interface WallPiece {
+interface WallLine {
   orient: "h" | "v";
   coord: number;
-  plane: Plane;
+  level: LevelId;
 }
 
-/** The wall line a Blender object belongs to, read from its name (wall__h_4500__…). */
-function wallLine(node: Object3D | null): Pick<WallPiece, "orient" | "coord"> | null {
+interface WallPiece extends WallLine {
+  plane: Plane;
+  /** Heights the cut moves between: just above the floor, and over the wall's top. */
+  low: number;
+  high: number;
+}
+
+/** The wall line a Blender object belongs to, read from its name: wall__h_4500__…
+ * on the main floor, wall__h_4500_basement__… on another level. */
+function wallLine(node: Object3D | null): WallLine | null {
   for (let n = node; n; n = n.parent) {
-    const match = /^wall__([hv])_(\d+)/.exec(n.name);
-    if (match) return { orient: match[1] as "h" | "v", coord: Number(match[2]) / 1000 };
+    const match = /^wall__([hv])_(\d+)(?:_([a-z]+))?__/.exec(n.name);
+    if (match)
+      return {
+        orient: match[1] as "h" | "v",
+        coord: Number(match[2]) / 1000,
+        level: (match[3] ?? "ground") as LevelId,
+      };
   }
+  return null;
+}
+
+/** The cut heights of a wall on a level; the attic's gable walls rise to the ridge. */
+function cutRange(level: LevelId): Pick<WallPiece, "low" | "high"> {
+  const { elevation, wallHeight } = findLevel(level);
+  return { low: elevation + CUT_HEIGHT, high: elevation + (wallHeight || 3) + 0.1 };
+}
+
+/** The storeys drawn: the one in view, or from outside the whole house. */
+function levelsShown(level: LevelId): ReadonlySet<LevelId> {
+  return new Set<LevelId>(level === "outside" ? ["ground", "attic", "outside"] : [level]);
+}
+
+/** The level an object of the model belongs to, from its own or a parent's tag. */
+function levelOf(node: Object3D | null): LevelId | null {
+  for (let n = node; n; n = n.parent)
+    if (typeof n.userData.level === "string") return n.userData.level as LevelId;
   return null;
 }
 
@@ -98,6 +137,7 @@ function moveCuts(
   eye: Vector3,
   focus: [number, number],
   overview: boolean,
+  outside: boolean,
   xray: boolean,
   delta: number,
 ) {
@@ -113,8 +153,9 @@ function moveCuts(
     const far = offset * toward < 0 && Math.abs(offset) > 0.3;
     // showing the pipes lowers every wall; over the whole house only the far
     // outside walls stay up, so every room shows
-    const keep = xray ? false : overview ? far && isOutside(wall) : !between;
-    const target = keep ? FULL_HEIGHT : CUT_HEIGHT;
+    // from outside the house every wall stands
+    const keep = outside ? true : xray ? false : overview ? far && isOutside(wall) : !between;
+    const target = keep ? wall.high : wall.low;
     wall.plane.constant += (target - wall.plane.constant) * step;
   }
 }
@@ -180,14 +221,7 @@ function localSize(node: Object3D): [number, number, number] {
 /** In the pipe view, shows the pipes, makes the floors nearly clear and the
  * pipes glow in their colours, so runs under the floor read as clearly as
  * those in the walls. */
-function seeThrough(
-  floors: Material[],
-  pipes: MeshStandardMaterial[],
-  pipeNodes: Object3D[],
-  on: boolean,
-) {
-  // pipes live inside walls and floors: show them only in the pipe view
-  for (const node of pipeNodes) node.visible = on;
+function seeThrough(floors: Material[], pipes: MeshStandardMaterial[], on: boolean) {
   for (const material of floors) {
     material.transparent = on;
     material.opacity = on ? 0.12 : 1;
@@ -204,6 +238,62 @@ function seeThrough(
   }
 }
 
+/** Shows the objects of the storeys in view and hides the rest. Pipes live inside
+ * walls and floors, so they show only in the pipe view. */
+function showLevels(
+  tagged: { node: Object3D; level: LevelId }[],
+  pipeNodes: ReadonlySet<Object3D>,
+  shown: ReadonlySet<LevelId>,
+  xray: boolean,
+) {
+  for (const { node, level } of tagged)
+    node.visible = shown.has(level) && (xray || !pipeNodes.has(node));
+}
+
+/** In the attic, hides the roof slope between the camera and the ridge, so the
+ * attic shows from any side. */
+function openRoof(slopes: Object3D[], eye: Vector3) {
+  const facing = eye.z > centre(FOOTPRINT)[1] ? "south" : "north";
+  for (const node of slopes) node.visible = node.userData.slope !== facing;
+}
+
+/** Clips the whole scene to one room's box, walls included, so a single room
+ * stands alone; null clears it. */
+function clipTo(gl: WebGLRenderer, rect: Rect | null): () => void {
+  if (!rect) {
+    gl.clippingPlanes = [];
+    return () => undefined;
+  }
+  const m = WALL_THICKNESS / 2 + 0.01;
+  gl.clippingPlanes = [
+    new Plane(new Vector3(1, 0, 0), -(rect.x - m)),
+    new Plane(new Vector3(-1, 0, 0), rect.x + rect.width + m),
+    new Plane(new Vector3(0, 0, 1), -(rect.z - m)),
+    new Plane(new Vector3(0, 0, -1), rect.z + rect.depth + m),
+  ];
+  return () => {
+    gl.clippingPlanes = [];
+  };
+}
+
+/** Whether a point lies in a room's box, walls included. */
+function inside(rect: Rect, point: Vector3): boolean {
+  const m = WALL_THICKNESS / 2 + 0.02;
+  return (
+    point.x >= rect.x - m &&
+    point.x <= rect.x + rect.width + m &&
+    point.z >= rect.z - m &&
+    point.z <= rect.z + rect.depth + m
+  );
+}
+
+/** A single room is shown alone only indoors; outside, the house stays around it. */
+function clipRect(room: RoomId | null): Rect | null {
+  if (!room) return null;
+  const r = findRoom(room);
+  return r.level === "outside" ? null : r.rect;
+}
+
 /** Tints the hovered and the selected object towards the accent colour; an
  * emissive glow would not show on white porcelain or paint. */
 function paint(items: ItemNode[], hovered: string | null, selected: string | null) {
@@ -218,8 +308,14 @@ function paint(items: ItemNode[], hovered: string | null, selected: string | nul
   }
 }
 
-/** The item a pointer event hit, skipping walls cut away above the hit point. */
-function hitItem(event: ThreeEvent<PointerEvent | MouseEvent>, byNode: Map<Object3D, ItemNode>) {
+/** The item a pointer event hit, skipping walls cut away above the hit point and,
+ * with a single room shown, anything outside it. */
+function hitItem(
+  event: ThreeEvent<PointerEvent | MouseEvent>,
+  byNode: Map<Object3D, ItemNode>,
+  bounds: Rect | null,
+) {
+  if (bounds && !inside(bounds, event.point)) return { hidden: true as const };
   for (let n: Object3D | null = event.object; n; n = n.parent) {
     // the raycaster also hits hidden objects, such as pipes outside the pipe view
     if (!n.visible) return { hidden: true as const };
@@ -241,6 +337,7 @@ function hitItem(event: ThreeEvent<PointerEvent | MouseEvent>, byNode: Map<Objec
  * camera moves round.
  */
 function Model({
+  view,
   room,
   focus,
   selected,
@@ -249,6 +346,8 @@ function Model({
   onSurface,
   onItem,
 }: {
+  /** the storey in view: the open room's, or the one chosen on the plan */
+  view: LevelId;
   room: RoomId | null;
   focus: [number, number];
   selected: string | null;
@@ -260,14 +359,16 @@ function Model({
 }) {
   const { scene } = useGLTF(houseUrl);
   const [hovered, setHovered] = useState<string | null>(null);
-  const { model, walls, items, floors, pipes, pipeNodes } = useMemo(() => {
+  const { model, walls, items, floors, pipes, pipeNodes, tagged, slopes } = useMemo(() => {
     const clone = scene.clone(true);
     const pieces: WallPiece[] = [];
     const floorMaterials: Material[] = [];
     const pipeMaterials: MeshStandardMaterial[] = [];
-    const pipeNodes: Object3D[] = [];
-    const tagged = (n: Object3D | null): boolean =>
-      !!n && (typeof n.userData.item === "string" || tagged(n.parent));
+    const pipeNodes = new Set<Object3D>();
+    const levelNodes: { node: Object3D; level: LevelId }[] = [];
+    const slopeNodes: Object3D[] = [];
+    const isItem = (n: Object3D | null): boolean =>
+      !!n && (typeof n.userData.item === "string" || isItem(n.parent));
     clone.traverse((node) => {
       const mesh = node as Mesh;
       if (!mesh.isMesh) return;
@@ -283,8 +384,9 @@ function Model({
         return;
       }
       const line = wallLine(mesh);
-      if (!line && !tagged(mesh)) return;
-      const plane = line ? new Plane(new Vector3(0, -1, 0), FULL_HEIGHT) : null;
+      if (!line && !isItem(mesh)) return;
+      const range = line ? cutRange(line.level) : null;
+      const plane = range ? new Plane(new Vector3(0, -1, 0), range.high) : null;
       // each object gets its own materials so it can be cut or tinted alone
       const own = (m: Material) => {
         const copy = m.clone();
@@ -298,15 +400,18 @@ function Model({
       mesh.material = Array.isArray(mesh.material) ? mesh.material.map(own) : own(mesh.material);
       if (mesh.parent && /__(plumbing|ventilation)_/.test(`${mesh.name} ${mesh.parent.name}`))
         pipeMaterials.push(...([mesh.material].flat() as MeshStandardMaterial[]));
-      if (line && plane) {
+      if (line && plane && range) {
         mesh.userData.cut = plane;
-        pieces.push({ ...line, plane });
+        pieces.push({ ...line, plane, ...range });
       }
     });
     const found: ItemNode[] = [];
     clone.traverse((node) => {
+      if (typeof node.userData.level === "string" && levelOf(node.parent) === null)
+        levelNodes.push({ node, level: node.userData.level as LevelId });
+      if (typeof node.userData.slope === "string") slopeNodes.push(node);
       if (/__(plumbing|ventilation)_/.test(node.name) && typeof node.userData.item === "string")
-        pipeNodes.push(node);
+        pipeNodes.add(node);
       if (typeof node.userData.item !== "string") return;
       const materials: MeshStandardMaterial[] = [];
       node.traverse((n) => {
@@ -322,18 +427,31 @@ function Model({
       floors: floorMaterials,
       pipes: pipeMaterials,
       pipeNodes,
+      tagged: levelNodes,
+      slopes: slopeNodes,
     };
   }, [scene]);
   const byNode = useMemo(() => new Map(items.map((i) => [i.node, i])), [items]);
 
-  useFrame(({ camera }, delta) => moveCuts(walls, camera.position, focus, !room, xray, delta));
+  const outside = view === "outside";
+  const bounds = clipRect(room);
+  useFrame(({ camera }, delta) => {
+    moveCuts(walls, camera.position, focus, !room, outside, xray, delta);
+    if (view === "attic") openRoof(slopes, camera.position);
+  });
   useEffect(() => paint(items, hovered, selected), [items, hovered, selected]);
-  useEffect(() => seeThrough(floors, pipes, pipeNodes, xray), [floors, pipes, pipeNodes, xray]);
+  useEffect(() => seeThrough(floors, pipes, xray), [floors, pipes, xray]);
+  useEffect(
+    () => showLevels(tagged, pipeNodes, levelsShown(view), xray),
+    [tagged, pipeNodes, view, xray],
+  );
   useEffect(() => () => cursor(false), []);
 
-  const roomWall = (line: ReturnType<typeof wallLine>, point: Vector3): boolean => {
+  const roomWall = (line: WallLine | null, point: Vector3): boolean => {
     if (!room || !line) return false;
-    const rect = findRoom(room).rect;
+    const open = findRoom(room);
+    if (!open.surfaces.includes("walls") || line.level !== wallLevel(open)) return false;
+    const rect = open.rect;
     return (["north", "south", "west", "east"] as const).some((side) => {
       const s = sideLine(rect, side);
       const along = s.orient === "h" ? point.x : point.z;
@@ -350,7 +468,7 @@ function Model({
     <primitive
       object={model}
       onPointerMove={(e: ThreeEvent<PointerEvent>) => {
-        const hit = hitItem(e, byNode);
+        const hit = hitItem(e, byNode, bounds);
         if ("hidden" in hit) return;
         e.stopPropagation();
         const name = "item" in hit && hit.item ? hit.item.node.name : null;
@@ -362,13 +480,17 @@ function Model({
         cursor(false);
       }}
       onClick={(e: ThreeEvent<MouseEvent>) => {
-        const hit = hitItem(e, byNode);
+        const hit = hitItem(e, byNode, bounds);
         if ("hidden" in hit) return;
         if ("item" in hit && hit.item) {
           e.stopPropagation();
           const { node, item, rooms } = hit.item;
-          const here = room && rooms.includes(room) ? room : null;
-          const target = here ?? rooms[0];
+          // outside, whatever is clicked belongs to the part of the outside in view
+          const here = room && (rooms.includes(room) || outside) ? room : null;
+          const target =
+            here ??
+            rooms.find((r) => findRoom(r).level === view) ??
+            (outside ? "facade" : undefined);
           if (!target) return;
           if (here) onItem({ item, object: node.name, room: here, size: localSize(node) });
           else onRoom(target);
@@ -384,6 +506,13 @@ function Model({
 function Environment() {
   const { gl, scene } = useThree();
   useEffect(() => light(gl, scene), [gl, scene]);
+  return null;
+}
+
+/** Shows a single room alone by clipping the scene to its box. */
+function RoomClip({ room }: { room: RoomId | null }) {
+  const gl = useThree((state) => state.gl);
+  useEffect(() => clipTo(gl, clipRect(room)), [gl, room]);
   return null;
 }
 
@@ -438,9 +567,13 @@ function RoomLabel({ room, onSelect }: { room: Room; onSelect: () => void }) {
   const { t, language } = useI18n();
   const layer = useContext(LabelLayer);
   const [cx, cz] = centre(room.rect);
+  // the outside walls' label floats over the house, the rest just above the floor
+  const y = room.shell
+    ? findLevel(room.shell).elevation + findLevel(room.shell).wallHeight + 0.6
+    : floorHeightOf(room) + 0.3;
   return (
     <Html
-      position={[cx, 0.3, cz]}
+      position={[cx, y, cz]}
       center
       zIndexRange={[10, 0]}
       portal={(layer ?? undefined) as RefObject<HTMLElement> | undefined}
@@ -453,14 +586,14 @@ function RoomLabel({ room, onSelect }: { room: Room; onSelect: () => void }) {
   );
 }
 
-function Overview({ onRoom }: { onRoom: (room: RoomId) => void }) {
+function Overview({ level, onRoom }: { level: LevelId; onRoom: (room: RoomId) => void }) {
   return (
     <group>
-      {ROOMS.map((room) => (
+      {roomsOn(level).map((room) => (
         <group key={room.id}>
           <Clickable
             rect={room.rect}
-            y={FLOOR_HIT}
+            y={floorHeightOf(room) + FLOOR_HIT}
             active={false}
             onSelect={() => onRoom(room.id)}
           />
@@ -480,18 +613,21 @@ function RoomView({
   surface: SurfaceId | null;
   onSurface: (surface: SurfaceId) => void;
 }) {
+  const floor = floorHeightOf(room);
   return (
     <group>
-      <Clickable
-        rect={room.rect}
-        y={FLOOR_HIT}
-        active={surface === "floor"}
-        onSelect={() => onSurface("floor")}
-      />
+      {room.surfaces.includes("floor") && (
+        <Clickable
+          rect={room.rect}
+          y={floor + FLOOR_HIT}
+          active={surface === "floor"}
+          onSelect={() => onSurface("floor")}
+        />
+      )}
       {room.shower && room.surfaces.includes("shower") && (
         <Clickable
           rect={room.shower}
-          y={0.05}
+          y={floor + 0.05}
           active={surface === "shower"}
           onSelect={() => onSurface("shower")}
         />
@@ -500,26 +636,40 @@ function RoomView({
   );
 }
 
-function Camera({ room }: { room: RoomId | null }) {
+function Camera({ level, room }: { level: LevelId; room: RoomId | null }) {
   const controls = useRef<CameraControls>(null);
   useEffect(() => {
     const c = controls.current;
     if (!c) return;
     if (room) {
-      const { rect } = findRoom(room);
+      const open = findRoom(room);
+      const { rect } = open;
       const [cx, cz] = centre(rect);
+      const y = floorHeightOf(open);
       const reach = Math.max(rect.width, rect.depth);
-      void c.setLookAt(cx + reach * 1.4, reach * 1.9 + 2, cz + reach * 1.9, cx, 0.4, cz, true);
+      void c.setLookAt(
+        cx + reach * 1.2,
+        y + reach * 1.5 + 1.5,
+        cz + reach * 1.6,
+        cx,
+        y + 0.4,
+        cz,
+        true,
+      );
+    } else if (level === "outside") {
+      const [cx, cz] = centre(FOOTPRINT);
+      void c.setLookAt(cx + 11, 8, cz + 15, cx, 1, cz, true);
     } else {
       const [cx, cz] = centre(FOOTPRINT);
-      void c.setLookAt(cx + 6, 11, cz + 10, cx, 0, cz, true);
+      const y = findLevel(level).elevation;
+      void c.setLookAt(cx + 6, y + 11, cz + 10, cx, y, cz, true);
     }
-  }, [room]);
+  }, [level, room]);
   return (
     <CameraControls
       ref={controls}
       makeDefault
-      minDistance={3}
+      minDistance={room ? 1.5 : 3}
       maxDistance={25}
       maxPolarAngle={Math.PI / 2.3}
     />
@@ -527,6 +677,7 @@ function Camera({ room }: { room: RoomId | null }) {
 }
 
 export default function HouseScene({
+  level,
   room,
   surface,
   selected,
@@ -553,9 +704,11 @@ export default function HouseScene({
             shadow-camera-top={12}
             shadow-camera-bottom={-12}
           />
-          <Camera room={room} />
+          <Camera level={level} room={room} />
+          <RoomClip room={room} />
           <group>
             <Model
+              view={room ? findRoom(room).level : level}
               room={room}
               focus={room ? centre(findRoom(room).rect) : centre(FOOTPRINT)}
               selected={selected}
@@ -567,7 +720,7 @@ export default function HouseScene({
             {room ? (
               <RoomView room={findRoom(room)} surface={surface} onSurface={onSurface} />
             ) : (
-              <Overview onRoom={onRoom} />
+              <Overview level={level} onRoom={onRoom} />
             )}
           </group>
         </Canvas>

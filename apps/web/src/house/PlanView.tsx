@@ -1,15 +1,16 @@
 import { useI18n } from "../i18n";
 import type { HouseSceneProps } from "./HouseScene";
 import {
-  FOOTPRINT,
-  OPENINGS,
   type Opening,
-  ROOMS,
+  type SurfaceId,
   WALL_THICKNESS,
   area,
   centre,
   findRoom,
+  levelBounds,
   openingLine,
+  openingsOn,
+  roomsOn,
 } from "./model";
 
 /** A plan symbol: a window as a glazed strip, a door as its leaf and swing arc. */
@@ -43,20 +44,28 @@ function OpeningMark({ opening }: { opening: Opening }) {
 }
 
 /**
- * A flat, clickable floor plan. It stands in for the 3D view when the browser
- * cannot run WebGL, with the same rooms and surfaces.
+ * A flat, clickable floor plan of one level: the house opens on it, a tap on a
+ * room opens that room in 3D. Without WebGL it also stands in for the room
+ * itself, with the same surfaces.
  */
-export default function PlanView({ room, surface, onRoom, onSurface }: HouseSceneProps) {
+export default function PlanView({ level, room, surface, onRoom, onSurface }: HouseSceneProps) {
   const { t, language } = useI18n();
   const selected = room ? findRoom(room) : null;
+  const shown = selected?.level ?? level;
   const pad = 0.4;
-  const box = selected ? selected.rect : FOOTPRINT;
+  const box = selected ? selected.rect : levelBounds(shown);
   const viewBox = `${box.x - pad} ${box.z - pad} ${box.width + 2 * pad} ${box.depth + 2 * pad}`;
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
+  const has = (s: SurfaceId) => !!selected?.surfaces.includes(s);
 
   return (
-    <svg className="plan" viewBox={viewBox} role="img" aria-label={t.house}>
-      {(selected ? [selected] : ROOMS).map((r) => {
+    <svg
+      className="plan"
+      viewBox={viewBox}
+      role="img"
+      aria-label={`${t.house}: ${t.levels[shown]}`}
+    >
+      {(selected ? [selected] : roomsOn(shown)).map((r) => {
         const [cx, cz] = centre(r.rect);
         const active = selected && surface === "floor";
         return (
@@ -68,7 +77,7 @@ export default function PlanView({ room, surface, onRoom, onSurface }: HouseScen
               height={r.rect.depth}
               className={`plan-room${active ? " active" : ""}`}
               style={{ fill: active ? undefined : r.color }}
-              onClick={() => (selected ? onSurface("floor") : onRoom(r.id))}
+              onClick={() => (selected ? has("floor") && onSurface("floor") : onRoom(r.id))}
             >
               <title>{selected ? t.surfaces.floor : t.rooms[r.id]}</title>
             </rect>
@@ -83,7 +92,7 @@ export default function PlanView({ room, surface, onRoom, onSurface }: HouseScen
           </g>
         );
       })}
-      {OPENINGS.map((o) => (
+      {openingsOn(shown).map((o) => (
         <OpeningMark key={o.id} opening={o} />
       ))}
       {selected?.shower && (
@@ -98,7 +107,7 @@ export default function PlanView({ room, surface, onRoom, onSurface }: HouseScen
           <title>{t.surfaces.shower}</title>
         </rect>
       )}
-      {selected && (
+      {selected && has("walls") && (
         <rect
           x={selected.rect.x}
           y={selected.rect.z}

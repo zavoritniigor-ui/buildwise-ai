@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { afterEach, expect, test, vi } from "vitest";
 import { App } from "./App";
 import type { HouseSceneProps } from "./house/HouseScene";
-import { I18nProvider, type Language } from "./i18n";
+import { I18nProvider, type Language, MESSAGES } from "./i18n";
 
 // WebGL is not available in jsdom; the scene is replaced by plain buttons.
 vi.mock("./house/HouseScene", () => ({
@@ -37,15 +37,25 @@ const renderApp = (language: Language = "en") =>
     </I18nProvider>,
   );
 
+/** Taps a room on the plan the house opens on, which opens the room in 3D. */
+const tapRoom = (name: string) =>
+  fireEvent.click(screen.getByText(name, { selector: "title" }).parentElement as Element);
+
+const openBathroom = async (language: Language = "en") => {
+  tapRoom(MESSAGES[language].rooms.bathroom);
+  await screen.findByRole("button", { name: "3D bathroom" });
+};
+
 test("starts at the house and asks for a room", async () => {
   renderApp();
-  expect(screen.getByRole("status").textContent).toBe("Choose a room");
-  expect(await screen.findByRole("button", { name: "3D bathroom" })).toBeDefined();
+  expect(screen.getByRole("status").textContent).toBe("Tap a room to open it in 3D");
+  expect(screen.getByText("Bathroom", { selector: "title" })).toBeDefined();
+  expect(screen.queryByRole("button", { name: "3D bathroom" })).toBeNull();
 });
 
 test("choosing the bathroom offers its floor, shower and walls", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   const picker = screen.getByRole("group", {
     name: "Click the floor, the walls, the shower or anything in the room",
   });
@@ -64,7 +74,7 @@ test("choosing the bathroom offers its floor, shower and walls", async () => {
 
 test("the bathroom floor shows its area without the shower", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Floor" }));
   const sheet = screen.getByRole("complementary");
   expect(within(sheet).getByRole("heading", { name: "Floor" })).toBeDefined();
@@ -73,25 +83,25 @@ test("the bathroom floor shows its area without the shower", async () => {
 
 test("the breadcrumb leads back to the house", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "House" }));
-  expect(screen.getByRole("status").textContent).toBe("Choose a room");
+  expect(screen.getByRole("status").textContent).toBe("Tap a room to open it in 3D");
 });
 
 test.each([
-  ["uk", "Оберіть кімнату", "Ванна кімната"],
-  ["ru", "Выберите комнату", "Ванная"],
-  ["fr", "Choisissez une pièce", "Salle de bain"],
+  ["uk", "Торкніться кімнати, щоб відкрити її в 3D", "Ванна кімната"],
+  ["ru", "Нажмите на комнату, чтобы открыть её в 3D", "Ванная"],
+  ["fr", "Touchez une pièce pour l'ouvrir en 3D", "Salle de bain"],
 ] as const)("speaks %s", async (language, prompt, bathroom) => {
   renderApp(language);
   expect(screen.getByRole("status").textContent).toBe(prompt);
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom(language);
   expect(screen.getByRole("button", { name: bathroom })).toBeDefined();
 });
 
 test("the bathroom floor proposes a waterproof build-up with Schluter DITRA", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Floor" }));
   const buildup = screen.getByRole("region", { name: "Proposed build-up" });
   expect(within(buildup).getByText("Schluter DITRA")).toBeDefined();
@@ -105,7 +115,7 @@ test("the bathroom floor proposes a waterproof build-up with Schluter DITRA", as
 
 test("the bathroom wall build-up names Schluter KERDI-BOARD", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Walls" }));
   const buildup = screen.getByRole("region", { name: "Proposed build-up" });
   expect(within(buildup).getByText("Schluter KERDI-BOARD")).toBeDefined();
@@ -113,7 +123,7 @@ test("the bathroom wall build-up names Schluter KERDI-BOARD", async () => {
 
 test("the build-up is translated", async () => {
   renderApp("uk");
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom("uk");
   fireEvent.click(screen.getByRole("button", { name: "Підлога" }));
   const buildup = screen.getByRole("region", { name: "Пропонований пиріг" });
   expect(within(buildup).getByText("Лаги перекриття")).toBeDefined();
@@ -121,7 +131,7 @@ test("the build-up is translated", async () => {
 
 test("collecting the purchase lists each material with store search links", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Floor" }));
   fireEvent.click(screen.getByRole("button", { name: "Collect purchase" }));
   const list = screen.getByRole("region", { name: "Shopping list", hidden: true });
@@ -134,7 +144,7 @@ test("collecting the purchase lists each material with store search links", asyn
 
 test("each layer shows its rate per square metre", async () => {
   renderApp("uk");
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom("uk");
   fireEvent.click(screen.getByRole("button", { name: "Підлога" }));
   const buildup = screen.getByRole("region", { name: "Пропонований пиріг" });
   expect(within(buildup).getByText("2,12 кг на 1 м²")).toBeDefined();
@@ -146,7 +156,8 @@ test("each layer shows its rate per square metre", async () => {
 
 test("clicking a fixture shows what to check and opens the stores' search", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D toilet" }));
+  await openBathroom();
+  fireEvent.click(screen.getByRole("button", { name: "3D toilet" }));
   expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Toilet");
   expect(screen.getByText("Size in the model: 70 × 42 × 82 cm")).toBeDefined();
   expect(screen.getByText(/measure the rough-in/)).toBeDefined();
@@ -159,7 +170,8 @@ test("clicking a fixture shows what to check and opens the stores' search", asyn
 
 test("the item card speaks the person's language", async () => {
   renderApp("uk");
-  fireEvent.click(await screen.findByRole("button", { name: "3D toilet" }));
+  await openBathroom("uk");
+  fireEvent.click(screen.getByRole("button", { name: "3D toilet" }));
   expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Унітаз");
   expect(screen.getByText("Ванна кімната · Сантехніка")).toBeDefined();
   expect(screen.getByText(/виміряйте відстань від готової стіни/)).toBeDefined();
@@ -167,7 +179,7 @@ test("the item card speaks the person's language", async () => {
 
 test("the room shopping list counts what the bathroom needs, with store links", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Room shopping list" }));
   expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Room shopping list");
   expect(screen.getByText("7.78 m")).toBeDefined();
@@ -186,7 +198,7 @@ test("the house shopping list is offered before a room is chosen, in Ukrainian",
 
 test("a surface offers technologies, and the room list follows the choice", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Walls" }));
   const technology = screen.getByRole("group", { name: "Technology" });
   expect(within(technology).getAllByRole("radio")).toHaveLength(4);
@@ -207,7 +219,7 @@ test("a surface offers technologies, and the room list follows the choice", asyn
 
 test("the technology and product picked in the planner are there on the next visit", async () => {
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Walls" }));
   fireEvent.click(
     within(screen.getByRole("group", { name: "Technology" })).getByRole("radio", {
@@ -220,7 +232,7 @@ test("the technology and product picked in the planner are there on the next vis
   cleanup();
 
   renderApp();
-  fireEvent.click(await screen.findByRole("button", { name: "3D bathroom" }));
+  await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Walls" }));
   expect(
     within(screen.getByRole("group", { name: "Technology" })).getByRole("radio", {
@@ -775,4 +787,51 @@ test("the house's age is kept between visits", () => {
   fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
   const age = screen.getByRole("combobox", { name: "When was the house built?" });
   expect(age instanceof HTMLSelectElement && age.value).toBe("from1970");
+});
+
+test("the plan switches between storeys, and a room there opens in 3D", async () => {
+  renderApp("uk");
+  const levels = screen.getByRole("group", { name: "Поверх" });
+  expect(
+    within(levels)
+      .getAllByRole("button")
+      .map((b) => b.textContent),
+  ).toEqual(["Горище", "Перший поверх", "Підвал", "Ззовні"]);
+  expect(
+    within(levels).getByRole("button", { name: "Перший поверх" }).getAttribute("aria-pressed"),
+  ).toBe("true");
+  fireEvent.click(within(levels).getByRole("button", { name: "Підвал" }));
+  expect(screen.queryByText("Ванна кімната", { selector: "title" })).toBeNull();
+  tapRoom("Пральня й технічна");
+  expect(await screen.findByRole("button", { name: "3D bathroom" })).toBeDefined();
+  expect(screen.getByRole("navigation").textContent).toContain("Пральня й технічна");
+  expect(screen.queryByRole("group", { name: "Поверх" })).toBeNull();
+  fireEvent.click(screen.getByRole("button", { name: "Будинок" }));
+  expect(screen.getByText("Кімната в підвалі", { selector: "title" })).toBeDefined();
+});
+
+test("the outside offers the walls and roof, the porch and the yard", async () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "Outside" }));
+  for (const name of ["Outside walls and roof", "Porch", "Backyard"])
+    expect(screen.getByText(name, { selector: "title" })).toBeDefined();
+  tapRoom("Outside walls and roof");
+  await screen.findByRole("button", { name: "3D bathroom" });
+  const picker = screen.getByRole("group", {
+    name: "Click the floor, the walls, the shower or anything in the room",
+  });
+  expect(
+    within(picker)
+      .getAllByRole("button")
+      .map((b) => b.textContent),
+  ).toEqual(["Walls", "Roof", "Show pipes", "Room shopping list"]);
+});
+
+test("the whole storey can be seen in 3D and back on the plan", async () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "Whole floor in 3D" }));
+  expect(await screen.findByRole("button", { name: "3D bathroom" })).toBeDefined();
+  expect(screen.getByRole("status").textContent).toBe("Choose a room");
+  fireEvent.click(screen.getByRole("button", { name: "Plan" }));
+  expect(screen.getByText("Bathroom", { selector: "title" })).toBeDefined();
 });
