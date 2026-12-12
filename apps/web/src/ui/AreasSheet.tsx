@@ -7,6 +7,7 @@ import { PurchaseLines } from "./PurchaseList";
 import { ItemLine } from "./ItemLine";
 import { CopyTextButton } from "./CopyListButton";
 import { itemsText } from "../purchaseText";
+import { isAmounts, isAnswer, isMeasures, useSavedState } from "../saved";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
   type Area,
@@ -116,11 +117,24 @@ function AreaDetails({
   const checks = requirementsFor(area.id);
   const materials = areaMaterials(area);
   const choice = area.materials?.choice;
-  const [answered, setAnswered] = useState<number | null>(null);
+  const saved = `buildwise:area:${area.id}`;
+  const [answered, setAnswered] = useSavedState<number | null>(`${saved}:answer`, null, isAnswer);
   const answer = answered === null ? undefined : choice?.answers[answered];
   const buildups = fittingBuildups(materials.buildups, answer);
-  const [measures, setMeasures] = useState<Record<string, Measure>>({});
-  const [counts, setCounts] = useState<Record<string, number>>({});
+  const [measures, setMeasures] = useSavedState<Record<string, Measure>>(
+    `${saved}:measures`,
+    {},
+    isMeasures,
+  );
+  const [counts, setCounts] = useSavedState<Record<string, number>>(
+    `${saved}:counts`,
+    {},
+    isAmounts,
+  );
+  const entered =
+    answered !== null ||
+    Object.values(measures).some(isMeasured) ||
+    Object.values(counts).some((n) => n > 0);
   const counted = materials.items.flatMap((item) => {
     const amount = counts[item.id] ?? 0;
     return amount > 0 ? [[item, amount] as const] : [];
@@ -268,6 +282,19 @@ function AreaDetails({
             </section>
           )}
         </section>
+      )}
+      {entered && (
+        <button
+          type="button"
+          className="link-button"
+          onClick={() => {
+            setAnswered(null);
+            setMeasures({});
+            setCounts({});
+          }}
+        >
+          {t.clearArea}
+        </button>
       )}
       {checks.length > 0 && (
         <section className="area-facts facts-checks">

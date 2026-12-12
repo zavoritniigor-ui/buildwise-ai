@@ -1,0 +1,55 @@
+/**
+ * State the browser keeps between visits, so the sizes and counts typed for a
+ * part of the house are still there when the person comes back.
+ */
+import { useEffect, useState } from "react";
+
+export function useSavedState<T>(
+  key: string,
+  initial: T,
+  valid: (value: unknown) => value is T,
+): readonly [T, (next: T | ((previous: T) => T)) => void] {
+  const [value, setValue] = useState<T>(() => readSaved(key, initial, valid));
+  const blank = JSON.stringify(initial);
+  useEffect(() => {
+    try {
+      const text = JSON.stringify(value);
+      if (text === blank) localStorage.removeItem(key);
+      else localStorage.setItem(key, text);
+    } catch {
+      // Not saving is fine: the page still works for this visit.
+    }
+  }, [key, value, blank]);
+  return [value, setValue] as const;
+}
+
+export function readSaved<T>(key: string, initial: T, valid: (value: unknown) => value is T): T {
+  try {
+    const text = localStorage.getItem(key);
+    if (text === null) return initial;
+    const parsed: unknown = JSON.parse(text);
+    return valid(parsed) ? parsed : initial;
+  } catch {
+    return initial;
+  }
+}
+
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value);
+
+const isAmount = (value: unknown): value is number =>
+  typeof value === "number" && Number.isFinite(value) && value >= 0;
+
+export const isAmounts = (value: unknown): value is Record<string, number> =>
+  isRecord(value) && Object.values(value).every(isAmount);
+
+export const isMeasures = (
+  value: unknown,
+): value is Record<string, { area: number; perimeter: number }> =>
+  isRecord(value) &&
+  Object.values(value).every(
+    (measure) => isRecord(measure) && isAmount(measure.area) && isAmount(measure.perimeter),
+  );
+
+export const isAnswer = (value: unknown): value is number | null =>
+  value === null || (typeof value === "number" && Number.isInteger(value) && value >= 0);
