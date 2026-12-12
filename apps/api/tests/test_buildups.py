@@ -136,3 +136,15 @@ def test_no_tile_build_up_estimates_its_grout_any_more() -> None:
         for layer in buildup.layers:
             if layer.role == "grout" and layer.quantity is not None:
                 assert layer.quantity.basis == "manufacturer", buildup.id
+
+
+def test_basement_build_ups_insulate_the_wall_and_let_the_slab_dry() -> None:
+    by_id = {b.id: b for b in load_buildups(DATA_DIR).buildups}
+    wall = by_id["basement-wall-foam"]
+    assert [layer.role for layer in wall.layers].count("insulation") == 2
+    # framing counts are estimates until a manufacturer or the code gives them
+    framing = [layer for layer in wall.layers if layer.role == "structure" and layer.quantity]
+    assert framing
+    assert all(layer.quantity and layer.quantity.basis == "estimate" for layer in framing)
+    floor = by_id["basement-floor-dimpled"]
+    assert floor.layers[1].role == "membrane"

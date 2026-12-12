@@ -4871,7 +4871,8 @@
       "owner": "partly",
       "materials": {
         "buildups": [
-          "painted-wall",
+          "basement-wall-foam",
+          "basement-floor-dimpled",
           "painted-ceiling"
         ],
         "items": [
@@ -7821,6 +7822,265 @@
           "slot": "bathroom-paint"
         }
       ]
+    },
+    {
+      "id": "basement-wall-foam",
+      "title": "Insulated basement wall",
+      "summary": "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.",
+      "layers": [
+        {
+          "role": "structure",
+          "label": "Concrete foundation wall"
+        },
+        {
+          "role": "insulation",
+          "label": "Rigid foam board on the concrete, joints taped",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "rigid foam insulation board",
+            "package": {
+              "size": 2.97,
+              "kind": "sheet"
+            }
+          }
+        },
+        {
+          "role": "membrane",
+          "label": "Foam sill gasket under the bottom plate",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.05,
+            "basis": "estimate",
+            "search": "sill gasket"
+          }
+        },
+        {
+          "role": "structure",
+          "label": "Bottom plate, pressure-treated 2x4",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.1,
+            "basis": "estimate",
+            "search": "pressure treated 2x4"
+          }
+        },
+        {
+          "role": "structure",
+          "label": "Top plate, 2x4",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.1,
+            "basis": "estimate",
+            "search": "2x4 lumber"
+          }
+        },
+        {
+          "role": "structure",
+          "label": "Studs, 2x4, one every 400 mm",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 2.5,
+            "unit": "pcs",
+            "waste": 0.1,
+            "basis": "estimate",
+            "search": "2x4 stud"
+          }
+        },
+        {
+          "role": "insulation",
+          "label": "Mineral wool batts between the studs",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.05,
+            "basis": "geometry",
+            "search": "mineral wool batt insulation"
+          }
+        },
+        {
+          "role": "membrane",
+          "label": "Polyethylene vapour barrier, only if the code asks for one with your foam",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "6 mil poly vapour barrier"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Gypsum board, 12.7 mm",
+          "material": "CGC Sheetrock 1/2 in panels",
+          "source": {
+            "document": "cgc-handbook-ch01",
+            "page": 9
+          },
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "Sheetrock drywall 1/2 4x8",
+            "source": {
+              "document": "cgc-handbook-ch01",
+              "page": 9
+            },
+            "package": {
+              "size": 2.97,
+              "kind": "sheet"
+            }
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Drywall screws, Type W",
+          "material": "Drywall screws, Type W",
+          "quantity": {
+            "per": "area",
+            "amount": 10,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "manufacturer",
+            "search": "drywall screws 1 1/4",
+            "source": {
+              "document": "cgc-handbook-ch03",
+              "page": 3
+            }
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Paper joint tape",
+          "quantity": {
+            "per": "area",
+            "amount": 1.13,
+            "unit": "m",
+            "waste": 0,
+            "basis": "manufacturer",
+            "search": "drywall joint tape",
+            "source": {
+              "document": "cgc-handbook-ch03",
+              "page": 3
+            },
+            "package": {
+              "size": 76.2,
+              "kind": "roll"
+            }
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Lightweight all-purpose ready-mixed joint compound",
+          "material": "CGC Sheetrock All Purpose Lite",
+          "quantity": {
+            "per": "area",
+            "amount": 0.36,
+            "unit": "L",
+            "waste": 0,
+            "basis": "manufacturer",
+            "search": "Sheetrock all purpose lite joint compound",
+            "source": {
+              "document": "cgc-handbook-ch03",
+              "page": 3
+            },
+            "package": {
+              "size": 17,
+              "kind": "pail"
+            }
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Interior paint and primer, two coats",
+          "material": "Benjamin Moore Regal Select Eggshell",
+          "source": {
+            "document": "regal-select-tds",
+            "page": 1
+          },
+          "quantity": {
+            "per": "area",
+            "amount": 0.21,
+            "unit": "L",
+            "waste": 0,
+            "basis": "manufacturer",
+            "search": "Benjamin Moore Regal Select",
+            "source": {
+              "document": "regal-select-tds",
+              "page": 1
+            },
+            "package": {
+              "size": 3.79,
+              "kind": "can"
+            }
+          },
+          "slot": "interior-paint"
+        }
+      ]
+    },
+    {
+      "id": "basement-floor-dimpled",
+      "title": "Basement floor on a dimpled membrane",
+      "summary": "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.",
+      "layers": [
+        {
+          "role": "structure",
+          "label": "Concrete slab"
+        },
+        {
+          "role": "membrane",
+          "label": "Dimpled membrane, dimples down, seams taped",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "dimpled membrane basement floor"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Tongue-and-groove plywood or OSB panels, floating",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "tongue and groove plywood subfloor",
+            "package": {
+              "size": 2.97,
+              "kind": "sheet"
+            }
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Floating vinyl plank flooring",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "vinyl plank flooring"
+          }
+        }
+      ]
     }
   ],
   "surfaceBuildups": {
@@ -9542,6 +9802,8 @@
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Стеля сухої кімнати: гіпсокартон на балках чи обрешітці, зі стрічкою на швах, шпаклюванням і фарбою.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Підлога сухої кімнати на дерев'яних лагах з інженерною дошкою.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Повітропровід у неопалюваному просторі утеплений щонайменше до RSI 0,74.",
+      "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Оздоблена стіна фундаменту: жорсткий пінопласт на бетоні, каркас 2x4 з мінеральною ватою, потім пофарбований гіпсокартон. Кількість деталей каркаса — оцінка для стін висотою до 2,4 м. Перш ніж закривати стіну, перевір, чи вимагають норми поліетиленову пароізоляцію з вибраним пінопластом.",
+      "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Плаваюча підлога над бетонною плитою: профільована мембрана дає плиті просихати, шпунтовані панелі розподіляють навантаження, а вінілові дошки завершують покриття.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Найкраще працює витяжка з виведенням назовні; вона має бути не вужчою за варильну поверхню.",
       "A second layer (underlayment) at least 10 mm is required.": "Потрібен другий шар (підкладка) завтовшки щонайменше 10 мм.",
       "A separate vent rises above the fixture's flood level rim.": "Окрема вентиляційна труба піднімається вище за край переливу приладу.",
@@ -9604,6 +9866,7 @@
       "Base cabinets come in standard widths: plan the run around the sink and the appliances first.": "Нижні шафи бувають стандартних ширин: спершу сплануйте ряд довкола мийки й техніки.",
       "Baseboard": "Плінтус",
       "Basement": "Підвал",
+      "Basement floor on a dimpled membrane": "Підлога підвалу на профільованій мембрані",
       "Bathroom": "Ванна кімната",
       "Bathroom exhaust fan": "Витяжний вентилятор для ванної",
       "Bathroom faucet": "Змішувач для умивальника",
@@ -9618,6 +9881,7 @@
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеять на ALL-SET, FAST-SET або модифікований клейовий розчин.",
       "Bonded waterproofing at joints and corners": "Приклеювана гідроізоляція на стиках і кутах",
       "Bonds the membrane to the wood.": "Приклеює мембрану до дерев'яної основи.",
+      "Bottom plate, pressure-treated 2x4": "Нижня обв'язка, просочений брус 2x4",
       "Braided supply line": "Гнучка підводка в обплетенні",
       "Buy a little more than the measured length to allow for the corner cuts.": "Купуйте трохи більше за виміряну довжину, щоб вистачило на кутові підрізки.",
       "Buy the board deeper than the wall so it overhangs the trim.": "Беріть дошку глибшу за стіну, щоб вона виступала над лиштвою.",
@@ -9669,8 +9933,10 @@
       "Compressive strength": "Міцність на стиск",
       "Concrete": "Бетон",
       "Concrete form tube": "Опалубочна труба для бетонної опори",
+      "Concrete foundation wall": "Бетонна стіна фундаменту",
       "Concrete mix": "Суха бетонна суміш",
       "Concrete repair mortar": "Ремонтний розчин для бетону",
+      "Concrete slab": "Бетонна плита",
       "Concrete, cured for foot traffic": "Бетон, достатньо міцний для ходіння",
       "Countertop": "Стільниця",
       "Country": "Країна",
@@ -9689,6 +9955,7 @@
       "Dehumidifier": "Осушувач повітря",
       "Dimensional lumber, not ripped down": "Цільний пиломатеріал, не розпиляний уздовж",
       "Dimpled membrane": "Профільована (шипова) мембрана",
+      "Dimpled membrane, dimples down, seams taped": "Профільована мембрана, шипами вниз, шви проклеєні",
       "Door casing": "Лиштва",
       "Door lever": "Дверна ручка",
       "Drain body material": "Матеріал корпусу трапа",
@@ -9736,6 +10003,7 @@
       "Fibre cement siding": "Фіброцементний сайдинг",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заповни кожен отвір цвяхами, які вказав виробник опори; шурупи для терас їх не замінюють.",
       "Fix it into studs or with anchors rated for pulling loads.": "Кріпіть до стійок або дюбелями, розрахованими на навантаження на виривання.",
+      "Floating vinyl plank flooring": "Плаваюча вінілова підлога",
       "Flood test required": "Потрібне випробування заливанням водою",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Ділянки підлоги, на які потрапляє вода, потребують KERDI або мембрани з родини DITRA.",
       "Floor framing": "Несучі елементи підлоги",
@@ -9744,6 +10012,7 @@
       "Floor waterproofing": "Гідроізоляція підлоги",
       "Floors": "Підлоги",
       "Foam sill gasket": "Пінна ущільнювальна стрічка під обв'язку",
+      "Foam sill gasket under the bottom plate": "Пінна ущільнювальна стрічка під нижньою обв'язкою",
       "Foil duct tape": "Фольгована стрічка для повітроводів",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Для стін ванної поза душовою: вологостійкий і стійкий до плісняви гіпсокартон, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Для підлог, де вертикальне підключення незручне, наприклад дерев'яна підлога, у якій не можна перенести отвір.",
@@ -9780,6 +10049,7 @@
       "How the waste pipe reaches the drain": "Як каналізаційна труба підходить до трапа",
       "Ice and water membrane": "Самоклейна мембрана від льоду й води",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "У Квебеку вентилятор має проганяти щонайменше 25 л/с (53 cfm) через свій повітровід, вмикатися вручну в цій кімнаті й бути не гучнішим за 3,5 сона (HVI); виводьте повітровід назовні, ніколи не на горище.",
+      "Insulated basement wall": "Утеплена стіна підвалу",
       "Insulated flexible duct, 3 in": "Утеплений гнучкий повітровід, 3 дюйми",
       "Insulated flexible duct, 4 in": "Утеплений гнучкий повітровід, 4 дюйми",
       "Insulated flexible duct, 6 in": "Утеплений гнучкий повітровід, 6 дюймів",
@@ -9845,6 +10115,7 @@
       "Measure the rough opening and the wall thickness, and choose the hand from the side it opens toward.": "Виміряйте проріз і товщину стіни та оберіть праві чи ліві двері з боку, куди вони відчиняються.",
       "Measured on the 12.5 mm (1/2 in) panel.": "Виміряно на плиті 12,5 мм (1/2 дюйма).",
       "Mineral wool batt": "Мінераловатний мат",
+      "Mineral wool batts between the studs": "Мінераловатні мати між стійками",
       "Minimum screw embedment in metal studs": "Найменше заглиблення шурупа в металевий профіль",
       "Minimum screw embedment in wood studs": "Найменше заглиблення шурупа в дерев'яну стійку",
       "Minimum second layer (underlayment) thickness": "Найменша товщина другого шару (підкладки)",
@@ -9915,6 +10186,7 @@
       "Plywood subfloor, 19 mm tongue-and-groove": "Чорнова підлога з фанери 19 мм, шпунт-паз",
       "Point drain with a bonded flange": "Точковий трап з фланцем під гідроізоляцію",
       "Polyethylene vapour barrier": "Поліетиленова пароізоляція",
+      "Polyethylene vapour barrier, only if the code asks for one with your foam": "Поліетиленова пароізоляція, лише якщо норми вимагають її з твоїм пінопластом",
       "Porcelain mosaic tile": "Мозаїка з керамограніту",
       "Porcelain tile": "Керамограніт",
       "Porches, balconies, exterior steps, guards and concrete repairs.": "Ґанки, балкони, зовнішні сходи, огорожі й ремонт бетону.",
@@ -9943,6 +10215,7 @@
       "Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.": "Холодоагент не можна випускати в повітря, а установки понад 20 кВт щороку перевіряють на витоки.",
       "Replacing windows and exterior doors, their installation and trim.": "Заміна вікон і зовнішніх дверей, їх монтаж і обрамлення.",
       "Required in the wet area and the drying area; floor/wall joints sealed with KERDI-BAND.": "Потрібна в мокрій зоні та зоні витирання; примикання підлоги до стін закривають KERDI-BAND.",
+      "Rigid foam board on the concrete, joints taped": "Жорсткі пінопластові плити на бетоні, шви проклеєні",
       "Rigid foam insulation board": "Жорстка пінопластова теплоізоляційна плита",
       "Riser clamp": "Хомут для стояка",
       "Roof vent": "Покрівельний вентиляційний вихід",
@@ -10019,6 +10292,7 @@
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Стандартні решітки регулюються під покриття 3–25 мм; решітки STYLE — під 6–18 мм.",
       "Step flashing": "Ступінчастий примикальний відлив",
       "Stops sewer water from backing up into the basement; it goes in the building drain, so check your city's rules before installing it.": "Не дає стічним водам піднятися в підвал; він ставиться на головну каналізаційну трубу будинку, тож перед монтажем перевір правила свого міста.",
+      "Studs, 2x4, one every 400 mm": "Стійки 2x4, кожні 400 мм",
       "Subfloor at least 16 mm.": "Основа щонайменше 16 мм.",
       "Subfloor at least 19 mm.": "Основа щонайменше 19 мм.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Вирівнювання основи, підкладка і покриття підлоги в будь-якій кімнаті.",
@@ -10085,6 +10359,8 @@
       "Toilet seal with closet bolts": "Ущільнення для унітаза з болтами",
       "Toilets join a wet-vented stack below every other fixture.": "Унітази під'єднано до стояка з мокрою вентиляцією нижче за всі інші прилади.",
       "Tongue-and-groove": "Шпунт-паз",
+      "Tongue-and-groove plywood or OSB panels, floating": "Шпунтовані панелі з фанери чи OSB, плаваючі",
+      "Top plate, 2x4": "Верхня обв'язка, брус 2x4",
       "Towel bar": "Тримач для рушника",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Розподільна й гідроізоляційна мембрана, рулони шириною 1 м укладені встик",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Розділювальна й гідроізоляційна мембрана; стики підлоги зі стінами закривають KERDI-BAND",
@@ -10152,6 +10428,8 @@
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Потолок сухой комнаты: гипсокартон на балках или обрешётке, с лентой на швах, шпаклёвкой и краской.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Пол сухой комнаты на деревянных лагах с инженерной доской.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Воздуховод в неотапливаемом пространстве утеплён не менее чем до RSI 0,74.",
+      "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Отделанная стена фундамента: жёсткий пенопласт на бетоне, каркас 2x4 с минеральной ватой, затем окрашенный гипсокартон. Количество деталей каркаса — оценка для стен высотой до 2,4 м. Прежде чем закрывать стену, проверь, требуют ли нормы полиэтиленовую пароизоляцию с выбранным пенопластом.",
+      "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Плавающий пол над бетонной плитой: профилированная мембрана даёт плите просыхать, шпунтованные панели распределяют нагрузку, а виниловые доски завершают покрытие.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Лучше всего работает вытяжка с выводом наружу; она должна быть не уже варочной поверхности.",
       "A second layer (underlayment) at least 10 mm is required.": "Нужен второй слой (подложка) толщиной не менее 10 мм.",
       "A separate vent rises above the fixture's flood level rim.": "Отдельная вентиляционная труба поднимается выше края перелива прибора.",
@@ -10214,6 +10492,7 @@
       "Base cabinets come in standard widths: plan the run around the sink and the appliances first.": "Нижние шкафы бывают стандартной ширины: сначала спланируйте ряд вокруг мойки и техники.",
       "Baseboard": "Плинтус",
       "Basement": "Подвал",
+      "Basement floor on a dimpled membrane": "Пол подвала на профилированной мембране",
       "Bathroom": "Ванная комната",
       "Bathroom exhaust fan": "Вытяжной вентилятор для ванной",
       "Bathroom faucet": "Смеситель для раковины",
@@ -10228,6 +10507,7 @@
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеят на ALL-SET, FAST-SET или модифицированный плиточный клей.",
       "Bonded waterproofing at joints and corners": "Приклеиваемая гидроизоляция на стыках и углах",
       "Bonds the membrane to the wood.": "Приклеивает мембрану к деревянному основанию.",
+      "Bottom plate, pressure-treated 2x4": "Нижняя обвязка, пропитанный брус 2x4",
       "Braided supply line": "Гибкая подводка в оплётке",
       "Buy a little more than the measured length to allow for the corner cuts.": "Покупайте немного больше измеренной длины, чтобы хватило на угловые подрезки.",
       "Buy the board deeper than the wall so it overhangs the trim.": "Берите доску глубже стены, чтобы она выступала над наличником.",
@@ -10279,8 +10559,10 @@
       "Compressive strength": "Прочность на сжатие",
       "Concrete": "Бетон",
       "Concrete form tube": "Опалубочная труба для бетонной опоры",
+      "Concrete foundation wall": "Бетонная стена фундамента",
       "Concrete mix": "Сухая бетонная смесь",
       "Concrete repair mortar": "Ремонтный раствор для бетона",
+      "Concrete slab": "Бетонная плита",
       "Concrete, cured for foot traffic": "Бетон, достаточно прочный для хождения",
       "Countertop": "Столешница",
       "Country": "Страна",
@@ -10299,6 +10581,7 @@
       "Dehumidifier": "Осушитель воздуха",
       "Dimensional lumber, not ripped down": "Цельный пиломатериал, не распиленный вдоль",
       "Dimpled membrane": "Профилированная (шиповидная) мембрана",
+      "Dimpled membrane, dimples down, seams taped": "Профилированная мембрана, шипами вниз, швы проклеены",
       "Door casing": "Наличник",
       "Door lever": "Дверная ручка",
       "Drain body material": "Материал корпуса трапа",
@@ -10346,6 +10629,7 @@
       "Fibre cement siding": "Фиброцементный сайдинг",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заполни каждое отверстие гвоздями, которые указал производитель опоры; шурупы для террас их не заменяют.",
       "Fix it into studs or with anchors rated for pulling loads.": "Крепите к стойкам или дюбелями, рассчитанными на нагрузку на вырыв.",
+      "Floating vinyl plank flooring": "Плавающий виниловый пол",
       "Flood test required": "Требуется испытание заливом водой",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Участки пола, на которые попадает вода, требуют KERDI или мембраны семейства DITRA.",
       "Floor framing": "Несущие элементы пола",
@@ -10354,6 +10638,7 @@
       "Floor waterproofing": "Гидроизоляция пола",
       "Floors": "Полы",
       "Foam sill gasket": "Пенная уплотнительная лента под обвязку",
+      "Foam sill gasket under the bottom plate": "Пенная уплотнительная лента под нижней обвязкой",
       "Foil duct tape": "Фольгированная лента для воздуховодов",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Для стен ванной вне душевой: влагостойкий и устойчивый к плесени гипсокартон, с лентой на швах, шпаклёвкой и краской для ванных.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Для полов, где вертикальное подключение неудобно, например деревянный пол, в котором нельзя перенести отверстие.",
@@ -10390,6 +10675,7 @@
       "How the waste pipe reaches the drain": "Как канализационная труба подходит к трапу",
       "Ice and water membrane": "Самоклеящаяся мембрана от льда и воды",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "В Квебеке вентилятор должен прогонять не менее 25 л/с (53 cfm) через свой воздуховод, включаться вручную в этой комнате и быть не громче 3,5 сона (HVI); выводите воздуховод наружу, никогда не на чердак.",
+      "Insulated basement wall": "Утеплённая стена подвала",
       "Insulated flexible duct, 3 in": "Утеплённый гибкий воздуховод, 3 дюйма",
       "Insulated flexible duct, 4 in": "Утеплённый гибкий воздуховод, 4 дюйма",
       "Insulated flexible duct, 6 in": "Утеплённый гибкий воздуховод, 6 дюймов",
@@ -10455,6 +10741,7 @@
       "Measure the rough opening and the wall thickness, and choose the hand from the side it opens toward.": "Измерьте проём и толщину стены и выберите правую или левую дверь со стороны, куда она открывается.",
       "Measured on the 12.5 mm (1/2 in) panel.": "Измерено на плите 12,5 мм (1/2 дюйма).",
       "Mineral wool batt": "Минераловатный мат",
+      "Mineral wool batts between the studs": "Минераловатные маты между стойками",
       "Minimum screw embedment in metal studs": "Наименьшее заглубление шурупа в металлический профиль",
       "Minimum screw embedment in wood studs": "Наименьшее заглубление шурупа в деревянную стойку",
       "Minimum second layer (underlayment) thickness": "Наименьшая толщина второго слоя (подложки)",
@@ -10525,6 +10812,7 @@
       "Plywood subfloor, 19 mm tongue-and-groove": "Черновой пол из фанеры 19 мм, шпунт-паз",
       "Point drain with a bonded flange": "Точечный трап с фланцем под гидроизоляцию",
       "Polyethylene vapour barrier": "Полиэтиленовая пароизоляция",
+      "Polyethylene vapour barrier, only if the code asks for one with your foam": "Полиэтиленовая пароизоляция, только если нормы требуют её с твоим пенопластом",
       "Porcelain mosaic tile": "Мозаика из керамогранита",
       "Porcelain tile": "Керамогранит",
       "Porches, balconies, exterior steps, guards and concrete repairs.": "Крыльца, балконы, наружные ступени, ограждения и ремонт бетона.",
@@ -10553,6 +10841,7 @@
       "Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.": "Хладагент нельзя выпускать в воздух, а установки мощнее 20 кВт ежегодно проверяют на утечки.",
       "Replacing windows and exterior doors, their installation and trim.": "Замена окон и наружных дверей, их монтаж и обрамление.",
       "Required in the wet area and the drying area; floor/wall joints sealed with KERDI-BAND.": "Нужна в мокрой зоне и зоне вытирания; примыкания пола к стенам закрывают KERDI-BAND.",
+      "Rigid foam board on the concrete, joints taped": "Жёсткие пенопластовые плиты на бетоне, швы проклеены",
       "Rigid foam insulation board": "Жёсткая пенопластовая теплоизоляционная плита",
       "Riser clamp": "Хомут для стояка",
       "Roof vent": "Кровельный вентиляционный выход",
@@ -10629,6 +10918,7 @@
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Стандартные решётки регулируются под покрытие 3–25 мм; решётки STYLE — под 6–18 мм.",
       "Step flashing": "Ступенчатый примыкающий отлив",
       "Stops sewer water from backing up into the basement; it goes in the building drain, so check your city's rules before installing it.": "Не даёт сточным водам подняться в подвал; он ставится на главную канализационную трубу дома, поэтому перед монтажом проверь правила своего города.",
+      "Studs, 2x4, one every 400 mm": "Стойки 2x4, через каждые 400 мм",
       "Subfloor at least 16 mm.": "Основание не менее 16 мм.",
       "Subfloor at least 19 mm.": "Основание не менее 19 мм.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Выравнивание основания, подложка и покрытие пола в любой комнате.",
@@ -10695,6 +10985,8 @@
       "Toilet seal with closet bolts": "Уплотнение для унитаза с болтами",
       "Toilets join a wet-vented stack below every other fixture.": "Унитазы подключены к стояку с мокрой вентиляцией ниже всех других приборов.",
       "Tongue-and-groove": "Шпунт-паз",
+      "Tongue-and-groove plywood or OSB panels, floating": "Шпунтованные панели из фанеры или OSB, плавающие",
+      "Top plate, 2x4": "Верхняя обвязка, брус 2x4",
       "Towel bar": "Держатель для полотенца",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Разделительная и гидроизоляционная мембрана, рулоны шириной 1 м уложены встык",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Разделительная и гидроизоляционная мембрана; стыки пола со стенами закрывают KERDI-BAND",
@@ -10762,6 +11054,8 @@
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Plafond de pièce sèche : panneaux de gypse sur solives ou fourrures, tirés à joints et peints.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Un plancher de pièce sèche sur solives de bois, fini en bois d'ingénierie.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Un conduit dans un espace non chauffé est isolé à au moins RSI 0,74.",
+      "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Un mur de fondation fini : mousse rigide sur le béton, un mur de 2x4 rempli de laine minérale, puis du gypse peint. Les quantités de charpente sont des estimations pour des murs d'au plus 2,4 m. Avant de fermer le mur, vérifiez si le code exige un pare-vapeur en polyéthylène avec la mousse choisie.",
+      "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Un plancher flottant sur la dalle : une membrane à crampons laisse sécher la dalle, des panneaux bouvetés répartissent la charge et des lattes de vinyle font la finition.",
       "A hood ducted to the outside works best; make it at least as wide as the cooktop.": "Une hotte évacuée vers l'extérieur est la plus efficace; prenez-la au moins aussi large que la surface de cuisson.",
       "A second layer (underlayment) at least 10 mm is required.": "Une deuxième couche (sous-couche) d'au moins 10 mm est requise.",
       "A separate vent rises above the fixture's flood level rim.": "Un évent séparé monte au-dessus du niveau de débordement de l'appareil.",
@@ -10824,6 +11118,7 @@
       "Base cabinets come in standard widths: plan the run around the sink and the appliances first.": "Les armoires du bas ont des largeurs standard : planifiez d'abord la rangée autour de l'évier et des électroménagers.",
       "Baseboard": "Plinthe de bois",
       "Basement": "Sous-sol",
+      "Basement floor on a dimpled membrane": "Plancher de sous-sol sur membrane à crampons",
       "Bathroom": "Salle de bain",
       "Bathroom exhaust fan": "Ventilateur de salle de bain",
       "Bathroom faucet": "Robinet de lavabo",
@@ -10838,6 +11133,7 @@
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Coller la membrane avec ALL-SET, FAST-SET ou un mortier-colle modifié.",
       "Bonded waterproofing at joints and corners": "Imperméabilisation collée aux joints et aux coins",
       "Bonds the membrane to the wood.": "Colle la membrane au support en bois.",
+      "Bottom plate, pressure-treated 2x4": "Lisse basse, 2x4 traité sous pression",
       "Braided supply line": "Conduit d'alimentation tressé",
       "Buy a little more than the measured length to allow for the corner cuts.": "Achetez un peu plus que la longueur mesurée pour les coupes d'angle.",
       "Buy the board deeper than the wall so it overhangs the trim.": "Prenez une planche plus profonde que le mur pour qu'elle dépasse la moulure.",
@@ -10889,8 +11185,10 @@
       "Compressive strength": "Résistance à la compression",
       "Concrete": "Béton",
       "Concrete form tube": "Tube de coffrage à béton",
+      "Concrete foundation wall": "Mur de fondation en béton",
       "Concrete mix": "Mélange à béton",
       "Concrete repair mortar": "Mortier de réparation du béton",
+      "Concrete slab": "Dalle de béton",
       "Concrete, cured for foot traffic": "Béton mûri pour la circulation piétonne",
       "Countertop": "Comptoir",
       "Country": "Pays",
@@ -10909,6 +11207,7 @@
       "Dehumidifier": "Déshumidificateur",
       "Dimensional lumber, not ripped down": "Bois de sciage, non refendu",
       "Dimpled membrane": "Membrane à crampons",
+      "Dimpled membrane, dimples down, seams taped": "Membrane à crampons, crampons vers le bas, joints rubanés",
       "Door casing": "Moulure de porte",
       "Door lever": "Poignée de porte",
       "Drain body material": "Matériau du corps du drain",
@@ -10956,6 +11255,7 @@
       "Fibre cement siding": "Revêtement de fibrociment",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Remplissez chaque trou avec les clous que précise le fabricant de l'étrier; les vis à terrasse ne les remplacent pas.",
       "Fix it into studs or with anchors rated for pulling loads.": "Fixez-le dans les montants ou avec des ancrages adaptés à l'arrachement.",
+      "Floating vinyl plank flooring": "Plancher flottant en lattes de vinyle",
       "Flood test required": "Essai d'étanchéité par inondation requis",
       "Floor areas exposed to water need KERDI or a DITRA-family membrane.": "Les zones de plancher exposées à l'eau exigent KERDI ou une membrane de la famille DITRA.",
       "Floor framing": "Ossature du plancher",
@@ -10964,6 +11264,7 @@
       "Floor waterproofing": "Imperméabilisation du plancher",
       "Floors": "Planchers",
       "Foam sill gasket": "Joint de lisse en mousse",
+      "Foam sill gasket under the bottom plate": "Joint de lisse en mousse sous la lisse basse",
       "Foil duct tape": "Ruban d’aluminium pour conduits",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Pour les murs de salle de bain hors de la douche : panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Pour les planchers où un raccord vertical est peu pratique, p. ex. un plancher de bois où l'on ne peut pas déplacer l'ouverture.",
@@ -11000,6 +11301,7 @@
       "How the waste pipe reaches the drain": "Arrivée du tuyau d'évacuation au drain",
       "Ice and water membrane": "Membrane autocollante glace et eau",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "Au Québec, il doit évacuer au moins 25 L/s (53 pi³/min) dans son conduit, être commandé manuellement dans la pièce et ne pas dépasser 3,5 sones (HVI); raccordez-le à l’extérieur, jamais dans l’entretoit.",
+      "Insulated basement wall": "Mur de sous-sol isolé",
       "Insulated flexible duct, 3 in": "Conduit flexible isolé, 3 po",
       "Insulated flexible duct, 4 in": "Conduit flexible isolé, 4 po",
       "Insulated flexible duct, 6 in": "Conduit flexible isolé, 6 po",
@@ -11065,6 +11367,7 @@
       "Measure the rough opening and the wall thickness, and choose the hand from the side it opens toward.": "Mesurez l'ouverture brute et l'épaisseur du mur, et choisissez le sens d'ouverture du côté où elle s'ouvre.",
       "Measured on the 12.5 mm (1/2 in) panel.": "Mesuré sur le panneau de 12,5 mm (1/2 po).",
       "Mineral wool batt": "Natte de laine minérale",
+      "Mineral wool batts between the studs": "Nattes de laine minérale entre les montants",
       "Minimum screw embedment in metal studs": "Ancrage minimal de la vis dans les montants métalliques",
       "Minimum screw embedment in wood studs": "Ancrage minimal de la vis dans les montants de bois",
       "Minimum second layer (underlayment) thickness": "Épaisseur minimale de la deuxième couche (sous-couche)",
@@ -11135,6 +11438,7 @@
       "Plywood subfloor, 19 mm tongue-and-groove": "Sous-plancher en contreplaqué de 19 mm, bouveté",
       "Point drain with a bonded flange": "Drain ponctuel avec bride d'adhérence",
       "Polyethylene vapour barrier": "Pare-vapeur en polyéthylène",
+      "Polyethylene vapour barrier, only if the code asks for one with your foam": "Pare-vapeur en polyéthylène, seulement si le code l'exige avec votre mousse",
       "Porcelain mosaic tile": "Mosaïque de porcelaine",
       "Porcelain tile": "Carreau de porcelaine",
       "Porches, balconies, exterior steps, guards and concrete repairs.": "Galeries, balcons, escaliers extérieurs, garde-corps et réparations de béton.",
@@ -11163,6 +11467,7 @@
       "Refrigerant may not be released to the air, and units over 20 kW need a leak test every year.": "Il est interdit de rejeter du frigorigène dans l'air, et les appareils de plus de 20 kW doivent subir un test d'étanchéité chaque année.",
       "Replacing windows and exterior doors, their installation and trim.": "Remplacement des fenêtres et des portes extérieures, leur installation et leurs moulures.",
       "Required in the wet area and the drying area; floor/wall joints sealed with KERDI-BAND.": "Requise dans la zone mouillée et la zone de séchage; jonctions plancher/mur scellées avec KERDI-BAND.",
+      "Rigid foam board on the concrete, joints taped": "Panneaux de mousse rigide sur le béton, joints rubanés",
       "Rigid foam insulation board": "Panneau isolant rigide en mousse",
       "Riser clamp": "Collier de colonne",
       "Roof vent": "Évent de toit",
@@ -11239,6 +11544,7 @@
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Les grilles standard s'ajustent aux revêtements de 3 à 25 mm; les grilles STYLE de 6 à 18 mm.",
       "Step flashing": "Solin en gradins",
       "Stops sewer water from backing up into the basement; it goes in the building drain, so check your city's rules before installing it.": "Empêche les eaux d'égout de refouler au sous-sol; il se pose sur le drain du bâtiment, donc vérifiez les règles de votre ville avant de l'installer.",
+      "Studs, 2x4, one every 400 mm": "Montants de 2x4, un aux 400 mm",
       "Subfloor at least 16 mm.": "Sous-plancher d'au moins 16 mm.",
       "Subfloor at least 19 mm.": "Sous-plancher d'au moins 19 mm.",
       "Subfloor levelling, underlayment and floor coverings in any room.": "Nivellement du sous-plancher, sous-couche et revêtements de sol dans toute pièce.",
@@ -11305,6 +11611,8 @@
       "Toilet seal with closet bolts": "Joint de toilette avec boulons",
       "Toilets join a wet-vented stack below every other fixture.": "Les toilettes se raccordent à la colonne à ventilation humide sous tous les autres appareils.",
       "Tongue-and-groove": "Bouveté",
+      "Tongue-and-groove plywood or OSB panels, floating": "Panneaux bouvetés de contreplaqué ou d'OSB, flottants",
+      "Top plate, 2x4": "Sablière, 2x4",
       "Towel bar": "Porte-serviettes",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Membrane de désolidarisation et d'étanchéité, rouleaux de 1 m de large posés bord à bord",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Membrane de désolidarisation et d'imperméabilisation; jonctions plancher/mur scellées avec KERDI-BAND",

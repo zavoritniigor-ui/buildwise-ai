@@ -139,3 +139,18 @@ test("a MAPEI Mapeguard bathroom counts membrane rolls, sealing tape and Kerafle
   // Keraflex Super: 2.15 under both membranes + 1.72 filling the floor membrane
   expect(line(lines, "Mapei Keraflex Super")?.need.total).toBe(79.4);
 });
+
+test("a basement's foundation walls and slab", () => {
+  const basement = { length: 10, width: 8, height: 2.4, doors: 0, windows: 1 };
+  const lines = surfaceMaterials("basement", basement);
+  // walls: 36 m x 2.4 m less a 1.2 x 1.2 window = 84.96 m², + 10 % → 32 sheets of 2.97 m²
+  const foam = line(lines, "rigid foam insulation board");
+  expect(foam?.need.total).toBe(93.46);
+  expect(foam?.need.packages).toBe(32);
+  // a stud every 400 mm along 36 m of wall, + 10 %
+  expect(line(lines, "2x4 stud")?.need.total).toBe(99);
+  expect(line(lines, "pressure treated 2x4")?.need.total).toBe(39.6);
+  // 80 m² of slab, + 10 % → 30 floating panels of 2.97 m²
+  expect(line(lines, "dimpled membrane basement floor")?.need.total).toBe(88);
+  expect(line(lines, "tongue and groove plywood subfloor")?.need.packages).toBe(30);
+});
