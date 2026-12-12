@@ -19,7 +19,7 @@ import {
   fittingItems,
 } from "./knowledge";
 import { itemsText, purchaseText } from "./purchaseText";
-import { type Measure, type PurchaseLine, mergePurchases, purchaseList } from "./quantities";
+import { EDGES, type Measure, type PurchaseLine, mergePurchases, purchaseList } from "./quantities";
 import { isAmounts, isAnswer, isMeasures, readSaved } from "./saved";
 
 /** Where the panel keeps one part of the house's answer, sizes and counts. */
@@ -41,7 +41,8 @@ export interface AreaPlan {
 }
 
 const measured = (measure: Measure | undefined): measure is Measure =>
-  measure !== undefined && (measure.area > 0 || measure.perimeter > 0);
+  measure !== undefined &&
+  (measure.area > 0 || measure.perimeter > 0 || EDGES.some((edge) => (measure[edge] ?? 0) > 0));
 
 /** What one part of the house needs, from its answer, sizes and counts. */
 export function areaPlan(

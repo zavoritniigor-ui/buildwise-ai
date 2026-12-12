@@ -206,13 +206,17 @@ BuildupRole = Literal[
 
 class Package(_Strict):
     size: Decimal = Field(gt=0)
-    kind: Literal["bag", "roll", "box", "pail", "can", "sheet", "coil", "length"]
+    kind: Literal["bag", "roll", "box", "pail", "can", "sheet", "coil", "length", "bundle"]
 
 
 class Quantity(_Strict):
-    """How much of a layer's material one surface needs."""
+    """How much of a layer's material one surface needs.
 
-    per: Literal["area", "perimeter", "each"]
+    per: area (m² of the surface), perimeter (m of its floor/wall joint), each
+    (a count per surface), or, for a roof, eaves, rakes or ridge (m of that
+    edge)."""
+
+    per: Literal["area", "perimeter", "each", "eaves", "rakes", "ridge"]
     amount: Decimal = Field(gt=0)
     unit: Literal["kg", "m2", "m", "L", "pcs"]
     waste: Decimal = Field(default=Decimal(0), ge=0, lt=1)

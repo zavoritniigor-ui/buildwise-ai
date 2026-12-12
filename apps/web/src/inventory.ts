@@ -13,8 +13,7 @@ import {
   findRoom,
   openingItems,
   roomOpenings,
-  surfaceArea,
-  surfacePerimeter,
+  surfaceMeasure,
 } from "./house/model";
 import {
   type Item,
@@ -189,12 +188,7 @@ export function surfacePurchases(
       const base = buildupForSurface(id, surface, choices[`${id}.${surface}`]);
       if (!base) continue;
       const buildup = applyProducts(base, picks);
-      lists.push(
-        purchaseList(buildup, {
-          area: surfaceArea(room, surface),
-          perimeter: surfacePerimeter(room, surface),
-        }),
-      );
+      lists.push(purchaseList(buildup, surfaceMeasure(room, surface)));
     }
   }
   return mergePurchases(lists);

@@ -162,7 +162,7 @@ const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
 const UNITS = new Set(["kg", "m2", "m", "L", "pcs"]);
-const PACKS = new Set(["bag", "roll", "box", "pail", "can", "sheet", "coil", "length"]);
+const PACKS = new Set(["bag", "roll", "box", "pail", "can", "sheet", "coil", "length", "bundle"]);
 const STORES = new Set(RETAILERS.map((r) => r.id));
 
 const isLine = (value: unknown): value is CartLine =>

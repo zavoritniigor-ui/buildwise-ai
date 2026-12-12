@@ -9,7 +9,8 @@
 #
 # quantity: how much of the layer's material one surface needs.
 #   per:    area (per m² of the surface) | perimeter (per metre of the room's
-#           floor/wall joint) | each (a fixed count per surface)
+#           floor/wall joint) | each (a fixed count per surface) | eaves,
+#           rakes, ridge (per metre of that edge of a roof)
 #   amount: the rate (per m², per m or a count)
 #   unit:   kg | m2 | m | L | pcs
 #   waste:  extra fraction for cuts and overlaps (0.10 = +10 %)
@@ -17,7 +18,10 @@
 #           itself) | estimate (common practice, to be replaced by
 #           manufacturer data)
 #   package: optional sale unit, e.g. a 22.68 kg bag or a 3.78 L pail, to count
-#           packages (kind: bag | roll | box | pail | can)
+#           packages (kind: bag | roll | box | pail | can | sheet | coil |
+#           length | bundle); asphalt shingles come about three bundles to
+#           100 ft² (3.1 m² a bundle), metal trims and eavestroughs in 10 ft
+#           (3.05 m) lengths
 #   search: the query opened in the retailers' own search
 # slot: optional; names a product slot in products.yaml, so the person can
 #   swap the layer's product (and its rate) for another sold in Canada
@@ -1424,8 +1428,9 @@ buildups:
     title: Asphalt shingle roof
     summary: >-
       The roof deck covered with a self-adhering membrane where ice dams form, synthetic
-      underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope,
-      not of floor.
+      underlayment elsewhere, then asphalt shingles, with drip edge, a ridge vent and eavestroughs.
+      Quantities are per square metre of roof slope, not of floor, or per metre of the roof's
+      eaves, rake edges or ridge.
     layers:
       - role: structure
         label: Rafters or trusses
@@ -1441,8 +1446,27 @@ buildups:
             size: 2.97
             kind: sheet
           search: roof sheathing plywood
+      - role: finish
+        label: Drip edge along the eaves, under the membrane
+        quantity:
+          per: eaves
+          amount: 1
+          unit: m
+          waste: 0.05
+          basis: geometry
+          package:
+            size: 3.05
+            kind: length
+          search: roof drip edge
       - role: membrane
         label: Ice and water membrane at the eaves, the valleys and around chimneys
+        quantity:
+          per: eaves
+          amount: 0.91
+          unit: m2
+          waste: 0.1
+          basis: estimate
+          search: ice and water shield membrane
       - role: underlayment
         label: Synthetic underlayment over the rest of the deck
         quantity:
@@ -1452,23 +1476,135 @@ buildups:
           waste: 0.1
           basis: geometry
           search: synthetic roofing underlayment
+      - role: finish
+        label: Drip edge along the rakes, over the underlayment
+        quantity:
+          per: rakes
+          amount: 1
+          unit: m
+          waste: 0.05
+          basis: geometry
+          package:
+            size: 3.05
+            kind: length
+          search: roof drip edge
       - role: covering
-        label: Asphalt shingles, with drip edge, step flashing and ridge vent
+        label: Starter strip shingles along the eaves
+        quantity:
+          per: eaves
+          amount: 1
+          unit: m
+          waste: 0.05
+          basis: geometry
+          search: starter strip shingles
+      - role: covering
+        label: Asphalt shingles, with step flashing where the roof meets a wall
         quantity:
           per: area
           amount: 1
           unit: m2
           waste: 0.1
           basis: geometry
+          package:
+            size: 3.1
+            kind: bundle
           search: asphalt shingles
+      - role: covering
+        label: Roofing nails, about four per shingle
+        quantity:
+          per: area
+          amount: 30
+          unit: pcs
+          waste: 0.05
+          basis: estimate
+          search: galvanized roofing nails
+      - role: covering
+        label: Hip and ridge cap shingles over the ridge
+        quantity:
+          per: ridge
+          amount: 1
+          unit: m
+          waste: 0.05
+          basis: geometry
+          search: hip and ridge cap shingles
+      - role: finish
+        label: Ridge vent along the ridge
+        quantity:
+          per: ridge
+          amount: 1
+          unit: m
+          basis: geometry
+          search: shingle over ridge vent
+      - role: finish
+        label: Eavestroughs along the eaves
+        quantity:
+          per: eaves
+          amount: 1
+          unit: m
+          waste: 0.05
+          basis: geometry
+          package:
+            size: 3.05
+            kind: length
+          search: aluminum eavestrough
+      - role: finish
+        label: Eavestrough hangers, about every 600 mm
+        quantity:
+          per: eaves
+          amount: 1.67
+          unit: pcs
+          basis: estimate
+          search: eavestrough hidden hanger
+      - role: finish
+        label: Downspouts, about one for every 10 m of eavestrough
+        quantity:
+          per: eaves
+          amount: 0.3
+          unit: m
+          basis: estimate
+          package:
+            size: 3.05
+            kind: length
+          search: aluminum downspout
   - id: exterior-wall-rainscreen
     title: Exterior wall with a rainscreen
     summary: >-
-      Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the
-      siding, with flashing over every window and door.
+      Insulation between the studs with a vapour barrier on the warm side, sheathing and housewrap
+      outside, vertical furring strips that leave a drained air gap, then the siding, with flashing
+      over every window and door.
     layers:
       - role: structure
-        label: Wood studs with sheathing
+        label: Wood studs
+      - role: membrane
+        label: Polyethylene vapour barrier on the warm side, joints lapped and sealed
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.1
+          basis: geometry
+          search: 6 mil vapour barrier
+      - role: insulation
+        label: Insulation batts between the studs; the energy rules set how much
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.05
+          basis: geometry
+          search: mineral wool insulation batts 2x6
+      - role: substrate
+        label: Wall sheathing, OSB or plywood panels
+        quantity:
+          per: area
+          amount: 1
+          unit: m2
+          waste: 0.1
+          basis: geometry
+          package:
+            size: 2.97
+            kind: sheet
+          search: OSB sheathing 7/16
       - role: membrane
         label: Housewrap, lapped upper over lower, seams taped
         quantity:
@@ -1478,6 +1614,14 @@ buildups:
           waste: 0.1
           basis: geometry
           search: house wrap
+      - role: membrane
+        label: Housewrap seam tape
+        quantity:
+          per: area
+          amount: 0.4
+          unit: m
+          basis: estimate
+          search: house wrap tape
       - role: structure
         label: Vertical furring strips over the studs, 400 mm apart
         quantity:
@@ -1487,6 +1631,15 @@ buildups:
           waste: 0.1
           basis: estimate
           search: furring strip
+      - role: covering
+        label: Siding starter strip along the bottom of the wall
+        quantity:
+          per: perimeter
+          amount: 1
+          unit: m
+          waste: 0.05
+          basis: geometry
+          search: siding starter strip
       - role: covering
         label: Vinyl or fibre cement siding
         quantity:

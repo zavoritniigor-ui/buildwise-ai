@@ -254,6 +254,28 @@ export function surfaceArea(room: Room, surface: SurfaceId): number {
   return Math.round((perimeter * wallHeightOf(room) - holes) * 100) / 100;
 }
 
+/**
+ * The edges of the gable roof over a room's outline, in metres: the ridge runs
+ * along the outline's width, an eave hangs on each long side and two rakes
+ * climb each gable end, all out to the overhang.
+ */
+export function roofEdges(room: Room): { eaves: number; rakes: number; ridge: number } {
+  const o = ROOF.overhang;
+  const long = room.rect.width + 2 * o;
+  const slope = (room.rect.depth / 2 + o) * Math.sqrt(1 + ROOF.pitch ** 2);
+  const r2 = (n: number) => Math.round(n * 100) / 100;
+  return { eaves: r2(2 * long), rakes: r2(4 * slope), ridge: r2(long) };
+}
+
+/** Everything a surface's quantities are counted on: area, joint and, for a roof, its edges. */
+export function surfaceMeasure(
+  room: Room,
+  surface: SurfaceId,
+): { area: number; perimeter: number; eaves?: number; rakes?: number; ridge?: number } {
+  const base = { area: surfaceArea(room, surface), perimeter: surfacePerimeter(room, surface) };
+  return surface === "roof" ? { ...base, ...roofEdges(room) } : base;
+}
+
 /** Length of the floor/wall joint a surface runs along, in metres. */
 export function surfacePerimeter(room: Room, surface: SurfaceId): number {
   const r = surface === "shower" && room.shower ? room.shower : room.rect;

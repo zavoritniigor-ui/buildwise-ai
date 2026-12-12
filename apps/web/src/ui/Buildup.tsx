@@ -17,14 +17,23 @@ function QuantityLine({ quantity, measure }: { quantity: Quantity; measure: Meas
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
   const unit = t.units[quantity.unit];
   const result = need(quantity, measure);
+  const per = quantity.per;
   const rate =
-    quantity.per === "area" ? t.perArea : quantity.per === "perimeter" ? t.perMetre : t.perEach;
+    per === "area"
+      ? t.perArea
+      : per === "perimeter"
+        ? t.perMetre
+        : per === "each"
+          ? t.perEach
+          : t.perEdge[per];
   const scope =
-    quantity.per === "area"
+    per === "area"
       ? t.forArea(fmt(measure.area))
-      : quantity.per === "perimeter"
+      : per === "perimeter"
         ? t.forLength(fmt(measure.perimeter))
-        : "";
+        : per === "each"
+          ? ""
+          : t.forEdge[per](fmt(measure[per] ?? 0));
   return (
     <span className="quantity">
       <span className="quantity-rate">
