@@ -1114,3 +1114,30 @@ select:focus-visible {
   height: 6px;
   border-radius: 3px;
 }
+
+/* how the work goes: one folded repair or new build per line */
+.area-procedures .procedure {
+  border-bottom: 1px solid var(--border);
+  padding: 6px 0;
+}
+
+.area-procedures summary {
+  cursor: pointer;
+}
+
+.area-procedures ol {
+  margin: 8px 0;
+  padding-left: 1.4rem;
+}
+
+.area-procedures li {
+  margin-bottom: 0.3rem;
+}
+
+.procedure-kind {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  border: 1px solid var(--border);
+}

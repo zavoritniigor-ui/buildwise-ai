@@ -2,6 +2,8 @@ import { expect, test } from "vitest";
 import { ROOMS } from "./house/model";
 import {
   KNOWLEDGE,
+  findItem,
+  proceduresFor,
   appliesToHouse,
   stillHolds,
   today,
@@ -571,4 +573,15 @@ test("electrical says which receptacles need shutters and arc-fault protection",
   const rule = electrical?.facts.find((fact) => fact.sources.includes("rbq-electrical-changes"));
   expect(rule?.kind).toBe("code");
   expect(rule?.text).toContain("tamper-resistant");
+});
+
+test("each area shows a repair, then a new build, step by step", () => {
+  for (const area of KNOWLEDGE.areas) {
+    const procedures = proceduresFor(area.id);
+    expect(procedures.map((p) => p.kind)).toEqual(["repair", "build"]);
+    for (const procedure of procedures) {
+      expect(procedure.steps.length).toBeGreaterThanOrEqual(3);
+      for (const id of procedure.items) expect(findItem(id), id).toBeDefined();
+    }
+  }
 });

@@ -645,6 +645,46 @@ def load_pairings(data_dir: Path) -> PairingFile:
     return PairingFile.model_validate(read_yaml(data_dir / "pairings.yaml"))
 
 
+type ProcedureKind = Literal["repair", "build"]
+
+
+class Procedure(_Strict):
+    """The order of work for one repair or new build in a part of the house.
+    General workmanship in plain steps, not the code: the area's facts carry who
+    may do it, the permit and the code, with their sources."""
+
+    id: str = Field(pattern=r"^[a-z][a-z0-9-]*$")
+    area: str
+    kind: ProcedureKind
+    title: str
+    steps: list[str] = Field(min_length=3)
+    items: list[str] = []
+    """The materials the work uses (items.yaml)."""
+
+    @model_validator(mode="after")
+    def _distinct_steps(self) -> Self:
+        if len(self.steps) != len(set(self.steps)):
+            raise ValueError(f"procedure {self.id!r} repeats a step")
+        if len(self.items) != len(set(self.items)):
+            raise ValueError(f"procedure {self.id!r} lists an item twice")
+        return self
+
+
+class ProcedureFile(_Strict):
+    procedures: list[Procedure] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _unique(self) -> Self:
+        ids = [p.id for p in self.procedures]
+        if len(ids) != len(set(ids)):
+            raise ValueError("duplicate procedure ids")
+        return self
+
+
+def load_procedures(data_dir: Path) -> ProcedureFile:
+    return ProcedureFile.model_validate(read_yaml(data_dir / "procedures.yaml"))
+
+
 type CheckKind = Literal["ventilation", "lighting", "plumbing"]
 
 

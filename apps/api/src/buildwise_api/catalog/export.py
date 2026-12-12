@@ -495,6 +495,14 @@ def snapshot(data_dir: Path) -> Json:
         for source_id in sub.sources:
             if source_id not in known_sources:
                 raise ValueError(f"substitute {sub.item!r} cites unknown source {source_id!r}")
+    procedures = schema.load_procedures(data_dir)
+    area_ids = {area.id for area in areas.areas}
+    for procedure in procedures.procedures:
+        if procedure.area not in area_ids:
+            raise ValueError(f"procedure {procedure.id!r} names unknown area {procedure.area!r}")
+        for item_id in procedure.items:
+            if item_id not in known_items:
+                raise ValueError(f"procedure {procedure.id!r} names unknown item {item_id!r}")
     for area in areas.areas:
         for fact in area.facts:
             for source_id in fact.sources:
@@ -601,6 +609,17 @@ def snapshot(data_dir: Path) -> Json:
             for s in pairings.substitutes
         ],
         "areas": [_area(a) for a in areas.areas],
+        "procedures": [
+            {
+                "id": p.id,
+                "area": p.area,
+                "kind": p.kind,
+                "title": p.title,
+                "steps": list(p.steps),
+                "items": list(p.items),
+            }
+            for p in procedures.procedures
+        ],
         "requirements": [_requirement(r) for r in requirements.requirements],
         "buildups": [_buildup(b) for b in buildups.buildups],
         "surfaceBuildups": {
@@ -694,6 +713,10 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
         add(_dict(pairing)["text"])
     for sub in _list(snap["substitutes"]):
         add(_dict(sub)["when"])
+    for procedure in _list(snap["procedures"]):
+        add(_dict(procedure)["title"])
+        for step in _list(_dict(procedure)["steps"]):
+            add(step)
     for scenario in _list(snap["scenarios"]):
         add(_dict(scenario)["title"])
         for case in _list(_dict(scenario)["cases"]):

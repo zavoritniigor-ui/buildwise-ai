@@ -44,6 +44,8 @@ import {
   fittingBuildups,
   fittingItems,
   citationUrl,
+  findItem,
+  proceduresFor,
   readOn,
   requirementsFor,
   searchAreas,
@@ -329,6 +331,7 @@ function AreaDetails({
   const facts = area.facts.filter((fact) => appliesToHouse(fact, built) && stillHolds(fact));
   const read = readOn(area.facts.flatMap((fact) => fact.sources));
   const checks = requirementsFor(area.id);
+  const procedures = proceduresFor(area.id);
   const materials = areaMaterials(area);
   const choice = area.materials?.choice;
   const [answered, setAnswered] = useSavedState<number | null>(
@@ -402,6 +405,37 @@ function AreaDetails({
           </details>
         );
       })}
+      {procedures.length > 0 && (
+        <section className="area-procedures">
+          <h2>{t.proceduresTitle}</h2>
+          {procedures.map((procedure) => (
+            <details key={procedure.id} className="procedure">
+              <summary>
+                <span className={`procedure-kind kind-${procedure.kind}`}>
+                  {t.procedureKinds[procedure.kind]}
+                </span>{" "}
+                {d(procedure.title)}
+              </summary>
+              <ol>
+                {procedure.steps.map((step) => (
+                  <li key={step}>{d(step)}</li>
+                ))}
+              </ol>
+              {procedure.items.length > 0 && (
+                <p className="muted small">
+                  {t.procedureMaterials}{" "}
+                  {procedure.items
+                    .map((id) => findItem(id)?.name)
+                    .filter((name): name is string => name !== undefined)
+                    .map((name) => d(name))
+                    .join(", ")}
+                </p>
+              )}
+            </details>
+          ))}
+          <p className="muted small">{t.proceduresNote}</p>
+        </section>
+      )}
       {materials.items.length > 0 && (
         <section className="area-materials">
           <h2>{t.needTitle}</h2>
