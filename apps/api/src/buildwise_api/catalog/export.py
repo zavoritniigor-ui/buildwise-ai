@@ -247,7 +247,17 @@ def _buildup(buildup: schema.Buildup) -> Json:
 def _materials(materials: schema.AreaMaterials) -> Json:
     buildups: list[Json] = [b for b in materials.buildups]
     items: list[Json] = [i for i in materials.items]
-    return {"buildups": buildups, "items": items}
+    out: dict[str, Json] = {"buildups": buildups, "items": items}
+    if materials.choice is not None:
+        answers: list[Json] = []
+        for answer in materials.choice.answers:
+            picked: list[Json] = [b for b in answer.buildups]
+            one: dict[str, Json] = {"label": answer.label, "buildups": picked}
+            if answer.note is not None:
+                one["note"] = answer.note
+            answers.append(one)
+        out["choice"] = {"question": materials.choice.question, "answers": answers}
+    return out
 
 
 def _area(area: schema.Area) -> Json:
@@ -624,6 +634,12 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
     for area in _list(snap["areas"]):
         add(_dict(area)["name"])
         add(_dict(area)["summary"])
+        choice = _dict(_dict(area).get("materials") or {}).get("choice")
+        if choice is not None:
+            add(_dict(choice)["question"])
+            for answer in _list(_dict(choice)["answers"]):
+                add(_dict(answer)["label"])
+                add(_dict(answer).get("note"))
         for fact in _list(_dict(area)["facts"]):
             add(_dict(fact)["text"])
     for requirement in _list(snap["requirements"]):

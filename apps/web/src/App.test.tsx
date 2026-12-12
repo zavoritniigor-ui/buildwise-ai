@@ -348,3 +348,21 @@ test("the attic and the roof add up to one list for the area", () => {
   expect(within(total).getByText(/Loose-fill insulation/)).toBeDefined();
   expect(within(total).getByText(/Asphalt shingles/)).toBeDefined();
 });
+
+test("the bathroom's question narrows the build-ups to the shower", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Bathroom/ }));
+  expect(screen.getByText("Waterproof bathroom floor on wood")).toBeDefined();
+  fireEvent.click(screen.getByRole("radio", { name: "The shower" }));
+  expect(screen.queryByText("Waterproof bathroom floor on wood")).toBeNull();
+  expect(screen.getByText("Curbless shower floor")).toBeDefined();
+});
+
+test("a damp basement is told to fix the water first", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Basement/ }));
+  fireEvent.click(screen.getByRole("radio", { name: "Yes, damp or water" }));
+  expect(screen.getByText(/Find and fix where the water comes from/)).toBeDefined();
+});

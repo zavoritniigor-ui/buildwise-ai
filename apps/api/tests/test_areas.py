@@ -135,3 +135,32 @@ def test_a_verified_fact_names_who_checked_it() -> None:
     fact = {"kind": "who", "text": "t", "sources": ["r"], "status": "human_verified"}
     with pytest.raises(ValidationError, match="verified_by"):
         AreaFile.model_validate(_file(facts=[fact]))
+
+
+def test_an_answer_picks_only_the_areas_own_build_ups() -> None:
+    choice = {
+        "question": "Q?",
+        "answers": [{"label": "A", "buildups": ["x"]}, {"label": "B", "buildups": ["y"]}],
+    }
+    AreaMaterials.model_validate({"buildups": ["x", "y"], "items": ["i"], "choice": choice})
+    with pytest.raises(ValidationError, match="lacks"):
+        AreaMaterials.model_validate({"buildups": ["x"], "items": ["i"], "choice": choice})
+
+
+def test_the_snapshot_carries_each_areas_question() -> None:
+    snap = snapshot(DATA)
+    assert isinstance(snap, dict)
+    areas = snap["areas"]
+    assert isinstance(areas, list)
+    basement = next(a for a in areas if isinstance(a, dict) and a["id"] == "basement")
+    materials = basement["materials"]
+    assert isinstance(materials, dict)
+    choice = materials["choice"]
+    assert isinstance(choice, dict)
+    answers = choice["answers"]
+    assert isinstance(answers, list)
+    damp = answers[1]
+    assert isinstance(damp, dict)
+    assert damp["label"] == "Yes, damp or water"
+    note = damp["note"]
+    assert isinstance(note, str) and "fix where the water comes from" in note

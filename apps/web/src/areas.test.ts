@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { ROOMS } from "./house/model";
-import { KNOWLEDGE, appliesToHouse, areaMaterials, sourceOf } from "./knowledge";
+import { KNOWLEDGE, appliesToHouse, areaMaterials, fittingBuildups, sourceOf } from "./knowledge";
 
 test("the whole house is offered, the bathroom first", () => {
   expect(KNOWLEDGE.areas).toHaveLength(12);
@@ -54,4 +54,24 @@ test("every part of the house, the roof and the yard included, lists something t
   const ids = roof ? areaMaterials(roof).items.map((i) => i.id) : [];
   for (const id of ["loose_fill_insulation", "rafter_vent", "asphalt_shingle"])
     expect(ids).toContain(id);
+});
+
+test("an area's question picks the build-ups that fit the job", () => {
+  const attic = KNOWLEDGE.areas.find((a) => a.id === "attic-roof");
+  const choice = attic?.materials?.choice;
+  if (!attic || !choice) throw new Error("the attic asks what is being redone");
+  const all = areaMaterials(attic).buildups;
+  expect(fittingBuildups(all).map((b) => b.id)).toEqual(["attic-floor-loose-fill", "asphalt-roof"]);
+  const roof = choice.answers.find((a) => a.label === "The roof covering");
+  expect(fittingBuildups(all, roof).map((b) => b.id)).toEqual(["asphalt-roof"]);
+});
+
+test("every answer picks at least one of its area's build-ups", () => {
+  for (const area of KNOWLEDGE.areas) {
+    const offered = area.materials?.buildups ?? [];
+    for (const answer of area.materials?.choice?.answers ?? []) {
+      expect(answer.buildups.length).toBeGreaterThan(0);
+      for (const id of answer.buildups) expect(offered).toContain(id);
+    }
+  }
 });

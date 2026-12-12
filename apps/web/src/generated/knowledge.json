@@ -4610,7 +4610,36 @@
           "bathroom_exhaust_fan",
           "gfci_receptacle",
           "ceiling_light"
-        ]
+        ],
+        "choice": {
+          "question": "Which part of the bathroom are you redoing?",
+          "answers": [
+            {
+              "label": "The floor",
+              "buildups": [
+                "wet-floor-wood",
+                "wet-floor-cement-board",
+                "wet-floor-mapeguard"
+              ]
+            },
+            {
+              "label": "The shower",
+              "buildups": [
+                "curbless-shower-floor",
+                "tiled-wet-wall",
+                "tiled-wall-cement-board",
+                "tiled-wall-mapeguard"
+              ]
+            },
+            {
+              "label": "Walls and ceiling outside the shower",
+              "buildups": [
+                "painted-moisture-wall",
+                "painted-moisture-ceiling"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -4707,7 +4736,27 @@
           "range_hood",
           "gfci_receptacle",
           "ceiling_light"
-        ]
+        ],
+        "choice": {
+          "question": "Which part of the kitchen are you redoing?",
+          "answers": [
+            {
+              "label": "The floor",
+              "buildups": [
+                "tiled-floor-wood",
+                "dry-floor-wood"
+              ]
+            },
+            {
+              "label": "Walls and ceiling",
+              "buildups": [
+                "painted-wall",
+                "painted-moisture-wall",
+                "painted-ceiling"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -4893,7 +4942,29 @@
           "ceiling_light",
           "smoke_co_alarm",
           "baseboard_heater"
-        ]
+        ],
+        "choice": {
+          "question": "Has the basement had water or damp in the last few years?",
+          "answers": [
+            {
+              "label": "No, it stays dry",
+              "buildups": [
+                "basement-wall-foam",
+                "basement-floor-dimpled",
+                "painted-ceiling"
+              ]
+            },
+            {
+              "label": "Yes, damp or water",
+              "buildups": [
+                "basement-wall-foam",
+                "basement-floor-dimpled",
+                "painted-ceiling"
+              ],
+              "note": "Find and fix where the water comes from before you finish the basement: the slope of the ground, the gutters and downspouts, cracks in the wall, the sump pump. A finished wall hides water damage until it is costly to repair."
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -5012,7 +5083,31 @@
           "step_flashing",
           "roofing_nail",
           "roof_vent_flashing"
-        ]
+        ],
+        "choice": {
+          "question": "What are you redoing?",
+          "answers": [
+            {
+              "label": "The attic insulation",
+              "buildups": [
+                "attic-floor-loose-fill"
+              ]
+            },
+            {
+              "label": "The roof covering",
+              "buildups": [
+                "asphalt-roof"
+              ]
+            },
+            {
+              "label": "Both",
+              "buildups": [
+                "attic-floor-loose-fill",
+                "asphalt-roof"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -5248,7 +5343,26 @@
         ],
         "items": [
           "baseboard"
-        ]
+        ],
+        "choice": {
+          "question": "Will this floor get wet, as in a bathroom, an entry or a laundry room?",
+          "answers": [
+            {
+              "label": "Yes, it gets wet",
+              "buildups": [
+                "wet-floor-wood"
+              ],
+              "note": "A wet floor needs a waterproofed build-up; the bathroom planner offers more of them."
+            },
+            {
+              "label": "No, it stays dry",
+              "buildups": [
+                "dry-floor-wood",
+                "tiled-floor-wood"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -10066,6 +10180,7 @@
       "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for.": "Двокомпонентний набір герметизує й утеплює обв'язку за один раз; провітрюй приміщення й одягни захист, якого вимагає інструкція набору.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Вертикальний стояк спирається на хомут біля основи і далі щонайменше через кожні 7,5 м.",
       "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m.": "Унітаз відводиться трубою щонайменше 3 дюйми; горизонтальну трубу кріпіть щонайменше через 1,2 м.",
+      "A wet floor needs a waterproofed build-up; the bathroom planner offers more of them.": "Мокрій підлозі потрібна гідроізоляція; у плануванні ванної таких варіантів більше.",
       "A wet vent carries no more fixture units than its size allows.": "Мокра вентиляція несе не більше приладових одиниць, ніж дозволяє її розмір.",
       "A wet-vented stack serves no more than 2 toilets.": "Стояк із мокрою вентиляцією обслуговує не більше 2 унітазів.",
       "ABS cement": "Клей для ABS",
@@ -10125,6 +10240,7 @@
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеять на ALL-SET, FAST-SET або модифікований клейовий розчин.",
       "Bonded waterproofing at joints and corners": "Приклеювана гідроізоляція на стиках і кутах",
       "Bonds the membrane to the wood.": "Приклеює мембрану до дерев'яної основи.",
+      "Both": "Обидва",
       "Bottom plate, pressure-treated 2x4": "Нижня обв'язка, просочений брус 2x4",
       "Braided supply line": "Гнучка підводка в обплетенні",
       "Buy a little more than the measured length to allow for the corner cuts.": "Купуйте трохи більше за виміряну довжину, щоб вистачило на кутові підрізки.",
@@ -10251,6 +10367,7 @@
       "Fiber-reinforced water-resistant gypsum backerboard": "Армована волокном вологостійка гіпсова плита",
       "Fibre cement siding": "Фіброцементний сайдинг",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заповни кожен отвір цвяхами, які вказав виробник опори; шурупи для терас їх не замінюють.",
+      "Find and fix where the water comes from before you finish the basement: the slope of the ground, the gutters and downspouts, cracks in the wall, the sump pump. A finished wall hides water damage until it is costly to repair.": "Перш ніж оздоблювати підвал, знайдіть і усуньте, звідки йде вода: ухил ґрунту, ринви й водостоки, тріщини в стіні, дренажний насос. Оздоблена стіна ховає пошкодження від води, доки ремонт не стане дорогим.",
       "Fix it into studs or with anchors rated for pulling loads.": "Кріпіть до стійок або дюбелями, розрахованими на навантаження на виривання.",
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Спершу загерметизуйте віконний проріз стрічкою: підвіконня, потім боки, потім верх, щоб вода, яка пройде повз вікно, витікала назовні. Поставте вікно на клини, заповніть зазор піною з малим розширенням зсередини, а зверху накрийте відливом, заведеним під вітрозахисну мембрану. Де інструкція виробника вікна відрізняється, першою йде вона.",
       "Flashing over windows and doors, exterior sealant at the joints": "Відливи над вікнами й дверима, фасадний герметик у стиках",
@@ -10290,6 +10407,7 @@
       "Gypsum wallboard": "Гіпсокартон",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Підвіс не має перетискати, різати чи стирати трубу; ставте його й на кожному повороті.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Дротові з'єднані між собою датчики спрацьовують разом; комбінований датчик виявляє й чадний газ.",
+      "Has the basement had water or damp in the last few years?": "Чи була в підвалі вода або вогкість за останні роки?",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Відлив над вікном під вітрозахисною мембраною, герметик біля лиштви, внутрішнє обрамлення",
       "Heat pumps, furnaces, air exchangers and ductwork.": "Теплові насоси, печі, рекуператори й повітропроводи.",
       "Heating, ventilation and air conditioning": "Опалення, вентиляція і кондиціювання",
@@ -10405,6 +10523,7 @@
       "Natural stone over DITRA on a double-layer wood floor (D-W-S)": "Натуральний камінь на DITRA по двошаровій дерев'яній основі (D-W-S)",
       "Natural stone tile": "Плитка з натурального каменю",
       "Near a sink, a ground-fault receptacle protects against shocks, and also protects the receptacles wired after it.": "Біля мийки розетка з захистом від витоку струму захищає від ураження, а також розетки, підключені після неї.",
+      "No, it stays dry": "Ні, там сухо",
       "No-hub outlets use a mechanical coupling; the threaded outlet uses thread sealant or tape.": "Виходи без розтруба з'єднують механічною муфтою; різьбовий — з герметиком чи стрічкою для різьби.",
       "Non-bearing partition wall": "Ненесуча перегородка",
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Не для основної зовнішньої гідроізоляції, парильних кімнат постійного використання, чутливого до вологи каменю чи гідростатичного тиску.",
@@ -10579,6 +10698,7 @@
       "Takes the standard KERDI-DRAIN grates.": "Підходять стандартні решітки KERDI-DRAIN.",
       "The 488 mm detail needs a thicker subfloor": "Варіант для 488 мм потребує товстішої основи",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Піддони T, TS і TT розраховані на трап KERDI-DRAIN.",
+      "The attic insulation": "Утеплення горища",
       "The drain must be made for the chosen shower base.": "Трап має підходити до вибраної основи душової.",
       "The drain must belong to the waterproofing system used on the shower floor.": "Трап має належати до тієї ж системи гідроізоляції, що й підлога душової.",
       "The drain outlet must match how the waste pipe arrives, below (vertical) or beside (horizontal).": "Вихід трапа має відповідати тому, як підходить труба: знизу (вертикально) чи збоку (горизонтально).",
@@ -10587,6 +10707,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Повітропровід виходить назовні, а не на горище чи в інший закритий простір.",
       "The duct is short enough for its diameter and the fan's pressure.": "Повітропровід досить короткий для свого діаметра й тиску вентилятора.",
       "The fan has a manual switch in the room it serves.": "Вентилятор має ручний вимикач у кімнаті, яку обслуговує.",
+      "The floor": "Підлогу",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пінопластова опора каналу в комплекті виставляє висоту трапа під піддони LT і LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можна клеїти лише на дозволену виробником основу.",
       "The membrane may only be used where the manufacturer allows it.": "Мембрану можна застосовувати лише там, де дозволяє виробник.",
@@ -10601,7 +10722,9 @@
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "Вихід повинен мати зворотний клапан, бути щонайменше на 100 мм над землею і за 1,8 м від повітрозабірників і вентильованих софітів.",
       "The panel may only be used where the manufacturer allows it.": "Плиту можна застосовувати лише там, де дозволяє виробник.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Плита має бути достатньо товстою для способу монтажу. Дозволені способи визначено з товщини кожної плити.",
+      "The roof covering": "Покриття даху",
       "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Настил даху, вкритий самоклейною мембраною там, де утворюються крижані затори, синтетичним підпокрівельним килимом деінде, потім бітумною черепицею. Кількості — на квадратний метр схилу даху, а не підлоги.",
+      "The shower": "Душ",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "Основа душової — піддон KERDI-SHOWER або стяжка.",
       "The shower base must be a KERDI-SHOWER tray.": "Основа душової — піддон KERDI-SHOWER.",
       "The subfloor must be plywood or OSB.": "Основа має бути з фанери або OSB.",
@@ -10661,6 +10784,8 @@
       "Vinyl siding": "Вініловий сайдинг",
       "Wait before the water test": "Очікування перед випробуванням водою",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утеплення стін, повітрозахисний шар, вентильований зазор, облицювання і фартухи.",
+      "Walls and ceiling": "Стіни й стелю",
+      "Walls and ceiling outside the shower": "Стіни й стелю поза душем",
       "Walls, ceilings, flooring, trim and paint.": "Стіни, стелі, підлога, плінтуси й фарбування.",
       "Waste pipe connection": "Підключення до каналізації",
       "Waste pipe size": "Діаметр каналізаційної труби",
@@ -10672,9 +10797,13 @@
       "Waterproofing band": "Гідроізоляційна стрічка",
       "Waterproofing band at the floor and wall joints": "Гідроізоляційна стрічка на стиках підлоги зі стінами",
       "Waterproofing standard": "Стандарт гідроізоляції",
+      "What are you redoing?": "Що саме ви переробляєте?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Замінюючи ручки, звірте відстань між отворами (від центру до центру).",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Де відгалуження 1/2 дюйма відходить від лінії 3/4 дюйма, потрібен перехідний трійник.",
       "Where the material is used": "Де застосовується матеріал",
+      "Which part of the bathroom are you redoing?": "Яку частину ванної ви переробляєте?",
+      "Which part of the kitchen are you redoing?": "Яку частину кухні ви переробляєте?",
+      "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Чи буде ця підлога намокати, як у ванній, передпокої чи пральні?",
       "Window": "Вікно",
       "Window head flashing": "Відлив над вікном",
       "Window installed in a wood-frame wall": "Вікно в дерев'яній каркасній стіні",
@@ -10689,6 +10818,8 @@
       "Wood or metal studs, 400 mm apart": "Дерев'яні чи металеві стійки, крок 400 мм",
       "Wood studs with sheathing": "Дерев'яні стійки з обшивкою",
       "Yes": "Так",
+      "Yes, damp or water": "Так, вогкість або вода",
+      "Yes, it gets wet": "Так, намокатиме",
       "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Цю роботу можна робити самому у власному односімейному будинку; найнятий підрядник має мати ліцензію RBQ."
     },
     "ru": {
@@ -10731,6 +10862,7 @@
       "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for.": "Двухкомпонентный набор герметизирует и утепляет обвязку за один раз; проветривай помещение и надень защиту, которую требует инструкция набора.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Вертикальный стояк опирается на хомут у основания и далее не реже чем через каждые 7,5 м.",
       "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m.": "Унитаз отводится трубой не менее 3 дюймов; горизонтальную трубу крепите не реже чем через 1,2 м.",
+      "A wet floor needs a waterproofed build-up; the bathroom planner offers more of them.": "Мокрому полу нужна гидроизоляция; в планировании ванной таких вариантов больше.",
       "A wet vent carries no more fixture units than its size allows.": "Мокрая вентиляция несёт не больше приборных единиц, чем позволяет её размер.",
       "A wet-vented stack serves no more than 2 toilets.": "Стояк с мокрой вентиляцией обслуживает не больше 2 унитазов.",
       "ABS cement": "Клей для ABS",
@@ -10790,6 +10922,7 @@
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеят на ALL-SET, FAST-SET или модифицированный плиточный клей.",
       "Bonded waterproofing at joints and corners": "Приклеиваемая гидроизоляция на стыках и углах",
       "Bonds the membrane to the wood.": "Приклеивает мембрану к деревянному основанию.",
+      "Both": "Оба",
       "Bottom plate, pressure-treated 2x4": "Нижняя обвязка, пропитанный брус 2x4",
       "Braided supply line": "Гибкая подводка в оплётке",
       "Buy a little more than the measured length to allow for the corner cuts.": "Покупайте немного больше измеренной длины, чтобы хватило на угловые подрезки.",
@@ -10916,6 +11049,7 @@
       "Fiber-reinforced water-resistant gypsum backerboard": "Армированная волокном влагостойкая гипсовая плита",
       "Fibre cement siding": "Фиброцементный сайдинг",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Заполни каждое отверстие гвоздями, которые указал производитель опоры; шурупы для террас их не заменяют.",
+      "Find and fix where the water comes from before you finish the basement: the slope of the ground, the gutters and downspouts, cracks in the wall, the sump pump. A finished wall hides water damage until it is costly to repair.": "Прежде чем отделывать подвал, найдите и устраните, откуда идёт вода: уклон грунта, желоба и водостоки, трещины в стене, дренажный насос. Отделанная стена прячет повреждения от воды, пока ремонт не станет дорогим.",
       "Fix it into studs or with anchors rated for pulling loads.": "Крепите к стойкам или дюбелями, рассчитанными на нагрузку на вырыв.",
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Сначала загерметизируйте оконный проём лентой: подоконник, потом бока, потом верх, чтобы вода, прошедшая мимо окна, вытекала наружу. Поставьте окно на клинья, заполните зазор пеной с малым расширением изнутри, а сверху накройте отливом, заведённым под ветрозащитную мембрану. Где инструкция производителя окна отличается, первой идёт она.",
       "Flashing over windows and doors, exterior sealant at the joints": "Отливы над окнами и дверями, фасадный герметик в стыках",
@@ -10955,6 +11089,7 @@
       "Gypsum wallboard": "Гипсокартон",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Подвес не должен пережимать, резать или истирать трубу; ставьте его и на каждом повороте.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Проводные связанные между собой датчики срабатывают вместе; комбинированный датчик обнаруживает и угарный газ.",
+      "Has the basement had water or damp in the last few years?": "Была ли в подвале вода или сырость за последние годы?",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Отлив над окном под ветрозащитной мембраной, герметик у наличника, внутреннее обрамление",
       "Heat pumps, furnaces, air exchangers and ductwork.": "Тепловые насосы, печи, рекуператоры и воздуховоды.",
       "Heating, ventilation and air conditioning": "Отопление, вентиляция и кондиционирование",
@@ -11070,6 +11205,7 @@
       "Natural stone over DITRA on a double-layer wood floor (D-W-S)": "Натуральный камень на DITRA по двухслойному деревянному основанию (D-W-S)",
       "Natural stone tile": "Плитка из натурального камня",
       "Near a sink, a ground-fault receptacle protects against shocks, and also protects the receptacles wired after it.": "Возле мойки розетка с защитой от утечки тока защищает от поражения, а также розетки, подключённые после неё.",
+      "No, it stays dry": "Нет, там сухо",
       "No-hub outlets use a mechanical coupling; the threaded outlet uses thread sealant or tape.": "Выходы без раструба соединяют механической муфтой; резьбовой — с герметиком или лентой для резьбы.",
       "Non-bearing partition wall": "Ненесущая перегородка",
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Не для основной наружной гидроизоляции, парилок постоянного использования, чувствительного к влаге камня или гидростатического давления.",
@@ -11244,6 +11380,7 @@
       "Takes the standard KERDI-DRAIN grates.": "Подходят стандартные решётки KERDI-DRAIN.",
       "The 488 mm detail needs a thicker subfloor": "Вариант для 488 мм требует более толстого основания",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Поддоны T, TS и TT рассчитаны на трап KERDI-DRAIN.",
+      "The attic insulation": "Утепление чердака",
       "The drain must be made for the chosen shower base.": "Трап должен подходить к выбранному основанию душевой.",
       "The drain must belong to the waterproofing system used on the shower floor.": "Трап должен относиться к той же системе гидроизоляции, что и пол душевой.",
       "The drain outlet must match how the waste pipe arrives, below (vertical) or beside (horizontal).": "Выход трапа должен соответствовать тому, как подходит труба: снизу (вертикально) или сбоку (горизонтально).",
@@ -11252,6 +11389,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Воздуховод выходит наружу, а не на чердак или в другое закрытое пространство.",
       "The duct is short enough for its diameter and the fan's pressure.": "Воздуховод достаточно короткий для своего диаметра и давления вентилятора.",
       "The fan has a manual switch in the room it serves.": "У вентилятора есть ручной выключатель в комнате, которую он обслуживает.",
+      "The floor": "Пол",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пенопластовая опора канала в комплекте выставляет высоту трапа под поддоны LT и LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можно клеить только на допустимое производителем основание.",
       "The membrane may only be used where the manufacturer allows it.": "Мембрану можно применять только там, где разрешает производитель.",
@@ -11266,7 +11404,9 @@
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "Выход должен иметь обратный клапан, быть не ниже 100 мм над землёй и в 1,8 м от воздухозаборников и вентилируемых софитов.",
       "The panel may only be used where the manufacturer allows it.": "Плиту можно применять только там, где разрешает производитель.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Плита должна быть достаточно толстой для способа монтажа. Допустимые способы определены по толщине каждой плиты.",
+      "The roof covering": "Кровельное покрытие",
       "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Настил крыши, покрытый самоклеящейся мембраной там, где образуются ледяные заторы, синтетическим подкровельным ковром в остальных местах, затем битумной черепицей. Количества — на квадратный метр ската крыши, а не пола.",
+      "The shower": "Душ",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "Основание душевой — поддон KERDI-SHOWER или стяжка.",
       "The shower base must be a KERDI-SHOWER tray.": "Основание душевой — поддон KERDI-SHOWER.",
       "The subfloor must be plywood or OSB.": "Основание должно быть из фанеры или OSB.",
@@ -11326,6 +11466,8 @@
       "Vinyl siding": "Виниловый сайдинг",
       "Wait before the water test": "Ожидание перед испытанием водой",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утепление стен, ветрозащита, вентилируемый зазор, облицовка и фартуки.",
+      "Walls and ceiling": "Стены и потолок",
+      "Walls and ceiling outside the shower": "Стены и потолок вне душа",
       "Walls, ceilings, flooring, trim and paint.": "Стены, потолки, пол, плинтусы и покраска.",
       "Waste pipe connection": "Подключение к канализации",
       "Waste pipe size": "Диаметр канализационной трубы",
@@ -11337,9 +11479,13 @@
       "Waterproofing band": "Гидроизоляционная лента",
       "Waterproofing band at the floor and wall joints": "Гидроизоляционная лента на стыках пола со стенами",
       "Waterproofing standard": "Стандарт гидроизоляции",
+      "What are you redoing?": "Что именно вы переделываете?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Заменяя ручки, сверьте расстояние между отверстиями (от центра до центра).",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Где ответвление 1/2 дюйма отходит от линии 3/4 дюйма, нужен переходной тройник.",
       "Where the material is used": "Где применяется материал",
+      "Which part of the bathroom are you redoing?": "Какую часть ванной вы переделываете?",
+      "Which part of the kitchen are you redoing?": "Какую часть кухни вы переделываете?",
+      "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Будет ли этот пол намокать, как в ванной, прихожей или прачечной?",
       "Window": "Окно",
       "Window head flashing": "Отлив над окном",
       "Window installed in a wood-frame wall": "Окно в деревянной каркасной стене",
@@ -11354,6 +11500,8 @@
       "Wood or metal studs, 400 mm apart": "Деревянные или металлические стойки, шаг 400 мм",
       "Wood studs with sheathing": "Деревянные стойки с обшивкой",
       "Yes": "Да",
+      "Yes, damp or water": "Да, сырость или вода",
+      "Yes, it gets wet": "Да, будет намокать",
       "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Эту работу можно делать самому в собственном односемейном доме; нанятый подрядчик должен иметь лицензию RBQ."
     },
     "fr": {
@@ -11396,6 +11544,7 @@
       "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for.": "Une trousse à deux composants scelle et isole les solives de rive d'un coup; aérez et portez la protection que demande le mode d'emploi.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Une colonne verticale repose sur un collier à sa base, puis au moins aux 7,5 m.",
       "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m.": "Une toilette se draine par un tuyau d'au moins 3 po; supportez les parcours horizontaux aux 1,2 m.",
+      "A wet floor needs a waterproofed build-up; the bathroom planner offers more of them.": "Un plancher mouillé demande une imperméabilisation; le planificateur de salle de bain en propose davantage.",
       "A wet vent carries no more fixture units than its size allows.": "Un évent humide ne reçoit pas plus d'unités d'appareil que sa taille le permet.",
       "A wet-vented stack serves no more than 2 toilets.": "Une colonne à ventilation humide dessert au plus 2 toilettes.",
       "ABS cement": "Colle ABS",
@@ -11455,6 +11604,7 @@
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Coller la membrane avec ALL-SET, FAST-SET ou un mortier-colle modifié.",
       "Bonded waterproofing at joints and corners": "Imperméabilisation collée aux joints et aux coins",
       "Bonds the membrane to the wood.": "Colle la membrane au support en bois.",
+      "Both": "Les deux",
       "Bottom plate, pressure-treated 2x4": "Lisse basse, 2x4 traité sous pression",
       "Braided supply line": "Conduit d'alimentation tressé",
       "Buy a little more than the measured length to allow for the corner cuts.": "Achetez un peu plus que la longueur mesurée pour les coupes d'angle.",
@@ -11581,6 +11731,7 @@
       "Fiber-reinforced water-resistant gypsum backerboard": "Panneau de gypse hydrofuge renforcé de fibres",
       "Fibre cement siding": "Revêtement de fibrociment",
       "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute.": "Remplissez chaque trou avec les clous que précise le fabricant de l'étrier; les vis à terrasse ne les remplacent pas.",
+      "Find and fix where the water comes from before you finish the basement: the slope of the ground, the gutters and downspouts, cracks in the wall, the sump pump. A finished wall hides water damage until it is costly to repair.": "Trouvez et réglez la source de l'eau avant de finir le sous-sol : la pente du terrain, les gouttières et descentes pluviales, les fissures du mur, la pompe de puisard. Un mur fini cache les dégâts d'eau jusqu'à ce qu'ils coûtent cher à réparer.",
       "Fix it into studs or with anchors rated for pulling loads.": "Fixez-le dans les montants ou avec des ancrages adaptés à l'arrachement.",
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Posez d'abord la membrane autour de l'ouverture brute, l'appui, puis les côtés, puis le haut, pour que l'eau qui passe la fenêtre s'écoule vers l'extérieur. Posez la fenêtre sur des cales, remplissez le jeu de mousse à faible expansion par l'intérieur et couvrez le haut d'un solin glissé sous la membrane pare-air. Les instructions du fabricant de la fenêtre priment là où elles diffèrent.",
       "Flashing over windows and doors, exterior sealant at the joints": "Solins au-dessus des fenêtres et des portes, scellant extérieur aux joints",
@@ -11620,6 +11771,7 @@
       "Gypsum wallboard": "Panneau de gypse",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Le support ne doit pas comprimer, couper ni user le tuyau; ajoutez-en un à chaque changement de direction.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Des avertisseurs raccordés et reliés entre eux sonnent ensemble; un appareil combiné détecte aussi le monoxyde de carbone.",
+      "Has the basement had water or damp in the last few years?": "Le sous-sol a-t-il eu de l'eau ou de l'humidité ces dernières années?",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Solin de tête sous la membrane pare-air, scellant aux moulures, chambranle intérieur",
       "Heat pumps, furnaces, air exchangers and ductwork.": "Thermopompes, fournaises, échangeurs d'air et conduits.",
       "Heating, ventilation and air conditioning": "Chauffage, ventilation et climatisation",
@@ -11735,6 +11887,7 @@
       "Natural stone over DITRA on a double-layer wood floor (D-W-S)": "Pierre naturelle sur DITRA sur plancher de bois à double couche (D-W-S)",
       "Natural stone tile": "Carreau de pierre naturelle",
       "Near a sink, a ground-fault receptacle protects against shocks, and also protects the receptacles wired after it.": "Près d'un évier, une prise à disjoncteur de fuite à la terre protège contre les chocs, ainsi que les prises raccordées après elle.",
+      "No, it stays dry": "Non, il reste sec",
       "No-hub outlets use a mechanical coupling; the threaded outlet uses thread sealant or tape.": "Les sorties sans emboîtement se raccordent avec un raccord mécanique; la sortie filetée avec de la pâte ou du ruban d'étanchéité.",
       "Non-bearing partition wall": "Cloison non porteuse",
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Ne convient pas à l'imperméabilisation extérieure principale, aux hammams à usage continu, à la pierre sensible à l'humidité ni à la pression hydrostatique.",
@@ -11909,6 +12062,7 @@
       "Takes the standard KERDI-DRAIN grates.": "Accepte les grilles KERDI-DRAIN standard.",
       "The 488 mm detail needs a thicker subfloor": "Le détail à 488 mm exige un sous-plancher plus épais",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Les receveurs T, TS et TT sont conçus pour le KERDI-DRAIN.",
+      "The attic insulation": "L'isolation du grenier",
       "The drain must be made for the chosen shower base.": "Le drain doit convenir à la base de douche choisie.",
       "The drain must belong to the waterproofing system used on the shower floor.": "Le drain doit faire partie du système d'étanchéité utilisé au plancher de la douche.",
       "The drain outlet must match how the waste pipe arrives, below (vertical) or beside (horizontal).": "La sortie du drain doit correspondre à l'arrivée du tuyau : par-dessous (verticale) ou de côté (horizontale).",
@@ -11917,6 +12071,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Le conduit débouche à l'extérieur, pas dans l'entretoit ni un autre espace fermé.",
       "The duct is short enough for its diameter and the fan's pressure.": "Le conduit est assez court pour son diamètre et la pression du ventilateur.",
       "The fan has a manual switch in the room it serves.": "Le ventilateur a un interrupteur manuel dans la pièce qu'il dessert.",
+      "The floor": "Le plancher",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Le support de canal en mousse inclus règle la hauteur du drain pour les receveurs LT et LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "La membrane ne peut être collée que sur un support admis par le fabricant.",
       "The membrane may only be used where the manufacturer allows it.": "La membrane ne peut être utilisée qu'aux endroits admis par le fabricant.",
@@ -11931,7 +12086,9 @@
       "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.": "La sortie doit avoir un clapet antiretour, être à au moins 100 mm du sol et à 1,8 m des prises d’air et des soffites ventilés.",
       "The panel may only be used where the manufacturer allows it.": "Le panneau ne peut être utilisé qu'aux endroits admis par le fabricant.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Le panneau doit être assez épais pour son mode de pose. Les modes admis sont déduits de l'épaisseur de chaque panneau.",
+      "The roof covering": "Le revêtement du toit",
       "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Le platelage couvert d'une membrane autocollante là où se forment les barrages de glace, d'une sous-couche synthétique ailleurs, puis de bardeaux d'asphalte. Les quantités sont par mètre carré de versant, pas de plancher.",
+      "The shower": "La douche",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "La base de douche doit être un receveur KERDI-SHOWER ou un lit de mortier.",
       "The shower base must be a KERDI-SHOWER tray.": "La base de douche doit être un receveur KERDI-SHOWER.",
       "The subfloor must be plywood or OSB.": "Le sous-plancher doit être en contreplaqué ou en OSB.",
@@ -11991,6 +12148,8 @@
       "Vinyl siding": "Revêtement de vinyle",
       "Wait before the water test": "Délai avant l'essai d'étanchéité",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Isolation des murs, pare-air, lame d'air, revêtement et solins.",
+      "Walls and ceiling": "Les murs et le plafond",
+      "Walls and ceiling outside the shower": "Les murs et le plafond hors de la douche",
       "Walls, ceilings, flooring, trim and paint.": "Murs, plafonds, revêtements de sol, moulures et peinture.",
       "Waste pipe connection": "Raccord à l'évacuation",
       "Waste pipe size": "Diamètre du tuyau d'évacuation",
@@ -12002,9 +12161,13 @@
       "Waterproofing band": "Bande d'imperméabilisation",
       "Waterproofing band at the floor and wall joints": "Bande d'imperméabilisation aux jonctions plancher/mur",
       "Waterproofing standard": "Norme d'imperméabilisation",
+      "What are you redoing?": "Que refaites-vous?",
       "When replacing pulls, match the hole spacing, centre to centre.": "Pour remplacer une poignée, respectez l'entraxe des trous.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Là où une dérivation de 1/2 po quitte une ligne de 3/4 po, prenez un té de réduction.",
       "Where the material is used": "Où le matériau est utilisé",
+      "Which part of the bathroom are you redoing?": "Quelle partie de la salle de bain refaites-vous?",
+      "Which part of the kitchen are you redoing?": "Quelle partie de la cuisine refaites-vous?",
+      "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Ce plancher sera-t-il mouillé, comme dans une salle de bain, une entrée ou une buanderie?",
       "Window": "Fenêtre",
       "Window head flashing": "Solin de tête de fenêtre",
       "Window installed in a wood-frame wall": "Fenêtre posée dans un mur à ossature de bois",
@@ -12019,6 +12182,8 @@
       "Wood or metal studs, 400 mm apart": "Montants de bois ou de métal aux 400 mm",
       "Wood studs with sheathing": "Montants de bois avec revêtement intermédiaire",
       "Yes": "Oui",
+      "Yes, damp or water": "Oui, de l'humidité ou de l'eau",
+      "Yes, it gets wet": "Oui, il sera mouillé",
       "You may do this work yourself on your own single-family house; a contractor you hire needs an RBQ licence.": "Vous pouvez faire ces travaux vous-même dans votre propre maison unifamiliale; l'entrepreneur que vous engagez doit détenir une licence de la RBQ."
     }
   }

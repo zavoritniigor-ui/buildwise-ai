@@ -167,6 +167,16 @@ areas:
         - bathroom_exhaust_fan
         - gfci_receptacle
         - ceiling_light
+      choice:
+        question: Which part of the bathroom are you redoing?
+        answers:
+          - label: The floor
+            buildups: [wet-floor-wood, wet-floor-cement-board, wet-floor-mapeguard]
+          - label: The shower
+            buildups:
+              [curbless-shower-floor, tiled-wet-wall, tiled-wall-cement-board, tiled-wall-mapeguard]
+          - label: Walls and ceiling outside the shower
+            buildups: [painted-moisture-wall, painted-moisture-ceiling]
     facts:
       - *who-yourself
       - *who-electrical
@@ -195,6 +205,13 @@ areas:
         - range_hood
         - gfci_receptacle
         - ceiling_light
+      choice:
+        question: Which part of the kitchen are you redoing?
+        answers:
+          - label: The floor
+            buildups: [tiled-floor-wood, dry-floor-wood]
+          - label: Walls and ceiling
+            buildups: [painted-wall, painted-moisture-wall, painted-ceiling]
     facts:
       - *who-yourself
       - *who-electrical
@@ -258,6 +275,17 @@ areas:
         - ceiling_light
         - smoke_co_alarm
         - baseboard_heater
+      choice:
+        question: Has the basement had water or damp in the last few years?
+        answers:
+          - label: No, it stays dry
+            buildups: [basement-wall-foam, basement-floor-dimpled, painted-ceiling]
+          - label: Yes, damp or water
+            buildups: [basement-wall-foam, basement-floor-dimpled, painted-ceiling]
+            note: >-
+              Find and fix where the water comes from before you finish the basement: the slope of
+              the ground, the gutters and downspouts, cracks in the wall, the sump pump. A finished
+              wall hides water damage until it is costly to repair.
     facts:
       - *who-yourself
       - *who-electrical
@@ -294,6 +322,15 @@ areas:
         - step_flashing
         - roofing_nail
         - roof_vent_flashing
+      choice:
+        question: What are you redoing?
+        answers:
+          - label: The attic insulation
+            buildups: [attic-floor-loose-fill]
+          - label: The roof covering
+            buildups: [asphalt-roof]
+          - label: Both
+            buildups: [attic-floor-loose-fill, asphalt-roof]
     facts:
       - *who-yourself
       - *permit-exterior
@@ -378,6 +415,15 @@ areas:
         - wet-floor-wood
       items:
         - baseboard
+      choice:
+        question: Will this floor get wet, as in a bathroom, an entry or a laundry room?
+        answers:
+          - label: Yes, it gets wet
+            buildups: [wet-floor-wood]
+            note: >-
+              A wet floor needs a waterproofed build-up; the bathroom planner offers more of them.
+          - label: No, it stays dry
+            buildups: [dry-floor-wood, tiled-floor-wood]
     facts:
       - *who-yourself
       - *permit-interior
