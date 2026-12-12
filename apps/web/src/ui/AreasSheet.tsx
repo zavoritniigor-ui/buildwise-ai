@@ -43,6 +43,7 @@ import {
   requirementsFor,
   searchAreas,
   sourceOf,
+  stillHolds,
 } from "../knowledge";
 
 const KINDS: readonly FactKind[] = ["who", "permit", "code", "hazard", "grant"];
@@ -319,7 +320,7 @@ function AreaDetails({
   const { t, d, language } = useI18n();
   const room = roomOf(area);
   const askAge = area.facts.some((fact) => fact.builtBefore !== undefined);
-  const facts = area.facts.filter((fact) => appliesToHouse(fact, built));
+  const facts = area.facts.filter((fact) => appliesToHouse(fact, built) && stillHolds(fact));
   const read = readOn(area.facts.flatMap((fact) => fact.sources));
   const checks = requirementsFor(area.id);
   const materials = areaMaterials(area);

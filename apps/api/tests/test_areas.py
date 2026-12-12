@@ -205,3 +205,12 @@ def test_the_snapshot_carries_each_areas_question() -> None:
     assert damp["label"] == "Yes, damp or water"
     note = damp["note"]
     assert isinstance(note, str) and "fix where the water comes from" in note
+
+
+def test_a_grant_with_an_end_date_says_so() -> None:
+    """A fact with `until` must name that day in its text, so the reader sees it too."""
+    for area in load_areas(DATA).areas:
+        for fact in area.facts:
+            if fact.until is not None:
+                assert fact.until.strftime("%B") in fact.text, fact.text
+                assert str(fact.until.year) in fact.text, fact.text
