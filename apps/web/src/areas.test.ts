@@ -562,3 +562,10 @@ test("bathroom and plumbing say how hot a shower or tub faucet may run", () => {
   expect(rule?.kind).toBe("code");
   expect(rule?.text).toContain("49 °C");
 });
+
+test("electrical says which receptacles need shutters and arc-fault protection", () => {
+  const electrical = KNOWLEDGE.areas.find((a) => a.id === "electrical");
+  const rule = electrical?.facts.find((fact) => fact.sources.includes("rbq-electrical-changes"));
+  expect(rule?.kind).toBe("code");
+  expect(rule?.text).toContain("tamper-resistant");
+});
