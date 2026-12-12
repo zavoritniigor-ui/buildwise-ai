@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 303. Checked: 0.
+To check: 304. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -300,6 +300,14 @@ Ville de Montréal, <https://montreal.ca/en/how-to/building-or-replacing-terrace
 | Fact | Kept in |
 | --- | --- |
 | Montreal: building, extending, altering or replacing a terrace, balcony, veranda or stoop needs a permit; repairing one usually doesn't, but tell the permit counter before buying materials that differ from the old ones. Each borough sets the distance from the property line, the railing height and the materials. | areas.yaml |
+
+## Rules on the use of drinking water
+
+Ville de Montréal, <https://montreal.ca/articles/reglementation-sur-lusage-de-leau-ce-que-vous-devez-savoir-16578>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal, since January 1, 2018, an air conditioner or refrigeration unit may not be cooled with drinking water unless it has a recirculation loop: a unit that runs city water through once and down the drain is not allowed. | areas.yaml |
 
 ## Add doors and windows or replacing them with models that have different dimensions
 
