@@ -1,6 +1,7 @@
-import { TAX_SOURCE, cartTotals, lineTotal, priceKey, storeOf } from "../cart";
+import { type CartLine, TAX_SOURCE, cartTotals, lineTotal, priceKey, storeOf } from "../cart";
 import { useI18n } from "../i18n";
 import { RETAILERS, storeLinks } from "../storeLinks";
+import { CopyTextButton } from "./CopyListButton";
 import { useCart } from "./CartContext";
 
 const storeName = (id: string) => RETAILERS.find((r) => r.id === id)?.name ?? id;
@@ -14,6 +15,10 @@ export function CartSheet({ onClose }: { onClose: () => void }) {
   const money = (n: number) =>
     n.toLocaleString(language, { style: "currency", currency: "CAD", currencyDisplay: "symbol" });
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
+  const perOf = (line: CartLine) =>
+    line.pack
+      ? `${t.packageKind[line.pack.kind]} ${fmt(line.pack.size)} ${t.units[line.unit]}`
+      : t.units[line.unit];
   const entries = Object.entries(cart.cart);
   const totals = cartTotals(cart.cart, cart.prices, cart.store);
   return (
@@ -49,9 +54,7 @@ export function CartSheet({ onClose }: { onClose: () => void }) {
               const link = storeLinks({ manufacturer: "", name: line.search }).find(
                 (l) => l.retailerId === store,
               );
-              const per = line.pack
-                ? `${t.packageKind[line.pack.kind]} ${fmt(line.pack.size)} ${t.units[line.unit]}`
-                : t.units[line.unit];
+              const per = perOf(line);
               return (
                 <li key={key} className="cart-line">
                   <span className="purchase-name">{name}</span>
@@ -138,6 +141,20 @@ export function CartSheet({ onClose }: { onClose: () => void }) {
               {total.unpriced > 0 && (
                 <p className="muted small">{t.cartUnpriced(total.unpriced)}</p>
               )}
+              <CopyTextButton
+                label={t.cartCopyStore(storeName(total.store))}
+                text={[
+                  storeName(total.store),
+                  ...entries
+                    .filter(([, line]) => storeOf(line, cart.store) === total.store)
+                    .map(([key, line]) => {
+                      const price = cart.prices[priceKey(total.store, key)];
+                      const cost = price === undefined ? "" : `, ${money(lineTotal(line, price))}`;
+                      return `- ${d(line.name)}: ${fmt(line.amount)} × ${perOf(line)}${cost} (${t.cartSearchFor} ${line.search})`;
+                    }),
+                  `${t.cartTotal}: ${money(total.total)}`,
+                ].join("\n")}
+              />
             </section>
           ))}
           <button type="button" className="copy-list" onClick={cart.clear}>

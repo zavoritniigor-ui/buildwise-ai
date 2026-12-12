@@ -147,6 +147,8 @@ const en = {
   cartNote:
     "Open each line in the store, type the price it shows, and the cart adds it up with Quebec's taxes. The store's own page has the real price and stock; you order and pay on its site or at its counter. Prices you type are kept for next time.",
   cartTaxSource: "Tax rates: Revenu Québec",
+  cartCopyStore: (store: string) => `Copy the list for ${store}`,
+  cartSearchFor: "search:",
   legendTitle: "Colours in the pipe view",
   systems: {
     cold: "Cold water",
@@ -413,6 +415,8 @@ const uk: Messages = {
   cartNote:
     "Відкрийте кожен рядок у магазині, впишіть ціну, яку він показує, і кошик додасть усе разом із податками Квебеку. Справжня ціна й наявність на сторінці магазину; замовлення й оплата на його сайті або на касі. Вписані ціни зберігаються до наступного разу.",
   cartTaxSource: "Ставки податків: Revenu Québec",
+  cartCopyStore: (store) => `Скопіювати список для ${store}`,
+  cartSearchFor: "шукати:",
   legendTitle: "Кольори в режимі труб",
   systems: {
     cold: "Холодна вода",
@@ -687,6 +691,8 @@ const ru: Messages = {
   cartNote:
     "Откройте каждую строку в магазине, впишите цену, которую он показывает, и корзина сложит всё вместе с налогами Квебека. Настоящая цена и наличие на странице магазина; заказ и оплата на его сайте или на кассе. Вписанные цены сохраняются до следующего раза.",
   cartTaxSource: "Ставки налогов: Revenu Québec",
+  cartCopyStore: (store) => `Скопировать список для ${store}`,
+  cartSearchFor: "искать:",
   legendTitle: "Цвета в режиме труб",
   systems: {
     cold: "Холодная вода",
@@ -972,6 +978,8 @@ const fr: Messages = {
   cartNote:
     "Ouvrez chaque ligne dans le magasin, inscrivez le prix affiché, et le panier fait le total avec les taxes du Québec. Le vrai prix et le stock sont sur la page du magasin; vous commandez et payez sur son site ou à son comptoir. Les prix inscrits sont gardés pour la prochaine fois.",
   cartTaxSource: "Taux des taxes : Revenu Québec",
+  cartCopyStore: (store) => `Copier la liste pour ${store}`,
+  cartSearchFor: "rechercher :",
   legendTitle: "Couleurs de la vue tuyauterie",
   systems: {
     cold: "Eau froide",
