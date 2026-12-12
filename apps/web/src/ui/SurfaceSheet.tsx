@@ -20,6 +20,7 @@ export function SurfaceSheet({
   onChoose,
   picks,
   onPick,
+  listFirst = false,
   onClose,
 }: {
   room: RoomId;
@@ -29,10 +30,12 @@ export function SurfaceSheet({
   onChoose: (buildup: string) => void;
   picks: ProductPicks;
   onPick: (slot: string, product: string) => void;
+  /** open on the shopping list, for a tradesperson who knows the job */
+  listFirst?: boolean;
   onClose: () => void;
 }) {
   const { t, d, language } = useI18n();
-  const [shopping, setShopping] = useState(false);
+  const [shopping, setShopping] = useState(listFirst);
   const options = buildupsForSurface(room, surface);
   const base = buildupForSurface(room, surface, chosen);
   const buildup = base && applyProducts(base, picks);

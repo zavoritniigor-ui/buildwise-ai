@@ -14,6 +14,9 @@ import { CartButton, CartProvider } from "./ui/CartContext";
 import { ItemSheet, type Selection } from "./ui/ItemSheet";
 import { SurfaceSheet } from "./ui/SurfaceSheet";
 import { SystemsLegend } from "./ui/SystemsLegend";
+import { ModeChooser } from "./ui/ModeChooser";
+import { GuideSheet } from "./ui/GuideSheet";
+import { MODES, MODE_KEY, type Mode, isMode } from "./mode";
 import { findItem } from "./knowledge";
 
 const HouseScene = lazy(() => import("./house/HouseScene"));
@@ -48,8 +51,13 @@ function House() {
   const [carting, setCarting] = useState(false);
   /** the "What are we renovating?" panel is open */
   const [exploring, setExploring] = useState(false);
+  /** the beginner's step-by-step guide is open */
+  const [guiding, setGuiding] = useState(false);
   /** another panel covers the room's sheets */
-  const covered = calculating || exploring || carting;
+  const covered = calculating || exploring || carting || guiding;
+  /** tradesperson or beginner, chosen on the first visit; null until then */
+  const [mode, setMode] = useSavedState<Mode | null>(MODE_KEY, null, isMode);
+  const pro = mode === "pro";
   /** the product picked per slot, shared by every surface and list */
   const [picks, setPicks] = useSavedState<Record<string, string>>(
     "buildwise:planner:picks",
@@ -124,6 +132,21 @@ function House() {
           <span>{t.tagline}</span>
         </div>
         <div className="topbar-actions">
+          {mode === "beginner" && (
+            <button
+              type="button"
+              className="calc-button"
+              aria-expanded={guiding}
+              onClick={() => {
+                setGuiding((open) => !open);
+                setExploring(false);
+                setCalculating(false);
+                setCarting(false);
+              }}
+            >
+              {t.guideButton}
+            </button>
+          )}
           <button
             type="button"
             className="calc-button"
@@ -132,6 +155,7 @@ function House() {
               setExploring((open) => !open);
               setCalculating(false);
               setCarting(false);
+              setGuiding(false);
             }}
           >
             {t.areasButton}
@@ -144,6 +168,7 @@ function House() {
               setCalculating((open) => !open);
               setExploring(false);
               setCarting(false);
+              setGuiding(false);
             }}
           >
             {t.calculator}
@@ -154,8 +179,28 @@ function House() {
               setCarting((open) => !open);
               setExploring(false);
               setCalculating(false);
+              setGuiding(false);
             }}
           />
+          {mode && (
+            <label className="language">
+              <span className="visually-hidden">{t.modeLabel}</span>
+              <select
+                aria-label={t.modeLabel}
+                value={mode}
+                onChange={(e) => {
+                  setMode(e.target.value as Mode);
+                  setGuiding(false);
+                }}
+              >
+                {MODES.map((m) => (
+                  <option key={m} value={m}>
+                    {t.modes[m]}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           <label className="language">
             <span className="visually-hidden">{t.language}</span>
             <select value={language} onChange={(e) => setLanguage(e.target.value as Language)}>
@@ -215,7 +260,7 @@ function House() {
         </div>
       )}
 
-      {!leaf && (
+      {!leaf && !pro && (
         <p className="hint" role="status">
           {room ? t.chooseSurface : has3D && !floor3D ? t.tapRoom : t.chooseRoom}
         </p>
@@ -296,6 +341,7 @@ function House() {
           onChoose={(id) => setChoices((c) => ({ ...c, [`${room}.${surface}`]: id }))}
           picks={picks}
           onPick={pick}
+          listFirst={pro}
           onClose={() => selectSurface(null)}
         />
       )}
@@ -319,6 +365,25 @@ function House() {
       )}
 
       {carting && <CartSheet onClose={() => setCarting(false)} />}
+
+      {guiding && (
+        <GuideSheet
+          choices={choices}
+          onChoose={(id, buildup) => setChoices((c) => ({ ...c, [`${id}.floor`]: buildup }))}
+          picks={picks}
+          onPick={pick}
+          onClose={() => setGuiding(false)}
+        />
+      )}
+
+      {mode === null && (
+        <ModeChooser
+          onChoose={(next) => {
+            setMode(next);
+            setGuiding(next === "beginner");
+          }}
+        />
+      )}
     </div>
   );
 }

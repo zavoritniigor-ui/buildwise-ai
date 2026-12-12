@@ -30,12 +30,16 @@ afterEach(() => {
   localStorage.clear();
 });
 
-const renderApp = (language: Language = "en") =>
-  render(
+/** Renders the app for someone who has already chosen the beginner mode, the
+ * mode that keeps every hint and step on screen. */
+const renderApp = (language: Language = "en") => {
+  localStorage.setItem("buildwise:mode", JSON.stringify("beginner"));
+  return render(
     <I18nProvider language={language}>
       <App />
     </I18nProvider>,
   );
+};
 
 /** Taps a room on the plan the house opens on, which opens the room in 3D. */
 const tapRoom = (name: string) =>
@@ -865,4 +869,54 @@ test("the whole storey can be seen in 3D and back on the plan", async () => {
   expect(screen.getByRole("status").textContent).toBe("Choose a room");
   fireEvent.click(screen.getByRole("button", { name: "Plan" }));
   expect(screen.getByText("Bathroom", { selector: "title" })).toBeDefined();
+});
+
+test("the first visit asks how the app will be used", () => {
+  localStorage.clear();
+  render(
+    <I18nProvider language="en">
+      <App />
+    </I18nProvider>,
+  );
+  const chooser = screen.getByRole("dialog", { name: "How will you use BuildWise?" });
+  fireEvent.click(within(chooser).getByRole("button", { name: /I'm a tradesperson/ }));
+  expect(screen.queryByRole("dialog", { name: "How will you use BuildWise?" })).toBeNull();
+  expect(localStorage.getItem("buildwise:mode")).toBe('"pro"');
+  expect((screen.getByRole("combobox", { name: "Mode" }) as HTMLSelectElement).value).toBe("pro");
+});
+
+test("a tradesperson goes from the surface straight to the list", async () => {
+  localStorage.setItem("buildwise:mode", JSON.stringify("pro"));
+  render(
+    <I18nProvider language="en">
+      <App />
+    </I18nProvider>,
+  );
+  await openBathroom();
+  expect(screen.queryByRole("status")).toBeNull();
+  fireEvent.click(screen.getByRole("button", { name: "Floor" }));
+  expect(screen.getByRole("button", { name: "Hide list" })).toBeDefined();
+  expect(screen.getByRole("region", { name: "Shopping list", hidden: true })).toBeDefined();
+});
+
+test("a beginner is walked from the floor to what to buy", () => {
+  localStorage.clear();
+  render(
+    <I18nProvider language="en">
+      <App />
+    </I18nProvider>,
+  );
+  fireEvent.click(screen.getByRole("button", { name: /I'm planning my first renovation/ }));
+  const guide = screen.getByRole("complementary", { name: "Your renovation, step by step" });
+  expect(within(guide).getByText("Step 1 of 5")).toBeDefined();
+  fireEvent.click(within(guide).getByRole("button", { name: /^Floor/ }));
+  fireEvent.click(within(guide).getByRole("button", { name: /^Living room/ }));
+  expect(within(guide).getByText("Step 3 of 5")).toBeDefined();
+  fireEvent.click(within(guide).getByRole("button", { name: "Next" }));
+  const area = within(guide).getByRole("spinbutton", { name: "Floor area, m²" });
+  expect(Number((area as HTMLInputElement).value)).toBeGreaterThan(0);
+  fireEvent.change(area, { target: { value: "20" } });
+  fireEvent.click(within(guide).getByRole("button", { name: "Next" }));
+  expect(within(guide).getByText("Step 5 of 5")).toBeDefined();
+  expect(within(guide).getByRole("region", { name: "Shopping list", hidden: true })).toBeDefined();
 });
