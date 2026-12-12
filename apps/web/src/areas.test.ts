@@ -382,3 +382,13 @@ test("every part of the house says how to check a contractor's licence", () => {
     ).toEqual(["who"]);
   }
 });
+
+test("every part of the house says what to put in a renovation contract", () => {
+  for (const area of KNOWLEDGE.areas) {
+    const contract = area.facts.filter((fact) => fact.sources.includes("rbq-renovation-contract"));
+    expect(
+      contract.map((fact) => fact.kind),
+      area.id,
+    ).toEqual(["who"]);
+  }
+});

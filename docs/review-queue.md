@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 299. Checked: 0.
+To check: 300. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -426,6 +426,14 @@ Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/domaines-dinterventi
 | Fact | Kept in |
 | --- | --- |
 | Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I. | areas.yaml |
+
+## Signing a renovation contract
+
+Régie du bâtiment du Québec, <https://www.rbq.gouv.qc.ca/en/vous-etes/citoyen/travaux-de-renovation/signing-a-renovation-contract/>
+
+| Fact | Kept in |
+| --- | --- |
+| Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit. | areas.yaml |
 
 ## Prolongation de la période transitoire en bâtiment et en électricité
 
