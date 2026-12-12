@@ -422,3 +422,13 @@ test("every area says a street container needs a permit in Montreal", () => {
     ).toEqual(["permit"]);
   }
 });
+
+test("every area says where renovation debris goes", () => {
+  for (const area of KNOWLEDGE.areas) {
+    const debris = area.facts.filter((fact) => fact.kind === "waste");
+    expect(
+      debris.map((fact) => fact.sources),
+      area.id,
+    ).toEqual([["mtl-ecocentre"]]);
+  }
+});

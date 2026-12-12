@@ -453,7 +453,7 @@ class Reference(_Strict):
     retrieved_on: date
 
 
-type FactKind = Literal["who", "permit", "code", "hazard", "grant"]
+type FactKind = Literal["who", "permit", "code", "hazard", "waste", "grant"]
 
 
 class AreaFact(_Strict):

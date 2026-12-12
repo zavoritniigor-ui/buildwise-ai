@@ -209,7 +209,7 @@ export interface ItemProduct {
   };
 }
 
-export type FactKind = "who" | "permit" | "code" | "hazard" | "grant";
+export type FactKind = "who" | "permit" | "code" | "hazard" | "waste" | "grant";
 
 /** Something to know before renovating an area, with the pages it rests on. */
 export interface AreaFact {

@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 305. Checked: 0.
+To check: 306. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -218,6 +218,14 @@ Ville de Montréal, <https://montreal.ca/en/articles/backflow-stop-valve-key-to-
 | Fact | Kept in |
 | --- | --- |
 | Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them. | areas.yaml |
+
+## Dropping off items at an ecocentre
+
+Ville de Montréal, <https://montreal.ca/deposer-des-objets-lecocentre>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal, residents can leave renovation debris such as wood, drywall, ceramic, metal and asphalt shingles at an ecocentre: up to 12 m³ a year is free, then $31 for each extra m³, and every visit counts as at least 1 m³. Bring photo ID and a proof of address. Ecocentres refuse asbestos, which goes to a technical landfill. | areas.yaml |
 
 ## Install a fence or plant a hedge
 

@@ -741,3 +741,11 @@ test("a damp basement is told to fix the water first", () => {
   fireEvent.click(screen.getByRole("radio", { name: "Yes, damp or water" }));
   expect(screen.getByText(/Find and fix where the water comes from/)).toBeDefined();
 });
+
+test("an area shows where its debris goes", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Bathroom/ }));
+  const debris = screen.getByRole("heading", { name: "Debris and waste" });
+  expect(debris.closest("details")?.textContent).toContain("12 m³");
+});

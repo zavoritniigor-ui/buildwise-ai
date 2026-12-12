@@ -215,6 +215,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/en/articles/what-to-do-during-and-after-renovations
     retrieved_on: 2026-12-11
+  - id: mtl-ecocentre
+    title: Dropping off items at an ecocentre
+    publisher: Ville de Montréal
+    url: https://montreal.ca/deposer-des-objets-lecocentre
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -247,6 +252,11 @@ shared:
     kind: permit
     text: "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there."
     sources: [mtl-renovation-steps]
+    status: ai_extracted
+  - &debris-ecocentre
+    kind: waste
+    text: "In Montreal, residents can leave renovation debris such as wood, drywall, ceramic, metal and asphalt shingles at an ecocentre: up to 12 m³ a year is free, then $31 for each extra m³, and every visit counts as at least 1 m³. Bring photo ID and a proof of address. Ecocentres refuse asbestos, which goes to a technical landfill."
+    sources: [mtl-ecocentre]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -392,6 +402,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: kitchen
     name: Kitchen
@@ -457,6 +468,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: living-bedroom
     name: Living rooms and bedrooms
@@ -500,6 +512,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: basement
     name: Basement
@@ -564,6 +577,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: attic-roof
     name: Attic and roof
@@ -633,6 +647,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: exterior-walls
     name: Exterior walls and cladding
@@ -693,6 +708,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: windows-doors
     name: Windows and doors
@@ -758,6 +774,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: floors
     name: Floors
@@ -791,6 +808,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: electrical
     name: Electrical
@@ -817,6 +835,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
       - kind: grant
         text: "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger."
         sources: [qc-ev-home-charger, qc-ev-charger-when, qc-ev-charger-install]
@@ -877,6 +896,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: heating-ventilation
     name: Heating, ventilation and air conditioning
@@ -941,6 +961,7 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
 
   - id: porches-yard
     name: Porches, steps and yard
@@ -1001,3 +1022,4 @@ areas:
       - *check-licence
       - *written-contract
       - *permit-street
+      - *debris-ecocentre
