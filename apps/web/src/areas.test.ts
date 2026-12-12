@@ -219,3 +219,13 @@ test("the kitchen backsplash takes tile, adhesive, grout and spacers, and no bui
     "tile",
   ]);
 });
+
+test("the yard warns to have buried lines located before digging", () => {
+  const yard = KNOWLEDGE.areas.find((area) => area.id === "porches-yard");
+  const dig = yard?.facts.find((fact) => fact.text.startsWith("Before you dig"));
+  expect(dig?.kind).toBe("hazard");
+  expect(dig?.sources.map((id) => sourceOf(id).url)).toEqual([
+    "https://hydroquebec.com/safety/power-lines/underground-lines.html",
+    "https://hydroquebec.com/safety/digging-five-myths-debunk.html",
+  ]);
+});

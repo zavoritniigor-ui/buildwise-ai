@@ -4575,6 +4575,18 @@
       "publisher": "Ministère de l'Environnement du Québec",
       "url": "https://www.environnement.gouv.qc.ca/air/halocarbures/faq-en.htm",
       "retrievedOn": "2026-12-11"
+    },
+    "hq-before-you-dig": {
+      "title": "What to do before you dig",
+      "publisher": "Hydro-Québec",
+      "url": "https://hydroquebec.com/safety/power-lines/underground-lines.html",
+      "retrievedOn": "2026-12-11"
+    },
+    "hq-digging-myths": {
+      "title": "Digging: five common myths to debunk",
+      "publisher": "Hydro-Québec",
+      "url": "https://hydroquebec.com/safety/digging-five-myths-debunk.html",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -5938,6 +5950,15 @@
           "sources": [
             "rbq-building-2025",
             "rbq-transition-2026"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "hazard",
+          "text": "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.",
+          "sources": [
+            "hq-before-you-dig",
+            "hq-digging-myths"
           ],
           "status": "ai_extracted"
         }
@@ -10585,6 +10606,7 @@
       "Bathroom vanity": "Тумба для ванної",
       "Bathtub surround": "Стіни навколо ванни",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Перед купівлею виміряйте відстань від готової стіни до центру каналізаційного отвору в підлозі.",
+      "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Перш ніж копати, навіть вручну під опори тераси, стовпи чи посадки, замовте в Info-Excavation розмітку підземних мереж; запит безкоштовний. Мережі можуть лежати близько до поверхні. Копайте лише в межах розміченої ділянки й не ближче 1,5 м від електроопори чи її розтяжки.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеять на ALL-SET, FAST-SET або модифікований клейовий розчин.",
@@ -11301,6 +11323,7 @@
       "Bathroom vanity": "Тумба для ванной",
       "Bathtub surround": "Стены вокруг ванны",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Перед покупкой измерьте расстояние от готовой стены до центра канализационного отверстия в полу.",
+      "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Прежде чем копать, даже вручную под опоры террасы, столбы или посадки, закажите в Info-Excavation разметку подземных сетей; запрос бесплатный. Сети могут лежать близко к поверхности. Копайте только в пределах размеченного участка и не ближе 1,5 м от электроопоры или её растяжки.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеят на ALL-SET, FAST-SET или модифицированный плиточный клей.",
@@ -12017,6 +12040,7 @@
       "Bathroom vanity": "Meuble-lavabo",
       "Bathtub surround": "Pourtour de baignoire",
       "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.": "Avant l'achat, mesurez la distance du mur fini au centre du drain au plancher.",
+      "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Avant de creuser, même à la main pour des pieux de terrasse, des poteaux ou des plantations, demandez à Info-Excavation de localiser les réseaux souterrains; la demande est gratuite. Les réseaux peuvent être près de la surface. Creusez seulement dans la zone marquée, et restez à 1,5 m d'un poteau ou de son hauban.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Coller la membrane avec ALL-SET, FAST-SET ou un mortier-colle modifié.",

@@ -65,6 +65,16 @@ references:
     publisher: Ministère de l'Environnement du Québec
     url: https://www.environnement.gouv.qc.ca/air/halocarbures/faq-en.htm
     retrieved_on: 2026-12-11
+  - id: hq-before-you-dig
+    title: What to do before you dig
+    publisher: Hydro-Québec
+    url: https://hydroquebec.com/safety/power-lines/underground-lines.html
+    retrieved_on: 2026-12-11
+  - id: hq-digging-myths
+    title: "Digging: five common myths to debunk"
+    publisher: Hydro-Québec
+    url: https://hydroquebec.com/safety/digging-five-myths-debunk.html
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -679,3 +689,7 @@ areas:
       - *who-yourself
       - *permit-exterior
       - *code-building
+      - kind: hazard
+        text: Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.
+        sources: [hq-before-you-dig, hq-digging-myths]
+        status: ai_extracted
