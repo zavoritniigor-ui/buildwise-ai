@@ -31,6 +31,8 @@ export function App() {
   const [selection, setSelection] = useState<Selection | null>(null);
   const [listing, setListing] = useState(false);
   const [xray, setXray] = useState(false);
+  /** the framing view, which replaces the pipe view while it is on */
+  const [framing, setFraming] = useState(false);
   const [calculating, setCalculating] = useState(false);
   /** the "What are we renovating?" panel is open */
   const [exploring, setExploring] = useState(false);
@@ -83,7 +85,8 @@ export function App() {
               room={room}
               surface={surface}
               selected={selection?.object ?? null}
-              xray={xray}
+              xray={xray && !framing}
+              framing={framing}
               onRoom={selectRoom}
               onSurface={selectSurface}
               onItem={selectItem}
@@ -101,7 +104,7 @@ export function App() {
           )}
         </div>
       </Suspense>
-      {has3D && (room || floor3D) && xray && <SystemsLegend />}
+      {has3D && (room || floor3D) && xray && !framing && <SystemsLegend />}
 
       <header className="topbar">
         <div className="brand">
@@ -218,10 +221,26 @@ export function App() {
             <button
               type="button"
               className="list-button"
-              aria-pressed={xray}
-              onClick={() => setXray((on) => !on)}
+              aria-pressed={xray && !framing}
+              onClick={() => {
+                setXray(framing || !xray);
+                setFraming(false);
+              }}
             >
               {t.showPipes}
+            </button>
+          )}
+          {has3D && (room || floor3D) && (
+            <button
+              type="button"
+              className="list-button"
+              aria-pressed={framing}
+              onClick={() => {
+                setFraming((on) => !on);
+                setXray(false);
+              }}
+            >
+              {t.showFraming}
             </button>
           )}
           <button
