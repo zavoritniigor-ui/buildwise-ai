@@ -963,3 +963,20 @@ select:focus-visible {
   margin-top: 0.75rem;
   padding-top: 0.5rem;
 }
+
+.bought-tick {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+}
+
+.is-bought .purchase-name,
+.is-bought .purchase-amount {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.bought-count {
+  font-weight: 600;
+}

@@ -12,11 +12,21 @@ import {
   isAmounts,
   isAnswer,
   isMeasures,
+  isNames,
   isUnits,
   readSaved,
   useSavedState,
 } from "../saved";
-import { clearHouse, housePlan, houseText, houseTotal, savedKey } from "../plan";
+import {
+  BOUGHT_KEY,
+  clearHouse,
+  housePlan,
+  houseText,
+  houseTotal,
+  itemKey,
+  lineKey,
+  savedKey,
+} from "../plan";
 import { type Measure, mergePurchases, purchaseList } from "../quantities";
 import {
   type Area,
@@ -74,6 +84,17 @@ export function AreasSheet({
   const total = houseTotal(plans);
   const feet = readSaved<Units>("buildwise:units", "metric", isUnits) === "imperial";
   const listed = new Set(plans.map((plan) => plan.area.id));
+  const [bought, setBought] = useSavedState<string[]>(BOUGHT_KEY, [], isNames);
+  const tick = (key: string) => ({
+    checked: bought.includes(key),
+    onToggle: () =>
+      setBought((all) => (all.includes(key) ? all.filter((k) => k !== key) : [...all, key])),
+  });
+  const keys = new Set([
+    ...total.lines.map(lineKey),
+    ...total.counted.map(([item]) => itemKey(item)),
+  ]);
+  const boughtHere = [...keys].filter((key) => bought.includes(key)).length;
 
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
@@ -115,6 +136,9 @@ export function AreasSheet({
             <section className="house-list" aria-label={t.houseListTitle}>
               <h2>{t.houseListTitle}</h2>
               <p className="muted small">{t.houseListIntro}</p>
+              {boughtHere > 0 && (
+                <p className="bought-count">{t.boughtCount(boughtHere, keys.size)}</p>
+              )}
               {plans.map((plan) => (
                 <div key={plan.area.id}>
                   <h3>
@@ -132,10 +156,18 @@ export function AreasSheet({
                         key={`${line.quantity.search}-${line.quantity.unit}`}
                         line={line}
                         feet={feet}
+                        tick={tick(lineKey(line))}
                       />
                     ))}
                     {plan.counted.map(([item, amount]) => (
-                      <ItemLine key={item.id} item={item} amount={amount} picks={{}} feet={feet} />
+                      <ItemLine
+                        key={item.id}
+                        item={item}
+                        amount={amount}
+                        picks={{}}
+                        feet={feet}
+                        tick={tick(itemKey(item))}
+                      />
                     ))}
                   </ul>
                 </div>
@@ -149,10 +181,18 @@ export function AreasSheet({
                         key={`${line.quantity.search}-${line.quantity.unit}`}
                         line={line}
                         feet={feet}
+                        tick={tick(lineKey(line))}
                       />
                     ))}
                     {total.counted.map(([item, amount]) => (
-                      <ItemLine key={item.id} item={item} amount={amount} picks={{}} feet={feet} />
+                      <ItemLine
+                        key={item.id}
+                        item={item}
+                        amount={amount}
+                        picks={{}}
+                        feet={feet}
+                        tick={tick(itemKey(item))}
+                      />
                     ))}
                   </ul>
                 </div>
@@ -176,6 +216,7 @@ export function AreasSheet({
                     className="link-button"
                     onClick={() => {
                       clearHouse();
+                      setBought([]);
                       setConfirming(false);
                       setCleared((n) => n + 1);
                     }}

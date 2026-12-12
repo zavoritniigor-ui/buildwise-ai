@@ -420,6 +420,27 @@ test("the whole house's list says how many packages and where to find each mater
   expect(within(list).getAllByText(/estimate/i).length).toBeGreaterThan(0);
 });
 
+test("a line of the whole house's list can be ticked as bought, and stays ticked", () => {
+  localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  const list = screen.getByRole("region", { name: "Your list for the whole house" });
+  expect(within(list).queryByText("1 of 1 bought")).toBeNull();
+  fireEvent.click(within(list).getByRole("checkbox", { name: "Bought: Shut-off valve" }));
+  expect(within(list).getByText("1 of 1 bought")).toBeDefined();
+  cleanup();
+
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  expect(screen.getByRole("checkbox", { name: "Bought: Shut-off valve" })).toHaveProperty(
+    "checked",
+    true,
+  );
+  fireEvent.click(screen.getByRole("button", { name: "Clear the whole list" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Yes/ }));
+  expect(localStorage.getItem("buildwise:bought")).toBeNull();
+});
+
 test("a part of the house in the whole house's list opens with what was counted", () => {
   localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
   renderApp();
