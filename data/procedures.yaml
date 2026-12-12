@@ -1,0 +1,296 @@
+# The order of work for a common repair and a common new build in each part of
+# the house (areas.yaml), in plain steps. This is general workmanship, not the
+# code: who may do the work, the permit and the code rules are the area's own
+# facts, with their sources. A step never states a code value.
+procedures:
+  - id: bathroom-regrout-shower
+    area: bathroom
+    kind: repair
+    title: "Regrout and reseal a shower"
+    steps:
+      - "Rake out the loose grout to an even depth without chipping the tile edges."
+      - "Vacuum the joints and let the shower dry completely."
+      - "Pack new grout into the joints and wipe off the haze before it hardens."
+      - "Once the grout has cured as its bag says, cut out and replace the silicone at the corners and along the tub or base."
+      - "Wait for the sealant's curing time before using the shower."
+    items: [tile_grout, silicone_sealant]
+
+  - id: bathroom-build-shower
+    area: bathroom
+    kind: build
+    title: "Build a tiled shower"
+    steps:
+      - "Frame the walls with blocking for the valve, the grab bars and the niche, and set the drain at the height its waterproofing system calls for."
+      - "Cover the walls with cement board or foam board and slope the floor to the drain."
+      - "Waterproof the walls and floor as one system, with bands over every seam, corner and pipe."
+      - "Flood-test the floor for a day before any tile goes on."
+      - "Tile from the floor up, grout, and seal the corners with silicone, not grout."
+    items: [cement_board, linear_drain, tile_grout, silicone_sealant]
+
+  - id: kitchen-replace-faucet
+    area: kitchen
+    kind: repair
+    title: "Replace a kitchen faucet"
+    steps:
+      - "Close both shutoff valves under the sink and open the faucet to let the pressure out."
+      - "Disconnect the supply lines and undo the nuts that hold the old faucet."
+      - "Clean the sink deck and set the new faucet on its gasket."
+      - "Connect new braided supply lines, hand-tight plus a quarter turn."
+      - "Open the valves slowly, run the water and check every joint for drips."
+    items: [kitchen_faucet, faucet_supply_line]
+
+  - id: kitchen-install-cabinets
+    area: kitchen
+    kind: build
+    title: "Install kitchen cabinets"
+    steps:
+      - "Find the highest point of the floor along the cabinet run and mark a level line from it."
+      - "Find the studs and mark them above and below the line."
+      - "Hang the wall cabinets first, screwing through their rails into the studs."
+      - "Set the base cabinets, shim them level, and screw them to each other and to the wall."
+      - "Measure for the counter only once the base cabinets are fixed."
+    items: [wall_cabinet, base_cabinet, shims, structural_screw]
+
+  - id: rooms-patch-drywall
+    area: living-bedroom
+    kind: repair
+    title: "Patch a hole in drywall"
+    steps:
+      - "Cut the hole square, back to sound drywall."
+      - "Fix a backing strip inside the wall, or cut back to the studs on each side."
+      - "Screw in a patch of the same thickness."
+      - "Tape the joints and apply three thin coats of compound, sanding between coats."
+      - "Prime the patch before painting so it doesn't show through."
+    items: [drywall_regular, drywall_screw, drywall_tape, joint_compound, drywall_primer]
+
+  - id: rooms-build-partition
+    area: living-bedroom
+    kind: build
+    title: "Build a new partition wall"
+    steps:
+      - "Mark the wall's line on the floor and plumb it up to the ceiling."
+      - "Fasten the bottom and top plates, into the joists where they cross."
+      - "Stand the studs at even spacing, with doubled studs and a header at the door."
+      - "Run any wiring and pipes through bored holes before the drywall, with protective plates where they pass near the face of a stud."
+      - "Hang the drywall, tape it, prime and paint."
+    items: [framing_stud, drywall_regular, drywall_screw, joint_compound]
+
+  - id: basement-seal-crack
+    area: basement
+    kind: repair
+    title: "Seal a leaking foundation crack"
+    steps:
+      - "Find where the water comes in while it rains, and mark the whole length of the crack."
+      - "Clean the crack and set the injection ports along it."
+      - "Seal the surface between the ports, then inject from the lowest port up until resin shows at the next."
+      - "Remove the ports once the resin has cured."
+      - "If water comes back, have the outside drainage and the grading checked."
+    items: [crack_injection_kit, hydraulic_cement]
+
+  - id: basement-finish-wall
+    area: basement
+    kind: build
+    title: "Finish a basement wall"
+    steps:
+      - "Fix every leak and source of moisture before covering the wall."
+      - "Glue rigid foam board to the concrete and seal its joints."
+      - "Frame a stud wall in front of it, on a sill gasket or a treated bottom plate."
+      - "Insulate between the studs, and add a vapour barrier on the warm side where the build-up calls for one."
+      - "Hang the drywall, keeping the floor drain, the sump and the shutoff valves reachable."
+    items: [rigid_foam_board, sill_gasket, framing_stud, mineral_wool_batt, poly_vapour_barrier]
+
+  - id: roof-replace-shingles
+    area: attic-roof
+    kind: repair
+    title: "Replace damaged shingles"
+    steps:
+      - "Work on a mild, dry day so the shingles aren't brittle."
+      - "Lift the shingles above and pull the nails of the damaged one."
+      - "Slide in the new shingle and nail it under the course above."
+      - "Seal the lifted tabs back down with roofing cement."
+      - "Check the attic below for wet sheathing or insulation."
+    items: [asphalt_shingle, roofing_nail, roofing_cement]
+
+  - id: roof-insulate-attic
+    area: attic-roof
+    kind: build
+    title: "Insulate the attic floor"
+    steps:
+      - "From above, seal every hole in the ceiling: light boxes, pipes, wires and the hatch."
+      - "Fit rafter vents at the eaves so the insulation can't block the soffit vents."
+      - "Lay or blow the insulation to an even depth, with depth markers to check it."
+      - "Insulate and weatherstrip the attic hatch."
+      - "Keep the insulation clear of chimneys and of any light not rated for contact."
+    items: [rafter_vent, loose_fill_insulation, attic_hatch_weatherstrip, spray_foam_kit]
+
+  - id: walls-repoint-brick
+    area: exterior-walls
+    kind: repair
+    title: "Repoint brick joints"
+    steps:
+      - "Rake out the loose mortar to an even depth, without widening the joints."
+      - "Brush out the dust and dampen the brick."
+      - "Pack the new mortar in thin layers, using a mix no harder than the old one."
+      - "Tool the joints to match the old ones once the mortar is thumbprint-hard."
+      - "Keep the new mortar damp and out of frost until it has cured."
+    items: [mortar_mix]
+
+  - id: walls-reside
+    area: exterior-walls
+    kind: build
+    title: "Re-side an outside wall"
+    steps:
+      - "Remove the old siding and check the sheathing and framing for rot."
+      - "Replace what is rotten and wrap the wall with housewrap, each row lapped over the one below."
+      - "Flash the head of every window and door."
+      - "Add furring strips for a drained gap where the siding calls for one."
+      - "Install the siding as its maker says, leaving the expansion gaps."
+    items: [housewrap, housewrap_tape, head_flashing, furring_strip, fibre_cement_siding]
+
+  - id: openings-weatherstrip
+    area: windows-doors
+    kind: repair
+    title: "Replace worn weatherstripping"
+    steps:
+      - "Find the drafts on a windy day, with a lit incense stick or the back of a wet hand."
+      - "Pull out the old weatherstripping and clean the groove or surface."
+      - "Fit a new strip of the same profile, cut to length without stretching it."
+      - "Check that the door or sash closes and latches without forcing."
+    items: [weatherstripping]
+
+  - id: openings-replace-window
+    area: windows-doors
+    kind: build
+    title: "Replace a window"
+    steps:
+      - "Measure the rough opening in three places and order the window to fit."
+      - "Remove the old window and check the sill and framing for rot."
+      - "Line the sill with flashing tape that turns up the sides and sheds water outside."
+      - "Set the window plumb and level on shims and fasten it as its instructions say."
+      - "Fill the gap with low-expansion foam, then seal the inside air barrier and the outside trim."
+    items: [window, window_flashing_tape, shims, low_expansion_foam, exterior_sealant]
+
+  - id: floors-fix-squeak
+    area: floors
+    kind: repair
+    title: "Fix a squeaky floor"
+    steps:
+      - "Find the squeak by walking on it, and from below if the joists are open."
+      - "From below, glue shims into the gap between the joist and the subfloor."
+      - "From above, drive screws through the floor into the joist."
+      - "Fill and finish over the screw heads."
+    items: [shims, flooring_fastener]
+
+  - id: floors-lay-floating
+    area: floors
+    kind: build
+    title: "Lay a floating floor"
+    steps:
+      - "Check that the subfloor is flat and dry, and level the low spots."
+      - "Let the planks sit in the room as their maker says before laying them."
+      - "Lay the underlayment, joints taped."
+      - "Start along the longest wall with spacers for the expansion gap, and stagger the end joints."
+      - "Cover the gap with baseboards fixed to the wall, never through the floor."
+    items: [floor_underlayment, laminate_flooring, baseboard, floor_transition]
+
+  - id: electrical-tripping-breaker
+    area: electrical
+    kind: repair
+    title: "Find why a breaker trips"
+    steps:
+      - "Note what was running when it tripped, and whether it trips at once or after a while."
+      - "Unplug everything on the circuit and reset the breaker."
+      - "Plug things back in one at a time to find the one that trips it."
+      - "If it trips with nothing plugged in, leave it off and call an electrician: the fault is in the wiring."
+    items: []
+
+  - id: electrical-new-circuit
+    area: electrical
+    kind: build
+    title: "Add a circuit (what the electrician does)"
+    steps:
+      - "Checks that the panel has a free space and enough capacity for the new load."
+      - "Runs the cable from the panel to the boxes, fastened along the framing."
+      - "Installs the boxes, the devices and the breaker."
+      - "Tests the circuit and labels it in the panel."
+      - "Leaves the walls open until any inspection the permit calls for is done."
+    items: [nmd90_cable, electrical_box, circuit_breaker, afci_breaker]
+
+  - id: plumbing-fix-trap-leak
+    area: plumbing
+    kind: repair
+    title: "Stop a dripping sink trap"
+    steps:
+      - "Put a bucket under it and run the water to find which joint drips."
+      - "Tighten the slip nuts by hand; plastic cracks if forced."
+      - "If it still drips, take the trap apart and replace its washers."
+      - "Run the water hard for a minute and check again."
+    items: [p_trap]
+
+  - id: plumbing-rough-in-sink
+    area: plumbing
+    kind: build
+    title: "Rough in a new sink"
+    steps:
+      - "Plan the drain route sloping to the stack, with a vent close enough to the trap."
+      - "Cut a tee into the drain and the vent, supporting the pipe on both sides of the cut."
+      - "Run the drain and the vent, one glued joint at a time, and the PEX supplies from the main."
+      - "Pressure-test the supply and water-test the drain before closing the wall."
+      - "Fit the trap, the shutoff valves and the sink."
+    items: [abs_pipe_1_1_2, abs_cement, pex_pipe_1_2, shutoff_valve, p_trap]
+
+  - id: hvac-maintain-hrv
+    area: heating-ventilation
+    kind: repair
+    title: "Service the air exchanger (HRV)"
+    steps:
+      - "Turn the unit off and unplug it."
+      - "Wash the filters in warm soapy water and let them dry."
+      - "Clean the core as its manual says, and check that the drain line runs freely."
+      - "Clear the outside hoods of snow, leaves and nests."
+      - "Plug it back in and set the speed."
+    items: [hrv]
+
+  - id: hvac-install-heat-pump
+    area: heating-ventilation
+    kind: build
+    title: "Install a wall-mounted heat pump"
+    steps:
+      - "The contractor sizes the unit from the room's heat loss."
+      - "The wall head goes high on an outside wall, and the outdoor unit on a stand above the snow."
+      - "The line set, the cable and the condensate drain go through one sleeved hole, sloping outward."
+      - "A qualified technician pressure-tests and evacuates the lines, then releases the charge."
+      - "An electrician connects the circuit and the outdoor disconnect."
+    items:
+      [
+        cold_climate_heat_pump,
+        heat_pump_indoor_unit,
+        heat_pump_stand,
+        refrigerant_line_set,
+        line_set_cover,
+        ac_disconnect,
+      ]
+
+  - id: yard-replace-deck-board
+    area: porches-yard
+    kind: repair
+    title: "Replace a rotten deck board"
+    steps:
+      - "Pry up the board and probe the joist under it with a screwdriver for soft wood."
+      - "Sister a new piece to a soft joist before laying the new board."
+      - "Cut the new board to length and seal its cut ends."
+      - "Screw it down with corrosion-resistant screws, keeping the same gap as its neighbours."
+    items: [deck_board, deck_screw, pressure_treated_lumber]
+
+  - id: yard-build-deck
+    area: porches-yard
+    kind: build
+    title: "Build a deck on posts"
+    steps:
+      - "Mark out the deck, and ask for the buried lines to be located before you dig."
+      - "Dig the footings to the depth your city asks for, and pour them."
+      - "Fasten the ledger to the house over flashing, then set the posts and beams."
+      - "Hang the joists in hangers, then lay the boards with an even gap."
+      - "Fit the stairs and the guard."
+    items:
+      [concrete_form_tube, concrete_mix, ledger_flashing, joist_hanger, deck_board, guard_railing]

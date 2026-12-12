@@ -306,12 +306,25 @@ export interface Substitute {
   status: Status;
 }
 
+/** The order of work for one repair or new build in an area (data/procedures.yaml):
+ * general workmanship, not the code; the area's facts say who may do it. */
+export interface Procedure {
+  id: string;
+  area: string;
+  kind: "repair" | "build";
+  title: string;
+  steps: string[];
+  /** the materials the work uses */
+  items: string[];
+}
+
 export interface Knowledge {
   documents: Record<string, { title: string; url: string; version: string }>;
   references: Record<string, Reference>;
   pairings: Pairing[];
   substitutes: Substitute[];
   areas: Area[];
+  procedures: Procedure[];
   requirements: Requirement[];
   conditions: Record<string, Condition>;
   vocabulary: Record<string, Record<string, string>>;
@@ -369,6 +382,14 @@ export function findItem(id: string, knowledge: Knowledge = KNOWLEDGE): Item | u
 }
 
 /** The rules on what an item goes with, keeps apart from, or needs checking with. */
+/** The repairs and new builds described for an area, repairs first. */
+export function proceduresFor(area: string, knowledge: Knowledge = KNOWLEDGE): Procedure[] {
+  const order = { repair: 0, build: 1 };
+  return knowledge.procedures
+    .filter((p) => p.area === area)
+    .sort((a, b) => order[a.kind] - order[b.kind]);
+}
+
 export function pairingsFor(id: string, knowledge: Knowledge = KNOWLEDGE): Pairing[] {
   return knowledge.pairings.filter((p) => p.items.includes(id));
 }
