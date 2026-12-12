@@ -301,8 +301,11 @@ test("Hydro-Québec's LogisVert grants show where the work is", () => {
 
 test("windows and doors show Rénoclimat's grant per opening", () => {
   const area = KNOWLEDGE.areas.find((a) => a.id === "windows-doors");
-  const grants = area?.facts.filter((fact) => fact.kind === "grant") ?? [];
-  expect(grants.map((fact) => fact.sources)).toEqual([["renoclimat-doors-windows"]]);
+  const grants =
+    area?.facts.filter(
+      (fact) => fact.kind === "grant" && fact.sources.includes("renoclimat-doors-windows"),
+    ) ?? [];
+  expect(grants.length).toBe(1);
   expect(grants[0]?.text).toContain("$150 per rough opening");
 });
 
@@ -324,4 +327,11 @@ test("when no material matches, a search looks in the permits, grants and rules"
     "porches-yard",
   ]);
   expect(searchAreas("shower", english).every((hit) => hit.fact === undefined)).toBe(true);
+});
+
+test("the parts where air leaks show Rénoclimat's air sealing grant", () => {
+  const sealing = KNOWLEDGE.areas
+    .filter((area) => area.facts.some((fact) => fact.sources.includes("renoclimat-air-sealing")))
+    .map((area) => area.id);
+  expect(sealing).toEqual(["basement", "attic-roof", "exterior-walls", "windows-doors"]);
 });
