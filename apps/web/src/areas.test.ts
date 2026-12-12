@@ -481,3 +481,20 @@ test("wet areas say when mould needs a specialised company", () => {
     .map((area) => area.id);
   expect(withMould).toEqual(["bathroom", "basement", "attic-roof", "plumbing"]);
 });
+
+test("areas that door-to-door sellers target say a contract signed at home can be cancelled", () => {
+  const withRule = KNOWLEDGE.areas
+    .filter((area) =>
+      area.facts.some(
+        (fact) => fact.kind === "who" && fact.sources.includes("opc-itinerant-rules"),
+      ),
+    )
+    .map((area) => area.id);
+  expect(withRule).toEqual([
+    "basement",
+    "attic-roof",
+    "exterior-walls",
+    "windows-doors",
+    "heating-ventilation",
+  ]);
+});

@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 311. Checked: 0.
+To check: 313. Checked: 0.
 
 ## Canada Greener Homes Initiative
 
@@ -357,6 +357,22 @@ Ville de Montréal, <https://montreal.ca/en/how-to/replace-doors-and-windows-mod
 | Fact | Kept in |
 | --- | --- |
 | Montreal: adding a door or window, or replacing one with a different size, needs a permit. The city's general rule asks for one to replace with the same size too, though some boroughs waive it when the colour and look match; heritage areas add rules. Ask your borough's permit counter. | areas.yaml |
+
+## Itinerant sales, rules and prohibitions
+
+Office de la protection du consommateur, <https://www.opc.gouv.qc.ca/en/consumer/topic/itinerant-sale/tips>
+
+| Fact | Kept in |
+| --- | --- |
+| A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur. | areas.yaml |
+
+## Doing business with a renovation contractor at home
+
+Office de la protection du consommateur, <https://www.opc.gouv.qc.ca/en/consumer/topic/itinerant-sale/cancelling/doing-business-renovation-contractor>
+
+| Fact | Kept in |
+| --- | --- |
+| A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur. | areas.yaml |
 
 ## Prévenir les effets de l'amiante sur la santé
 
