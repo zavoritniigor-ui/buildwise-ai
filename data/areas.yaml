@@ -210,6 +210,11 @@ references:
     publisher: Ville de Montréal
     url: https://montreal.ca/articles/reglementation-sur-lusage-de-leau-ce-que-vous-devez-savoir-16578
     retrieved_on: 2026-12-11
+  - id: mtl-renovation-steps
+    title: What to do before, during and after renovations
+    publisher: Ville de Montréal
+    url: https://montreal.ca/en/articles/what-to-do-during-and-after-renovations
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -237,6 +242,11 @@ shared:
     kind: who
     text: "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit."
     sources: [rbq-renovation-contract]
+    status: ai_extracted
+  - &permit-street
+    kind: permit
+    text: "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there."
+    sources: [mtl-renovation-steps]
     status: ai_extracted
   - &backflow-valves
     kind: code
@@ -381,6 +391,7 @@ areas:
       - *asbestos-interior
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: kitchen
     name: Kitchen
@@ -445,6 +456,7 @@ areas:
         status: ai_extracted
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: living-bedroom
     name: Living rooms and bedrooms
@@ -487,6 +499,7 @@ areas:
       - *co-alarms
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: basement
     name: Basement
@@ -550,6 +563,7 @@ areas:
       - *grant-renoplex
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: attic-roof
     name: Attic and roof
@@ -618,6 +632,7 @@ areas:
       - *grant-air-sealing
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: exterior-walls
     name: Exterior walls and cladding
@@ -677,6 +692,7 @@ areas:
       - *grant-air-sealing
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: windows-doors
     name: Windows and doors
@@ -741,6 +757,7 @@ areas:
       - *grant-renoplex
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: floors
     name: Floors
@@ -773,6 +790,7 @@ areas:
       - *asbestos-interior
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: electrical
     name: Electrical
@@ -798,6 +816,7 @@ areas:
       - *co-alarms
       - *check-licence
       - *written-contract
+      - *permit-street
       - kind: grant
         text: "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. Apply once the charger is installed and you own the vehicle; there is no deadline after buying the car, but chargers bought before January 1, 2024, or between February 1 and March 31, 2025, don't qualify. A licensed electrical contractor does the wiring, and the invoice must say the installation suits a Level 2 charger."
         sources: [qc-ev-home-charger, qc-ev-charger-when, qc-ev-charger-install]
@@ -857,6 +876,7 @@ areas:
       - *grant-renoplex
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: heating-ventilation
     name: Heating, ventilation and air conditioning
@@ -920,6 +940,7 @@ areas:
         status: ai_extracted
       - *check-licence
       - *written-contract
+      - *permit-street
 
   - id: porches-yard
     name: Porches, steps and yard
@@ -979,3 +1000,4 @@ areas:
         status: ai_extracted
       - *check-licence
       - *written-contract
+      - *permit-street

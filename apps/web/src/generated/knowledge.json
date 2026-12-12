@@ -4749,6 +4749,12 @@
       "publisher": "Ville de Montréal",
       "url": "https://montreal.ca/articles/reglementation-sur-lusage-de-leau-ce-que-vous-devez-savoir-16578",
       "retrievedOn": "2026-12-11"
+    },
+    "mtl-renovation-steps": {
+      "title": "What to do before, during and after renovations",
+      "publisher": "Ville de Montréal",
+      "url": "https://montreal.ca/en/articles/what-to-do-during-and-after-renovations",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -4924,6 +4930,14 @@
           "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
           "sources": [
             "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
           ],
           "status": "ai_extracted"
         }
@@ -5107,6 +5121,14 @@
             "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5248,6 +5270,14 @@
           "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
           "sources": [
             "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
           ],
           "status": "ai_extracted"
         }
@@ -5471,6 +5501,14 @@
             "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5647,6 +5685,14 @@
             "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -5790,6 +5836,14 @@
           "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
           "sources": [
             "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
           ],
           "status": "ai_extracted"
         }
@@ -5946,6 +6000,14 @@
             "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6037,6 +6099,14 @@
             "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6124,6 +6194,14 @@
           "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
           "sources": [
             "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
           ],
           "status": "ai_extracted"
         },
@@ -6283,6 +6361,14 @@
           "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
           "sources": [
             "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
           ],
           "status": "ai_extracted"
         }
@@ -6473,6 +6559,14 @@
             "rbq-renovation-contract"
           ],
           "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6596,6 +6690,14 @@
           "text": "Get the contract in writing: the work in detail, the dates, the contractor's legal name, RBQ licence number, NEQ and GST/QST numbers, the payment terms and the total price with labour, materials, delivery and rentals. Pay as small a deposit as you can before the work starts, and settle in the contract whether you or the contractor gets the city's permit.",
           "sources": [
             "rbq-renovation-contract"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "permit",
+          "text": "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.",
+          "sources": [
+            "mtl-renovation-steps"
           ],
           "status": "ai_extracted"
         }
@@ -11448,6 +11550,7 @@
       "Ice and water membrane at the eaves, the valleys and around chimneys": "Мембрана від льоду й води на карнизах, у ендовах і навколо димарів",
       "In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16.": "У Монреалі житло з приладом, що спалює паливо, як-от газове, мазутне чи дров'яне опалення, або з прямим виходом у внутрішній гараж, мусить мати сповіщувач чадного газу. Його встановлює власник там, де радить виробник; обирайте сертифікований за CAN/CSA-6.16.",
       "In Montreal every home needs at least one smoke alarm on each floor, the basement included, on or near the ceiling and in the hallway outside the bedrooms; homes built after June 2015 also need one in each bedroom. The owner provides them, and in houses built before 1985 they must run on a sealed 10-year lithium battery.": "У Монреалі кожне житло потребує щонайменше одного димового сповіщувача на кожному поверсі, разом із підвалом, на стелі або біля неї та в коридорі біля спалень; у житлі, збудованому після червня 2015 року, він потрібен ще й у кожній спальні. Їх забезпечує власник, а в будинках, збудованих до 1985 року, вони мають працювати від вбудованої літієвої батареї на 10 років.",
+      "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.": "У Монреалі для контейнера, техніки чи риштувань на вулиці, тротуарі чи в провулку потрібен тимчасовий дозвіл на зайняття громадської території. Тримайте матеріали й сміття на своїй ділянці, тримайте будь-який дозвіл на видноті з вулиці під час робіт і питайте сусіда, перш ніж заходити на його ділянку; за шкоду там платите ви.",
       "In Montreal, since January 1, 2018, an air conditioner or refrigeration unit may not be cooled with drinking water unless it has a recirculation loop: a unit that runs city water through once and down the drain is not allowed.": "У Монреалі з 1 січня 2018 року кондиціонер чи холодильну установку не можна охолоджувати питною водою, якщо в неї немає контуру рециркуляції: установка, яка пропускає міську воду один раз і зливає її в каналізацію, заборонена.",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "У Квебеку вентилятор має проганяти щонайменше 25 л/с (53 cfm) через свій повітровід, вмикатися вручну в цій кімнаті й бути не гучнішим за 3,5 сона (HVI); виводьте повітровід назовні, ніколи не на горище.",
       "Insulated attic floor": "Утеплене перекриття горища",
@@ -12191,6 +12294,7 @@
       "Ice and water membrane at the eaves, the valleys and around chimneys": "Мембрана от льда и воды на карнизах, в ендовах и вокруг дымоходов",
       "In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16.": "В Монреале жильё с прибором, сжигающим топливо, например газовым, мазутным или дровяным отоплением, или с прямым выходом во внутренний гараж, должно иметь извещатель угарного газа. Его устанавливает владелец там, где советует производитель; выбирайте сертифицированный по CAN/CSA-6.16.",
       "In Montreal every home needs at least one smoke alarm on each floor, the basement included, on or near the ceiling and in the hallway outside the bedrooms; homes built after June 2015 also need one in each bedroom. The owner provides them, and in houses built before 1985 they must run on a sealed 10-year lithium battery.": "В Монреале в каждом жилье нужен хотя бы один дымовой извещатель на каждом этаже, включая подвал, на потолке или рядом с ним и в коридоре у спален; в жилье, построенном после июня 2015 года, он нужен ещё и в каждой спальне. Их обеспечивает владелец, а в домах, построенных до 1985 года, они должны работать от встроенной литиевой батареи на 10 лет.",
+      "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.": "В Монреале для контейнера, техники или строительных лесов на улице, тротуаре или в переулке нужно временное разрешение на занятие общественной территории. Держите материалы и мусор на своём участке, держите любое разрешение на виду с улицы во время работ и спрашивайте соседа, прежде чем заходить на его участок; за ущерб там платите вы.",
       "In Montreal, since January 1, 2018, an air conditioner or refrigeration unit may not be cooled with drinking water unless it has a recirculation loop: a unit that runs city water through once and down the drain is not allowed.": "В Монреале с 1 января 2018 года кондиционер или холодильную установку нельзя охлаждать питьевой водой, если у неё нет контура рециркуляции: установка, которая пропускает городскую воду один раз и сливает её в канализацию, запрещена.",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "В Квебеке вентилятор должен прогонять не менее 25 л/с (53 cfm) через свой воздуховод, включаться вручную в этой комнате и быть не громче 3,5 сона (HVI); выводите воздуховод наружу, никогда не на чердак.",
       "Insulated attic floor": "Утеплённое перекрытие чердака",
@@ -12934,6 +13038,7 @@
       "Ice and water membrane at the eaves, the valleys and around chimneys": "Membrane glace et eau aux avant-toits, dans les noues et autour des cheminées",
       "In Montreal a home with a fuel-burning appliance, such as gas, oil or wood heating, or with direct access to an indoor garage must have a carbon monoxide alarm. The owner installs it where its maker says; choose one certified to CAN/CSA-6.16.": "À Montréal, un logement avec un appareil à combustion, comme un chauffage au gaz, au mazout ou au bois, ou avec un accès direct à un garage intérieur doit avoir un avertisseur de monoxyde de carbone. Le propriétaire l'installe à l'endroit recommandé par le fabricant; choisissez-en un certifié CAN/CSA-6.16.",
       "In Montreal every home needs at least one smoke alarm on each floor, the basement included, on or near the ceiling and in the hallway outside the bedrooms; homes built after June 2015 also need one in each bedroom. The owner provides them, and in houses built before 1985 they must run on a sealed 10-year lithium battery.": "À Montréal, chaque logement doit avoir au moins un avertisseur de fumée par étage, sous-sol compris, au plafond ou près du plafond et dans le corridor près des chambres; les logements construits après juin 2015 en exigent aussi un dans chaque chambre. Le propriétaire les fournit, et dans les maisons construites avant 1985 ils doivent fonctionner avec une pile au lithium scellée de 10 ans.",
+      "In Montreal, a container, equipment or scaffolding on the street, sidewalk or alley needs a temporary permit to occupy public property. Keep materials and debris on your own lot, keep any permit visible from the street during the work, and ask your neighbour before going onto their property; you pay for any damage there.": "À Montréal, un conteneur, de l'équipement ou un échafaudage dans la rue, sur le trottoir ou dans la ruelle exige un permis d'occupation temporaire du domaine public. Gardez les matériaux et les débris sur votre terrain, laissez tout permis visible de la rue pendant les travaux et demandez à votre voisin avant d'aller sur son terrain ; les dommages causés chez lui sont à vos frais.",
       "In Montreal, since January 1, 2018, an air conditioner or refrigeration unit may not be cooled with drinking water unless it has a recirculation loop: a unit that runs city water through once and down the drain is not allowed.": "À Montréal, depuis le 1er janvier 2018, un climatiseur ou un appareil de réfrigération ne peut pas être refroidi à l'eau potable sans boucle de recirculation : un appareil qui fait passer l'eau de la ville une seule fois avant de la rejeter à l'égout est interdit.",
       "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.": "Au Québec, il doit évacuer au moins 25 L/s (53 pi³/min) dans son conduit, être commandé manuellement dans la pièce et ne pas dépasser 3,5 sones (HVI); raccordez-le à l’extérieur, jamais dans l’entretoit.",
       "Insulated attic floor": "Plancher de grenier isolé",
