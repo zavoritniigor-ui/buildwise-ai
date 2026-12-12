@@ -205,6 +205,9 @@ const en = {
   itemSize: (dims: string) => `Size in the model: ${dims} cm`,
   beforeBuying: "Before buying",
   storesTitle: "Find it in stores",
+  kitTitle: "What it takes to install or replace it",
+  kitEstimate:
+    "Amounts are common practice worked out from the object's size; the maker's instructions come first.",
   pairingsTitle: "With other materials",
   pairingKinds: {
     "works-with": "Use together",
@@ -478,6 +481,9 @@ const uk: Messages = {
   itemSize: (dims) => `Розмір у моделі: ${dims} см`,
   beforeBuying: "Перед купівлею",
   storesTitle: "Знайти в магазинах",
+  kitTitle: "Що потрібно, щоб встановити чи замінити",
+  kitEstimate:
+    "Кількості за звичайною практикою, пораховані з розміру об'єкта; інструкція виробника має перевагу.",
   pairingsTitle: "З іншими матеріалами",
   pairingKinds: {
     "works-with": "Разом",
@@ -754,6 +760,9 @@ const ru: Messages = {
   itemSize: (dims) => `Размер в модели: ${dims} см`,
   beforeBuying: "Перед покупкой",
   storesTitle: "Найти в магазинах",
+  kitTitle: "Что нужно, чтобы установить или заменить",
+  kitEstimate:
+    "Количества по обычной практике, посчитаны по размеру объекта; инструкция производителя важнее.",
   pairingsTitle: "С другими материалами",
   pairingKinds: {
     "works-with": "Вместе",
@@ -1044,6 +1053,9 @@ const fr: Messages = {
   itemSize: (dims) => `Taille dans le modèle : ${dims} cm`,
   beforeBuying: "Avant d'acheter",
   storesTitle: "Trouver en magasin",
+  kitTitle: "Ce qu'il faut pour l'installer ou le remplacer",
+  kitEstimate:
+    "Quantités selon la pratique courante, calculées d'après la taille de l'objet; les instructions du fabricant priment.",
   pairingsTitle: "Avec d'autres matériaux",
   pairingKinds: {
     "works-with": "Ensemble",

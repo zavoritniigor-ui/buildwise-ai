@@ -8808,6 +8808,804 @@
       ]
     }
   ],
+  "kits": [
+    {
+      "item": "window",
+      "parts": [
+        {
+          "item": "window_flashing_tape",
+          "per": "perimeter",
+          "amount": 1.0,
+          "waste": 0.1
+        },
+        {
+          "item": "low_expansion_foam",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "shims",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "exterior_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "backer_rod",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "window_casing",
+          "per": "perimeter",
+          "amount": 1.0,
+          "waste": 0.1
+        },
+        {
+          "item": "acrylic_caulk",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "basement_window",
+      "parts": [
+        {
+          "item": "window_flashing_tape",
+          "per": "perimeter",
+          "amount": 1.0,
+          "waste": 0.1
+        },
+        {
+          "item": "low_expansion_foam",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "shims",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "exterior_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "backer_rod",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "entry_door",
+      "parts": [
+        {
+          "item": "window_flashing_tape",
+          "per": "perimeter",
+          "amount": 1.0,
+          "waste": 0.1
+        },
+        {
+          "item": "low_expansion_foam",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "shims",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "exterior_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "backer_rod",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "weatherstripping",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "door_sweep",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "deadbolt",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "door_casing",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "patio_door",
+      "parts": [
+        {
+          "item": "window_flashing_tape",
+          "per": "perimeter",
+          "amount": 1.0,
+          "waste": 0.1
+        },
+        {
+          "item": "low_expansion_foam",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "shims",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "exterior_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "backer_rod",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "door_casing",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "interior_door",
+      "note": "A prehung door comes with its hinges and stops; a slab on its own needs three hinges.",
+      "parts": [
+        {
+          "item": "door_casing",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        },
+        {
+          "item": "shims",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wood_filler",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "toilet",
+      "note": "Each time a toilet comes off the floor, it goes back on a new wax ring.",
+      "parts": [
+        {
+          "item": "toilet_wax_ring",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "closet_flange",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "faucet_supply_line",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "shutoff_valve",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "silicone_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "bathroom_vanity",
+      "parts": [
+        {
+          "item": "p_trap",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "shutoff_valve",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        },
+        {
+          "item": "shims",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "silicone_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "vanity_top",
+      "parts": [
+        {
+          "item": "silicone_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "bathroom_faucet",
+      "parts": [
+        {
+          "item": "faucet_supply_line",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "kitchen_sink",
+      "parts": [
+        {
+          "item": "p_trap",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "silicone_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "kitchen_faucet",
+      "parts": [
+        {
+          "item": "faucet_supply_line",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        },
+        {
+          "item": "shutoff_valve",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "laundry_sink",
+      "parts": [
+        {
+          "item": "p_trap",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "faucet_supply_line",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        },
+        {
+          "item": "shutoff_valve",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "shower_glass_panel",
+      "parts": [
+        {
+          "item": "silicone_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "base_cabinet",
+      "parts": [
+        {
+          "item": "cabinet_hinge",
+          "per": "width",
+          "amount": 3.4,
+          "waste": 0
+        },
+        {
+          "item": "shims",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "cabinet_filler",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "wall_cabinet",
+      "parts": [
+        {
+          "item": "cabinet_hinge",
+          "per": "width",
+          "amount": 3.4,
+          "waste": 0
+        },
+        {
+          "item": "shims",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "countertop",
+      "parts": [
+        {
+          "item": "construction_adhesive",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "silicone_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "bathroom_exhaust_fan",
+      "note": "The duct's length depends on its route to the outside; the room's list counts it.",
+      "parts": [
+        {
+          "item": "exhaust_wall_cap_4",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "duct_clamp",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        },
+        {
+          "item": "foil_duct_tape",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "range_hood",
+      "note": "The duct's length depends on its route to the outside; the room's list counts it.",
+      "parts": [
+        {
+          "item": "exhaust_wall_cap_6",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "duct_clamp",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        },
+        {
+          "item": "foil_duct_tape",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "hrv",
+      "parts": [
+        {
+          "item": "exhaust_wall_cap_6",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        },
+        {
+          "item": "duct_clamp",
+          "per": "each",
+          "amount": 4.0,
+          "waste": 0
+        },
+        {
+          "item": "foil_duct_tape",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "cold_climate_heat_pump",
+      "note": "A pre-charged line set comes in set lengths; buy the one that reaches between the two units.",
+      "parts": [
+        {
+          "item": "heat_pump_stand",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "ac_disconnect",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "line_set_cover",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "exterior_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "heat_pump_indoor_unit",
+      "parts": [
+        {
+          "item": "condensate_pump",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "water_heater",
+      "parts": [
+        {
+          "item": "expansion_tank",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "shutoff_valve",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "expansion_tank",
+      "parts": [
+        {
+          "item": "pex_tee",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "sump_pump",
+      "parts": [
+        {
+          "item": "abs_cement",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "backwater_valve",
+      "parts": [
+        {
+          "item": "abs_cement",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "floor_drain",
+      "parts": [
+        {
+          "item": "abs_cement",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "concrete_repair_mortar",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "frost_free_hose_bib",
+      "parts": [
+        {
+          "item": "exterior_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "duplex_receptacle",
+      "parts": [
+        {
+          "item": "electrical_box",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "gfci_receptacle",
+      "parts": [
+        {
+          "item": "electrical_box",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "light_switch",
+      "parts": [
+        {
+          "item": "electrical_box",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "ceiling_light",
+      "parts": [
+        {
+          "item": "electrical_box",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "exterior_light",
+      "parts": [
+        {
+          "item": "weatherproof_box",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "exterior_sealant",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "smoke_co_alarm",
+      "parts": [
+        {
+          "item": "electrical_box",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "thermostat",
+      "parts": [
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "baseboard_heater",
+      "parts": [
+        {
+          "item": "wire_connector",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "fence_panel",
+      "parts": [
+        {
+          "item": "concrete_mix",
+          "per": "each",
+          "amount": 2.0,
+          "waste": 0
+        },
+        {
+          "item": "crushed_stone",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    },
+    {
+      "item": "interlocking_paver",
+      "parts": [
+        {
+          "item": "polymeric_sand",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "crushed_stone",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        },
+        {
+          "item": "landscape_fabric",
+          "per": "each",
+          "amount": 1.0,
+          "waste": 0
+        }
+      ]
+    }
+  ],
   "requirements": [
     {
       "id": "9.32.3.7.(4)",
@@ -14776,6 +15574,8 @@
       "A long test of at least three months, over the cold season, gives the useful reading.": "Корисний результат дає довгий тест щонайменше на три місяці в холодний сезон.",
       "A patio door": "Двері на терасу",
       "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice.": "Пластиковий короб, що захищає холодильні трубки й кабель на зовнішній стіні від сонця та льоду.",
+      "A pre-charged line set comes in set lengths; buy the one that reaches between the two units.": "Заправлена фреоном траса продається фіксованими довжинами; беріть ту, що дістає між двома блоками.",
+      "A prehung door comes with its hinges and stops; a slab on its own needs three hinges.": "Двері з коробкою продаються з петлями й притворною планкою; саме полотно потребує трьох петель.",
       "A qualified technician pressure-tests and evacuates the lines, then releases the charge.": "Кваліфікований технік перевіряє трасу тиском, вакуумує її, а потім відкриває заправку.",
       "A retaining wall": "Підпірну стінку",
       "A sealant labelled for exterior use only may not suit indoor work, and every sealant needs extra ventilation in the house while it cures.": "Герметик із позначкою «лише для зовнішніх робіт» може не підходити всередину, а під час висихання будь-якого герметика будинок треба додатково провітрювати.",
@@ -15077,6 +15877,7 @@
       "Each bag says how much volume it fills; mix only what you can place before it starts to set.": "На кожному мішку написано, який об'єм він заповнює; замішуй стільки, скільки встигнеш укласти, поки суміш не почала тужавіти.",
       "Each bundle covers the area printed on its wrapper; nail where and as often as the wrapper shows, or the warranty may not hold.": "Кожна пачка покриває площу, вказану на упаковці; прибивай там і стільки цвяхів, як показано на упаковці, інакше гарантія може не діяти.",
       "Each fixture drains through a pipe at least as large as the table asks.": "Кожен прилад відводить воду трубою не меншою, ніж вимагає таблиця.",
+      "Each time a toilet comes off the floor, it goes back on a new wax ring.": "Щоразу, коли унітаз знімають із підлоги, його ставлять на нове воскове кільце.",
       "Eavestrough": "Водостічний жолоб",
       "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings.": "Яєчна шкаралупа чи сатин легко миються в коридорах і на кухні; матова краще ховає вади на стелі.",
       "Electric baseboard heater": "Електричний конвектор",
@@ -15828,6 +16629,7 @@
       "The drawing legend lists joists, I-joists or trusses; the requirements text names only I-joists or floor trusses. The less restrictive reading is used.": "У підписах креслення названо лаги, двотаврові балки чи ферми, а в тексті вимог — лише двотаврові балки та ферми. Взято менш суворе прочитання.",
       "The duct ends outdoors, not in the attic or another closed space.": "Повітропровід виходить назовні, а не на горище чи в інший закритий простір.",
       "The duct is short enough for its diameter and the fan's pressure.": "Повітропровід досить короткий для свого діаметра й тиску вентилятора.",
+      "The duct's length depends on its route to the outside; the room's list counts it.": "Довжина повітроводу залежить від його шляху назовні; її рахує список кімнати.",
       "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit.": "Додаткова червона жила потрібна для прохідних вимикачів або для з'єднання димових сповіщувачів на лінії 15 А.",
       "The fan has a manual switch in the room it serves.": "Вентилятор має ручний вимикач у кімнаті, яку обслуговує.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "Федеральні грант і позика Canada Greener Homes закриті: 31 грудня 2025 року був останнім днем подати документи на грант, а нові позики більше не схвалюють. Уже схвалені позики залишаються в силі. Федеральна сторінка вказувала для Квебеку програму Oil to Heat Pump Affordability з кінцевим строком 31 липня 2026 року.",
@@ -16048,6 +16850,8 @@
       "A long test of at least three months, over the cold season, gives the useful reading.": "Полезный результат даёт долгий тест минимум на три месяца в холодный сезон.",
       "A patio door": "Дверь на террасу",
       "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice.": "Пластиковый короб, защищающий холодильные трубки и кабель на наружной стене от солнца и льда.",
+      "A pre-charged line set comes in set lengths; buy the one that reaches between the two units.": "Заправленная фреоном трасса продаётся фиксированными длинами; берите ту, что достаёт между двумя блоками.",
+      "A prehung door comes with its hinges and stops; a slab on its own needs three hinges.": "Дверь с коробкой продаётся с петлями и притворной планкой; само полотно требует трёх петель.",
       "A qualified technician pressure-tests and evacuates the lines, then releases the charge.": "Квалифицированный техник проверяет трассу давлением, вакуумирует её, а затем открывает заправку.",
       "A retaining wall": "Подпорную стенку",
       "A sealant labelled for exterior use only may not suit indoor work, and every sealant needs extra ventilation in the house while it cures.": "Герметик с пометкой «только для наружных работ» может не подходить для помещений, а во время высыхания любого герметика дом нужно дополнительно проветривать.",
@@ -16349,6 +17153,7 @@
       "Each bag says how much volume it fills; mix only what you can place before it starts to set.": "На каждом мешке написано, какой объём он заполняет; замешивай столько, сколько успеешь уложить, пока смесь не начала схватываться.",
       "Each bundle covers the area printed on its wrapper; nail where and as often as the wrapper shows, or the warranty may not hold.": "Каждая пачка покрывает площадь, указанную на упаковке; прибивай там и столько гвоздей, как показано на упаковке, иначе гарантия может не действовать.",
       "Each fixture drains through a pipe at least as large as the table asks.": "Каждый прибор отводит воду трубой не меньше, чем требует таблица.",
+      "Each time a toilet comes off the floor, it goes back on a new wax ring.": "Каждый раз, когда унитаз снимают с пола, его ставят на новое восковое кольцо.",
       "Eavestrough": "Водосточный желоб",
       "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings.": "Яичная скорлупа или сатин легко моются в коридорах и на кухне; матовая лучше скрывает дефекты на потолке.",
       "Electric baseboard heater": "Электрический конвектор",
@@ -17100,6 +17905,7 @@
       "The drawing legend lists joists, I-joists or trusses; the requirements text names only I-joists or floor trusses. The less restrictive reading is used.": "В подписях чертежа названы лаги, двутавровые балки или фермы, а в тексте требований — только двутавровые балки и фермы. Взято менее строгое прочтение.",
       "The duct ends outdoors, not in the attic or another closed space.": "Воздуховод выходит наружу, а не на чердак или в другое закрытое пространство.",
       "The duct is short enough for its diameter and the fan's pressure.": "Воздуховод достаточно короткий для своего диаметра и давления вентилятора.",
+      "The duct's length depends on its route to the outside; the room's list counts it.": "Длина воздуховода зависит от его пути наружу; её считает список комнаты.",
       "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit.": "Дополнительная красная жила нужна для проходных выключателей или для связи дымовых извещателей на линии 15 А.",
       "The fan has a manual switch in the room it serves.": "У вентилятора есть ручной выключатель в комнате, которую он обслуживает.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "Федеральные грант и заём Canada Greener Homes закрыты: 31 декабря 2025 года был последним днём подать документы на грант, а новые займы больше не одобряют. Уже одобренные займы остаются в силе. Федеральная страница указывала для Квебека программу Oil to Heat Pump Affordability с крайним сроком 31 июля 2026 года.",
@@ -17320,6 +18126,8 @@
       "A long test of at least three months, over the cold season, gives the useful reading.": "Un test d'au moins trois mois, pendant la saison froide, donne la mesure utile.",
       "A patio door": "Une porte-patio",
       "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice.": "Une goulotte en plastique qui protège les conduites frigorifiques et le câble sur le mur extérieur contre le soleil et la glace.",
+      "A pre-charged line set comes in set lengths; buy the one that reaches between the two units.": "Un jeu de conduites préchargé se vend en longueurs fixes; prenez celui qui relie les deux appareils.",
+      "A prehung door comes with its hinges and stops; a slab on its own needs three hinges.": "Une porte prémontée vient avec ses charnières et ses arrêts; un panneau seul demande trois charnières.",
       "A qualified technician pressure-tests and evacuates the lines, then releases the charge.": "Un technicien qualifié fait l'essai de pression, met les conduites sous vide, puis libère la charge.",
       "A retaining wall": "Un mur de soutènement",
       "A sealant labelled for exterior use only may not suit indoor work, and every sealant needs extra ventilation in the house while it cures.": "Un scellant étiqueté « pour l'extérieur seulement » peut ne pas convenir à l'intérieur, et tout scellant demande plus de ventilation dans la maison pendant qu'il mûrit.",
@@ -17621,6 +18429,7 @@
       "Each bag says how much volume it fills; mix only what you can place before it starts to set.": "Chaque sac indique le volume qu'il remplit; ne mélangez que ce que vous pouvez couler avant qu'il commence à prendre.",
       "Each bundle covers the area printed on its wrapper; nail where and as often as the wrapper shows, or the warranty may not hold.": "Chaque paquet couvre la surface imprimée sur l'emballage; clouez aux endroits et au nombre indiqués, sinon la garantie peut ne pas s'appliquer.",
       "Each fixture drains through a pipe at least as large as the table asks.": "Chaque appareil s'évacue par un tuyau au moins aussi gros que le demande le tableau.",
+      "Each time a toilet comes off the floor, it goes back on a new wax ring.": "Chaque fois qu'une toilette est retirée du plancher, on la repose sur un anneau de cire neuf.",
       "Eavestrough": "Gouttière",
       "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings.": "Coquille d'œuf ou satin se lavent bien dans les couloirs et la cuisine; le mat cache mieux les défauts au plafond.",
       "Electric baseboard heater": "Plinthe électrique",
@@ -18372,6 +19181,7 @@
       "The drawing legend lists joists, I-joists or trusses; the requirements text names only I-joists or floor trusses. The less restrictive reading is used.": "La légende du dessin indique solives, poutrelles en I ou fermes; le texte des exigences ne nomme que les poutrelles en I ou les fermes. La lecture la moins restrictive est retenue.",
       "The duct ends outdoors, not in the attic or another closed space.": "Le conduit débouche à l'extérieur, pas dans l'entretoit ni un autre espace fermé.",
       "The duct is short enough for its diameter and the fan's pressure.": "Le conduit est assez court pour son diamètre et la pression du ventilateur.",
+      "The duct's length depends on its route to the outside; the room's list counts it.": "La longueur du conduit dépend de son trajet vers l'extérieur; la liste de la pièce la compte.",
       "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit.": "Le conducteur rouge supplémentaire sert aux interrupteurs trois voies ou à relier les avertisseurs de fumée sur un circuit de 15 A.",
       "The fan has a manual switch in the room it serves.": "Le ventilateur a un interrupteur manuel dans la pièce qu'il dessert.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "La Subvention et le Prêt canadiens pour des maisons plus vertes sont fermés : le 31 décembre 2025 était le dernier jour pour envoyer les documents de la subvention, et aucun nouveau prêt ne peut être approuvé. Les prêts déjà approuvés sont maintenus. La page fédérale indiquait pour le Québec le programme Oil to Heat Pump Affordability avec une date limite du 31 juillet 2026.",

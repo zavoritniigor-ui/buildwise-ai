@@ -495,6 +495,11 @@ def snapshot(data_dir: Path) -> Json:
         for source_id in sub.sources:
             if source_id not in known_sources:
                 raise ValueError(f"substitute {sub.item!r} cites unknown source {source_id!r}")
+    kits = schema.load_kits(data_dir)
+    for kit in kits.kits:
+        for item_id in [kit.item, *(part.item for part in kit.parts)]:
+            if item_id not in known_items:
+                raise ValueError(f"kit {kit.item!r} names unknown item {item_id!r}")
     procedures = schema.load_procedures(data_dir)
     area_ids = {area.id for area in areas.areas}
     for procedure in procedures.procedures:
@@ -620,6 +625,7 @@ def snapshot(data_dir: Path) -> Json:
             }
             for p in procedures.procedures
         ],
+        "kits": [kit.model_dump(exclude_none=True) for kit in kits.kits],
         "requirements": [_requirement(r) for r in requirements.requirements],
         "buildups": [_buildup(b) for b in buildups.buildups],
         "surfaceBuildups": {
@@ -713,6 +719,8 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
         add(_dict(pairing)["text"])
     for sub in _list(snap["substitutes"]):
         add(_dict(sub)["when"])
+    for kit in _list(snap["kits"]):
+        add(_dict(kit).get("note"))
     for procedure in _list(snap["procedures"]):
         add(_dict(procedure)["title"])
         for step in _list(_dict(procedure)["steps"]):

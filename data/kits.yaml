@@ -1,0 +1,197 @@
+# What it takes to install or replace each object a person can click in the
+# house, beyond the object itself: the fittings, fasteners, seals and trim that
+# go with it. Choosing an object shows its kit with amounts worked out from the
+# object's size, and the room and house lists add the parts that no system of
+# the house (pipes, ducts, wiring, framing) already counts.
+#
+# per:    each      a fixed count (or metres, for items sold by length) per object
+#         width     per metre of the object's width
+#         perimeter per metre round its front: 2 x (width + height)
+#         area      per m² of its front: width x height
+# amount: the rate for `per`
+# waste:  extra fraction for cuts and overlaps (0.10 = +10 %)
+#
+# Amounts are common practice (basis: estimate), not a manufacturer's figure:
+# the app says so, and the maker's instructions come first.
+
+kits:
+  - item: window
+    parts:
+      - { item: window_flashing_tape, per: perimeter, amount: 1, waste: 0.1 }
+      - { item: low_expansion_foam, per: each, amount: 1 }
+      - { item: shims, per: each, amount: 1 }
+      - { item: exterior_sealant, per: each, amount: 1 }
+      - { item: backer_rod, per: each, amount: 1 }
+      - { item: window_casing, per: perimeter, amount: 1, waste: 0.1 }
+      - { item: acrylic_caulk, per: each, amount: 1 }
+  - item: basement_window
+    parts:
+      - { item: window_flashing_tape, per: perimeter, amount: 1, waste: 0.1 }
+      - { item: low_expansion_foam, per: each, amount: 1 }
+      - { item: shims, per: each, amount: 1 }
+      - { item: exterior_sealant, per: each, amount: 1 }
+      - { item: backer_rod, per: each, amount: 1 }
+  - item: entry_door
+    parts:
+      - { item: window_flashing_tape, per: perimeter, amount: 1, waste: 0.1 }
+      - { item: low_expansion_foam, per: each, amount: 1 }
+      - { item: shims, per: each, amount: 1 }
+      - { item: exterior_sealant, per: each, amount: 1 }
+      - { item: backer_rod, per: each, amount: 1 }
+      - { item: weatherstripping, per: each, amount: 1 }
+      - { item: door_sweep, per: each, amount: 1 }
+      - { item: deadbolt, per: each, amount: 1 }
+      - { item: door_casing, per: each, amount: 1 }
+  - item: patio_door
+    parts:
+      - { item: window_flashing_tape, per: perimeter, amount: 1, waste: 0.1 }
+      - { item: low_expansion_foam, per: each, amount: 1 }
+      - { item: shims, per: each, amount: 1 }
+      - { item: exterior_sealant, per: each, amount: 1 }
+      - { item: backer_rod, per: each, amount: 1 }
+      - { item: door_casing, per: each, amount: 1 }
+  - item: interior_door
+    note: "A prehung door comes with its hinges and stops; a slab on its own needs three hinges."
+    parts:
+      - { item: door_casing, per: each, amount: 2 }
+      - { item: shims, per: each, amount: 1 }
+      - { item: wood_filler, per: each, amount: 1 }
+  - item: toilet
+    note: "Each time a toilet comes off the floor, it goes back on a new wax ring."
+    parts:
+      - { item: toilet_wax_ring, per: each, amount: 1 }
+      - { item: closet_flange, per: each, amount: 1 }
+      - { item: faucet_supply_line, per: each, amount: 1 }
+      - { item: shutoff_valve, per: each, amount: 1 }
+      - { item: silicone_sealant, per: each, amount: 1 }
+  - item: bathroom_vanity
+    parts:
+      - { item: p_trap, per: each, amount: 1 }
+      - { item: shutoff_valve, per: each, amount: 2 }
+      - { item: shims, per: each, amount: 1 }
+      - { item: silicone_sealant, per: each, amount: 1 }
+  - item: vanity_top
+    parts:
+      - { item: silicone_sealant, per: each, amount: 1 }
+  - item: bathroom_faucet
+    parts:
+      - { item: faucet_supply_line, per: each, amount: 2 }
+  - item: kitchen_sink
+    parts:
+      - { item: p_trap, per: each, amount: 1 }
+      - { item: silicone_sealant, per: each, amount: 1 }
+  - item: kitchen_faucet
+    parts:
+      - { item: faucet_supply_line, per: each, amount: 2 }
+      - { item: shutoff_valve, per: each, amount: 2 }
+  - item: laundry_sink
+    parts:
+      - { item: p_trap, per: each, amount: 1 }
+      - { item: faucet_supply_line, per: each, amount: 2 }
+      - { item: shutoff_valve, per: each, amount: 2 }
+  - item: shower_glass_panel
+    parts:
+      - { item: silicone_sealant, per: each, amount: 1 }
+  - item: base_cabinet
+    parts:
+      - { item: cabinet_hinge, per: width, amount: 3.4 }
+      - { item: shims, per: each, amount: 1 }
+      - { item: cabinet_filler, per: each, amount: 1 }
+  - item: wall_cabinet
+    parts:
+      - { item: cabinet_hinge, per: width, amount: 3.4 }
+      - { item: shims, per: each, amount: 1 }
+  - item: countertop
+    parts:
+      - { item: construction_adhesive, per: each, amount: 1 }
+      - { item: silicone_sealant, per: each, amount: 1 }
+  - item: bathroom_exhaust_fan
+    note: "The duct's length depends on its route to the outside; the room's list counts it."
+    parts:
+      - { item: exhaust_wall_cap_4, per: each, amount: 1 }
+      - { item: duct_clamp, per: each, amount: 2 }
+      - { item: foil_duct_tape, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: range_hood
+    note: "The duct's length depends on its route to the outside; the room's list counts it."
+    parts:
+      - { item: exhaust_wall_cap_6, per: each, amount: 1 }
+      - { item: duct_clamp, per: each, amount: 2 }
+      - { item: foil_duct_tape, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: hrv
+    parts:
+      - { item: exhaust_wall_cap_6, per: each, amount: 2 }
+      - { item: duct_clamp, per: each, amount: 4 }
+      - { item: foil_duct_tape, per: each, amount: 1 }
+  - item: cold_climate_heat_pump
+    note: "A pre-charged line set comes in set lengths; buy the one that reaches between the two units."
+    parts:
+      - { item: heat_pump_stand, per: each, amount: 1 }
+      - { item: ac_disconnect, per: each, amount: 1 }
+      - { item: line_set_cover, per: each, amount: 1 }
+      - { item: exterior_sealant, per: each, amount: 1 }
+  - item: heat_pump_indoor_unit
+    parts:
+      - { item: condensate_pump, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: water_heater
+    parts:
+      - { item: expansion_tank, per: each, amount: 1 }
+      - { item: shutoff_valve, per: each, amount: 1 }
+  - item: expansion_tank
+    parts:
+      - { item: pex_tee, per: each, amount: 1 }
+  - item: sump_pump
+    parts:
+      - { item: abs_cement, per: each, amount: 1 }
+  - item: backwater_valve
+    parts:
+      - { item: abs_cement, per: each, amount: 1 }
+  - item: floor_drain
+    parts:
+      - { item: abs_cement, per: each, amount: 1 }
+      - { item: concrete_repair_mortar, per: each, amount: 1 }
+  - item: frost_free_hose_bib
+    parts:
+      - { item: exterior_sealant, per: each, amount: 1 }
+  - item: duplex_receptacle
+    parts:
+      - { item: electrical_box, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: gfci_receptacle
+    parts:
+      - { item: electrical_box, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: light_switch
+    parts:
+      - { item: electrical_box, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: ceiling_light
+    parts:
+      - { item: electrical_box, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: exterior_light
+    parts:
+      - { item: weatherproof_box, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+      - { item: exterior_sealant, per: each, amount: 1 }
+  - item: smoke_co_alarm
+    parts:
+      - { item: electrical_box, per: each, amount: 1 }
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: thermostat
+    parts:
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: baseboard_heater
+    parts:
+      - { item: wire_connector, per: each, amount: 1 }
+  - item: fence_panel
+    parts:
+      - { item: concrete_mix, per: each, amount: 2 }
+      - { item: crushed_stone, per: each, amount: 1 }
+  - item: interlocking_paver
+    parts:
+      - { item: polymeric_sand, per: each, amount: 1 }
+      - { item: crushed_stone, per: each, amount: 1 }
+      - { item: landscape_fabric, per: each, amount: 1 }

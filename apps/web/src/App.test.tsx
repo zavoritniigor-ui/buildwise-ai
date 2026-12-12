@@ -169,6 +169,15 @@ test("clicking a fixture shows what to check and opens the stores' search", asyn
   expect(screen.getByRole("navigation").textContent).toContain("Toilet");
 });
 
+test("a fixture's card counts what it takes to install it", async () => {
+  renderApp();
+  await openBathroom();
+  fireEvent.click(screen.getByRole("button", { name: "3D toilet" }));
+  const kit = screen.getByRole("region", { name: "What it takes to install or replace it" });
+  expect(within(kit).getByText("Toilet seal with closet bolts")).toBeDefined();
+  expect(within(kit).getByText(/new wax ring/)).toBeDefined();
+});
+
 test("the item card speaks the person's language", async () => {
   renderApp("uk");
   await openBathroom("uk");

@@ -685,6 +685,52 @@ def load_procedures(data_dir: Path) -> ProcedureFile:
     return ProcedureFile.model_validate(read_yaml(data_dir / "procedures.yaml"))
 
 
+type KitPer = Literal["each", "width", "perimeter", "area"]
+
+
+class KitPart(_Strict):
+    """One part of a kit: an item and how much of it one object takes."""
+
+    item: str
+    per: KitPer
+    """each: per object; width: per metre across it; perimeter: per metre round
+    its front; area: per m² of its front."""
+    amount: float = Field(gt=0)
+    waste: float = Field(default=0, ge=0, lt=1)
+
+
+class Kit(_Strict):
+    """What it takes to install or replace one kind of object, beyond the object."""
+
+    item: str
+    note: str | None = None
+    parts: list[KitPart] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _distinct_parts(self) -> Self:
+        ids = [p.item for p in self.parts]
+        if len(ids) != len(set(ids)):
+            raise ValueError(f"kit {self.item!r} lists a part twice")
+        if self.item in ids:
+            raise ValueError(f"kit {self.item!r} lists itself as a part")
+        return self
+
+
+class KitFile(_Strict):
+    kits: list[Kit] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _unique(self) -> Self:
+        ids = [k.item for k in self.kits]
+        if len(ids) != len(set(ids)):
+            raise ValueError("an item has two kits")
+        return self
+
+
+def load_kits(data_dir: Path) -> KitFile:
+    return KitFile.model_validate(read_yaml(data_dir / "kits.yaml"))
+
+
 type CheckKind = Literal["ventilation", "lighting", "plumbing"]
 
 
