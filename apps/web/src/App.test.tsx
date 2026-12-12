@@ -322,7 +322,10 @@ test("what was typed for a part of the house is there on the next visit, until c
   const openPlumbing = () => {
     renderApp();
     fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
-    fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+    // the first is the list of parts; the whole house's list names Plumbing too
+    const [plumbing] = screen.getAllByRole("button", { name: /^Plumbing/ });
+    if (!plumbing) throw new Error("no plumbing");
+    fireEvent.click(plumbing);
     return screen.getByRole("spinbutton", { name: "How many: Shut-off valve" });
   };
   fireEvent.change(openPlumbing(), { target: { value: "3" } });
@@ -385,6 +388,18 @@ test("what was counted in a part of the house shows in the whole house's list", 
   expect(within(list).getByText("2 pcs")).toBeDefined();
   expect(screen.getByRole("button", { name: /^Plumbing.*In your list/ })).toBeDefined();
   expect(screen.queryByRole("button", { name: /^Bathroom.*In your list/ })).toBeNull();
+});
+
+test("a part of the house in the whole house's list opens with what was counted", () => {
+  localStorage.setItem("buildwise:area:plumbing:counts", JSON.stringify({ shutoff_valve: 2 }));
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  const list = screen.getByRole("region", { name: "Your list for the whole house" });
+  fireEvent.click(within(list).getByRole("button", { name: "Plumbing" }));
+  expect(screen.getByRole("spinbutton", { name: "How many: Shut-off valve" })).toHaveProperty(
+    "value",
+    "2",
+  );
 });
 
 test("the whole house's list can be sent where the phone can share", () => {
