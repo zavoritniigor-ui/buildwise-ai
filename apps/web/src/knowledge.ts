@@ -537,11 +537,14 @@ function fold(text: string): string {
 export interface AreaHit {
   area: Area;
   via?: string;
+  /** the kind of fact the search found, when only the area's facts match */
+  fact?: FactKind;
 }
 
 /** The parts of the house that a search such as "shower" or "тераса" finds:
  * by name, summary, build-ups, items and the answers of the area's question,
- * in the person's language and in English. Every word must match. */
+ * in the person's language and in English. Every word must match. When
+ * nothing there matches, the areas' facts (permits, grants, rules) are searched. */
 export function searchAreas(
   query: string,
   translate: (text: string) => string,
@@ -568,5 +571,9 @@ export function searchAreas(
       hits.push(via === undefined ? { area } : { area, via: translate(via) });
     }
   }
-  return hits;
+  if (hits.length > 0) return hits;
+  return knowledge.areas.flatMap((area) => {
+    const fact = area.facts.find((f) => matches([f.text]));
+    return fact === undefined ? [] : [{ area, fact: fact.kind }];
+  });
 }

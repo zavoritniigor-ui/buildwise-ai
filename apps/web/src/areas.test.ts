@@ -313,3 +313,15 @@ test("the basement and plumbing show Rénoclimat's flood grants", () => {
     expect(flood.map((fact) => fact.kind)).toEqual(["grant"]);
   }
 });
+
+test("when no material matches, a search looks in the permits, grants and rules", () => {
+  expect(searchAreas("LogisVert", english)).toEqual([
+    { area: expect.objectContaining({ id: "kitchen" }), fact: "grant" },
+    { area: expect.objectContaining({ id: "attic-roof" }), fact: "grant" },
+    { area: expect.objectContaining({ id: "heating-ventilation" }), fact: "grant" },
+  ]);
+  expect(searchAreas("Info-Excavation", english).map((hit) => hit.area.id)).toEqual([
+    "porches-yard",
+  ]);
+  expect(searchAreas("shower", english).every((hit) => hit.fact === undefined)).toBe(true);
+});
