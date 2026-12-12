@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 285. Checked: 0.
+To check: 289. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -144,6 +144,17 @@ Hydro-Québec, <https://hydroquebec.com/safety/digging-five-myths-debunk.html>
 | Fact | Kept in |
 | --- | --- |
 | Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire. | areas.yaml |
+
+## LogisVert Efficient Homes Program, residential customers
+
+Hydro-Québec, <https://www.hydroquebec.com/residential/energy-wise/financial-assistance/logisvert/residential.html>
+
+| Fact | Kept in |
+| --- | --- |
+| Hydro-Québec's LogisVert pays $50 per 1,000 BTU/h of heating at -8 °C for a new ENERGY STAR heat pump, central or wall-mounted, or $120 for a cold-climate model, up to $6,700. The outdoor unit is at least 12,000 BTU/h, it is bought from a Quebec retailer, and the installer holds RBQ licences 15.1, 15.7 or 15.8 plus 15.9 or 15.10, with the electrical work by a licence 16 holder. | areas.yaml |
+| LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice. | areas.yaml |
+| LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months. | areas.yaml |
+| LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address. | areas.yaml |
 
 ## Technical Data Sheet 12.1 Schluter-KERDI-BOARD
 

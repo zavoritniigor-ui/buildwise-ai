@@ -140,6 +140,11 @@ references:
     publisher: Gouvernement du Québec
     url: https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-systemes-mecaniques
     retrieved_on: 2026-12-11
+  - id: hq-logisvert
+    title: LogisVert Efficient Homes Program, residential customers
+    publisher: Hydro-Québec
+    url: https://www.hydroquebec.com/residential/energy-wise/financial-assistance/logisvert/residential.html
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -342,6 +347,10 @@ areas:
       - *code-plumbing
       - *code-electrical
       - *asbestos-interior
+      - kind: grant
+        text: "LogisVert pays $250 for a new induction range with at least four induction elements and a convection oven, bought in Quebec; a cooktop alone doesn't count, and one per address."
+        sources: [hq-logisvert]
+        status: ai_extracted
 
   - id: living-bedroom
     name: Living rooms and bedrooms
@@ -499,6 +508,10 @@ areas:
       - kind: grant
         text: "Rénoclimat range for attic or roof insulation: $50 to $1,500."
         sources: [renoclimat-insulation]
+        status: ai_extracted
+      - kind: grant
+        text: "LogisVert pays $1,500 to insulate the whole roof to at least RSI 8.8 (R-50) and caulk the house, in a house heated mainly by electricity, by a contractor with RBQ licence 7.0. The measure is being withdrawn: finish the work by March 1, 2027 and apply within nine months."
+        sources: [hq-logisvert]
         status: ai_extracted
 
   - id: exterior-walls
@@ -755,6 +768,14 @@ areas:
       - kind: grant
         text: "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump."
         sources: [renoclimat-mechanical]
+        status: ai_extracted
+      - kind: grant
+        text: "Hydro-Québec's LogisVert pays $50 per 1,000 BTU/h of heating at -8 °C for a new ENERGY STAR heat pump, central or wall-mounted, or $120 for a cold-climate model, up to $6,700. The outdoor unit is at least 12,000 BTU/h, it is bought from a Quebec retailer, and the installer holds RBQ licences 15.1, 15.7 or 15.8 plus 15.9 or 15.10, with the electrical work by a licence 16 holder."
+        sources: [hq-logisvert]
+        status: ai_extracted
+      - kind: grant
+        text: "LogisVert also pays $250 per 1,000 BTU/h, up to $18,000, to replace a worn-out geothermal heat pump; $750 per 1,000 BTU/h for a geothermal heat pump that replaces central heating; and $15,000 for electric thermal storage, or $22,000 with a central heat pump. The last two are taken off the installer's invoice."
+        sources: [hq-logisvert]
         status: ai_extracted
 
   - id: porches-yard
