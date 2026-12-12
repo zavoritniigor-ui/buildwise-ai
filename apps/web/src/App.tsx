@@ -369,7 +369,7 @@ function House() {
       {guiding && (
         <GuideSheet
           choices={choices}
-          onChoose={(id, buildup) => setChoices((c) => ({ ...c, [`${id}.floor`]: buildup }))}
+          onChoose={(key, buildup) => setChoices((c) => ({ ...c, [key]: buildup }))}
           picks={picks}
           onPick={pick}
           onClose={() => setGuiding(false)}
