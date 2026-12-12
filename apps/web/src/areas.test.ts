@@ -6,6 +6,7 @@ import {
   areaMaterials,
   fittingBuildups,
   fittingItems,
+  readOn,
   searchAreas,
   sourceOf,
 } from "./knowledge";
@@ -198,4 +199,9 @@ test("a room's parts each keep their own things to buy, and the whole room keeps
   expect(fittingItems(items, floor)).toEqual([]);
   expect(fittingBuildups(buildups, cabinets)).toEqual([]);
   expect(fittingItems(items, cabinets).map((i) => i.id)).toContain("countertop");
+});
+
+test("an area says when its official pages were read", () => {
+  expect(readOn(["rbq-own-house", "mtl-interior"])).toBe("2026-12-11");
+  expect(readOn(["aura-bath-spa-tds"])).toBeUndefined();
 });

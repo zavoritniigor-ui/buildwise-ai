@@ -436,6 +436,13 @@ test("the whole house's list is cleared only after a second press", () => {
   expect(localStorage.getItem("buildwise:area:plumbing:counts")).toBeNull();
 });
 
+test("a part of the house says when its official pages were read", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Plumbing/ }));
+  expect(screen.getByText("Official pages read on December 11, 2026.")).toBeDefined();
+});
+
 test("redoing only the kitchen floor lists no cabinets", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

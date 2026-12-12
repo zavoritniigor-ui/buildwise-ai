@@ -436,6 +436,16 @@ export function sourceOf(
   throw new Error(`Unknown source ${id}`);
 }
 
+/** The earliest day any of these sources' official pages was read, as YYYY-MM-DD;
+ * undefined when none of them is a web page (documents carry a version instead). */
+export function readOn(sources: readonly string[], knowledge: Knowledge = KNOWLEDGE) {
+  const days = sources.flatMap((id) => {
+    const reference = knowledge.references[id];
+    return reference ? [reference.retrievedOn] : [];
+  });
+  return days.sort()[0];
+}
+
 /** When the house was built, as far as the person knows. */
 export type HouseAge = "unknown" | "before1990" | "after1990";
 
