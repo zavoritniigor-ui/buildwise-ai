@@ -971,6 +971,8 @@ test("a surface shows the layers only once the start menu knows the year", async
   expect(within(layers).getAllByRole("listitem")).toHaveLength(5);
   expect(within(layers).getByText("Plank subfloor")).toBeDefined();
   expect(within(inside).getByText(/not checked against a source yet/)).toBeDefined();
+  expect(within(inside).getByText("Floor joists")).toBeDefined();
+  expect(within(inside).getByText(/400 mm apart/)).toBeDefined();
   expect(localStorage.getItem("buildwise:house-age")).toBe('"before1960"');
 });
 
@@ -989,4 +991,5 @@ test("a new house shows today's layers", async () => {
     within(inside).getByText("Floor between storeys of a new house built to today's standards"),
   ).toBeDefined();
   expect(within(inside).getByText(/not checked against the code yet/)).toBeDefined();
+  expect(within(inside).getByText(/will come from the building code text/)).toBeDefined();
 });

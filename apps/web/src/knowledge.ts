@@ -731,12 +731,21 @@ export interface SectionLayer {
  * for a floor or an attic, outside to inside for a roof. Typical for the era,
  * not a fact about one house, and not yet checked against a source.
  */
+/** One framing member of an assembly, with its usual size and spacing. */
+export interface FramingPart {
+  part: string;
+  size: string;
+  spacingMm?: number;
+}
+
 export interface ExistingSection {
   era: Exclude<HouseAge, "unknown">;
   kind: SectionKind;
   title: string;
   summary: string;
   layers: SectionLayer[];
+  /** typical for the era; empty for a new house until the code text is read */
+  framing: FramingPart[];
 }
 
 /** The typical assembly of a part of a house built in an era, if the app has one. */

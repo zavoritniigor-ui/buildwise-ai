@@ -65,6 +65,24 @@ export function ExistingSectionView({ kind }: { kind: SectionKind }) {
           <p className="buildup-title">{d(section.title)}</p>
           <p className="muted small">{d(section.summary)}</p>
           <SectionDrawing layers={section.layers} faces={t.sectionFaces[kind]} />
+          <h3>{t.framingTitle}</h3>
+          {section.framing.length ? (
+            <dl className="framing" aria-label={t.framingTitle}>
+              {section.framing.map((member) => (
+                <div key={member.part}>
+                  <dt>{d(member.part)}</dt>
+                  <dd>
+                    {d(member.size)}
+                    {member.spacingMm !== undefined && (
+                      <span className="muted small"> · {t.framingSpacing(member.spacingMm)}</span>
+                    )}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          ) : (
+            <p className="muted small">{t.framingAwaitsCode}</p>
+          )}
           <p className="guide-hint">{fresh ? t.newSectionNote : t.existingNote}</p>
         </>
       ) : (

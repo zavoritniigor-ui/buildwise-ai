@@ -638,6 +638,11 @@ def snapshot(data_dir: Path) -> Json:
                     {"role": x.role, "label": x.label, "thicknessMm": _number(x.thickness_mm)}
                     for x in e.layers
                 ],
+                "framing": [
+                    {"part": f.part, "size": f.size}
+                    | ({"spacingMm": _number(f.spacing_mm)} if f.spacing_mm else {})
+                    for f in e.framing
+                ],
             }
             for e in buildups.existing
         ],
@@ -715,6 +720,9 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
         add(_dict(section)["summary"])
         for layer in _list(_dict(section)["layers"]):
             add(_dict(layer)["label"])
+        for member in _list(_dict(section)["framing"]):
+            add(_dict(member)["part"])
+            add(_dict(member)["size"])
     for slot in _dicts(snap["slots"]):
         add(slot["name"])
     for thing in _list(snap["items"]):

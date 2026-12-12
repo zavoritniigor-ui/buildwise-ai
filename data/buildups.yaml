@@ -2021,6 +2021,11 @@ existing:
         }
       - { role: membrane, label: "Building paper", thickness_mm: 1 }
       - { role: covering, label: "Wood clapboard siding", thickness_mm: 20 }
+    framing:
+      - { part: "Studs", size: "Full-size 2x4, about 50 x 100 mm", spacing_mm: 400 }
+      - { part: "Top plate", size: "One full-size 2x4, sometimes two" }
+      - { part: "Sill plate on the foundation", size: "Full-size 2x6, often with no anchor bolts" }
+      - { part: "Wall sheathing", size: "Boards, about 19 mm, often on the diagonal" }
   - era: from1960
     kind: exterior-wall
     title: Outside wall of a house built in the 1960s
@@ -2040,6 +2045,11 @@ existing:
       - { role: substrate, label: "Fibreboard or plywood sheathing", thickness_mm: 12 }
       - { role: membrane, label: "Building paper", thickness_mm: 1 }
       - { role: covering, label: "Wood or aluminium siding, or brick", thickness_mm: 20 }
+    framing:
+      - { part: "Studs", size: "2x4, 38 x 89 mm", spacing_mm: 400 }
+      - { part: "Top plate", size: "Two 2x4" }
+      - { part: "Sill plate on the foundation", size: "2x4 or 2x6 on anchor bolts" }
+      - { part: "Wall sheathing", size: "Plywood or fibreboard" }
   - era: from1970
     kind: exterior-wall
     title: Outside wall of a house built from 1970 to 1989
@@ -2055,6 +2065,11 @@ existing:
       - { role: substrate, label: "Fibreboard, plywood or, later, OSB sheathing", thickness_mm: 12 }
       - { role: membrane, label: "Building paper or an early housewrap", thickness_mm: 1 }
       - { role: covering, label: "Vinyl or aluminium siding, or brick", thickness_mm: 20 }
+    framing:
+      - { part: "Studs", size: "2x4, 38 x 89 mm, sometimes 2x6", spacing_mm: 400 }
+      - { part: "Top plate", size: "Two 2x4" }
+      - { part: "Sill plate on the foundation", size: "2x6 on anchor bolts, with a foam gasket" }
+      - { part: "Wall sheathing", size: "Fibreboard or plywood" }
   - era: after1990
     kind: exterior-wall
     title: Outside wall of a house built in 1990 or later
@@ -2075,6 +2090,11 @@ existing:
           thickness_mm: 19,
         }
       - { role: covering, label: "Vinyl or fibre cement siding", thickness_mm: 20 }
+    framing:
+      - { part: "Studs", size: "2x6, 38 x 140 mm", spacing_mm: 400 }
+      - { part: "Top plate", size: "Two 2x6" }
+      - { part: "Sill plate on the foundation", size: "2x6 on anchor bolts, with a foam gasket" }
+      - { part: "Wall sheathing", size: "OSB, about 11 mm" }
   - era: before1960
     kind: floor
     title: Floor between storeys of a house built before 1960
@@ -2089,6 +2109,10 @@ existing:
           thickness_mm: 200,
         }
       - { role: finish, label: "Plaster on wood lath on the ceiling below", thickness_mm: 22 }
+    framing:
+      - { part: "Floor joists", size: "Full-size 2x8, about 50 x 200 mm", spacing_mm: 400 }
+      - { part: "Rim joist", size: "Same lumber as the joists" }
+      - { part: "Subfloor", size: "Boards, about 19 mm, often on the diagonal" }
   - era: from1960
     kind: floor
     title: Floor between storeys of a house built in the 1960s
@@ -2098,6 +2122,10 @@ existing:
       - { role: substrate, label: "Plywood subfloor", thickness_mm: 16 }
       - { role: structure, label: "2x8 joists, 400 mm apart", thickness_mm: 184 }
       - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+    framing:
+      - { part: "Floor joists", size: "2x8, 38 x 184 mm", spacing_mm: 400 }
+      - { part: "Rim joist", size: "2x8" }
+      - { part: "Subfloor", size: "Plywood, about 16 mm" }
   - era: from1970
     kind: floor
     title: Floor between storeys of a house built from 1970 to 1989
@@ -2108,6 +2136,10 @@ existing:
       - { role: substrate, label: "Plywood subfloor", thickness_mm: 16 }
       - { role: structure, label: "2x8 or 2x10 joists, 400 mm apart", thickness_mm: 184 }
       - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+    framing:
+      - { part: "Floor joists", size: "2x8 or 2x10", spacing_mm: 400 }
+      - { part: "Rim joist", size: "Same lumber as the joists" }
+      - { part: "Subfloor", size: "Plywood, about 16 mm" }
   - era: after1990
     kind: floor
     title: Floor between storeys of a house built in 1990 or later
@@ -2121,6 +2153,10 @@ existing:
         }
       - { role: structure, label: "2x10 joists or wood I-joists, 400 mm apart", thickness_mm: 241 }
       - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+    framing:
+      - { part: "Floor joists", size: "2x10 or wood I-joists", spacing_mm: 400 }
+      - { part: "Rim joist", size: "Same depth as the joists, or an engineered rim board" }
+      - { part: "Subfloor", size: "Tongue-and-groove OSB or plywood, about 16 to 19 mm" }
   - era: before1960
     kind: attic
     title: Attic floor of a house built before 1960
@@ -2133,6 +2169,9 @@ existing:
         }
       - { role: structure, label: "Ceiling joists, about 2x6 in", thickness_mm: 140 }
       - { role: finish, label: "Plaster on wood lath on the ceiling below", thickness_mm: 22 }
+    framing:
+      - { part: "Ceiling joists", size: "Full-size 2x4 to 2x6", spacing_mm: 400 }
+      - { part: "Bracing", size: "Collar ties or none" }
   - era: from1960
     kind: attic
     title: Attic floor of a house built in the 1960s
@@ -2141,6 +2180,9 @@ existing:
       - { role: insulation, label: "Thin glass-fibre batts or loose fill", thickness_mm: 75 }
       - { role: structure, label: "2x6 ceiling joists, 400 mm apart", thickness_mm: 140 }
       - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+    framing:
+      - { part: "Ceiling joists", size: "2x6, 38 x 140 mm", spacing_mm: 400 }
+      - { part: "Bracing", size: "Rafter ties at the ceiling joists" }
   - era: from1970
     kind: attic
     title: Attic floor of a house built from 1970 to 1989
@@ -2158,6 +2200,9 @@ existing:
         }
       - { role: membrane, label: "Polyethylene vapour barrier", thickness_mm: 1 }
       - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+    framing:
+      - { part: "Roof trusses", size: "Factory-built, 2x4 chords", spacing_mm: 600 }
+      - { part: "Bracing", size: "Bracing nailed across the truss webs" }
   - era: after1990
     kind: attic
     title: Attic floor of a house built in 1990 or later
@@ -2171,6 +2216,9 @@ existing:
         }
       - { role: membrane, label: "Polyethylene vapour barrier", thickness_mm: 1 }
       - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+    framing:
+      - { part: "Roof trusses", size: "Factory-built, 2x4 chords", spacing_mm: 600 }
+      - { part: "Bracing", size: "Bracing nailed across the truss webs" }
   - era: before1960
     kind: roof
     title: Roof of a house built before 1960
@@ -2188,6 +2236,9 @@ existing:
           label: "Rafters, about 2x6 in and often full-size lumber",
           thickness_mm: 140,
         }
+    framing:
+      - { part: "Rafters", size: "Full-size 2x6", spacing_mm: 400 }
+      - { part: "Roof deck", size: "Boards, about 19 mm, sometimes with gaps" }
   - era: from1960
     kind: roof
     title: Roof of a house built in the 1960s
@@ -2197,6 +2248,9 @@ existing:
       - { role: membrane, label: "Roofing felt", thickness_mm: 1 }
       - { role: substrate, label: "Plywood roof deck", thickness_mm: 12 }
       - { role: structure, label: "2x6 rafters, 400 mm apart", thickness_mm: 140 }
+    framing:
+      - { part: "Rafters", size: "2x6, 38 x 140 mm", spacing_mm: 400 }
+      - { part: "Roof deck", size: "Plywood, about 9.5 to 12.5 mm" }
   - era: from1970
     kind: roof
     title: Roof of a house built from 1970 to 1989
@@ -2206,6 +2260,9 @@ existing:
       - { role: membrane, label: "Roofing felt", thickness_mm: 1 }
       - { role: substrate, label: "Plywood roof deck", thickness_mm: 12 }
       - { role: structure, label: "Roof trusses, 2x4 top chords, 600 mm apart", thickness_mm: 89 }
+    framing:
+      - { part: "Roof trusses", size: "Factory-built, 2x4 chords", spacing_mm: 600 }
+      - { part: "Roof deck", size: "Plywood, about 9.5 mm, with H-clips" }
   - era: after1990
     kind: roof
     title: Roof of a house built in 1990 or later
@@ -2219,6 +2276,9 @@ existing:
         }
       - { role: substrate, label: "OSB roof deck", thickness_mm: 11 }
       - { role: structure, label: "Roof trusses, 2x4 top chords, 600 mm apart", thickness_mm: 89 }
+    framing:
+      - { part: "Roof trusses", size: "Factory-built, 2x4 chords", spacing_mm: 600 }
+      - { part: "Roof deck", size: "OSB, about 11 mm, with H-clips" }
   # A new house, built now: today's usual assemblies, still typical and not
   # yet checked against the Quebec code, so the app says to follow the plans.
   - era: new

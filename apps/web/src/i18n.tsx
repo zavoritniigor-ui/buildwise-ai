@@ -289,6 +289,10 @@ const en = {
   newSectionNote:
     "Typical for a house built to today's standards, not checked against the code yet. Follow your plans and the code before you build.",
   sectionLayers: "Layers, from one face to the other",
+  framingTitle: "Framing",
+  framingSpacing: (mm: number) => `${mm} mm apart`,
+  framingAwaitsCode:
+    "Today's sizes and spacing will come from the building code text, with its pages, once it is read.",
   sectionFaces: {
     "exterior-wall": { top: "Inside", bottom: "Outside" },
     floor: { top: "Room above", bottom: "Room below" },
@@ -652,6 +656,10 @@ const uk: Messages = {
   newSectionNote:
     "Типово для будинку за сучасними стандартами, ще не звірено з кодексом. Перед будівництвом звіряйтеся з проєктом і кодексом.",
   sectionLayers: "Шари, від одного боку до іншого",
+  framingTitle: "Каркас",
+  framingSpacing: (mm: number) => `крок ${mm} мм`,
+  framingAwaitsCode:
+    "Сучасні розміри й крок з'являться з тексту будівельного кодексу, зі сторінками, щойно його прочитаю.",
   sectionFaces: {
     "exterior-wall": { top: "Всередині", bottom: "Зовні" },
     floor: { top: "Кімната вище", bottom: "Кімната нижче" },
@@ -1018,6 +1026,10 @@ const ru: Messages = {
   newSectionNote:
     "Типично для дома по современным стандартам, ещё не сверено с кодексом. Перед строительством сверяйтесь с проектом и кодексом.",
   sectionLayers: "Слои, от одной стороны к другой",
+  framingTitle: "Каркас",
+  framingSpacing: (mm: number) => `шаг ${mm} мм`,
+  framingAwaitsCode:
+    "Современные размеры и шаг появятся из текста строительного кодекса, со страницами, как только я его прочитаю.",
   sectionFaces: {
     "exterior-wall": { top: "Внутри", bottom: "Снаружи" },
     floor: { top: "Комната выше", bottom: "Комната ниже" },
@@ -1405,6 +1417,10 @@ const fr: Messages = {
   newSectionNote:
     "Typique d'une maison construite selon les normes d'aujourd'hui, pas encore vérifié avec le code. Suivez vos plans et le code avant de construire.",
   sectionLayers: "Couches, d'une face à l'autre",
+  framingTitle: "Ossature",
+  framingSpacing: (mm: number) => `${mm} mm entre axes`,
+  framingAwaitsCode:
+    "Les dimensions et espacements d'aujourd'hui viendront du texte du code, avec ses pages, une fois lu.",
   sectionFaces: {
     "exterior-wall": { top: "Intérieur", bottom: "Extérieur" },
     floor: { top: "Pièce au-dessus", bottom: "Pièce en dessous" },

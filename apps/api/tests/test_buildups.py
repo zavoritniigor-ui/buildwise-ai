@@ -209,6 +209,17 @@ def test_every_era_shows_the_layers_of_each_part_of_the_house() -> None:
         assert [layer.role for layer in section.layers].count("structure") == 1, section.title
 
 
+def test_each_older_era_names_its_framing_and_today_waits_on_the_code() -> None:
+    existing = load_buildups(DATA_DIR).existing
+    for section in existing:
+        if section.era == "new":
+            # today's sizes come from the code text, not from trade practice
+            assert section.framing == [], section.title
+        else:
+            assert section.framing, section.title
+            assert any(f.spacing_mm for f in section.framing), section.title
+
+
 def test_an_era_and_kind_has_one_existing_section() -> None:
     data = {
         "buildups": [

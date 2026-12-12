@@ -1348,3 +1348,21 @@ select:focus-visible {
 .role-finish .section-band {
   background: #ece8e0;
 }
+
+/* the framing members under a section drawing: member, size and spacing */
+.framing {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 12px;
+}
+.framing div {
+  display: grid;
+  grid-template-columns: minmax(128px, 40%) 1fr;
+  gap: 8px;
+}
+.framing dt {
+  font-weight: 600;
+}
+.framing dd {
+  margin: 0;
+}
