@@ -4797,6 +4797,12 @@
       "publisher": "Office de la protection du consommateur",
       "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/itinerant-sale/tips",
       "retrievedOn": "2026-12-11"
+    },
+    "opc-cancel-renovation": {
+      "title": "Cancelling a renovation contract",
+      "publisher": "Office de la protection du consommateur",
+      "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/housing-renovation/home-renovations/renovation-work/cancelling-contract",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -5662,10 +5668,11 @@
         },
         {
           "kind": "who",
-          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
+          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
           "sources": [
             "opc-renovation-itinerant",
-            "opc-itinerant-rules"
+            "opc-itinerant-rules",
+            "opc-cancel-renovation"
           ],
           "status": "ai_extracted"
         },
@@ -5895,10 +5902,11 @@
         },
         {
           "kind": "who",
-          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
+          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
           "sources": [
             "opc-renovation-itinerant",
-            "opc-itinerant-rules"
+            "opc-itinerant-rules",
+            "opc-cancel-renovation"
           ],
           "status": "ai_extracted"
         },
@@ -6098,10 +6106,11 @@
         },
         {
           "kind": "who",
-          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
+          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
           "sources": [
             "opc-renovation-itinerant",
-            "opc-itinerant-rules"
+            "opc-itinerant-rules",
+            "opc-cancel-renovation"
           ],
           "status": "ai_extracted"
         },
@@ -6302,10 +6311,11 @@
         },
         {
           "kind": "who",
-          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
+          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
           "sources": [
             "opc-renovation-itinerant",
-            "opc-itinerant-rules"
+            "opc-itinerant-rules",
+            "opc-cancel-renovation"
           ],
           "status": "ai_extracted"
         },
@@ -6950,10 +6960,11 @@
         },
         {
           "kind": "who",
-          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
+          "text": "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.",
           "sources": [
             "opc-renovation-itinerant",
-            "opc-itinerant-rules"
+            "opc-itinerant-rules",
+            "opc-cancel-renovation"
           ],
           "status": "ai_extracted"
         },
@@ -11697,7 +11708,7 @@
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Стеля ванної з вологостійкого й стійкого до плісняви гіпсокартону, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
       "A bathroom fan exhausts at least 25 L/s.": "Вентилятор у ванній витягує щонайменше 25 л/с.",
       "A bathroom fan is no louder than 3.5 sones.": "Вентилятор у ванній не гучніший за 3,5 сона.",
-      "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Договір, підписаний у вас удома з продавцем, який прийшов до вас, навіть на ваше запрошення, можна скасувати протягом 10 днів після отримання вашої підписаної копії; у ці 10 днів продавець не може брати оплату чи завдаток або виконувати роботу. За рідкими винятками продавці вдома не можуть укладати договори на опалювальні чи кондиціонувальні прилади, як-от теплові насоси й печі, або на утеплення чи дезактивацію. Підрядник, який так продає двері, вікна, утеплення, покрівлю чи обшивку, мусить мати дозвіл Office de la protection du consommateur.",
+      "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Договір, підписаний у вас удома з продавцем, який прийшов до вас, навіть на ваше запрошення, можна скасувати письмовим повідомленням продавцю протягом 10 днів після отримання вашої підписаної копії; у ці 10 днів продавець не може брати оплату чи завдаток або виконувати роботу. За рідкими винятками продавці вдома не можуть укладати договори на опалювальні чи кондиціонувальні прилади, як-от теплові насоси й печі, або на утеплення чи дезактивацію. Підрядник, який так продає двері, вікна, утеплення, покрівлю чи обшивку, мусить мати дозвіл Office de la protection du consommateur.",
       "A deck": "Терасу",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Стеля сухої кімнати: гіпсокартон на балках чи обрешітці, зі стрічкою на швах, шпаклюванням і фарбою.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Підлога сухої кімнати на дерев'яних лагах з інженерною дошкою.",
@@ -12448,7 +12459,7 @@
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Потолок ванной из влагостойкого и устойчивого к плесени гипсокартона, с лентой на швах, шпаклёвкой и краской для ванных.",
       "A bathroom fan exhausts at least 25 L/s.": "Вентилятор в ванной вытягивает не менее 25 л/с.",
       "A bathroom fan is no louder than 3.5 sones.": "Вентилятор в ванной не громче 3,5 сона.",
-      "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Договор, подписанный у вас дома с продавцом, который пришёл к вам, даже по вашему приглашению, можно отменить в течение 10 дней после получения вашей подписанной копии; в эти 10 дней продавец не может брать оплату или задаток или выполнять работу. За редкими исключениями продавцы на дому не могут заключать договоры на отопительные или кондиционирующие приборы, например тепловые насосы и печи, или на утепление или дезактивацию. Подрядчик, который так продаёт двери, окна, утепление, кровлю или обшивку, должен иметь разрешение Office de la protection du consommateur.",
+      "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Договор, подписанный у вас дома с продавцом, который пришёл к вам, даже по вашему приглашению, можно отменить письменным уведомлением продавцу в течение 10 дней после получения вашей подписанной копии; в эти 10 дней продавец не может брать оплату или задаток или выполнять работу. За редкими исключениями продавцы на дому не могут заключать договоры на отопительные или кондиционирующие приборы, например тепловые насосы и печи, или на утепление или дезактивацию. Подрядчик, который так продаёт двери, окна, утепление, кровлю или обшивку, должен иметь разрешение Office de la protection du consommateur.",
       "A deck": "Террасу",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Потолок сухой комнаты: гипсокартон на балках или обрешётке, с лентой на швах, шпаклёвкой и краской.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Пол сухой комнаты на деревянных лагах с инженерной доской.",
@@ -13199,7 +13210,7 @@
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Plafond de salle de bain en panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
       "A bathroom fan exhausts at least 25 L/s.": "Un ventilateur de salle de bain extrait au moins 25 L/s.",
       "A bathroom fan is no louder than 3.5 sones.": "Un ventilateur de salle de bain ne dépasse pas 3,5 sones.",
-      "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Un contrat signé chez vous avec un vendeur venu vous voir, même à votre invitation, peut être annulé dans les 10 jours suivant la réception de votre copie signée ; pendant ces 10 jours, le vendeur ne peut ni recevoir de paiement ou d'acompte, ni faire les travaux. Sauf exceptions, les vendeurs itinérants ne peuvent pas conclure de contrats pour des appareils de chauffage ou de climatisation, comme les thermopompes et les fournaises, ni pour l'isolation ou la décontamination. Un entrepreneur qui vend ainsi des portes, des fenêtres, de l'isolation, de la toiture ou du revêtement extérieur doit détenir un permis de l'Office de la protection du consommateur.",
+      "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Un contrat signé chez vous avec un vendeur venu vous voir, même à votre invitation, peut être annulé par un avis écrit au vendeur dans les 10 jours suivant la réception de votre copie signée ; pendant ces 10 jours, le vendeur ne peut ni recevoir de paiement ou d'acompte, ni faire les travaux. Sauf exceptions, les vendeurs itinérants ne peuvent pas conclure de contrats pour des appareils de chauffage ou de climatisation, comme les thermopompes et les fournaises, ni pour l'isolation ou la décontamination. Un entrepreneur qui vend ainsi des portes, des fenêtres, de l'isolation, de la toiture ou du revêtement extérieur doit détenir un permis de l'Office de la protection du consommateur.",
       "A deck": "Une terrasse",
       "A dry-room ceiling of gypsum board on joists or strapping, taped, finished and painted.": "Plafond de pièce sèche : panneaux de gypse sur solives ou fourrures, tirés à joints et peints.",
       "A dry-room floor on wood joists, finished with engineered wood.": "Un plancher de pièce sèche sur solives de bois, fini en bois d'ingénierie.",

@@ -486,7 +486,7 @@ test("areas that door-to-door sellers target say a contract signed at home can b
   const withRule = KNOWLEDGE.areas
     .filter((area) =>
       area.facts.some(
-        (fact) => fact.kind === "who" && fact.sources.includes("opc-itinerant-rules"),
+        (fact) => fact.kind === "who" && fact.sources.includes("opc-cancel-renovation"),
       ),
     )
     .map((area) => area.id);
