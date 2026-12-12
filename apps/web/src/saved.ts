@@ -57,3 +57,9 @@ export const isAnswer = (value: unknown): value is number | null =>
 /** Ids picked per slot or per "room.surface"; an id the data no longer has falls back to the default. */
 export const isTexts = (value: unknown): value is Record<string, string> =>
   isRecord(value) && Object.values(value).every((text) => typeof text === "string");
+
+/** How the person measures: metres, or feet as many in Quebec do. */
+export type Units = "metric" | "imperial";
+
+export const isUnits = (value: unknown): value is Units =>
+  value === "metric" || value === "imperial";

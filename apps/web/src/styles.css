@@ -909,6 +909,12 @@ select:focus-visible {
   cursor: pointer;
 }
 
+.units-choice {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
 .choice-note {
   margin: 0.25rem 0 0;
   font-size: 0.85rem;
