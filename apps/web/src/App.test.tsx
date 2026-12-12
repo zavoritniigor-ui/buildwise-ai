@@ -34,7 +34,10 @@ afterEach(() => {
  * mode that keeps every hint and step on screen. */
 const renderApp = (language: Language = "en") => {
   localStorage.setItem("buildwise:mode", JSON.stringify("beginner"));
-  localStorage.setItem("buildwise:house-age", JSON.stringify("unknown"));
+  // the start menu has already asked the year, unless a test chose one
+  if (localStorage.getItem("buildwise:house-age") === null) {
+    localStorage.setItem("buildwise:house-age", JSON.stringify("unknown"));
+  }
   return render(
     <I18nProvider language={language}>
       <App />
