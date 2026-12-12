@@ -1,0 +1,88 @@
+/**
+ * The whole house's list: what the person sized or counted in each part of the
+ * house, read back from what the "What are we renovating?" panel saved.
+ */
+import type { Messages } from "./i18n";
+import {
+  type Area,
+  type Item,
+  type Knowledge,
+  KNOWLEDGE,
+  areaMaterials,
+  fittingBuildups,
+  fittingItems,
+} from "./knowledge";
+import { itemsText, purchaseText } from "./purchaseText";
+import { type Measure, type PurchaseLine, mergePurchases, purchaseList } from "./quantities";
+import { isAmounts, isAnswer, isMeasures, readSaved } from "./saved";
+
+/** Where the panel keeps one part of the house's answer, sizes and counts. */
+export const savedKey = (area: string, what: "answer" | "measures" | "counts") =>
+  `buildwise:area:${area}:${what}`;
+
+export interface AreaPlan {
+  area: Area;
+  /** materials of the sized build-ups that fit the answer, merged */
+  lines: PurchaseLine[];
+  /** counted items that fit the answer */
+  counted: (readonly [Item, number])[];
+}
+
+const measured = (measure: Measure | undefined): measure is Measure =>
+  measure !== undefined && (measure.area > 0 || measure.perimeter > 0);
+
+/** What one part of the house needs, from its answer, sizes and counts. */
+export function areaPlan(
+  area: Area,
+  answered: number | null,
+  measures: Readonly<Record<string, Measure>>,
+  counts: Readonly<Record<string, number>>,
+  knowledge: Knowledge = KNOWLEDGE,
+): AreaPlan {
+  const materials = areaMaterials(area, knowledge);
+  const answer = answered === null ? undefined : area.materials?.choice?.answers[answered];
+  const lines = mergePurchases(
+    fittingBuildups(materials.buildups, answer).flatMap((buildup) => {
+      const measure = measures[buildup.id];
+      return measured(measure) ? [purchaseList(buildup, measure)] : [];
+    }),
+  );
+  const counted = fittingItems(materials.items, answer).flatMap((item) => {
+    const amount = counts[item.id] ?? 0;
+    return amount > 0 ? [[item, amount] as const] : [];
+  });
+  return { area, lines, counted };
+}
+
+/** Every part of the house with something sized or counted, in the data's order. */
+export function housePlan(knowledge: Knowledge = KNOWLEDGE): AreaPlan[] {
+  return knowledge.areas
+    .map((area) =>
+      areaPlan(
+        area,
+        readSaved(savedKey(area.id, "answer"), null, isAnswer),
+        readSaved(savedKey(area.id, "measures"), {}, isMeasures),
+        readSaved(savedKey(area.id, "counts"), {}, isAmounts),
+        knowledge,
+      ),
+    )
+    .filter((plan) => plan.lines.length > 0 || plan.counted.length > 0);
+}
+
+/** The whole house's list as text, one block per part of the house. */
+export function houseText(
+  plans: readonly AreaPlan[],
+  t: Messages,
+  d: (text: string) => string,
+  language: string,
+): string {
+  return plans
+    .map((plan) =>
+      [
+        `${d(plan.area.name)}:`,
+        ...(plan.lines.length ? [purchaseText(plan.lines, t, d, language)] : []),
+        ...(plan.counted.length ? [itemsText(plan.counted, t, d, language)] : []),
+      ].join("\n"),
+    )
+    .join("\n\n");
+}
