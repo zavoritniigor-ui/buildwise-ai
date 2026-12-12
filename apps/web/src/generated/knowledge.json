@@ -4761,6 +4761,12 @@
       "publisher": "Ville de Montréal",
       "url": "https://montreal.ca/deposer-des-objets-lecocentre",
       "retrievedOn": "2026-12-11"
+    },
+    "ca-greener-homes": {
+      "title": "Canada Greener Homes Initiative",
+      "publisher": "Government of Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative.html",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -5541,6 +5547,14 @@
           "status": "ai_extracted"
         },
         {
+          "kind": "grant",
+          "text": "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.",
+          "sources": [
+            "ca-greener-homes"
+          ],
+          "status": "ai_extracted"
+        },
+        {
           "kind": "who",
           "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
           "sources": [
@@ -5741,6 +5755,14 @@
           "status": "ai_extracted"
         },
         {
+          "kind": "grant",
+          "text": "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.",
+          "sources": [
+            "ca-greener-homes"
+          ],
+          "status": "ai_extracted"
+        },
+        {
           "kind": "who",
           "text": "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.",
           "sources": [
@@ -5906,6 +5928,14 @@
           "text": "Rénoclimat pays $400 for sealing air leaks when the blower-door test after the work reaches the air changes per hour target in your evaluation report, $600 when it beats that target by 10% and $800 when it beats it by 20%.",
           "sources": [
             "renoclimat-air-sealing"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.",
+          "sources": [
+            "ca-greener-homes"
           ],
           "status": "ai_extracted"
         },
@@ -6084,6 +6114,14 @@
           "sources": [
             "mtl-renoplex",
             "mtl-renoplex-amounts"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.",
+          "sources": [
+            "ca-greener-homes"
           ],
           "status": "ai_extracted"
         },
@@ -6707,6 +6745,14 @@
           "text": "Quebec forbids oil heating in new homes, and in an existing building of up to 600 m² and three storeys an oil unit can't be replaced with another fossil-fuel unit. Qualified professionals do all work on oil heating: they take out the old system and the tank to the standards in force and declare the work online, and an undeclared job can bring a fine.",
           "sources": [
             "qc-oil-heating"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.",
+          "sources": [
+            "ca-greener-homes"
           ],
           "status": "ai_extracted"
         },
@@ -12062,6 +12108,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Повітропровід виходить назовні, а не на горище чи в інший закритий простір.",
       "The duct is short enough for its diameter and the fan's pressure.": "Повітропровід досить короткий для свого діаметра й тиску вентилятора.",
       "The fan has a manual switch in the room it serves.": "Вентилятор має ручний вимикач у кімнаті, яку обслуговує.",
+      "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "Федеральні грант і позика Canada Greener Homes закриті: 31 грудня 2025 року був останнім днем подати документи на грант, а нові позики більше не схвалюють. Уже схвалені позики залишаються в силі. Федеральна сторінка вказувала для Квебеку програму Oil to Heat Pump Affordability з кінцевим строком 31 липня 2026 року.",
       "The fixtures and vanity": "Сантехнічні прилади й тумбу",
       "The floor": "Підлогу",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пінопластова опора каналу в комплекті виставляє висоту трапа під піддони LT і LTS.",
@@ -12808,6 +12855,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Воздуховод выходит наружу, а не на чердак или в другое закрытое пространство.",
       "The duct is short enough for its diameter and the fan's pressure.": "Воздуховод достаточно короткий для своего диаметра и давления вентилятора.",
       "The fan has a manual switch in the room it serves.": "У вентилятора есть ручной выключатель в комнате, которую он обслуживает.",
+      "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "Федеральные грант и заём Canada Greener Homes закрыты: 31 декабря 2025 года был последним днём подать документы на грант, а новые займы больше не одобряют. Уже одобренные займы остаются в силе. Федеральная страница указывала для Квебека программу Oil to Heat Pump Affordability с крайним сроком 31 июля 2026 года.",
       "The fixtures and vanity": "Сантехнику и тумбу",
       "The floor": "Пол",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пенопластовая опора канала в комплекте выставляет высоту трапа под поддоны LT и LTS.",
@@ -13554,6 +13602,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Le conduit débouche à l'extérieur, pas dans l'entretoit ni un autre espace fermé.",
       "The duct is short enough for its diameter and the fan's pressure.": "Le conduit est assez court pour son diamètre et la pression du ventilateur.",
       "The fan has a manual switch in the room it serves.": "Le ventilateur a un interrupteur manuel dans la pièce qu'il dessert.",
+      "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "La Subvention et le Prêt canadiens pour des maisons plus vertes sont fermés : le 31 décembre 2025 était le dernier jour pour envoyer les documents de la subvention, et aucun nouveau prêt ne peut être approuvé. Les prêts déjà approuvés sont maintenus. La page fédérale indiquait pour le Québec le programme Oil to Heat Pump Affordability avec une date limite du 31 juillet 2026.",
       "The fixtures and vanity": "Les appareils et le meuble-lavabo",
       "The floor": "Le plancher",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Le support de canal en mousse inclus règle la hauteur du drain pour les receveurs LT et LTS.",

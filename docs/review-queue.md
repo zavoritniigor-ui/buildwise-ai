@@ -7,7 +7,15 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 307. Checked: 0.
+To check: 308. Checked: 0.
+
+## Canada Greener Homes Initiative
+
+Government of Canada, <https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative.html>
+
+| Fact | Kept in |
+| --- | --- |
+| The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026. | areas.yaml |
 
 ## Rénovation : licences et certificats de compétence requis
 
