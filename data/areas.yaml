@@ -1421,6 +1421,9 @@ areas:
         - electrical_panel
         - electrical_box
         - nmd90_cable
+        - nmd90_cable_14_3
+        - nmd90_cable_12_2
+        - nmd90_cable_10_2
         - duplex_receptacle
         - gfci_receptacle
         - light_switch
@@ -1438,6 +1441,7 @@ areas:
         - wire_connector
         - pvc_conduit
         - surge_protector
+        - ac_disconnect
     facts:
       - *who-electrical
       - *permit-trades
@@ -1604,6 +1608,8 @@ areas:
         - cold_climate_heat_pump
         - heat_pump_stand
         - refrigerant_line_set
+        - heat_pump_indoor_unit
+        - line_set_cover
         - electric_furnace
         - hrv
         - furnace_filter

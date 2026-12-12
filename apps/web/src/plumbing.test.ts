@@ -89,8 +89,11 @@ test("an undersized shower drain breaks Table 2.4.9.3", () => {
   expect(checkPlumbing(small, FIXTURES).map((b) => b.rule)).toContain("Table 2.4.9.3");
 });
 
-test("fixture fittings come with the bathroom only", () => {
+test("fixture fittings come with the room they serve", () => {
   expect(bathroom().closet_flange).toBe(1);
   expect(bathroom().shutoff_valve).toBe(3);
-  expect(plumbingAmounts(["kitchen"]).size).toBe(0);
+  const kitchen = Object.fromEntries(plumbingAmounts(["kitchen"]));
+  expect(kitchen.shutoff_valve).toBe(2);
+  expect(kitchen.closet_flange).toBeUndefined();
+  expect(plumbingAmounts(["bedroom"]).size).toBe(0);
 });

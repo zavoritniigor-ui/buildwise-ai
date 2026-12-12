@@ -30,6 +30,9 @@ Each surface a person can click is a separately named mesh:
     fixture__<room>__wall_cap_<fan>__<cap>
                                      the duct's outlet on the outside wall
                                      (ventilation.json)
+    fixture__<room>__services_<run>__<item>
+                                     electrical circuits, HRV ducts and the
+                                     heat pump's line set (services.json)
 
 The web app treats the model as a picture only and places invisible hit-planes
 from the same layout.json, so this script never has to know about clicks. It
@@ -263,10 +266,19 @@ class Parts:
         return self.slots.index(mat)
 
     def add(
-        self, shape: str, centre, size, mat: bpy.types.Material, bevel: float = 0.0, rotation=None
+        self,
+        shape: str,
+        centre,
+        size,
+        mat: bpy.types.Material,
+        bevel: float = 0.0,
+        rotation=None,
+        segments: int = 32,
     ) -> None:
         """centre and size are Blender (x, y, up); centre is the shape's middle.
-        rotation, a 4x4 matrix, turns the shape after sizing (pipes along x or y)."""
+        rotation, a 4x4 matrix, turns the shape after sizing (pipes along x or y).
+        segments sets how round a cylinder or sphere is: thin pipes and cables
+        use fewer so the whole house's systems stay light enough for a tablet."""
         matrix = (
             Matrix.Translation(centre)
             @ (rotation or Matrix.Identity(4))
@@ -291,7 +303,7 @@ class Parts:
             bmesh.ops.create_cone(
                 self.bm,
                 cap_ends=True,
-                segments=32,
+                segments=segments,
                 radius1=0.5,
                 radius2=0.5,
                 depth=1.0,
@@ -299,7 +311,11 @@ class Parts:
             )
         elif shape == "sphere":
             bmesh.ops.create_uvsphere(
-                self.bm, u_segments=24, v_segments=14, radius=0.5, matrix=matrix
+                self.bm,
+                u_segments=max(6, segments * 3 // 4),
+                v_segments=max(4, segments * 7 // 16),
+                radius=0.5,
+                matrix=matrix,
             )
         else:
             raise ValueError(f"unknown shape {shape}")
@@ -695,38 +711,76 @@ def build_baseboards(layout: dict, mats: dict) -> None:
         )
 
 
-def build_plumbing(plumbing: dict) -> None:
-    """Supply and drain-waste-vent runs as pipes, one object per run, coloured
-    by system (cold, hot, drain, vent) and tagged with the pipe's item."""
+TUBE_SEGMENTS = 10
+
+
+def tube(points_xyz, radius: float, mat) -> Parts:
+    """A run of straight tubes through plan points (x, up, z), with a ball at
+    every bend so the joints read as fittings."""
     import math
 
+    parts = Parts()
+    points = [to_blender(x, z, y) for x, y, z in points_xyz]
+    for a, b in itertools.pairwise(points):
+        delta = [b[i] - a[i] for i in range(3)]
+        length = math.sqrt(sum(c * c for c in delta))
+        if length < 1e-6:
+            continue
+        centre = tuple((a[i] + b[i]) / 2 for i in range(3))
+        axis = max(range(3), key=lambda i: abs(delta[i]))
+        rotation = {
+            0: Matrix.Rotation(math.pi / 2, 4, "Y"),
+            1: Matrix.Rotation(math.pi / 2, 4, "X"),
+            2: None,
+        }[axis]
+        parts.add(
+            "cylinder",
+            centre,
+            (2 * radius, 2 * radius, length),
+            mat,
+            rotation=rotation,
+            segments=TUBE_SEGMENTS,
+        )
+    for point in points[1:-1]:
+        size = (2.2 * radius, 2.2 * radius, 2.2 * radius)
+        parts.add("sphere", point, size, mat, segments=TUBE_SEGMENTS)
+    return parts
+
+
+def room_levels(layout: dict) -> dict[str, str]:
+    return {room["id"]: level_of(room) for room in layout["rooms"]}
+
+
+def build_plumbing(layout: dict, plumbing: dict) -> None:
+    """Supply and drain-waste-vent runs as pipes, one object per run, coloured
+    by system (cold, hot, drain, vent, pumped) and tagged with the pipe's item."""
+    level = room_levels(layout)
     mats = {
         system: flat_material(f"mat_pipe_{system}", {"color": spec["color"], "roughness": 0.45})
         for system, spec in plumbing["systems"].items()
     }
     for run in plumbing["runs"]:
         radius = plumbing["pipes"][run["pipe"]]["radius"]
-        mat = mats[run["system"]]
-        parts = Parts()
-        points = [to_blender(x, z, y) for x, y, z in run["points"]]
-        for a, b in itertools.pairwise(points):
-            delta = [b[i] - a[i] for i in range(3)]
-            length = math.sqrt(sum(c * c for c in delta))
-            if length < 1e-6:
-                continue
-            centre = tuple((a[i] + b[i]) / 2 for i in range(3))
-            axis = max(range(3), key=lambda i: abs(delta[i]))
-            rotation = {
-                0: Matrix.Rotation(math.pi / 2, 4, "Y"),
-                1: Matrix.Rotation(math.pi / 2, 4, "X"),
-                2: None,
-            }[axis]
-            parts.add("cylinder", centre, (2 * radius, 2 * radius, length), mat, rotation=rotation)
-        for point in points[1:-1]:
-            parts.add("sphere", point, (2.2 * radius, 2.2 * radius, 2.2 * radius), mat)
-        parts.object(
+        tube(run["points"], radius, mats[run["system"]]).object(
             f"fixture__{run['room']}__plumbing_{run['id']}__{run['pipe']}",
-            extras={"item": run["pipe"], "room": run["room"], "level": GROUND},
+            extras={"item": run["pipe"], "room": run["room"], "level": level[run["room"]]},
+        )
+
+
+def build_services(layout: dict, services: dict) -> None:
+    """Electrical circuits from the panel, the HRV's ducts and the heat pump's
+    line set (services.json), one object per run, coloured by system and
+    tagged with the cable's, duct's or line set's item."""
+    level = room_levels(layout)
+    mats = {
+        system: flat_material(f"mat_service_{system}", {"color": spec["color"], "roughness": 0.5})
+        for system, spec in services["systems"].items()
+    }
+    for run in services["runs"]:
+        radius = services["systems"][run["system"]]["radius"]
+        tube(run["points"], radius, mats[run["system"]]).object(
+            f"fixture__{run['room']}__services_{run['id']}__{run['item']}",
+            extras={"item": run["item"], "room": run["room"], "level": level[run["room"]]},
         )
 
 
@@ -1080,7 +1134,7 @@ def build_outside(layout: dict, flat: dict) -> None:
     lawn.object("floor__grade", extras={"level": "outside"})
 
 
-def build(layout: dict, fixtures: dict, plumbing: dict, ventilation: dict) -> None:
+def build(layout: dict, fixtures: dict, plumbing: dict, ventilation: dict, services: dict) -> None:
     materials = {role: textured_material(role) for role in TEXTURES["sets"]}
     flat = {
         name: flat_material(f"mat_{name}", spec)
@@ -1100,8 +1154,9 @@ def build(layout: dict, fixtures: dict, plumbing: dict, ventilation: dict) -> No
     build_walls(layout, materials[TEXTURES["walls"]], flat)
     build_fixtures(layout, fixtures, flat)
     build_baseboards(layout, flat)
-    build_plumbing(plumbing)
+    build_plumbing(layout, plumbing)
     build_ventilation(ventilation)
+    build_services(layout, services)
     if "attic" in levels(layout):
         build_attic(layout, materials[TEXTURES["walls"]], flat)
     if "outside" in levels(layout):
@@ -1124,9 +1179,10 @@ def main() -> None:
     ventilation = json.loads(
         options.layout.with_name("ventilation.json").read_text(encoding="utf-8")
     )
+    services = json.loads(options.layout.with_name("services.json").read_text(encoding="utf-8"))
 
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    build(layout, fixtures, plumbing, ventilation)
+    build(layout, fixtures, plumbing, ventilation, services)
 
     options.out.parent.mkdir(parents=True, exist_ok=True)
     bpy.ops.export_scene.gltf(

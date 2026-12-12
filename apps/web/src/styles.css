@@ -1079,3 +1079,38 @@ select:focus-visible {
     flex-wrap: wrap;
   }
 }
+
+/* the colours of the pipe view, in the bottom-left corner */
+.systems-legend {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  max-width: min(260px, 45vw);
+  padding: 8px 12px;
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 12px;
+  font-size: 0.78rem;
+  pointer-events: none;
+}
+
+.systems-legend ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 3px;
+}
+
+.systems-legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.systems-legend .swatch {
+  flex: none;
+  width: 18px;
+  height: 6px;
+  border-radius: 3px;
+}

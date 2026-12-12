@@ -1,0 +1,36 @@
+import plumbing from "../house/plumbing.json";
+import { useI18n } from "../i18n";
+import { SERVICE_SYSTEMS } from "../services";
+
+type System = keyof ReturnType<typeof useI18n>["t"]["systems"];
+
+/** The colours of the pipe view: water, drains and vents, then the wiring,
+ * the HRV's air and the heat pump's lines. */
+const COLOURS: readonly [System, string][] = [
+  ["cold", plumbing.systems.cold.color],
+  ["hot", plumbing.systems.hot.color],
+  ["drain", plumbing.systems.drain.color],
+  ["vent", plumbing.systems.vent.color],
+  ["pumped", plumbing.systems.pumped.color],
+  ["power", SERVICE_SYSTEMS.power.color],
+  ["fresh", SERVICE_SYSTEMS.fresh.color],
+  ["exhaust", SERVICE_SYSTEMS.exhaust.color],
+  ["supply", SERVICE_SYSTEMS.supply.color],
+  ["refrigerant", SERVICE_SYSTEMS.refrigerant.color],
+];
+
+export function SystemsLegend() {
+  const { t } = useI18n();
+  return (
+    <section className="systems-legend" aria-label={t.legendTitle}>
+      <ul>
+        {COLOURS.map(([system, colour]) => (
+          <li key={system}>
+            <span className="swatch" style={{ background: colour }} aria-hidden="true" />
+            {t.systems[system]}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}

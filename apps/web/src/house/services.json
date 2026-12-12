@@ -1,0 +1,668 @@
+{
+  "_comment": "The services of the example house other than plumbing: each electrical circuit from the panel to its devices (placements of fixtures.json, by index), the HRV's ducts and the heat pump's line set, as polylines of [x, y, z] points in metres (plan x east, z south, y up from the ground floor's finished floor). Ground floor circuits leave the top of the panel and run in the attic; basement and outside circuits leave its bottom and run in the floor framing above the basement. Breaker sizes and cable gauges are those of a typical installation, for the materials list; an electrician sizes them for the actual loads. Built in 3D by tools/house-model/build_house.py and counted by apps/web/src/services.ts.",
+  "systems": {
+    "power": {
+      "color": "#f0c24b",
+      "radius": 0.008
+    },
+    "fresh": {
+      "color": "#4f93d1",
+      "radius": 0.075
+    },
+    "exhaust": {
+      "color": "#a0522d",
+      "radius": 0.075
+    },
+    "supply": {
+      "color": "#b9c4cf",
+      "radius": 0.075
+    },
+    "return": {
+      "color": "#9aa0a6",
+      "radius": 0.075
+    },
+    "refrigerant": {
+      "color": "#b87333",
+      "radius": 0.025
+    }
+  },
+  "runs": [
+    {
+      "id": "living_receptacles",
+      "room": "living",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "afci_breaker",
+        "amps": 15,
+        "poles": 1
+      },
+      "devices": [11, 12, 10, 9, 8, 7],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [5.49, 2.66, 5.3],
+        [5.49, 2.66, 0.9],
+        [5.49, 0.307, 0.9],
+        [5.49, 2.66, 0.9],
+        [5.49, 2.66, 4.0],
+        [5.49, 0.307, 4.0],
+        [5.49, 2.66, 4.0],
+        [2.0, 2.66, 4.0],
+        [2.0, 2.66, 4.49],
+        [2.0, 0.307, 4.49],
+        [2.0, 2.66, 4.49],
+        [0.01, 2.66, 4.49],
+        [0.01, 2.66, 3.8],
+        [0.01, 0.307, 3.8],
+        [0.01, 2.66, 3.8],
+        [0.01, 2.66, 0.6],
+        [0.01, 0.307, 0.6],
+        [0.01, 2.66, 0.6],
+        [1.5, 2.66, 0.6],
+        [1.5, 2.66, 0.01],
+        [1.5, 0.307, 0.01]
+      ]
+    },
+    {
+      "id": "bedroom_receptacles",
+      "room": "bedroom",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "afci_breaker",
+        "amps": 15,
+        "poles": 1
+      },
+      "devices": [40, 30, 28, 29, 31],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [4.01, 2.66, 5.3],
+        [4.01, 2.66, 6.4],
+        [4.01, 0.307, 6.4],
+        [4.01, 2.66, 6.4],
+        [2.0, 2.66, 6.4],
+        [2.0, 2.66, 4.51],
+        [2.0, 0.307, 4.51],
+        [2.0, 2.66, 4.51],
+        [0.01, 2.66, 4.51],
+        [0.01, 2.66, 5.0],
+        [0.01, 0.307, 5.0],
+        [0.01, 2.66, 5.0],
+        [0.01, 2.66, 6.5],
+        [0.01, 0.307, 6.5],
+        [0.01, 2.66, 6.5],
+        [3.5, 2.66, 6.5],
+        [3.5, 2.66, 6.99],
+        [3.5, 0.307, 6.99]
+      ]
+    },
+    {
+      "id": "ground_lights",
+      "room": "hallway",
+      "system": "power",
+      "item": "nmd90_cable_14_3",
+      "breaker": {
+        "item": "afci_breaker",
+        "amps": 15,
+        "poles": 1
+      },
+      "devices": [38, 41, 39, 43, 13, 17, 32, 35, 24, 27, 45, 50, 46, 49],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [5.65, 2.66, 5.3],
+        [5.65, 2.66, 6.99],
+        [5.65, 1.208, 6.99],
+        [5.65, 2.66, 6.99],
+        [5.0, 2.66, 6.99],
+        [5.0, 2.66, 5.9],
+        [5.0, 2.6, 5.9],
+        [5.0, 2.66, 5.9],
+        [5.75, 2.66, 5.9],
+        [5.75, 2.66, 6.99],
+        [5.75, 1.208, 6.99],
+        [5.75, 2.66, 6.99],
+        [5.7, 2.66, 6.99],
+        [5.7, 2.66, 7.01],
+        [5.7, 1.93, 7.01],
+        [5.7, 2.66, 7.01],
+        [3.95, 2.66, 7.01],
+        [3.95, 2.66, 4.49],
+        [3.95, 1.208, 4.49],
+        [3.95, 2.66, 4.49],
+        [2.75, 2.66, 4.49],
+        [2.75, 2.66, 2.25],
+        [2.75, 2.6, 2.25],
+        [2.75, 2.66, 2.25],
+        [3.99, 2.66, 2.25],
+        [3.99, 2.66, 5.75],
+        [3.99, 1.208, 5.75],
+        [3.99, 2.66, 5.75],
+        [2.0, 2.66, 5.75],
+        [2.0, 2.6, 5.75],
+        [2.0, 2.66, 5.75],
+        [5.51, 2.66, 5.75],
+        [5.51, 2.66, 1.65],
+        [5.51, 1.208, 1.65],
+        [5.51, 2.66, 1.65],
+        [7.25, 2.66, 1.65],
+        [7.25, 2.66, 2.25],
+        [7.25, 2.6, 2.25],
+        [7.25, 2.66, 2.25],
+        [6.01, 2.66, 2.25],
+        [6.01, 2.66, 5.85],
+        [6.01, 1.208, 5.85],
+        [6.01, 2.66, 5.85],
+        [7.0, 2.66, 5.85],
+        [7.0, 2.66, 5.95],
+        [7.0, 2.6, 5.95],
+        [7.0, 2.66, 5.95],
+        [6.01, 2.66, 5.95],
+        [6.01, 2.66, 5.75],
+        [6.01, 1.208, 5.75],
+        [6.01, 2.66, 5.75],
+        [7.75, 2.66, 5.75],
+        [7.75, 2.66, 5.15],
+        [7.75, 2.6, 5.15]
+      ],
+      "note": "14/3 from each switch to the light it controls"
+    },
+    {
+      "id": "kitchen_counter_a",
+      "room": "kitchen",
+      "system": "power",
+      "item": "nmd90_cable_12_2",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 20,
+        "poles": 1
+      },
+      "devices": [18, 19],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [6.5, 2.66, 5.3],
+        [6.5, 2.66, 0.01],
+        [6.5, 1.078, 0.01],
+        [6.5, 2.66, 0.01],
+        [8.3, 2.66, 0.01],
+        [8.3, 1.078, 0.01]
+      ]
+    },
+    {
+      "id": "kitchen_counter_b",
+      "room": "kitchen",
+      "system": "power",
+      "item": "nmd90_cable_12_2",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 20,
+        "poles": 1
+      },
+      "devices": [20, 21],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [8.99, 2.66, 5.3],
+        [8.99, 2.66, 1.0],
+        [8.99, 1.078, 1.0],
+        [8.99, 2.66, 1.0],
+        [8.99, 2.66, 2.3],
+        [8.99, 1.078, 2.3]
+      ]
+    },
+    {
+      "id": "kitchen_receptacles",
+      "room": "kitchen",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "afci_breaker",
+        "amps": 15,
+        "poles": 1
+      },
+      "devices": [22, 23],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [5.51, 2.66, 5.3],
+        [5.51, 2.66, 0.9],
+        [5.51, 0.307, 0.9],
+        [5.51, 2.66, 0.9],
+        [7.2, 2.66, 0.9],
+        [7.2, 2.66, 4.49],
+        [7.2, 0.307, 4.49]
+      ]
+    },
+    {
+      "id": "bathroom_receptacle",
+      "room": "bathroom",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 15,
+        "poles": 1
+      },
+      "devices": [44],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [7.45, 2.66, 5.3],
+        [7.45, 2.66, 4.51],
+        [7.45, 1.078, 4.51]
+      ]
+    },
+    {
+      "id": "smoke_alarms",
+      "room": "hallway",
+      "system": "power",
+      "item": "nmd90_cable_14_3",
+      "breaker": {
+        "item": "afci_breaker",
+        "amps": 15,
+        "poles": 1
+      },
+      "devices": [42, 36],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [5.0, 2.66, 5.3],
+        [5.0, 2.66, 5.15],
+        [5.0, 2.6, 5.15],
+        [5.0, 2.66, 5.15],
+        [2.9, 2.66, 5.15],
+        [2.9, 2.66, 5.3],
+        [2.9, 2.6, 5.3]
+      ],
+      "note": "the third wire interconnects the alarms"
+    },
+    {
+      "id": "basement_smoke_alarms",
+      "room": "utility",
+      "system": "power",
+      "item": "nmd90_cable_14_3",
+      "breaker": {
+        "item": "afci_breaker",
+        "amps": 15,
+        "poles": 1
+      },
+      "devices": [73, 60],
+      "points": [
+        [5.99, 1.0, 5.3],
+        [5.99, -0.03, 5.3],
+        [7.25, -0.03, 5.3],
+        [7.25, -0.03, 5.2],
+        [7.25, -0.15, 5.2],
+        [7.25, -0.03, 5.2],
+        [2.5, -0.03, 5.2],
+        [2.5, -0.15, 5.2]
+      ],
+      "note": "interconnected with the ground floor alarms"
+    },
+    {
+      "id": "living_heat",
+      "room": "living",
+      "system": "power",
+      "item": "nmd90_cable_12_2",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 20,
+        "poles": 2
+      },
+      "devices": [14, 16, 15],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [5.49, 2.66, 5.3],
+        [5.49, 2.66, 1.2],
+        [5.49, 1.51, 1.2],
+        [5.49, 2.66, 1.2],
+        [4.5, 2.66, 1.2],
+        [4.5, 2.66, 0.01],
+        [4.5, 0.145, 0.01],
+        [4.5, 2.66, 0.01],
+        [0.01, 2.66, 0.01],
+        [0.01, 2.66, 2.25],
+        [0.01, 0.145, 2.25]
+      ]
+    },
+    {
+      "id": "kitchen_heat",
+      "room": "kitchen",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 15,
+        "poles": 2
+      },
+      "devices": [25, 26],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [8.3, 2.66, 5.3],
+        [8.3, 2.66, 4.49],
+        [8.3, 1.51, 4.49],
+        [8.3, 2.66, 4.49],
+        [7.25, 2.66, 4.49],
+        [7.25, 0.145, 4.49]
+      ]
+    },
+    {
+      "id": "bedroom_heat",
+      "room": "bedroom",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 15,
+        "poles": 2
+      },
+      "devices": [33, 34],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [3.5, 2.66, 5.3],
+        [3.5, 2.66, 4.51],
+        [3.5, 1.51, 4.51],
+        [3.5, 2.66, 4.51],
+        [2.2, 2.66, 4.51],
+        [2.2, 2.66, 6.99],
+        [2.2, 0.145, 6.99]
+      ]
+    },
+    {
+      "id": "bathroom_heat",
+      "room": "bathroom",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 15,
+        "poles": 2
+      },
+      "devices": [47, 48],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [6.01, 2.66, 5.3],
+        [6.01, 2.66, 5.2],
+        [6.01, 1.51, 5.2],
+        [6.01, 2.66, 5.2],
+        [7.3, 2.66, 5.2],
+        [7.3, 2.66, 6.99],
+        [7.3, 0.145, 6.99]
+      ]
+    },
+    {
+      "id": "family_heat",
+      "room": "family",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 15,
+        "poles": 2
+      },
+      "devices": [56, 57, 58],
+      "points": [
+        [5.99, 1.0, 5.3],
+        [5.99, -0.03, 5.3],
+        [0.01, -0.03, 5.3],
+        [0.01, -0.03, 2.6],
+        [0.01, -0.94, 2.6],
+        [0.01, -0.03, 2.6],
+        [0.01, -0.03, 1.4],
+        [0.01, -2.305, 1.4],
+        [0.01, -0.03, 1.4],
+        [1.2, -0.03, 1.4],
+        [1.2, -0.03, 6.99],
+        [1.2, -2.305, 6.99]
+      ]
+    },
+    {
+      "id": "basement_general",
+      "room": "family",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "afci_breaker",
+        "amps": 15,
+        "poles": 1
+      },
+      "devices": [55, 59, 52, 53, 54, 71, 72, 65],
+      "points": [
+        [5.99, 1.0, 5.3],
+        [5.99, -0.03, 5.3],
+        [5.49, -0.03, 5.3],
+        [5.49, -0.03, 3.6],
+        [5.49, -1.243, 3.6],
+        [5.49, -0.03, 3.6],
+        [2.5, -0.03, 3.6],
+        [2.5, -0.03, 3.5],
+        [2.5, -0.15, 3.5],
+        [2.5, -0.03, 3.5],
+        [1.5, -0.03, 3.5],
+        [1.5, -0.03, 0.01],
+        [1.5, -2.143, 0.01],
+        [1.5, -0.03, 0.01],
+        [0.01, -0.03, 0.01],
+        [0.01, -0.03, 5.2],
+        [0.01, -2.143, 5.2],
+        [0.01, -0.03, 5.2],
+        [2.6, -0.03, 5.2],
+        [2.6, -0.03, 6.99],
+        [2.6, -2.143, 6.99],
+        [2.6, -0.03, 6.99],
+        [5.51, -0.03, 6.99],
+        [5.51, -0.03, 6.25],
+        [5.51, -1.243, 6.25],
+        [5.51, -0.03, 6.25],
+        [7.25, -0.03, 6.25],
+        [7.25, -0.03, 3.5],
+        [7.25, -0.15, 3.5],
+        [7.25, -0.03, 3.5],
+        [8.99, -0.03, 3.5],
+        [8.99, -0.03, 4.2],
+        [8.99, -2.143, 4.2]
+      ]
+    },
+    {
+      "id": "laundry",
+      "room": "utility",
+      "system": "power",
+      "item": "nmd90_cable_12_2",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 20,
+        "poles": 1
+      },
+      "devices": [64],
+      "points": [
+        [5.99, 1.0, 5.3],
+        [5.99, -0.03, 5.3],
+        [6.65, -0.03, 5.3],
+        [6.65, -0.03, 0.01],
+        [6.65, -1.373, 0.01]
+      ]
+    },
+    {
+      "id": "water_heater",
+      "room": "utility",
+      "system": "power",
+      "item": "nmd90_cable_10_2",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 30,
+        "poles": 2
+      },
+      "devices": [61],
+      "points": [
+        [5.99, 1.0, 5.3],
+        [5.99, -0.03, 5.3],
+        [8.55, -0.03, 5.3],
+        [8.55, -0.03, 0.5],
+        [8.55, -1.0, 0.5]
+      ]
+    },
+    {
+      "id": "heat_pump",
+      "room": "yard",
+      "system": "power",
+      "item": "nmd90_cable_12_2",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 20,
+        "poles": 2
+      },
+      "devices": [82],
+      "points": [
+        [5.99, 1.0, 5.3],
+        [5.99, -0.03, 5.3],
+        [7.5, -0.03, 5.3],
+        [7.5, -0.03, -0.55],
+        [7.5, 0.52, -0.55]
+      ],
+      "note": "breaker and wire sized from the outdoor unit's nameplate"
+    },
+    {
+      "id": "hrv_fresh",
+      "room": "utility",
+      "system": "fresh",
+      "item": "insulated_flex_duct_6",
+      "points": [
+        [7.8, -0.15, 1.6],
+        [7.8, -0.12, 1.6],
+        [7.8, -0.12, -0.12]
+      ]
+    },
+    {
+      "id": "hrv_exhaust",
+      "room": "utility",
+      "system": "exhaust",
+      "item": "insulated_flex_duct_6",
+      "points": [
+        [7.6, -0.15, 1.6],
+        [7.6, -0.12, 1.6],
+        [7.6, -0.12, 2.2],
+        [9.1, -0.12, 2.2]
+      ]
+    },
+    {
+      "id": "hrv_supply",
+      "room": "utility",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [7.0, -0.15, 1.6],
+        [7.0, -0.12, 1.6],
+        [7.0, -0.12, 1.2],
+        [3.0, -0.12, 1.2],
+        [3.0, 0.0, 1.2]
+      ]
+    },
+    {
+      "id": "hrv_supply_bedroom",
+      "room": "utility",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [3.5, -0.12, 1.2],
+        [3.5, -0.12, 6.3],
+        [3.5, 0.0, 6.3]
+      ]
+    },
+    {
+      "id": "hrv_return",
+      "room": "utility",
+      "system": "return",
+      "item": "sheet_metal_duct",
+      "points": [
+        [7.2, -0.15, 1.6],
+        [7.2, -0.12, 1.6],
+        [7.2, -0.12, 2.8],
+        [5.0, -0.12, 2.8],
+        [5.0, -0.12, 5.6],
+        [5.0, 0.0, 5.6]
+      ]
+    },
+    {
+      "id": "heat_pump_lines",
+      "room": "living",
+      "system": "refrigerant",
+      "item": "refrigerant_line_set",
+      "points": [
+        [7.05, 0.3, -0.37],
+        [7.05, 0.3, -0.12],
+        [2.6, 0.3, -0.12],
+        [2.6, 2.1, -0.12],
+        [2.6, 2.1, 0.06]
+      ]
+    }
+  ],
+  "fittings": [
+    {
+      "room": "utility",
+      "item": "exhaust_wall_cap_6",
+      "count": 2,
+      "note": "HRV fresh air intake and exhaust hoods"
+    },
+    {
+      "room": "utility",
+      "item": "duct_mastic",
+      "count": 1,
+      "note": "sheet metal duct joints"
+    },
+    {
+      "room": "utility",
+      "item": "foil_duct_tape",
+      "count": 1,
+      "note": "insulated duct jackets at the hoods and the HRV"
+    },
+    {
+      "room": "utility",
+      "item": "duct_clamp",
+      "count": 4,
+      "note": "the HRV's four collars"
+    },
+    {
+      "room": "living",
+      "item": "supply_register",
+      "count": 1,
+      "note": "HRV fresh air"
+    },
+    {
+      "room": "bedroom",
+      "item": "supply_register",
+      "count": 1,
+      "note": "HRV fresh air"
+    },
+    {
+      "room": "hallway",
+      "item": "return_grille",
+      "count": 1,
+      "note": "HRV return"
+    },
+    {
+      "room": "living",
+      "item": "line_set_cover",
+      "count": 1,
+      "note": "outside, over the line set and drain"
+    },
+    {
+      "room": "yard",
+      "item": "ac_disconnect",
+      "count": 1,
+      "note": "beside the outdoor unit"
+    },
+    {
+      "room": "hallway",
+      "item": "wire_connector",
+      "count": 1,
+      "note": "one box for the house"
+    }
+  ]
+}

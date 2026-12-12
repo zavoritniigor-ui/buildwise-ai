@@ -398,7 +398,10 @@ function Model({
         return copy;
       };
       mesh.material = Array.isArray(mesh.material) ? mesh.material.map(own) : own(mesh.material);
-      if (mesh.parent && /__(plumbing|ventilation)_/.test(`${mesh.name} ${mesh.parent.name}`))
+      if (
+        mesh.parent &&
+        /__(plumbing|ventilation|services)_/.test(`${mesh.name} ${mesh.parent.name}`)
+      )
         pipeMaterials.push(...([mesh.material].flat() as MeshStandardMaterial[]));
       if (line && plane && range) {
         mesh.userData.cut = plane;
@@ -410,7 +413,10 @@ function Model({
       if (typeof node.userData.level === "string" && levelOf(node.parent) === null)
         levelNodes.push({ node, level: node.userData.level as LevelId });
       if (typeof node.userData.slope === "string") slopeNodes.push(node);
-      if (/__(plumbing|ventilation)_/.test(node.name) && typeof node.userData.item === "string")
+      if (
+        /__(plumbing|ventilation|services)_/.test(node.name) &&
+        typeof node.userData.item === "string"
+      )
         pipeNodes.add(node);
       if (typeof node.userData.item !== "string") return;
       const materials: MeshStandardMaterial[] = [];
