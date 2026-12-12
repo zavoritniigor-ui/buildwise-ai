@@ -392,3 +392,10 @@ test("every part of the house says what to put in a renovation contract", () => 
     ).toEqual(["who"]);
   }
 });
+
+test("electrical shows the home charging station grant", () => {
+  const electrical = KNOWLEDGE.areas.find((a) => a.id === "electrical");
+  const charger = electrical?.facts.find((fact) => fact.sources.includes("qc-ev-home-charger"));
+  expect(charger?.kind).toBe("grant");
+  expect(charger?.text).toContain("$600");
+});

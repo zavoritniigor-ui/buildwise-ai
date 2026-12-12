@@ -190,6 +190,11 @@ references:
     publisher: Régie du bâtiment du Québec
     url: https://www.rbq.gouv.qc.ca/en/vous-etes/citoyen/travaux-de-renovation/signing-a-renovation-contract/
     retrieved_on: 2026-12-11
+  - id: qc-ev-home-charger
+    title: Financial aid for a home charging station
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/transport-electrique/aide-financiere-recharge/borne-domicile
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -778,6 +783,10 @@ areas:
       - *co-alarms
       - *check-licence
       - *written-contract
+      - kind: grant
+        text: "Quebec's Écorecharge pays $600 toward a charging station for an electric vehicle at home, bought or rented for more than $600 before taxes and on the list of eligible chargers. You must own an electric vehicle when you apply and show proof of the installation, which an electrician does."
+        sources: [qc-ev-home-charger]
+        status: ai_extracted
 
   - id: plumbing
     name: Plumbing
