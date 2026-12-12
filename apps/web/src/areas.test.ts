@@ -78,12 +78,14 @@ test("every answer picks something, and only its area's own build-ups and items"
   for (const area of KNOWLEDGE.areas) {
     const buildups = area.materials?.buildups ?? [];
     const items = area.materials?.items ?? [];
+    const materials = areaMaterials(area);
     for (const answer of area.materials?.choice?.answers ?? []) {
-      const picked = answer.items ?? [];
-      const layers = answer.buildups ?? [];
-      expect(layers.length + picked.length).toBeGreaterThan(0);
-      for (const id of layers) expect(buildups).toContain(id);
-      for (const id of picked) expect(items).toContain(id);
+      const kept =
+        fittingBuildups(materials.buildups, answer).length +
+        fittingItems(materials.items, answer).length;
+      expect(kept).toBeGreaterThan(0);
+      for (const id of answer.buildups ?? []) expect(buildups).toContain(id);
+      for (const id of answer.items ?? []) expect(items).toContain(id);
     }
   }
 });
@@ -176,4 +178,24 @@ test("the attic insulation leaves out the shingles, and the roof the insulation"
   expect(ids(roof)).toContain("asphalt_shingle");
   expect(ids(roof)).not.toContain("loose_fill_insulation");
   expect(ids(both)).toHaveLength(items.length);
+});
+
+test("a room's parts each keep their own things to buy, and the whole room keeps all", () => {
+  for (const id of ["bathroom", "kitchen", "living-bedroom"]) {
+    const area = KNOWLEDGE.areas.find((a) => a.id === id);
+    if (!area) throw new Error(`no ${id}`);
+    const { buildups, items } = areaMaterials(area);
+    const answers = area.materials?.choice?.answers ?? [];
+    const whole = answers.at(-1);
+    expect(whole?.label).toMatch(/^The whole /);
+    expect(fittingBuildups(buildups, whole)).toHaveLength(buildups.length);
+    expect(fittingItems(items, whole)).toHaveLength(items.length);
+  }
+  const kitchen = KNOWLEDGE.areas.find((a) => a.id === "kitchen");
+  if (!kitchen) throw new Error("no kitchen");
+  const { buildups, items } = areaMaterials(kitchen);
+  const [floor, , cabinets] = kitchen.materials?.choice?.answers ?? [];
+  expect(fittingItems(items, floor)).toEqual([]);
+  expect(fittingBuildups(buildups, cabinets)).toEqual([]);
+  expect(fittingItems(items, cabinets).map((i) => i.id)).toContain("countertop");
 });

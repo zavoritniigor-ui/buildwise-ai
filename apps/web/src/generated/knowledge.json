@@ -4620,7 +4620,8 @@
                 "wet-floor-wood",
                 "wet-floor-cement-board",
                 "wet-floor-mapeguard"
-              ]
+              ],
+              "items": []
             },
             {
               "label": "The shower",
@@ -4629,6 +4630,12 @@
                 "tiled-wet-wall",
                 "tiled-wall-cement-board",
                 "tiled-wall-mapeguard"
+              ],
+              "items": [
+                "shower_glass_panel",
+                "shower_valve",
+                "rain_shower_head",
+                "linear_drain"
               ]
             },
             {
@@ -4636,7 +4643,27 @@
               "buildups": [
                 "painted-moisture-wall",
                 "painted-moisture-ceiling"
+              ],
+              "items": [
+                "bathroom_mirror",
+                "towel_bar",
+                "bathroom_exhaust_fan"
               ]
+            },
+            {
+              "label": "The fixtures and vanity",
+              "buildups": [],
+              "items": [
+                "bathroom_vanity",
+                "vanity_top",
+                "bathroom_faucet",
+                "bathroom_mirror",
+                "toilet",
+                "towel_bar"
+              ]
+            },
+            {
+              "label": "The whole bathroom"
             }
           ]
         }
@@ -4745,7 +4772,8 @@
               "buildups": [
                 "tiled-floor-wood",
                 "dry-floor-wood"
-              ]
+              ],
+              "items": []
             },
             {
               "label": "Walls and ceiling",
@@ -4753,7 +4781,24 @@
                 "painted-wall",
                 "painted-moisture-wall",
                 "painted-ceiling"
+              ],
+              "items": []
+            },
+            {
+              "label": "Cabinets, counter and sink",
+              "buildups": [],
+              "items": [
+                "base_cabinet",
+                "wall_cabinet",
+                "countertop",
+                "cabinet_pull",
+                "kitchen_sink",
+                "kitchen_faucet",
+                "range_hood"
               ]
+            },
+            {
+              "label": "The whole kitchen"
             }
           ]
         }
@@ -4864,6 +4909,9 @@
               "label": "The floor",
               "buildups": [
                 "dry-floor-wood"
+              ],
+              "items": [
+                "baseboard"
               ]
             },
             {
@@ -4871,7 +4919,21 @@
               "buildups": [
                 "painted-wall",
                 "painted-ceiling"
+              ],
+              "items": []
+            },
+            {
+              "label": "Doors and trim",
+              "buildups": [],
+              "items": [
+                "interior_door",
+                "door_lever",
+                "door_casing",
+                "baseboard"
               ]
+            },
+            {
+              "label": "The whole room"
             }
           ]
         }
@@ -10496,6 +10558,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Меблева ручка",
+      "Cabinets, counter and sink": "Шафи, стільницю й мийку",
       "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Шафи, стільниці, фартух, мийка, витяжка і підлога.",
       "Canada": "Канада",
       "Canada only; 19 mm is still recommended.": "Лише в Канаді; рекомендовано все ж 19 мм.",
@@ -10565,6 +10628,7 @@
       "Dimpled membrane, dimples down, seams taped": "Профільована мембрана, шипами вниз, шви проклеєні",
       "Door casing": "Лиштва",
       "Door lever": "Дверна ручка",
+      "Doors and trim": "Двері та лиштви",
       "Drain body material": "Матеріал корпусу трапа",
       "Drain placement": "Розташування трапа",
       "Drain system": "Тип трапа",
@@ -10959,6 +11023,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Повітропровід виходить назовні, а не на горище чи в інший закритий простір.",
       "The duct is short enough for its diameter and the fan's pressure.": "Повітропровід досить короткий для свого діаметра й тиску вентилятора.",
       "The fan has a manual switch in the room it serves.": "Вентилятор має ручний вимикач у кімнаті, яку обслуговує.",
+      "The fixtures and vanity": "Сантехнічні прилади й тумбу",
       "The floor": "Підлогу",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пінопластова опора каналу в комплекті виставляє висоту трапа під піддони LT і LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можна клеїти лише на дозволену виробником основу.",
@@ -10983,6 +11048,9 @@
       "The subfloor must be plywood, OSB or concrete.": "Основа має бути з фанери, OSB або бетону.",
       "The thinner subfloor option is allowed in Canada only.": "Варіант із тоншою основою дозволено лише в Канаді.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Піддон розрахований на один тип трапа: T, TS і TT — на точковий KERDI-DRAIN, LT і LTS — на лінійний KERDI-LINE.",
+      "The whole bathroom": "Всю ванну кімнату",
+      "The whole kitchen": "Всю кухню",
+      "The whole room": "Всю кімнату",
       "Thickness": "Товщина",
       "Thin tray with a KERDI-DRAIN point drain": "Тонкий піддон із точковим трапом KERDI-DRAIN",
       "Thin-set mortar": "Клейовий розчин",
@@ -11198,6 +11266,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Мебельная ручка",
+      "Cabinets, counter and sink": "Шкафы, столешницу и мойку",
       "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Шкафы, столешницы, фартук, мойка, вытяжка и пол.",
       "Canada": "Канада",
       "Canada only; 19 mm is still recommended.": "Только в Канаде; рекомендуется всё же 19 мм.",
@@ -11267,6 +11336,7 @@
       "Dimpled membrane, dimples down, seams taped": "Профилированная мембрана, шипами вниз, швы проклеены",
       "Door casing": "Наличник",
       "Door lever": "Дверная ручка",
+      "Doors and trim": "Двери и наличники",
       "Drain body material": "Материал корпуса трапа",
       "Drain placement": "Расположение трапа",
       "Drain system": "Тип трапа",
@@ -11661,6 +11731,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Воздуховод выходит наружу, а не на чердак или в другое закрытое пространство.",
       "The duct is short enough for its diameter and the fan's pressure.": "Воздуховод достаточно короткий для своего диаметра и давления вентилятора.",
       "The fan has a manual switch in the room it serves.": "У вентилятора есть ручной выключатель в комнате, которую он обслуживает.",
+      "The fixtures and vanity": "Сантехнику и тумбу",
       "The floor": "Пол",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пенопластовая опора канала в комплекте выставляет высоту трапа под поддоны LT и LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можно клеить только на допустимое производителем основание.",
@@ -11685,6 +11756,9 @@
       "The subfloor must be plywood, OSB or concrete.": "Основание должно быть из фанеры, OSB или бетона.",
       "The thinner subfloor option is allowed in Canada only.": "Вариант с более тонким основанием разрешён только в Канаде.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Поддон рассчитан на один тип трапа: T, TS и TT — на точечный KERDI-DRAIN, LT и LTS — на линейный KERDI-LINE.",
+      "The whole bathroom": "Всю ванную",
+      "The whole kitchen": "Всю кухню",
+      "The whole room": "Всю комнату",
       "Thickness": "Толщина",
       "Thin tray with a KERDI-DRAIN point drain": "Тонкий поддон с точечным трапом KERDI-DRAIN",
       "Thin-set mortar": "Плиточный клей",
@@ -11900,6 +11974,7 @@
       "CGC Sheetrock All Purpose Lite": "CGC Sheetrock All Purpose Lite",
       "CGC Sheetrock UltraLight Mold Tough": "CGC Sheetrock UltraLight Mold Tough",
       "Cabinet pull": "Poignée d'armoire",
+      "Cabinets, counter and sink": "Les armoires, le comptoir et l'évier",
       "Cabinets, counters, the backsplash, the sink, the range hood and flooring.": "Armoires, comptoirs, dosseret, évier, hotte et revêtement de sol.",
       "Canada": "Canada",
       "Canada only; 19 mm is still recommended.": "Au Canada seulement; 19 mm reste recommandé.",
@@ -11969,6 +12044,7 @@
       "Dimpled membrane, dimples down, seams taped": "Membrane à crampons, crampons vers le bas, joints rubanés",
       "Door casing": "Moulure de porte",
       "Door lever": "Poignée de porte",
+      "Doors and trim": "Les portes et les moulures",
       "Drain body material": "Matériau du corps du drain",
       "Drain placement": "Position du drain",
       "Drain system": "Type de drain",
@@ -12363,6 +12439,7 @@
       "The duct ends outdoors, not in the attic or another closed space.": "Le conduit débouche à l'extérieur, pas dans l'entretoit ni un autre espace fermé.",
       "The duct is short enough for its diameter and the fan's pressure.": "Le conduit est assez court pour son diamètre et la pression du ventilateur.",
       "The fan has a manual switch in the room it serves.": "Le ventilateur a un interrupteur manuel dans la pièce qu'il dessert.",
+      "The fixtures and vanity": "Les appareils et le meuble-lavabo",
       "The floor": "Le plancher",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Le support de canal en mousse inclus règle la hauteur du drain pour les receveurs LT et LTS.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "La membrane ne peut être collée que sur un support admis par le fabricant.",
@@ -12387,6 +12464,9 @@
       "The subfloor must be plywood, OSB or concrete.": "Le sous-plancher doit être en contreplaqué, en OSB ou en béton.",
       "The thinner subfloor option is allowed in Canada only.": "L'option de sous-plancher plus mince n'est permise qu'au Canada.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Le receveur est conçu pour un seul type de drain : T, TS et TT reçoivent le drain ponctuel KERDI-DRAIN, LT et LTS le drain linéaire KERDI-LINE.",
+      "The whole bathroom": "Toute la salle de bain",
+      "The whole kitchen": "Toute la cuisine",
+      "The whole room": "Toute la pièce",
       "Thickness": "Épaisseur",
       "Thin tray with a KERDI-DRAIN point drain": "Receveur mince avec drain ponctuel KERDI-DRAIN",
       "Thin-set mortar": "Mortier-colle",

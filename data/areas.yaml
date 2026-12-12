@@ -177,11 +177,19 @@ areas:
         answers:
           - label: The floor
             buildups: [wet-floor-wood, wet-floor-cement-board, wet-floor-mapeguard]
+            items: []
           - label: The shower
             buildups:
               [curbless-shower-floor, tiled-wet-wall, tiled-wall-cement-board, tiled-wall-mapeguard]
+            items: [shower_glass_panel, shower_valve, rain_shower_head, linear_drain]
           - label: Walls and ceiling outside the shower
             buildups: [painted-moisture-wall, painted-moisture-ceiling]
+            items: [bathroom_mirror, towel_bar, bathroom_exhaust_fan]
+          - label: The fixtures and vanity
+            buildups: []
+            items:
+              [bathroom_vanity, vanity_top, bathroom_faucet, bathroom_mirror, toilet, towel_bar]
+          - label: The whole bathroom
     facts:
       - *who-yourself
       - *who-electrical
@@ -215,8 +223,23 @@ areas:
         answers:
           - label: The floor
             buildups: [tiled-floor-wood, dry-floor-wood]
+            items: []
           - label: Walls and ceiling
             buildups: [painted-wall, painted-moisture-wall, painted-ceiling]
+            items: []
+          - label: Cabinets, counter and sink
+            buildups: []
+            items:
+              [
+                base_cabinet,
+                wall_cabinet,
+                countertop,
+                cabinet_pull,
+                kitchen_sink,
+                kitchen_faucet,
+                range_hood,
+              ]
+          - label: The whole kitchen
     facts:
       - *who-yourself
       - *who-electrical
@@ -250,8 +273,14 @@ areas:
         answers:
           - label: The floor
             buildups: [dry-floor-wood]
+            items: [baseboard]
           - label: Walls and ceiling
             buildups: [painted-wall, painted-ceiling]
+            items: []
+          - label: Doors and trim
+            buildups: []
+            items: [interior_door, door_lever, door_casing, baseboard]
+          - label: The whole room
     facts:
       - *who-yourself
       - *who-electrical

@@ -436,6 +436,18 @@ test("the whole house's list is cleared only after a second press", () => {
   expect(localStorage.getItem("buildwise:area:plumbing:counts")).toBeNull();
 });
 
+test("redoing only the kitchen floor lists no cabinets", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Kitchen/ }));
+  const cabinet = { name: "How many: Kitchen base cabinet" };
+  expect(screen.getByRole("spinbutton", cabinet)).toBeDefined();
+  fireEvent.click(screen.getByRole("radio", { name: "The floor" }));
+  expect(screen.queryByRole("spinbutton", cabinet)).toBeNull();
+  fireEvent.click(screen.getByRole("radio", { name: "Cabinets, counter and sink" }));
+  expect(screen.getByRole("spinbutton", cabinet)).toBeDefined();
+});
+
 test("an interior door shows its items and no window build-up", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
