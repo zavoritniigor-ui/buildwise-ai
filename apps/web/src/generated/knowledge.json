@@ -4659,6 +4659,12 @@
       "publisher": "Ville de Montréal",
       "url": "https://montreal.ca/en/how-to/create-or-change-landscaping-your-yard",
       "retrievedOn": "2026-12-11"
+    },
+    "renoclimat-mechanical": {
+      "title": "Aide financière Rénoclimat pour installer des systèmes mécaniques",
+      "publisher": "Gouvernement du Québec",
+      "url": "https://www.quebec.ca/habitation-territoire/chauffage-consommation-energie/aide-financiere-renovation-ecoenergetique/renoclimat/aide-financiere/subvention-systemes-mecaniques",
+      "retrievedOn": "2026-12-11"
     }
   },
   "areas": [
@@ -5917,6 +5923,14 @@
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations.",
+          "sources": [
+            "renoclimat-mechanical"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -6022,6 +6036,22 @@
           ],
           "status": "ai_extracted",
           "builtBefore": 1990
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat pays $500 to install or replace a heat- or energy-recovery ventilator listed in section 3 of the HVI certified products directory. The aid depends on the EnerGuide rating improving between two evaluations, and a ventilator alone, without other work, may not qualify.",
+          "sources": [
+            "renoclimat-mechanical"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump.",
+          "sources": [
+            "renoclimat-mechanical"
+          ],
+          "status": "ai_extracted"
         }
       ]
     },
@@ -11175,6 +11205,9 @@
       "Roofing nails": "Покрівельні цвяхи",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Віконний проріз у дерев'яному каркасі з похилим або загерметизованим низом",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Гранти Rénoclimat на утеплення вимагають енергетичної оцінки до початку робіт, і утеплити треба щонайменше 20% ділянки.",
+      "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump.": "Rénoclimat більше не допомагає оплатити тепловий насос чи іншу систему опалення; програма відсилає до LogisVert від Hydro-Québec, переходу на подвійну енергію з Énergir або Enbridge Gaz Québec і федеральної програми заміни мазутного опалення тепловим насосом.",
+      "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations.": "Rénoclimat платить від 120 до 180 $ за нову систему рекуперації тепла стічної води, якщо рейтинг EnerGuide покращиться між двома оцінками.",
+      "Rénoclimat pays $500 to install or replace a heat- or energy-recovery ventilator listed in section 3 of the HVI certified products directory. The aid depends on the EnerGuide rating improving between two evaluations, and a ventilator alone, without other work, may not qualify.": "Rénoclimat платить 500 $ за встановлення чи заміну вентилятора з рекуперацією тепла або енергії, зазначеного в розділі 3 довідника сертифікованих виробів HVI. Допомога залежить від покращення рейтингу EnerGuide між двома оцінками, а сам вентилятор без інших робіт може не підпадати під програму.",
       "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Сума Rénoclimat за утеплення горища чи даху: від 50 до 1 500 $.",
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Сума Rénoclimat за утеплення зовнішніх стін: від 450 до 3 750 $.",
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Суми Rénoclimat: стіни підвалу від 250 до 2 500 $, обв'язка (rim joists) від 200 до 250 $ (утеплити щонайменше 80% її довжини).",
@@ -11901,6 +11934,9 @@
       "Roofing nails": "Кровельные гвозди",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Оконный проём в деревянном каркасе с наклонным или загерметизированным низом",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Гранты Rénoclimat на утепление требуют энергетической оценки до начала работ, и утеплить нужно не меньше 20% участка.",
+      "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump.": "Rénoclimat больше не помогает оплатить тепловой насос или другую систему отопления; программа отсылает к LogisVert от Hydro-Québec, переходу на двойную энергию с Énergir или Enbridge Gaz Québec и федеральной программе замены мазутного отопления тепловым насосом.",
+      "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations.": "Rénoclimat платит от 120 до 180 $ за новую систему рекуперации тепла сточной воды, если рейтинг EnerGuide улучшится между двумя оценками.",
+      "Rénoclimat pays $500 to install or replace a heat- or energy-recovery ventilator listed in section 3 of the HVI certified products directory. The aid depends on the EnerGuide rating improving between two evaluations, and a ventilator alone, without other work, may not qualify.": "Rénoclimat платит 500 $ за установку или замену вентилятора с рекуперацией тепла или энергии, указанного в разделе 3 справочника сертифицированных изделий HVI. Помощь зависит от улучшения рейтинга EnerGuide между двумя оценками, а один вентилятор без других работ может не подойти под программу.",
       "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Сумма Rénoclimat за утепление чердака или крыши: от 50 до 1 500 $.",
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Сумма Rénoclimat за утепление наружных стен: от 450 до 3 750 $.",
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Суммы Rénoclimat: стены подвала от 250 до 2 500 $, обвязка (rim joists) от 200 до 250 $ (утеплить не меньше 80% её длины).",
@@ -12627,6 +12663,9 @@
       "Roofing nails": "Clous à toiture",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Ouverture brute dans l'ossature de bois, avec un appui en pente ou protégé par une membrane",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Les subventions Rénoclimat pour l'isolation exigent une évaluation énergétique avant le début des travaux, et au moins 20 % de la section doit être isolée.",
+      "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump.": "Rénoclimat n'aide plus à payer une thermopompe ni aucun autre système de chauffage; il renvoie au programme LogisVert d'Hydro-Québec, à la conversion biénergie avec Énergir ou Enbridge Gaz Québec et au programme fédéral de remplacement du chauffage au mazout par une thermopompe.",
+      "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations.": "Rénoclimat verse de 120 $ à 180 $ pour un nouveau système de récupération de chaleur des eaux de drainage, si la cote ÉnerGuide s'améliore entre deux évaluations.",
+      "Rénoclimat pays $500 to install or replace a heat- or energy-recovery ventilator listed in section 3 of the HVI certified products directory. The aid depends on the EnerGuide rating improving between two evaluations, and a ventilator alone, without other work, may not qualify.": "Rénoclimat verse 500 $ pour installer ou remplacer un ventilateur récupérateur de chaleur ou d'énergie inscrit à la section 3 du répertoire des produits certifiés HVI. L'aide dépend de l'amélioration de la cote ÉnerGuide entre deux évaluations, et un ventilateur seul, sans autres travaux, pourrait ne pas être admissible.",
       "Rénoclimat range for attic or roof insulation: $50 to $1,500.": "Montant Rénoclimat pour l'isolation de l'entretoit ou du toit : de 50 $ à 1 500 $.",
       "Rénoclimat range for exterior wall insulation: $450 to $3,750.": "Montant Rénoclimat pour l'isolation des murs extérieurs : de 450 $ à 3 750 $.",
       "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).": "Montants Rénoclimat : murs du sous-sol de 250 $ à 2 500 $, solives de rive de 200 $ à 250 $ (au moins 80 % isolées).",

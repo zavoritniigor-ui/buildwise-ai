@@ -277,3 +277,13 @@ test("outside work says what Montreal's own page on that work asks", () => {
     expect(permits.every((fact) => !fact.text.startsWith("So far only"))).toBe(true);
   }
 });
+
+test("heating and plumbing say what Rénoclimat pays for, and that heat pumps went elsewhere", () => {
+  const grants = (id: string) =>
+    KNOWLEDGE.areas
+      .find((a) => a.id === id)
+      ?.facts.filter((fact) => fact.sources.includes("renoclimat-mechanical"))
+      .map((fact) => fact.kind) ?? [];
+  expect(grants("heating-ventilation")).toEqual(["grant", "grant"]);
+  expect(grants("plumbing")).toEqual(["grant"]);
+});
