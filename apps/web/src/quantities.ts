@@ -10,6 +10,30 @@ export interface Measure {
   area: number;
   /** floor/wall joint length in m */
   perimeter: number;
+  /** a roof's eaves, the low edges where the eavestroughs hang, in m */
+  eaves?: number;
+  /** a roof's sloped edges at the gable ends, in m */
+  rakes?: number;
+  /** a roof's ridge, its top edge, in m */
+  ridge?: number;
+}
+
+/** The edges of a roof a quantity can be counted along. */
+export type Edge = "eaves" | "rakes" | "ridge";
+export const EDGES: readonly Edge[] = ["eaves", "rakes", "ridge"];
+
+/** The size a quantity is counted on, or undefined when a roof edge was not given. */
+export function measureFor(quantity: Quantity, measure: Measure): number | undefined {
+  switch (quantity.per) {
+    case "area":
+      return measure.area;
+    case "perimeter":
+      return measure.perimeter;
+    case "each":
+      return 1;
+    default:
+      return measure[quantity.per];
+  }
 }
 
 export interface Need {
@@ -26,8 +50,7 @@ const round = (value: number, digits: number) => {
 };
 
 export function need(quantity: Quantity, measure: Measure): Need {
-  const base =
-    quantity.per === "area" ? measure.area : quantity.per === "perimeter" ? measure.perimeter : 1;
+  const base = measureFor(quantity, measure) ?? 0;
   return fromRaw(quantity, quantity.amount * base * (1 + quantity.waste));
 }
 
@@ -46,11 +69,14 @@ export interface PurchaseLine {
   need: Need;
 }
 
-/** One line per layer that has a quantity, merging layers that buy the same thing. */
+/**
+ * One line per layer that has a quantity, merging layers that buy the same
+ * thing. A layer counted along a roof edge that was not given is left out.
+ */
 export function purchaseList(buildup: Buildup, measure: Measure): PurchaseLine[] {
   const lines = new Map<string, PurchaseLine>();
   for (const layer of buildup.layers) {
-    if (!layer.quantity) continue;
+    if (!layer.quantity || measureFor(layer.quantity, measure) === undefined) continue;
     const key = `${layer.quantity.search}|${layer.quantity.unit}|${layer.quantity.per}`;
     const current = lines.get(key);
     if (current) {
@@ -90,7 +116,13 @@ export function mergePurchases(lists: readonly PurchaseLine[][]): PurchaseLine[]
 }
 
 /** Which measures a build-up's quantities depend on, so a form asks only for those. */
-export function measuresOf(buildup: Buildup): { area: boolean; perimeter: boolean } {
+export function measuresOf(buildup: Buildup): Record<"area" | "perimeter" | Edge, boolean> {
   const pers = buildup.layers.flatMap((layer) => (layer.quantity ? [layer.quantity.per] : []));
-  return { area: pers.includes("area"), perimeter: pers.includes("perimeter") };
+  return {
+    area: pers.includes("area"),
+    perimeter: pers.includes("perimeter"),
+    eaves: pers.includes("eaves"),
+    rakes: pers.includes("rakes"),
+    ridge: pers.includes("ridge"),
+  };
 }

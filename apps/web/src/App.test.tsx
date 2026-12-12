@@ -716,9 +716,14 @@ test("the roof works out its shingles from the slope's area", () => {
   fireEvent.change(area, { target: { value: "100" } });
   const list = screen.getByRole("region", { name: "Shopping list", hidden: true });
   const shingles = within(list)
-    .getByText("Asphalt shingles, with drip edge, step flashing and ridge vent")
+    .getByText("Asphalt shingles, with step flashing where the roof meets a wall")
     .closest("li");
   expect(shingles?.textContent).toContain("110 m²");
+  expect(within(list).queryByText("Eavestroughs along the eaves")).toBeNull();
+  const eaves = within(roof).getByRole("spinbutton", { name: "Eaves, m", hidden: true });
+  fireEvent.change(eaves, { target: { value: "20" } });
+  const gutter = within(list).getByText("Eavestroughs along the eaves").closest("li");
+  expect(gutter?.textContent).toContain("21 m");
 });
 
 test("a shopping list can be copied to send to a store", async () => {

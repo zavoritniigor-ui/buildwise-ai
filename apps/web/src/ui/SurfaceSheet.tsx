@@ -1,12 +1,6 @@
 import { useState } from "react";
 import { useI18n } from "../i18n";
-import {
-  type RoomId,
-  type SurfaceId,
-  findRoom,
-  surfaceArea,
-  surfacePerimeter,
-} from "../house/model";
+import { type RoomId, type SurfaceId, findRoom, surfaceMeasure } from "../house/model";
 import {
   type ProductPicks,
   applyProducts,
@@ -43,10 +37,7 @@ export function SurfaceSheet({
   const base = buildupForSurface(room, surface, chosen);
   const buildup = base && applyProducts(base, picks);
   const place = findRoom(room);
-  const measure = {
-    area: surfaceArea(place, surface),
-    perimeter: surfacePerimeter(place, surface),
-  };
+  const measure = surfaceMeasure(place, surface);
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
       <header>

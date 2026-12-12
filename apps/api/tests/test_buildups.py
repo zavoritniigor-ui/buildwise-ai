@@ -177,3 +177,9 @@ def test_a_window_is_flashed_before_it_goes_in() -> None:
     window = {b.id: b for b in load_buildups(DATA_DIR).buildups}["window-install"]
     roles = [layer.role for layer in window.layers]
     assert roles.index("membrane") < roles.index("insulation")
+
+
+def test_the_roof_counts_its_trims_along_its_edges() -> None:
+    roof = next(b for b in load_buildups(DATA_DIR).buildups if b.id == "asphalt-roof")
+    pers = {layer.quantity.per for layer in roof.layers if layer.quantity}
+    assert {"area", "eaves", "rakes", "ridge"} <= pers

@@ -12187,7 +12187,7 @@
     {
       "id": "asphalt-roof",
       "title": "Asphalt shingle roof",
-      "summary": "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.",
+      "summary": "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles, with drip edge, a ridge vent and eavestroughs. Quantities are per square metre of roof slope, not of floor, or per metre of the roof's eaves, rake edges or ridge.",
       "layers": [
         {
           "role": "structure",
@@ -12210,8 +12210,32 @@
           }
         },
         {
+          "role": "finish",
+          "label": "Drip edge along the eaves, under the membrane",
+          "quantity": {
+            "per": "eaves",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.05,
+            "basis": "geometry",
+            "search": "roof drip edge",
+            "package": {
+              "size": 3.05,
+              "kind": "length"
+            }
+          }
+        },
+        {
           "role": "membrane",
-          "label": "Ice and water membrane at the eaves, the valleys and around chimneys"
+          "label": "Ice and water membrane at the eaves, the valleys and around chimneys",
+          "quantity": {
+            "per": "eaves",
+            "amount": 0.91,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "estimate",
+            "search": "ice and water shield membrane"
+          }
         },
         {
           "role": "underlayment",
@@ -12226,15 +12250,127 @@
           }
         },
         {
+          "role": "finish",
+          "label": "Drip edge along the rakes, over the underlayment",
+          "quantity": {
+            "per": "rakes",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.05,
+            "basis": "geometry",
+            "search": "roof drip edge",
+            "package": {
+              "size": 3.05,
+              "kind": "length"
+            }
+          }
+        },
+        {
           "role": "covering",
-          "label": "Asphalt shingles, with drip edge, step flashing and ridge vent",
+          "label": "Starter strip shingles along the eaves",
+          "quantity": {
+            "per": "eaves",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.05,
+            "basis": "geometry",
+            "search": "starter strip shingles"
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Asphalt shingles, with step flashing where the roof meets a wall",
           "quantity": {
             "per": "area",
             "amount": 1,
             "unit": "m2",
             "waste": 0.1,
             "basis": "geometry",
-            "search": "asphalt shingles"
+            "search": "asphalt shingles",
+            "package": {
+              "size": 3.1,
+              "kind": "bundle"
+            }
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Roofing nails, about four per shingle",
+          "quantity": {
+            "per": "area",
+            "amount": 30,
+            "unit": "pcs",
+            "waste": 0.05,
+            "basis": "estimate",
+            "search": "galvanized roofing nails"
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Hip and ridge cap shingles over the ridge",
+          "quantity": {
+            "per": "ridge",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.05,
+            "basis": "geometry",
+            "search": "hip and ridge cap shingles"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Ridge vent along the ridge",
+          "quantity": {
+            "per": "ridge",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0,
+            "basis": "geometry",
+            "search": "shingle over ridge vent"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Eavestroughs along the eaves",
+          "quantity": {
+            "per": "eaves",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.05,
+            "basis": "geometry",
+            "search": "aluminum eavestrough",
+            "package": {
+              "size": 3.05,
+              "kind": "length"
+            }
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Eavestrough hangers, about every 600 mm",
+          "quantity": {
+            "per": "eaves",
+            "amount": 1.67,
+            "unit": "pcs",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "eavestrough hidden hanger"
+          }
+        },
+        {
+          "role": "finish",
+          "label": "Downspouts, about one for every 10 m of eavestrough",
+          "quantity": {
+            "per": "eaves",
+            "amount": 0.3,
+            "unit": "m",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "aluminum downspout",
+            "package": {
+              "size": 3.05,
+              "kind": "length"
+            }
           }
         }
       ]
@@ -12242,11 +12378,51 @@
     {
       "id": "exterior-wall-rainscreen",
       "title": "Exterior wall with a rainscreen",
-      "summary": "Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.",
+      "summary": "Insulation between the studs with a vapour barrier on the warm side, sheathing and housewrap outside, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.",
       "layers": [
         {
           "role": "structure",
-          "label": "Wood studs with sheathing"
+          "label": "Wood studs"
+        },
+        {
+          "role": "membrane",
+          "label": "Polyethylene vapour barrier on the warm side, joints lapped and sealed",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "6 mil vapour barrier"
+          }
+        },
+        {
+          "role": "insulation",
+          "label": "Insulation batts between the studs; the energy rules set how much",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.05,
+            "basis": "geometry",
+            "search": "mineral wool insulation batts 2x6"
+          }
+        },
+        {
+          "role": "substrate",
+          "label": "Wall sheathing, OSB or plywood panels",
+          "quantity": {
+            "per": "area",
+            "amount": 1,
+            "unit": "m2",
+            "waste": 0.1,
+            "basis": "geometry",
+            "search": "OSB sheathing 7/16",
+            "package": {
+              "size": 2.97,
+              "kind": "sheet"
+            }
+          }
         },
         {
           "role": "membrane",
@@ -12261,6 +12437,18 @@
           }
         },
         {
+          "role": "membrane",
+          "label": "Housewrap seam tape",
+          "quantity": {
+            "per": "area",
+            "amount": 0.4,
+            "unit": "m",
+            "waste": 0,
+            "basis": "estimate",
+            "search": "house wrap tape"
+          }
+        },
+        {
           "role": "structure",
           "label": "Vertical furring strips over the studs, 400 mm apart",
           "quantity": {
@@ -12270,6 +12458,18 @@
             "waste": 0.1,
             "basis": "estimate",
             "search": "furring strip"
+          }
+        },
+        {
+          "role": "covering",
+          "label": "Siding starter strip along the bottom of the wall",
+          "quantity": {
+            "per": "perimeter",
+            "amount": 1,
+            "unit": "m",
+            "waste": 0.05,
+            "basis": "geometry",
+            "search": "siding starter strip"
           }
         },
         {
@@ -15656,7 +15856,7 @@
       "Asphalt shingle roof": "Дах із бітумної черепиці",
       "Asphalt shingles": "Бітумна черепиця",
       "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Асфальтову черепицю ніколи не кладуть на дах, положистіший за 2:12. Від 2:12 до 4:12 решту настилу поза захистом звису вкривають двома шарами підкладки.",
-      "Asphalt shingles, with drip edge, step flashing and ridge vent": "Бітумна черепиця з карнизною планкою, примикальними відливами й вентиляцією гребеня",
+      "Asphalt shingles, with step flashing where the roof meets a wall": "Асфальтова черепиця з покроковими фартухами там, де дах прилягає до стіни",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизі вона йде під підпокрівельний килим, а на фронтонах — поверх нього.",
       "Attached directly to the waste line with solvent cement.": "Приєднується прямо до каналізації на клей для труб.",
       "Attic and roof": "Горище і дах",
@@ -15853,6 +16053,7 @@
       "Door sweep": "Поріжкове ущільнення для дверей",
       "Doors and trim": "Двері та лиштви",
       "Downspout and extension": "Водостічна труба з відводом",
+      "Downspouts, about one for every 10 m of eavestrough": "Водостічні труби, приблизно одна на кожні 10 м ринви",
       "Drain body material": "Матеріал корпусу трапа",
       "Drain its bottom to the weeping tile or gravel, and keep it clear of snow.": "Дно має відводити воду до дренажу чи гравію; тримайте його вільним від снігу.",
       "Drain placement": "Розташування трапа",
@@ -15863,6 +16064,8 @@
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Каналізація, вентиляційні стояки, водопостачання і прилади підпадають під розділ III (Сантехніка) Будівельного кодексу Квебеку.",
       "Drill the hole size printed on the box and keep the distance from the edge it asks for.": "Свердліть отвір розміру, указаного на коробці, і тримайте відстань від краю, яку там вимагають.",
       "Drip edge": "Карнизна планка",
+      "Drip edge along the eaves, under the membrane": "Капельник уздовж карнизів, під мембраною",
+      "Drip edge along the rakes, over the underlayment": "Капельник уздовж фронтонних звисів, поверх підкладки",
       "Dryer vent duct": "Повітровід для сушильної машини",
       "Drywall corner bead": "Кутовий профіль для гіпсокартону",
       "Drywall joint tape": "Стрічка для швів гіпсокартону",
@@ -15879,6 +16082,8 @@
       "Each fixture drains through a pipe at least as large as the table asks.": "Кожен прилад відводить воду трубою не меншою, ніж вимагає таблиця.",
       "Each time a toilet comes off the floor, it goes back on a new wax ring.": "Щоразу, коли унітаз знімають із підлоги, його ставлять на нове воскове кільце.",
       "Eavestrough": "Водостічний жолоб",
+      "Eavestrough hangers, about every 600 mm": "Гаки для ринви, приблизно через кожні 600 мм",
+      "Eavestroughs along the eaves": "Ринви вздовж карнизів",
       "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings.": "Яєчна шкаралупа чи сатин легко миються в коридорах і на кухні; матова краще ховає вади на стелі.",
       "Electric baseboard heater": "Електричний конвектор",
       "Electric furnace": "Електрична піч (повітряне опалення)",
@@ -16051,13 +16256,14 @@
       "Heat recovery ventilator (HRV)": "Рекуператор (HRV)",
       "Heating, ventilation and air conditioning": "Опалення, вентиляція і кондиціювання",
       "Height compensation board": "Плита для вирівнювання висоти",
+      "Hip and ridge cap shingles over the ridge": "Гребеневі й реброві гонти над гребенем",
       "Holds pavers and beds in place; stake it below frost heave.": "Тримає бруківку й клумби на місці; закріплюйте кілками глибше від здимання ґрунту.",
       "Holds the post off the concrete so its end does not rot.": "Тримає стовп над бетоном, щоб його торець не гнив.",
       "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends.": "Підтримує головну балку в підвалі, стоїть на власному фундаменті; підкручуйте її щільно, а не щоб підняти підлогу, і кріпіть з обох кінців.",
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальне підключення до труби збоку від трапа",
       "Horizontal pipes are supported often enough for their material.": "Горизонтальні труби мають опори досить часто для свого матеріалу.",
       "Housewrap": "Вітрозахисна мембрана",
-      "Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Вітрозахисна мембрана поверх обшивки, вертикальні рейки, що лишають дренований повітряний зазор, потім сайдинг, з відливами над кожним вікном і дверима.",
+      "Housewrap seam tape": "Стрічка для швів вітрозахисної мембрани",
       "Housewrap tape": "Стрічка для вітрозахисної мембрани",
       "Housewrap, lapped upper over lower, seams taped": "Вітрозахисна мембрана, верхній ряд на нижній, шви проклеєні",
       "How the panel is mounted": "Як кріпиться плита",
@@ -16098,6 +16304,8 @@
       "Insulated flexible duct, 4 in": "Утеплений гнучкий повітровід, 4 дюйми",
       "Insulated flexible duct, 6 in": "Утеплений гнучкий повітровід, 6 дюймів",
       "Insulating and sheathing the wall": "Утеплення й обшивку стіни",
+      "Insulation batts between the studs; the energy rules set how much": "Ізоляційні мати між стійками; скільки потрібно, визначають енергетичні правила",
+      "Insulation between the studs with a vapour barrier on the warm side, sheathing and housewrap outside, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Ізоляція між стійками з пароізоляцією з теплого боку, зовні обшивка й вітрозахисна мембрана, вертикальні рейки, що залишають дренований повітряний зазор, потім облицювання, з фартухами над кожним вікном і дверима.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "З вбудованою гідроізоляцією KERDI; для пандусів до душових без порога.",
       "Interior dry or wet floor. DITRA does not replace movement joints; where a waterproof floor is needed, seams and floor/wall joints get KERDI-BAND.": "Внутрішня суха чи мокра підлога. DITRA не замінює деформаційних швів; де потрібна водонепроникна підлога, стики та примикання підлоги до стін закривають KERDI-BAND.",
       "Interior paint": "Інтер'єрна фарба",
@@ -16376,6 +16584,7 @@
       "Plywood subfloor, 19 mm tongue-and-groove": "Чорнова підлога з фанери 19 мм, шпунт-паз",
       "Point drain with a bonded flange": "Точковий трап з фланцем під гідроізоляцію",
       "Polyethylene vapour barrier": "Поліетиленова пароізоляція",
+      "Polyethylene vapour barrier on the warm side, joints lapped and sealed": "Поліетиленова пароізоляція з теплого боку, стики внахлест і загерметизовані",
       "Polyethylene vapour barrier, only if the code asks for one with your foam": "Поліетиленова пароізоляція, лише якщо норми вимагають її з твоїм пінопластом",
       "Polymeric sand": "Полімерний пісок",
       "Polyurethane foam gives off harmful vapours while it is sprayed or cut, and closed-cell foam needs 24 hours to cure and air out before people move back in. Open-cell foam is an air barrier but not a vapour barrier.": "Поліуретанова піна виділяє шкідливі пари, поки її наносять чи ріжуть, а піні із закритими порами потрібно 24 години, щоб затвердіти й вивітритися, перш ніж люди повернуться. Піна з відкритими порами є повітряним бар'єром, але не пароізоляцією.",
@@ -16457,6 +16666,7 @@
       "Retaining wall blocks": "Блоки для підпірної стінки",
       "Return air grille": "Решітка зворотного повітря",
       "Ridge vent": "Коньковий вентиль",
+      "Ridge vent along the ridge": "Гребеневий вентилятор уздовж гребеня",
       "Rigid foam board on the concrete, joints taped": "Жорсткі пінопластові плити на бетоні, шви проклеєні",
       "Rigid foam insulation board": "Жорстка пінопластова теплоізоляційна плита",
       "Riser clamp": "Хомут для стояка",
@@ -16465,6 +16675,7 @@
       "Roof vent flashing": "Покрівельний прохідний елемент",
       "Roofing cement": "Покрівельна мастика",
       "Roofing nails": "Покрівельні цвяхи",
+      "Roofing nails, about four per shingle": "Покрівельні цвяхи, приблизно чотири на гонт",
       "Rough in a new sink": "Підвести комунікації до нової мийки",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Віконний проріз у дерев'яному каркасі з похилим або загерметизованим низом",
       "Run any wiring and pipes through bored holes before the drywall, with protective plates where they pass near the face of a stud.": "Прокладіть проводку й труби крізь просвердлені отвори до гіпсокартону, із захисними пластинами там, де вони проходять близько до краю стійки.",
@@ -16552,6 +16763,7 @@
       "Shower valve": "Душовий змішувач",
       "Shower wall": "Стіна душової",
       "Shut-off valve": "Запірний вентиль",
+      "Siding starter strip along the bottom of the wall": "Стартова планка облицювання вздовж низу стіни",
       "Siding trims and corners": "Доборні елементи для обшивки",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Подивись уздовж кожної стійки й залиш рівні для стін під гіпсокартон.",
       "Single-hole or widespread: match the holes in the vanity top.": "На один отвір чи розставний: звірте з отворами в стільниці.",
@@ -16591,6 +16803,7 @@
       "Standard build-up, subfloor at least 19 mm.": "Стандартний варіант: основа щонайменше 19 мм.",
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Стандартні решітки регулюються під покриття 3–25 мм; решітки STYLE — під 6–18 мм.",
       "Start along the longest wall with spacers for the expansion gap, and stagger the end joints.": "Починайте вздовж найдовшої стіни з розпірками для компенсаційного зазору й розносьте торцеві стики.",
+      "Starter strip shingles along the eaves": "Стартові гонти вздовж карнизів",
       "Steel stud and track": "Металевий профіль для перегородок",
       "Step flashing": "Ступінчастий примикальний відлив",
       "Stop a dripping sink trap": "Усунути протікання сифона мийки",
@@ -16653,7 +16866,7 @@
       "The panel may only be used where the manufacturer allows it.": "Плиту можна застосовувати лише там, де дозволяє виробник.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Плита має бути достатньо товстою для способу монтажу. Дозволені способи визначено з товщини кожної плити.",
       "The roof covering": "Покриття даху",
-      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Настил даху, вкритий самоклейною мембраною там, де утворюються крижані затори, синтетичним підпокрівельним килимом деінде, потім бітумною черепицею. Кількості — на квадратний метр схилу даху, а не підлоги.",
+      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles, with drip edge, a ridge vent and eavestroughs. Quantities are per square metre of roof slope, not of floor, or per metre of the roof's eaves, rake edges or ridge.": "Настил даху, вкритий самоклейною мембраною там, де утворюються крижані затори, синтетичною підкладкою в інших місцях, потім асфальтовою черепицею, з капельником, гребеневим вентилятором і ринвами. Кількості рахуються на квадратний метр схилу даху, а не підлоги, або на метр карнизів, фронтонних звисів чи гребеня даху.",
       "The shower": "Душ",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "Основа душової — піддон KERDI-SHOWER або стяжка.",
       "The shower base must be a KERDI-SHOWER tray.": "Основа душової — піддон KERDI-SHOWER.",
@@ -16753,6 +16966,7 @@
       "Wait before the water test": "Очікування перед випробуванням водою",
       "Wait for the sealant's curing time before using the shower.": "Перш ніж користуватися душем, зачекайте, поки герметик затвердіє.",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утеплення стін, повітрозахисний шар, вентильований зазор, облицювання і фартухи.",
+      "Wall sheathing, OSB or plywood panels": "Обшивка стін, плити OSB або фанера",
       "Wall tile is softer than floor tile: never use it on a floor.": "Стінова плитка м'якша за підлогову: на підлогу її не кладуть.",
       "Walls and ceiling": "Стіни й стелю",
       "Walls and ceiling outside the shower": "Стіни й стелю поза душем",
@@ -16807,7 +17021,7 @@
       "Wood or metal studs": "Дерев'яні чи металеві стійки",
       "Wood or metal studs, 400 mm apart": "Дерев'яні чи металеві стійки, крок 400 мм",
       "Wood siding": "Дерев'яна обшивка",
-      "Wood studs with sheathing": "Дерев'яні стійки з обшивкою",
+      "Wood studs": "Дерев'яні стійки",
       "Work on a mild, dry day so the shingles aren't brittle.": "Працюйте в м'який сухий день, щоб черепиця не була крихкою.",
       "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby.": "Працює лише разом із вентильованими софітами знизу; не поєднуйте його з іншими вентилями поруч.",
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Обгортайте труби з гарячою водою і будь-які труби в неопалюваних місцях.",
@@ -16932,7 +17146,7 @@
       "Asphalt shingle roof": "Крыша из битумной черепицы",
       "Asphalt shingles": "Битумная черепица",
       "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Асфальтовую черепицу никогда не кладут на крышу более пологую, чем 2:12. От 2:12 до 4:12 остальной настил за защитой свеса покрывают двумя слоями подложки.",
-      "Asphalt shingles, with drip edge, step flashing and ridge vent": "Битумная черепица с карнизной планкой, примыкающими отливами и вентиляцией конька",
+      "Asphalt shingles, with step flashing where the roof meets a wall": "Асфальтовая черепица с пошаговыми фартуками там, где крыша примыкает к стене",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизе она идёт под подкровельный ковёр, а на фронтонах — поверх него.",
       "Attached directly to the waste line with solvent cement.": "Присоединяется прямо к канализации на клей для труб.",
       "Attic and roof": "Чердак и крыша",
@@ -17129,6 +17343,7 @@
       "Door sweep": "Уплотнитель под дверь",
       "Doors and trim": "Двери и наличники",
       "Downspout and extension": "Водосточная труба с отводом",
+      "Downspouts, about one for every 10 m of eavestrough": "Водосточные трубы, примерно одна на каждые 10 м желоба",
       "Drain body material": "Материал корпуса трапа",
       "Drain its bottom to the weeping tile or gravel, and keep it clear of snow.": "Дно должно отводить воду к дренажу или гравию; держите его свободным от снега.",
       "Drain placement": "Расположение трапа",
@@ -17139,6 +17354,8 @@
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Канализация, вентиляционные стояки, водоснабжение и приборы подпадают под главу III (Сантехника) Строительного кодекса Квебека.",
       "Drill the hole size printed on the box and keep the distance from the edge it asks for.": "Сверлите отверстие размера, указанного на коробке, и соблюдайте расстояние от края, которое там требуют.",
       "Drip edge": "Карнизная планка",
+      "Drip edge along the eaves, under the membrane": "Капельник вдоль карнизов, под мембраной",
+      "Drip edge along the rakes, over the underlayment": "Капельник вдоль фронтонных свесов, поверх подкладки",
       "Dryer vent duct": "Воздуховод для сушильной машины",
       "Drywall corner bead": "Уголковый профиль для гипсокартона",
       "Drywall joint tape": "Лента для швов гипсокартона",
@@ -17155,6 +17372,8 @@
       "Each fixture drains through a pipe at least as large as the table asks.": "Каждый прибор отводит воду трубой не меньше, чем требует таблица.",
       "Each time a toilet comes off the floor, it goes back on a new wax ring.": "Каждый раз, когда унитаз снимают с пола, его ставят на новое восковое кольцо.",
       "Eavestrough": "Водосточный желоб",
+      "Eavestrough hangers, about every 600 mm": "Крюки для желоба, примерно через каждые 600 мм",
+      "Eavestroughs along the eaves": "Желоба вдоль карнизов",
       "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings.": "Яичная скорлупа или сатин легко моются в коридорах и на кухне; матовая лучше скрывает дефекты на потолке.",
       "Electric baseboard heater": "Электрический конвектор",
       "Electric furnace": "Электрическая печь (воздушное отопление)",
@@ -17327,13 +17546,14 @@
       "Heat recovery ventilator (HRV)": "Рекуператор (HRV)",
       "Heating, ventilation and air conditioning": "Отопление, вентиляция и кондиционирование",
       "Height compensation board": "Плита для выравнивания высоты",
+      "Hip and ridge cap shingles over the ridge": "Коньковые и рёберные гонты над коньком",
       "Holds pavers and beds in place; stake it below frost heave.": "Держит брусчатку и клумбы на месте; закрепляйте кольями глубже вспучивания грунта.",
       "Holds the post off the concrete so its end does not rot.": "Держит столб над бетоном, чтобы его торец не гнил.",
       "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends.": "Поддерживает главную балку в подвале на собственном фундаменте; подкручивайте её плотно, а не чтобы поднять пол, и крепите с обоих концов.",
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальное подключение к трубе сбоку от трапа",
       "Horizontal pipes are supported often enough for their material.": "Горизонтальные трубы имеют опоры достаточно часто для своего материала.",
       "Housewrap": "Ветрозащитная мембрана",
-      "Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Ветрозащитная мембрана поверх обшивки, вертикальные рейки, оставляющие дренируемый воздушный зазор, затем сайдинг, с отливами над каждым окном и дверью.",
+      "Housewrap seam tape": "Лента для швов ветрозащитной мембраны",
       "Housewrap tape": "Лента для ветрозащитной мембраны",
       "Housewrap, lapped upper over lower, seams taped": "Ветрозащитная мембрана, верхний ряд на нижний, швы проклеены",
       "How the panel is mounted": "Как крепится плита",
@@ -17374,6 +17594,8 @@
       "Insulated flexible duct, 4 in": "Утеплённый гибкий воздуховод, 4 дюйма",
       "Insulated flexible duct, 6 in": "Утеплённый гибкий воздуховод, 6 дюймов",
       "Insulating and sheathing the wall": "Утепление и обшивку стены",
+      "Insulation batts between the studs; the energy rules set how much": "Изоляционные маты между стойками; сколько нужно, определяют энергетические правила",
+      "Insulation between the studs with a vapour barrier on the warm side, sheathing and housewrap outside, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Изоляция между стойками с пароизоляцией с тёплой стороны, снаружи обшивка и ветрозащитная мембрана, вертикальные рейки, оставляющие дренированный воздушный зазор, затем облицовка, с фартуками над каждым окном и дверью.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "Со встроенной гидроизоляцией KERDI; для пандусов к душевым без порога.",
       "Interior dry or wet floor. DITRA does not replace movement joints; where a waterproof floor is needed, seams and floor/wall joints get KERDI-BAND.": "Внутренний сухой или мокрый пол. DITRA не заменяет деформационных швов; где нужен водонепроницаемый пол, стыки и примыкания пола к стенам закрывают KERDI-BAND.",
       "Interior paint": "Интерьерная краска",
@@ -17652,6 +17874,7 @@
       "Plywood subfloor, 19 mm tongue-and-groove": "Черновой пол из фанеры 19 мм, шпунт-паз",
       "Point drain with a bonded flange": "Точечный трап с фланцем под гидроизоляцию",
       "Polyethylene vapour barrier": "Полиэтиленовая пароизоляция",
+      "Polyethylene vapour barrier on the warm side, joints lapped and sealed": "Полиэтиленовая пароизоляция с тёплой стороны, стыки внахлёст и загерметизированы",
       "Polyethylene vapour barrier, only if the code asks for one with your foam": "Полиэтиленовая пароизоляция, только если нормы требуют её с твоим пенопластом",
       "Polymeric sand": "Полимерный песок",
       "Polyurethane foam gives off harmful vapours while it is sprayed or cut, and closed-cell foam needs 24 hours to cure and air out before people move back in. Open-cell foam is an air barrier but not a vapour barrier.": "Полиуретановая пена выделяет вредные пары, пока её наносят или режут, а пене с закрытыми порами нужно 24 часа, чтобы затвердеть и выветриться, прежде чем люди вернутся. Пена с открытыми порами является воздушным барьером, но не пароизоляцией.",
@@ -17733,6 +17956,7 @@
       "Retaining wall blocks": "Блоки для подпорной стенки",
       "Return air grille": "Решётка обратного воздуха",
       "Ridge vent": "Коньковый вентиль",
+      "Ridge vent along the ridge": "Коньковый вентилятор вдоль конька",
       "Rigid foam board on the concrete, joints taped": "Жёсткие пенопластовые плиты на бетоне, швы проклеены",
       "Rigid foam insulation board": "Жёсткая пенопластовая теплоизоляционная плита",
       "Riser clamp": "Хомут для стояка",
@@ -17741,6 +17965,7 @@
       "Roof vent flashing": "Кровельный проходной элемент",
       "Roofing cement": "Кровельная мастика",
       "Roofing nails": "Кровельные гвозди",
+      "Roofing nails, about four per shingle": "Кровельные гвозди, примерно четыре на гонт",
       "Rough in a new sink": "Подвести коммуникации к новой мойке",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Оконный проём в деревянном каркасе с наклонным или загерметизированным низом",
       "Run any wiring and pipes through bored holes before the drywall, with protective plates where they pass near the face of a stud.": "Проложите проводку и трубы через просверленные отверстия до гипсокартона, с защитными пластинами там, где они проходят близко к краю стойки.",
@@ -17828,6 +18053,7 @@
       "Shower valve": "Душевой смеситель",
       "Shower wall": "Стена душевой",
       "Shut-off valve": "Запорный вентиль",
+      "Siding starter strip along the bottom of the wall": "Стартовая планка облицовки вдоль низа стены",
       "Siding trims and corners": "Доборные элементы для обшивки",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Посмотри вдоль каждой стойки и оставь ровные для стен под гипсокартон.",
       "Single-hole or widespread: match the holes in the vanity top.": "На одно отверстие или раздельный: сверьте с отверстиями в столешнице.",
@@ -17867,6 +18093,7 @@
       "Standard build-up, subfloor at least 19 mm.": "Стандартный вариант: основание не менее 19 мм.",
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Стандартные решётки регулируются под покрытие 3–25 мм; решётки STYLE — под 6–18 мм.",
       "Start along the longest wall with spacers for the expansion gap, and stagger the end joints.": "Начинайте вдоль самой длинной стены с распорками для компенсационного зазора и разносите торцевые стыки.",
+      "Starter strip shingles along the eaves": "Стартовые гонты вдоль карнизов",
       "Steel stud and track": "Металлический профиль для перегородок",
       "Step flashing": "Ступенчатый примыкающий отлив",
       "Stop a dripping sink trap": "Устранить протечку сифона мойки",
@@ -17929,7 +18156,7 @@
       "The panel may only be used where the manufacturer allows it.": "Плиту можно применять только там, где разрешает производитель.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Плита должна быть достаточно толстой для способа монтажа. Допустимые способы определены по толщине каждой плиты.",
       "The roof covering": "Кровельное покрытие",
-      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Настил крыши, покрытый самоклеящейся мембраной там, где образуются ледяные заторы, синтетическим подкровельным ковром в остальных местах, затем битумной черепицей. Количества — на квадратный метр ската крыши, а не пола.",
+      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles, with drip edge, a ridge vent and eavestroughs. Quantities are per square metre of roof slope, not of floor, or per metre of the roof's eaves, rake edges or ridge.": "Настил крыши, покрытый самоклеящейся мембраной там, где образуются ледяные заторы, синтетической подкладкой в остальных местах, затем асфальтовой черепицей, с капельником, коньковым вентилятором и желобами. Количества считаются на квадратный метр ската крыши, а не пола, или на метр карнизов, фронтонных свесов или конька крыши.",
       "The shower": "Душ",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "Основание душевой — поддон KERDI-SHOWER или стяжка.",
       "The shower base must be a KERDI-SHOWER tray.": "Основание душевой — поддон KERDI-SHOWER.",
@@ -18029,6 +18256,7 @@
       "Wait before the water test": "Ожидание перед испытанием водой",
       "Wait for the sealant's curing time before using the shower.": "Прежде чем пользоваться душем, подождите, пока герметик затвердеет.",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Утепление стен, ветрозащита, вентилируемый зазор, облицовка и фартуки.",
+      "Wall sheathing, OSB or plywood panels": "Обшивка стен, плиты OSB или фанера",
       "Wall tile is softer than floor tile: never use it on a floor.": "Настенная плитка мягче напольной: на пол её не кладут.",
       "Walls and ceiling": "Стены и потолок",
       "Walls and ceiling outside the shower": "Стены и потолок вне душа",
@@ -18083,7 +18311,7 @@
       "Wood or metal studs": "Деревянные или металлические стойки",
       "Wood or metal studs, 400 mm apart": "Деревянные или металлические стойки, шаг 400 мм",
       "Wood siding": "Деревянная обшивка",
-      "Wood studs with sheathing": "Деревянные стойки с обшивкой",
+      "Wood studs": "Деревянные стойки",
       "Work on a mild, dry day so the shingles aren't brittle.": "Работайте в мягкий сухой день, чтобы черепица не была хрупкой.",
       "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby.": "Работает только вместе с вентилируемыми софитами снизу; не совмещайте его с другими вентилями рядом.",
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Оборачивайте трубы с горячей водой и любые трубы в неотапливаемых местах.",
@@ -18208,7 +18436,7 @@
       "Asphalt shingle roof": "Toit en bardeaux d'asphalte",
       "Asphalt shingles": "Bardeaux d'asphalte",
       "Asphalt shingles never go on a roof flatter than 2:12. From 2:12 to 4:12, the rest of the deck past the eave protection takes two layers of underlayment.": "Les bardeaux d'asphalte ne vont jamais sur un toit de pente inférieure à 2:12. De 2:12 à 4:12, le reste du platelage au-delà de la protection d'avant-toit reçoit deux couches de sous-couche.",
-      "Asphalt shingles, with drip edge, step flashing and ridge vent": "Bardeaux d'asphalte, avec larmier, solins en gradins et évent de faîte",
+      "Asphalt shingles, with step flashing where the roof meets a wall": "Bardeaux d'asphalte, avec solins à gradins là où le toit rencontre un mur",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "Aux avant-toits, il passe sous la sous-couche; le long des pignons, il passe par-dessus.",
       "Attached directly to the waste line with solvent cement.": "Raccordé directement à la conduite d'évacuation avec de la colle à solvant.",
       "Attic and roof": "Entretoit et toiture",
@@ -18405,6 +18633,7 @@
       "Door sweep": "Bas de porte",
       "Doors and trim": "Les portes et les moulures",
       "Downspout and extension": "Descente pluviale et rallonge",
+      "Downspouts, about one for every 10 m of eavestrough": "Descentes pluviales, environ une pour chaque 10 m de gouttière",
       "Drain body material": "Matériau du corps du drain",
       "Drain its bottom to the weeping tile or gravel, and keep it clear of snow.": "Drainez son fond vers le drain ou le gravier, et gardez-la libre de neige.",
       "Drain placement": "Position du drain",
@@ -18415,6 +18644,8 @@
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Les drains, les évents, l'alimentation en eau et les appareils suivent le chapitre III (Plomberie) du Code de construction du Québec.",
       "Drill the hole size printed on the box and keep the distance from the edge it asks for.": "Percez le diamètre indiqué sur la boîte et respectez la distance du bord demandée.",
       "Drip edge": "Larmier",
+      "Drip edge along the eaves, under the membrane": "Larmier le long des avant-toits, sous la membrane",
+      "Drip edge along the rakes, over the underlayment": "Larmier le long des rives, par-dessus la sous-couche",
       "Dryer vent duct": "Conduit de sécheuse",
       "Drywall corner bead": "Cornière pour gypse",
       "Drywall joint tape": "Ruban à joints",
@@ -18431,6 +18662,8 @@
       "Each fixture drains through a pipe at least as large as the table asks.": "Chaque appareil s'évacue par un tuyau au moins aussi gros que le demande le tableau.",
       "Each time a toilet comes off the floor, it goes back on a new wax ring.": "Chaque fois qu'une toilette est retirée du plancher, on la repose sur un anneau de cire neuf.",
       "Eavestrough": "Gouttière",
+      "Eavestrough hangers, about every 600 mm": "Supports de gouttière, environ tous les 600 mm",
+      "Eavestroughs along the eaves": "Gouttières le long des avant-toits",
       "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings.": "Coquille d'œuf ou satin se lavent bien dans les couloirs et la cuisine; le mat cache mieux les défauts au plafond.",
       "Electric baseboard heater": "Plinthe électrique",
       "Electric furnace": "Fournaise électrique",
@@ -18603,13 +18836,14 @@
       "Heat recovery ventilator (HRV)": "Ventilateur récupérateur de chaleur (VRC)",
       "Heating, ventilation and air conditioning": "Chauffage, ventilation et climatisation",
       "Height compensation board": "Panneau de compensation de hauteur",
+      "Hip and ridge cap shingles over the ridge": "Bardeaux de faîte et d'arêtier sur le faîte",
       "Holds pavers and beds in place; stake it below frost heave.": "Retient pavés et plates-bandes; ancrez-la sous la zone de soulèvement du gel.",
       "Holds the post off the concrete so its end does not rot.": "Tient le poteau au-dessus du béton pour que son bout ne pourrisse pas.",
       "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends.": "Soutient la poutre maîtresse du sous-sol sur sa propre semelle; serrez-le juste assez, sans soulever le plancher, et fixez-le aux deux bouts.",
       "Horizontal connection to a waste pipe beside the drain": "Raccord horizontal à un tuyau situé à côté du drain",
       "Horizontal pipes are supported often enough for their material.": "Les tuyaux horizontaux sont supportés assez souvent pour leur matériau.",
       "Housewrap": "Membrane pare-air",
-      "Housewrap over the sheathing, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Une membrane pare-air sur le revêtement intermédiaire, des fourrures verticales qui laissent une lame d'air drainée, puis le revêtement, avec un solin au-dessus de chaque fenêtre et porte.",
+      "Housewrap seam tape": "Ruban pour les joints du pare-air",
       "Housewrap tape": "Ruban pour membrane pare-air",
       "Housewrap, lapped upper over lower, seams taped": "Membrane pare-air, le haut par-dessus le bas, joints rubanés",
       "How the panel is mounted": "Mode de pose du panneau",
@@ -18650,6 +18884,8 @@
       "Insulated flexible duct, 4 in": "Conduit flexible isolé, 4 po",
       "Insulated flexible duct, 6 in": "Conduit flexible isolé, 6 po",
       "Insulating and sheathing the wall": "L'isolation et le revêtement intermédiaire du mur",
+      "Insulation batts between the studs; the energy rules set how much": "Isolant en matelas entre les montants; les règles d'efficacité énergétique fixent la quantité",
+      "Insulation between the studs with a vapour barrier on the warm side, sheathing and housewrap outside, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Isolant entre les montants avec un pare-vapeur du côté chaud, revêtement intermédiaire et pare-air à l'extérieur, fourrures verticales qui laissent une lame d'air drainée, puis le revêtement extérieur, avec un solin au-dessus de chaque fenêtre et porte.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "Imperméabilisation KERDI intégrée; sert à construire des rampes d'accès aux douches sans seuil.",
       "Interior dry or wet floor. DITRA does not replace movement joints; where a waterproof floor is needed, seams and floor/wall joints get KERDI-BAND.": "Plancher intérieur sec ou humide. DITRA ne remplace pas les joints de mouvement; si le plancher doit être étanche, les joints et les jonctions plancher/mur reçoivent KERDI-BAND.",
       "Interior paint": "Peinture d'intérieur",
@@ -18928,6 +19164,7 @@
       "Plywood subfloor, 19 mm tongue-and-groove": "Sous-plancher en contreplaqué de 19 mm, bouveté",
       "Point drain with a bonded flange": "Drain ponctuel avec bride d'adhérence",
       "Polyethylene vapour barrier": "Pare-vapeur en polyéthylène",
+      "Polyethylene vapour barrier on the warm side, joints lapped and sealed": "Pare-vapeur en polyéthylène du côté chaud, joints chevauchés et scellés",
       "Polyethylene vapour barrier, only if the code asks for one with your foam": "Pare-vapeur en polyéthylène, seulement si le code l'exige avec votre mousse",
       "Polymeric sand": "Sable polymère",
       "Polyurethane foam gives off harmful vapours while it is sprayed or cut, and closed-cell foam needs 24 hours to cure and air out before people move back in. Open-cell foam is an air barrier but not a vapour barrier.": "La mousse de polyuréthane dégage des vapeurs nocives quand on la projette ou la coupe, et la mousse à cellules fermées doit mûrir et s'aérer 24 heures avant que les occupants reviennent. La mousse à cellules ouvertes est un pare-air, mais pas un pare-vapeur.",
@@ -19009,6 +19246,7 @@
       "Retaining wall blocks": "Blocs de mur de soutènement",
       "Return air grille": "Grille de retour d'air",
       "Ridge vent": "Évent de faîte",
+      "Ridge vent along the ridge": "Évent de faîte le long du faîte",
       "Rigid foam board on the concrete, joints taped": "Panneaux de mousse rigide sur le béton, joints rubanés",
       "Rigid foam insulation board": "Panneau isolant rigide en mousse",
       "Riser clamp": "Collier de colonne",
@@ -19017,6 +19255,7 @@
       "Roof vent flashing": "Solin d'évent de toiture",
       "Roofing cement": "Ciment à toiture",
       "Roofing nails": "Clous à toiture",
+      "Roofing nails, about four per shingle": "Clous à toiture, environ quatre par bardeau",
       "Rough in a new sink": "Faire la plomberie brute d'un nouvel évier",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Ouverture brute dans l'ossature de bois, avec un appui en pente ou protégé par une membrane",
       "Run any wiring and pipes through bored holes before the drywall, with protective plates where they pass near the face of a stud.": "Passez le filage et les tuyaux dans des trous percés avant le gypse, avec des plaques de protection là où ils passent près de la face d'un montant.",
@@ -19104,6 +19343,7 @@
       "Shower valve": "Robinet de douche",
       "Shower wall": "Mur de douche",
       "Shut-off valve": "Robinet d'arrêt",
+      "Siding starter strip along the bottom of the wall": "Bande de départ du revêtement le long du bas du mur",
       "Siding trims and corners": "Moulures et coins de revêtement",
       "Sight down each stud and keep the straight ones for walls that get drywall.": "Visez le long de chaque montant et gardez les plus droits pour les murs qui recevront du gypse.",
       "Single-hole or widespread: match the holes in the vanity top.": "Monotrou ou à trois trous : suivez les trous du dessus de meuble.",
@@ -19143,6 +19383,7 @@
       "Standard build-up, subfloor at least 19 mm.": "Montage standard : sous-plancher d'au moins 19 mm.",
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Les grilles standard s'ajustent aux revêtements de 3 à 25 mm; les grilles STYLE de 6 à 18 mm.",
       "Start along the longest wall with spacers for the expansion gap, and stagger the end joints.": "Commencez le long du mur le plus long avec des cales pour le jeu de dilatation, et décalez les joints d'about.",
+      "Starter strip shingles along the eaves": "Bardeaux de départ le long des avant-toits",
       "Steel stud and track": "Montant et lisse d'acier",
       "Step flashing": "Solin en gradins",
       "Stop a dripping sink trap": "Arrêter un siphon d'évier qui coule",
@@ -19205,7 +19446,7 @@
       "The panel may only be used where the manufacturer allows it.": "Le panneau ne peut être utilisé qu'aux endroits admis par le fabricant.",
       "The panel must be thick enough for how it is mounted. Allowed mountings are derived from each panel's thickness.": "Le panneau doit être assez épais pour son mode de pose. Les modes admis sont déduits de l'épaisseur de chaque panneau.",
       "The roof covering": "Le revêtement du toit",
-      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles. Quantities are per square metre of roof slope, not of floor.": "Le platelage couvert d'une membrane autocollante là où se forment les barrages de glace, d'une sous-couche synthétique ailleurs, puis de bardeaux d'asphalte. Les quantités sont par mètre carré de versant, pas de plancher.",
+      "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles, with drip edge, a ridge vent and eavestroughs. Quantities are per square metre of roof slope, not of floor, or per metre of the roof's eaves, rake edges or ridge.": "Le pontage du toit couvert d'une membrane autocollante là où se forment les barrages de glace, d'une sous-couche synthétique ailleurs, puis de bardeaux d'asphalte, avec larmier, évent de faîte et gouttières. Les quantités sont par mètre carré de versant, pas de plancher, ou par mètre d'avant-toit, de rive ou de faîte.",
       "The shower": "La douche",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "La base de douche doit être un receveur KERDI-SHOWER ou un lit de mortier.",
       "The shower base must be a KERDI-SHOWER tray.": "La base de douche doit être un receveur KERDI-SHOWER.",
@@ -19305,6 +19546,7 @@
       "Wait before the water test": "Délai avant l'essai d'étanchéité",
       "Wait for the sealant's curing time before using the shower.": "Attendez le temps de mûrissement du scellant avant d'utiliser la douche.",
       "Wall insulation, the air barrier, the rainscreen, cladding and flashing.": "Isolation des murs, pare-air, lame d'air, revêtement et solins.",
+      "Wall sheathing, OSB or plywood panels": "Revêtement intermédiaire des murs, panneaux OSB ou contreplaqué",
       "Wall tile is softer than floor tile: never use it on a floor.": "Le carreau mural est plus tendre que celui de plancher: ne le posez jamais au sol.",
       "Walls and ceiling": "Les murs et le plafond",
       "Walls and ceiling outside the shower": "Les murs et le plafond hors de la douche",
@@ -19359,7 +19601,7 @@
       "Wood or metal studs": "Montants de bois ou de métal",
       "Wood or metal studs, 400 mm apart": "Montants de bois ou de métal aux 400 mm",
       "Wood siding": "Revêtement de bois",
-      "Wood studs with sheathing": "Montants de bois avec revêtement intermédiaire",
+      "Wood studs": "Montants de bois",
       "Work on a mild, dry day so the shingles aren't brittle.": "Travaillez par temps doux et sec pour que les bardeaux ne soient pas cassants.",
       "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby.": "Il ne fonctionne qu'avec des soffites ventilés en bas; ne le mélangez pas avec d'autres évents proches.",
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Couvrez les tuyaux d'eau chaude et tout tuyau qui passe dans un espace non chauffé.",

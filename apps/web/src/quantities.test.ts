@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { findRoom, surfaceArea, surfacePerimeter } from "./house/model";
+import { findRoom, surfaceArea, surfaceMeasure, surfacePerimeter } from "./house/model";
 import { KNOWLEDGE, buildupForSurface } from "./knowledge";
 import { measuresOf, mergePurchases, need, purchaseList } from "./quantities";
 
@@ -82,9 +82,65 @@ test("a build-up asks only for the measures its quantities use", () => {
     if (!buildup) throw new Error(`no build-up ${id}`);
     return buildup;
   };
-  expect(measuresOf(byId("asphalt-roof"))).toEqual({ area: true, perimeter: false });
-  expect(measuresOf(byId("basement-wall-foam"))).toEqual({ area: true, perimeter: true });
+  expect(measuresOf(byId("asphalt-roof"))).toEqual({
+    area: true,
+    perimeter: false,
+    eaves: true,
+    rakes: true,
+    ridge: true,
+  });
+  expect(measuresOf(byId("basement-wall-foam"))).toEqual({
+    area: true,
+    perimeter: true,
+    eaves: false,
+    rakes: false,
+    ridge: false,
+  });
   const deck = purchaseList(byId("wood-deck"), { area: 20, perimeter: 0 });
   // joists at 2.5 m per m² with 10 % waste, boards at 1 m² per m² with 10 % waste
   expect(deck.map((line) => line.need.total)).toEqual([55, 22]);
+});
+
+test("the roof counts its trims, vents and eavestroughs along its edges", () => {
+  const facade = findRoom("facade");
+  const roof = buildupForSurface("facade", "roof");
+  if (!roof) throw new Error("no roof build-up");
+  const measure = surfaceMeasure(facade, "roof");
+  expect(measure).toEqual({ area: 81.57, perimeter: 32, eaves: 19.2, rakes: 16.99, ridge: 9.6 });
+  const lines = purchaseList(roof, measure);
+  const line = (search: string) => lines.find((l) => l.quantity.search === search);
+  // drip edge on the eaves and on the rakes is one product, counted separately on each edge
+  expect(
+    lines.filter((l) => l.quantity.search === "roof drip edge").map((l) => l.need.total),
+  ).toEqual([20.2, 17.9]);
+  // shingles: 81.57 m² + 10 % in 3.1 m² bundles
+  expect(line("asphalt shingles")?.need.packages).toBe(29);
+  expect(line("hip and ridge cap shingles")?.need.total).toBe(10.1);
+  expect(line("aluminum eavestrough")?.need.packages).toBe(7);
+  expect(line("ice and water shield membrane")?.need.total).toBe(19.22);
+});
+
+test("a roof typed in by its area alone leaves out what goes along its edges", () => {
+  const roof = KNOWLEDGE.buildups.find((b) => b.id === "asphalt-roof");
+  if (!roof) throw new Error("no roof build-up");
+  const searches = purchaseList(roof, { area: 50, perimeter: 0 }).map((l) => l.quantity.search);
+  expect(searches).toContain("asphalt shingles");
+  expect(searches).not.toContain("roof drip edge");
+  const withEaves = purchaseList(roof, { area: 50, perimeter: 0, eaves: 10 });
+  expect(withEaves.map((l) => l.quantity.search)).toContain("aluminum eavestrough");
+});
+
+test("an exterior wall counts its insulation, vapour barrier and sheathing", () => {
+  const facade = findRoom("facade");
+  const wall = buildupForSurface("facade", "walls");
+  if (!wall) throw new Error("no wall build-up");
+  const lines = purchaseList(wall, surfaceMeasure(facade, "walls"));
+  const searches = lines.map((l) => l.quantity.search);
+  for (const search of [
+    "6 mil vapour barrier",
+    "mineral wool insulation batts 2x6",
+    "OSB sheathing 7/16",
+    "siding starter strip",
+  ])
+    expect(searches).toContain(search);
 });

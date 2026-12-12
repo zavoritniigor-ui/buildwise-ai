@@ -109,12 +109,12 @@ export type BuildupRole =
 
 export interface Package {
   size: number;
-  kind: "bag" | "roll" | "box" | "pail" | "can" | "sheet" | "coil" | "length";
+  kind: "bag" | "roll" | "box" | "pail" | "can" | "sheet" | "coil" | "length" | "bundle";
 }
 
 export interface Quantity {
   /** area: per m² of the surface; perimeter: per metre of floor/wall joint; each: a fixed count */
-  per: "area" | "perimeter" | "each";
+  per: "area" | "perimeter" | "each" | "eaves" | "rakes" | "ridge";
   amount: number;
   unit: "kg" | "m2" | "m" | "L" | "pcs";
   /** extra fraction for cuts and overlaps */
