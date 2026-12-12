@@ -7,7 +7,7 @@ it with its page and marks it `status: human_verified` with `verified_by` and
 `verified_on` in the file named in the last column. Facts are grouped by
 document and page, so one page opened checks several facts.
 
-To check: 271. Checked: 0.
+To check: 272. Checked: 0.
 
 ## Rénovation : licences et certificats de compétence requis
 
@@ -412,3 +412,11 @@ Gouvernement du Québec, <https://www.quebec.ca/habitation-territoire/chauffage-
 | [15](https://assets.schluter.com/asset/570120892212/document_i2tt9fh4sp2n562jmirhppbv4o/shower-system-installation-handbook.pdf#page=15) | reduced_max_joist_spacing_mm = 406 mm | catalog/schluter-shower-assemblies.yaml, assembly schluter-k-shcr |
 | [15](https://assets.schluter.com/asset/570120892212/document_i2tt9fh4sp2n562jmirhppbv4o/shower-system-installation-handbook.pdf#page=15) | reduced_min_subfloor_thickness_mm = 16 mm | catalog/schluter-shower-assemblies.yaml, assembly schluter-k-shcr |
 | [15](https://assets.schluter.com/asset/570120892212/document_i2tt9fh4sp2n562jmirhppbv4o/shower-system-installation-handbook.pdf#page=15) | reduced_subfloor_countries = CA | catalog/schluter-shower-assemblies.yaml, assembly schluter-k-shcr |
+
+## Smoke alarm FAQs
+
+Service de sécurité incendie de Montréal, <https://sim.montreal.ca/en/smoke-alarm-faqs-0>
+
+| Fact | Kept in |
+| --- | --- |
+| In Montreal every home needs at least one smoke alarm on each floor, the basement included, on or near the ceiling and in the hallway outside the bedrooms; homes built after June 2015 also need one in each bedroom. The owner provides them, and in houses built before 1985 they must run on a sealed 10-year lithium battery. | areas.yaml |
