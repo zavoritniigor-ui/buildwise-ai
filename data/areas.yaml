@@ -235,6 +235,11 @@ references:
     publisher: Health Canada
     url: https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html
     retrieved_on: 2026-12-11
+  - id: qc-mould
+    title: Reconnaître et éliminer les moisissures dans la maison
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/habitation-territoire/milieu-de-vie-sain/reconnaitre-et-eliminer-les-moisissures-chez-soi
+    retrieved_on: 2026-12-11
 
 # Texts that several areas share are written once here and reused by anchor.
 shared:
@@ -294,6 +299,11 @@ shared:
     sources: [hc-lead-paint]
     status: ai_extracted
     built_before: 1990
+  - &mould
+    kind: hazard
+    text: "If you find mould, first fix the leak or moisture behind it, and dry any water damage within 24 to 48 hours. A small patch, such as on a window sill, can be wiped with an all-purpose cleaner while wearing safety glasses, rubber gloves and a dust mask; bleach isn't needed. Hire a specialised company if it covers more than 1 m², is in many places or comes back after cleaning. Throw out soaked drywall, insulation and carpet."
+    sources: [qc-mould]
+    status: ai_extracted
   - &backflow-valves
     kind: code
     text: Montreal's by-law 11-010 on sewer back-up requires a check valve on the sewer line of new buildings. In a house that has flooded or had a sewer back-up, put a check valve on the drain of each basement fixture or group of fixtures (toilet, sink, shower, washer, floor drain) and on the sump pit, and check twice a year that they work and aren't blocked. A plumbing contractor who is a CMMTQ member can advise and install them.
@@ -435,6 +445,7 @@ areas:
       - *code-plumbing
       - *code-electrical
       - *asbestos-interior
+      - *mould
       - *lead-paint
       - *check-licence
       - *written-contract
@@ -604,6 +615,7 @@ areas:
       - *code-plumbing
       - *code-electrical
       - *asbestos-interior
+      - *mould
       - *lead-paint
       - *radon
       - *grant-renoclimat
@@ -678,6 +690,7 @@ areas:
         status: ai_extracted
         built_before: 1990
       - *asbestos-exterior
+      - *mould
       - *radon
       - *grant-renoclimat
       - *grant-renoclimat-row
@@ -946,6 +959,7 @@ areas:
       - *permit-trades
       - *code-plumbing
       - *asbestos-interior
+      - *mould
       - kind: grant
         text: "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations."
         sources: [renoclimat-mechanical]
