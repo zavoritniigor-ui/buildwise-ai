@@ -971,8 +971,8 @@ test("a surface shows the layers only once the start menu knows the year", async
   expect(within(layers).getAllByRole("listitem")).toHaveLength(5);
   expect(within(layers).getByText("Plank subfloor")).toBeDefined();
   expect(within(inside).getByText(/not checked against a source yet/)).toBeDefined();
-  expect(within(inside).getByText("Floor joists")).toBeDefined();
-  expect(within(inside).getByText(/400 mm apart/)).toBeDefined();
+  const joists = within(inside).getByText("Floor joists").closest("div");
+  expect(joists?.textContent).toContain("400 mm apart");
   expect(localStorage.getItem("buildwise:house-age")).toBe('"before1960"');
 });
 
