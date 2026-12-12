@@ -476,6 +476,26 @@ areas:
         - abs_sanitary_tee
         - p_trap
         - abs_cement
+      choice:
+        question: Which pipes are you working on?
+        answers:
+          - label: Water supply
+            items: [pex_pipe_3_4, pex_pipe_1_2, pex_tee, pex_crimp_ring, shutoff_valve]
+          - label: Drains and vents
+            items: [abs_pipe_3, abs_pipe_2, abs_pipe_1_1_2, abs_sanitary_tee, p_trap, abs_cement]
+          - label: Both
+            items:
+              - pex_pipe_3_4
+              - pex_pipe_1_2
+              - pex_tee
+              - pex_crimp_ring
+              - shutoff_valve
+              - abs_pipe_3
+              - abs_pipe_2
+              - abs_pipe_1_1_2
+              - abs_sanitary_tee
+              - p_trap
+              - abs_cement
     facts:
       - kind: who
         text: RBQ lets the owner of a single-family house do this work without a licence, but CAA-Québec describes the plumbing case more narrowly; confirm with RBQ before changing pipes.

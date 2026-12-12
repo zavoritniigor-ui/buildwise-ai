@@ -5501,7 +5501,52 @@
           "abs_sanitary_tee",
           "p_trap",
           "abs_cement"
-        ]
+        ],
+        "choice": {
+          "question": "Which pipes are you working on?",
+          "answers": [
+            {
+              "label": "Water supply",
+              "buildups": [],
+              "items": [
+                "pex_pipe_3_4",
+                "pex_pipe_1_2",
+                "pex_tee",
+                "pex_crimp_ring",
+                "shutoff_valve"
+              ]
+            },
+            {
+              "label": "Drains and vents",
+              "buildups": [],
+              "items": [
+                "abs_pipe_3",
+                "abs_pipe_2",
+                "abs_pipe_1_1_2",
+                "abs_sanitary_tee",
+                "p_trap",
+                "abs_cement"
+              ]
+            },
+            {
+              "label": "Both",
+              "buildups": [],
+              "items": [
+                "pex_pipe_3_4",
+                "pex_pipe_1_2",
+                "pex_tee",
+                "pex_crimp_ring",
+                "shutoff_valve",
+                "abs_pipe_3",
+                "abs_pipe_2",
+                "abs_pipe_1_1_2",
+                "abs_sanitary_tee",
+                "p_trap",
+                "abs_cement"
+              ]
+            }
+          ]
+        }
       },
       "facts": [
         {
@@ -10350,6 +10395,7 @@
       "Drain placement": "Розташування трапа",
       "Drain system": "Тип трапа",
       "Drain, waste and vent piping, water supply and fixtures.": "Каналізаційні й вентиляційні труби, водопостачання і прилади.",
+      "Drains and vents": "Каналізація і вентиляційні труби",
       "Drains of NPS 3 or less fall at least 1 in 50.": "Каналізаційні труби NPS 3 і менше мають ухил щонайменше 1 до 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Каналізація, вентиляційні стояки, водопостачання і прилади підпадають під розділ III (Сантехніка) Будівельного кодексу Квебеку.",
       "Drip edge": "Карнизна планка",
@@ -10815,6 +10861,7 @@
       "Waste pipe connection": "Підключення до каналізації",
       "Waste pipe size": "Діаметр каналізаційної труби",
       "Waste pipe sizes": "Діаметри каналізаційної труби",
+      "Water supply": "Водопостачання",
       "Waterproof bathroom floor on wood": "Водонепроникна підлога ванної на дереві",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Гідроізольована підлога ванної на дереві, MAPEI Mapeguard UM",
       "Waterproof building panel": "Водонепроникна будівельна плита",
@@ -10828,6 +10875,7 @@
       "Where the material is used": "Де застосовується матеріал",
       "Which part of the bathroom are you redoing?": "Яку частину ванної ви переробляєте?",
       "Which part of the kitchen are you redoing?": "Яку частину кухні ви переробляєте?",
+      "Which pipes are you working on?": "Які труби ви міняєте?",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Чи буде ця підлога намокати, як у ванній, передпокої чи пральні?",
       "Window": "Вікно",
       "Window head flashing": "Відлив над вікном",
@@ -11033,6 +11081,7 @@
       "Drain placement": "Расположение трапа",
       "Drain system": "Тип трапа",
       "Drain, waste and vent piping, water supply and fixtures.": "Канализационные и вентиляционные трубы, водоснабжение и приборы.",
+      "Drains and vents": "Канализация и вентиляционные трубы",
       "Drains of NPS 3 or less fall at least 1 in 50.": "Канализационные трубы NPS 3 и меньше имеют уклон не менее 1 к 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Канализация, вентиляционные стояки, водоснабжение и приборы подпадают под главу III (Сантехника) Строительного кодекса Квебека.",
       "Drip edge": "Карнизная планка",
@@ -11498,6 +11547,7 @@
       "Waste pipe connection": "Подключение к канализации",
       "Waste pipe size": "Диаметр канализационной трубы",
       "Waste pipe sizes": "Диаметры канализационной трубы",
+      "Water supply": "Водоснабжение",
       "Waterproof bathroom floor on wood": "Водонепроницаемый пол ванной на дереве",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Гидроизолированный пол ванной на дереве, MAPEI Mapeguard UM",
       "Waterproof building panel": "Водонепроницаемая строительная плита",
@@ -11511,6 +11561,7 @@
       "Where the material is used": "Где применяется материал",
       "Which part of the bathroom are you redoing?": "Какую часть ванной вы переделываете?",
       "Which part of the kitchen are you redoing?": "Какую часть кухни вы переделываете?",
+      "Which pipes are you working on?": "Какие трубы вы меняете?",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Будет ли этот пол намокать, как в ванной, прихожей или прачечной?",
       "Window": "Окно",
       "Window head flashing": "Отлив над окном",
@@ -11716,6 +11767,7 @@
       "Drain placement": "Position du drain",
       "Drain system": "Type de drain",
       "Drain, waste and vent piping, water supply and fixtures.": "Tuyauterie de drainage et de ventilation, alimentation en eau et appareils.",
+      "Drains and vents": "Drains et évents",
       "Drains of NPS 3 or less fall at least 1 in 50.": "Les drains de NPS 3 ou moins ont une pente d'au moins 1 sur 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Les drains, les évents, l'alimentation en eau et les appareils suivent le chapitre III (Plomberie) du Code de construction du Québec.",
       "Drip edge": "Larmier",
@@ -12181,6 +12233,7 @@
       "Waste pipe connection": "Raccord à l'évacuation",
       "Waste pipe size": "Diamètre du tuyau d'évacuation",
       "Waste pipe sizes": "Diamètres de tuyau d'évacuation",
+      "Water supply": "Alimentation en eau",
       "Waterproof bathroom floor on wood": "Plancher de salle de bain étanche sur bois",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Plancher de salle de bain étanche sur bois, MAPEI Mapeguard UM",
       "Waterproof building panel": "Panneau de construction étanche",
@@ -12194,6 +12247,7 @@
       "Where the material is used": "Où le matériau est utilisé",
       "Which part of the bathroom are you redoing?": "Quelle partie de la salle de bain refaites-vous?",
       "Which part of the kitchen are you redoing?": "Quelle partie de la cuisine refaites-vous?",
+      "Which pipes are you working on?": "Sur quels tuyaux travaillez-vous?",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Ce plancher sera-t-il mouillé, comme dans une salle de bain, une entrée ou une buanderie?",
       "Window": "Fenêtre",
       "Window head flashing": "Solin de tête de fenêtre",

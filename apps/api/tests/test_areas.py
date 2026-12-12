@@ -147,6 +147,19 @@ def test_an_answer_picks_only_the_areas_own_build_ups() -> None:
         AreaMaterials.model_validate({"buildups": ["x"], "items": ["i"], "choice": choice})
 
 
+def test_an_answer_may_pick_items_but_not_nothing() -> None:
+    def choice(*answers: dict[str, object]) -> dict[str, object]:
+        return {"question": "Q?", "answers": list(answers)}
+
+    pipes = choice({"label": "A", "items": ["i"]}, {"label": "B", "items": ["j"]})
+    AreaMaterials.model_validate({"items": ["i", "j"], "choice": pipes})
+    with pytest.raises(ValidationError, match="items the area lacks"):
+        AreaMaterials.model_validate({"items": ["i"], "choice": pipes})
+    empty = choice({"label": "A"}, {"label": "B", "items": ["i"]})
+    with pytest.raises(ValidationError, match="neither"):
+        AreaMaterials.model_validate({"items": ["i"], "choice": empty})
+
+
 def test_the_snapshot_carries_each_areas_question() -> None:
     snap = snapshot(DATA)
     assert isinstance(snap, dict)
