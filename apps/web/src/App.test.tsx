@@ -195,6 +195,7 @@ test("a line goes to the cart, and a typed price adds Quebec's taxes", async () 
   await openBathroom();
   fireEvent.click(screen.getByRole("button", { name: "Room shopping list" }));
   const [add] = screen.getAllByRole("button", { name: "Add Bathroom exhaust fan to the cart" });
+  if (!add) throw new Error("no + button for the fan");
   fireEvent.click(add);
   fireEvent.click(screen.getByRole("button", { name: "Cart (1)" }));
   expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Cart");
