@@ -5053,6 +5053,14 @@
         },
         {
           "kind": "grant",
+          "text": "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
           "text": "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated).",
           "sources": [
             "renoclimat-insulation"
@@ -5171,6 +5179,14 @@
         },
         {
           "kind": "grant",
+          "text": "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
           "text": "Rénoclimat range for attic or roof insulation: $50 to $1,500.",
           "sources": [
             "renoclimat-insulation"
@@ -5246,6 +5262,14 @@
         {
           "kind": "grant",
           "text": "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.",
+          "sources": [
+            "renoclimat-insulation"
+          ],
+          "status": "ai_extracted"
+        },
+        {
+          "kind": "grant",
+          "text": "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.",
           "sources": [
             "renoclimat-insulation"
           ],
@@ -10385,6 +10409,7 @@
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Для стін ванної поза душовою: вологостійкий і стійкий до плісняви гіпсокартон, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Для підлог, де вертикальне підключення незручне, наприклад дерев'яна підлога, у якій не можна перенести отвір.",
       "For patching chipped steps and slabs: remove the loose concrete and prepare the surface as the bag says.": "Для латання сколів на сходах і плитах: прибери пухкий бетон і підготуй поверхню, як написано на мішку.",
+      "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.": "Для зблокованих і рядових будинків Rénoclimat виплачує 75% сум за утеплення крайній секції і 50% іншим; стіни та обв'язувальні балки, спільні з сусідом, не враховуються.",
       "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory.": "Для відводу умивальника й вентиляції; кодекс дозволяє для умивальника щонайменше 1¼ дюйма.",
       "Foundation wall and slab insulation, framing, finishes and drainage.": "Утеплення стін фундаменту й плити, каркас, оздоблення і дренаж.",
       "Framing at most 406 mm on centre.": "Несучі елементи не частіше ніж через 406 мм по осях.",
@@ -11067,6 +11092,7 @@
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Для стен ванной вне душевой: влагостойкий и устойчивый к плесени гипсокартон, с лентой на швах, шпаклёвкой и краской для ванных.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Для полов, где вертикальное подключение неудобно, например деревянный пол, в котором нельзя перенести отверстие.",
       "For patching chipped steps and slabs: remove the loose concrete and prepare the surface as the bag says.": "Для заделки сколов на ступенях и плитах: убери рыхлый бетон и подготовь поверхность, как написано на мешке.",
+      "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.": "Для сблокированных и рядных домов Rénoclimat выплачивает 75% сумм за утепление крайней секции и 50% остальным; стены и обвязочные балки, общие с соседом, не учитываются.",
       "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory.": "Для отвода раковины и вентиляции; кодекс допускает для раковины не менее 1¼ дюйма.",
       "Foundation wall and slab insulation, framing, finishes and drainage.": "Утепление стен фундамента и плиты, каркас, отделка и дренаж.",
       "Framing at most 406 mm on centre.": "Несущие элементы с шагом не более 406 мм по осям.",
@@ -11749,6 +11775,7 @@
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Pour les murs de salle de bain hors de la douche : panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Pour les planchers où un raccord vertical est peu pratique, p. ex. un plancher de bois où l'on ne peut pas déplacer l'ouverture.",
       "For patching chipped steps and slabs: remove the loose concrete and prepare the surface as the bag says.": "Pour réparer les marches et les dalles écaillées : enlevez le béton qui se détache et préparez la surface comme l'indique le sac.",
+      "For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.": "Pour les maisons jumelées et en rangée, Rénoclimat verse 75 % des montants pour l'isolation à une unité de bout et 50 % aux autres; les murs et solives de rive mitoyens ne sont pas admissibles.",
       "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory.": "Pour le drain du lavabo et l'évent; le code permet au moins 1-1/4 po pour un lavabo.",
       "Foundation wall and slab insulation, framing, finishes and drainage.": "Isolation des murs de fondation et de la dalle, ossature, finition et drainage.",
       "Framing at most 406 mm on centre.": "Ossature à 406 mm c/c au plus.",

@@ -135,6 +135,11 @@ shared:
     text: Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.
     sources: [renoclimat-insulation]
     status: ai_extracted
+  - &grant-renoclimat-row
+    kind: grant
+    text: For semi-detached and row houses, Rénoclimat pays 75% of the insulation amounts for an end unit and 50% for the others; walls and rim joists shared with a neighbour don't count.
+    sources: [renoclimat-insulation]
+    status: ai_extracted
 
 areas:
   - id: bathroom
@@ -297,6 +302,7 @@ areas:
       - *code-electrical
       - *asbestos-interior
       - *grant-renoclimat
+      - *grant-renoclimat-row
       - kind: grant
         text: "Rénoclimat ranges: basement walls $250 to $2,500, rim joists $200 to $250 (at least 80% of them insulated)."
         sources: [renoclimat-insulation]
@@ -343,6 +349,7 @@ areas:
         built_before: 1990
       - *asbestos-exterior
       - *grant-renoclimat
+      - *grant-renoclimat-row
       - kind: grant
         text: "Rénoclimat range for attic or roof insulation: $50 to $1,500."
         sources: [renoclimat-insulation]
@@ -372,6 +379,7 @@ areas:
       - *code-energy
       - *asbestos-exterior
       - *grant-renoclimat
+      - *grant-renoclimat-row
       - kind: grant
         text: "Rénoclimat range for exterior wall insulation: $450 to $3,750."
         sources: [renoclimat-insulation]
