@@ -237,6 +237,27 @@ items:
     measure: length
     summary: "Buy a little more than the measured length to allow for the corner cuts."
     search: "baseboard moulding"
+  - id: quarter_round
+    name: "Quarter round moulding"
+    category: trim
+    measure: length
+    summary: "It covers the gap a floating floor leaves along the walls; nail it to the baseboard, not to the floor."
+    search: "quarter round moulding"
+  - id: floor_transition
+    name: "Floor transition strip"
+    category: trim
+    summary: "Pick the profile by the two floors it joins: flush, reducer or end cap."
+    search: "floor transition strip"
+  - id: floor_underlayment
+    name: "Floor underlayment"
+    category: membrane
+    summary: "Check that the floor's maker accepts it; some floors come with an underlayment already attached."
+    search: "flooring underlayment"
+  - id: self_levelling_compound
+    name: "Self-levelling compound"
+    category: concrete
+    summary: "Prime the subfloor as the bag says, and mix only what you can pour before it starts to set."
+    search: "self leveling compound"
   - id: pex_pipe_3_4
     name: "PEX pipe, 3/4 in"
     category: plumbing
