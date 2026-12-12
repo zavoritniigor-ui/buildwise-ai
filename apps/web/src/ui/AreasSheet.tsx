@@ -23,6 +23,7 @@ import {
   houseFacts,
   housePlan,
   houseText,
+  HOUSE_BEFORE as BEFORE,
   houseTotal,
   itemKey,
   lineKey,
@@ -50,8 +51,6 @@ const KINDS: readonly FactKind[] = ["who", "permit", "code", "hazard", "waste", 
 /** A kind of fact with more than this many starts folded, so a long page stays short;
  * hazards always start open. */
 const FOLD_AFTER = 3;
-/** What the whole house's list reminds a person to settle before buying. */
-const BEFORE: readonly FactKind[] = ["permit", "grant"];
 
 /** Links to the pages a fact rests on. */
 function Citations({ sources }: { sources: readonly string[] }) {
