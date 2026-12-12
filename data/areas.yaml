@@ -488,23 +488,80 @@ areas:
         - bathroom_exhaust_fan
         - gfci_receptacle
         - ceiling_light
+        - drywall_moisture
+        - cement_board
+        - drywall_screw
+        - joint_compound
+        - drywall_tape
+        - drywall_primer
+        - interior_paint
+        - stain_blocking_primer
+        - painters_tape
+        - spackle
+        - silicone_sealant
+        - vinyl_plank_flooring
+        - porcelain_floor_tile
+        - ceramic_wall_tile
+        - mixing_valve
+        - bathtub
+        - shower_base
+        - grab_bar
+        - respirator
+        - safety_glasses
       choice:
         question: Which part of the bathroom are you redoing?
         answers:
           - label: The floor
-            buildups: [wet-floor-wood, wet-floor-cement-board, wet-floor-mapeguard]
+            buildups:
+              - wet-floor-wood
+              - wet-floor-cement-board
+              - wet-floor-mapeguard
             items: []
           - label: The shower
             buildups:
-              [curbless-shower-floor, tiled-wet-wall, tiled-wall-cement-board, tiled-wall-mapeguard]
-            items: [shower_glass_panel, shower_valve, rain_shower_head, linear_drain]
+              - curbless-shower-floor
+              - tiled-wet-wall
+              - tiled-wall-cement-board
+              - tiled-wall-mapeguard
+            items:
+              - shower_glass_panel
+              - shower_valve
+              - rain_shower_head
+              - linear_drain
+              - bathtub
+              - shower_base
+              - mixing_valve
+              - grab_bar
+              - cement_board
+              - silicone_sealant
           - label: Walls and ceiling outside the shower
-            buildups: [painted-moisture-wall, painted-moisture-ceiling]
-            items: [bathroom_mirror, towel_bar, bathroom_exhaust_fan]
+            buildups:
+              - painted-moisture-wall
+              - painted-moisture-ceiling
+            items:
+              - bathroom_mirror
+              - towel_bar
+              - bathroom_exhaust_fan
+              - drywall_moisture
+              - drywall_screw
+              - joint_compound
+              - drywall_tape
+              - drywall_primer
+              - interior_paint
+              - painters_tape
+              - spackle
+              - stain_blocking_primer
           - label: The fixtures and vanity
             buildups: []
             items:
-              [bathroom_vanity, vanity_top, bathroom_faucet, bathroom_mirror, toilet, towel_bar]
+              - bathroom_vanity
+              - vanity_top
+              - bathroom_faucet
+              - bathroom_mirror
+              - toilet
+              - towel_bar
+              - silicone_sealant
+              - grab_bar
           - label: The whole bathroom
     facts:
       - *who-yourself
@@ -546,30 +603,75 @@ areas:
         - tile_adhesive
         - tile_grout
         - tile_spacer
+        - drywall_regular
+        - cement_board
+        - drywall_screw
+        - joint_compound
+        - drywall_tape
+        - corner_bead
+        - drywall_primer
+        - interior_paint
+        - stain_blocking_primer
+        - painters_tape
+        - spackle
+        - silicone_sealant
+        - acrylic_caulk
+        - engineered_wood_flooring
+        - laminate_flooring
+        - vinyl_plank_flooring
+        - porcelain_floor_tile
+        - ceramic_wall_tile
+        - dimmer_switch
+        - recessed_light
+        - under_cabinet_light
+        - respirator
+        - safety_glasses
+        - lead_test_kit
+        - fire_extinguisher
       choice:
         question: Which part of the kitchen are you redoing?
         answers:
           - label: The floor
-            buildups: [tiled-floor-wood, dry-floor-wood]
+            buildups:
+              - tiled-floor-wood
+              - dry-floor-wood
             items: []
           - label: Walls and ceiling
-            buildups: [painted-wall, painted-moisture-wall, painted-ceiling]
-            items: []
+            buildups:
+              - painted-wall
+              - painted-moisture-wall
+              - painted-ceiling
+            items:
+              - drywall_regular
+              - drywall_screw
+              - joint_compound
+              - drywall_tape
+              - corner_bead
+              - drywall_primer
+              - interior_paint
+              - painters_tape
+              - spackle
+              - stain_blocking_primer
+              - lead_test_kit
           - label: Cabinets, counter and sink
             buildups: []
             items:
-              [
-                base_cabinet,
-                wall_cabinet,
-                countertop,
-                cabinet_pull,
-                kitchen_sink,
-                kitchen_faucet,
-                range_hood,
-              ]
+              - base_cabinet
+              - wall_cabinet
+              - countertop
+              - cabinet_pull
+              - kitchen_sink
+              - kitchen_faucet
+              - range_hood
+              - under_cabinet_light
+              - silicone_sealant
           - label: The backsplash
             buildups: []
-            items: [backsplash_tile, tile_adhesive, tile_grout, tile_spacer]
+            items:
+              - backsplash_tile
+              - tile_adhesive
+              - tile_grout
+              - tile_spacer
           - label: The whole kitchen
     facts:
       - *who-yourself
@@ -609,18 +711,91 @@ areas:
         - baseboard
         - ceiling_light
         - smoke_co_alarm
+        - drywall_regular
+        - drywall_type_x
+        - drywall_screw
+        - joint_compound
+        - drywall_tape
+        - corner_bead
+        - resilient_channel
+        - drywall_primer
+        - interior_paint
+        - trim_paint
+        - stain_blocking_primer
+        - painters_tape
+        - spackle
+        - wood_filler
+        - acrylic_caulk
+        - hardwood_flooring
+        - engineered_wood_flooring
+        - laminate_flooring
+        - vinyl_plank_flooring
+        - carpet
+        - stair_nosing
+        - flooring_fastener
+        - lvl_beam
+        - afci_breaker
+        - dimmer_switch
+        - recessed_light
+        - door_hinge
+        - closet_door
+        - crown_moulding
+        - window_casing
+        - stair_tread
+        - handrail
+        - baluster
+        - respirator
+        - safety_glasses
+        - lead_test_kit
       choice:
         question: What are you redoing?
         answers:
           - label: The floor
-            buildups: [dry-floor-wood]
-            items: [baseboard]
+            buildups:
+              - dry-floor-wood
+            items:
+              - baseboard
+              - hardwood_flooring
+              - engineered_wood_flooring
+              - laminate_flooring
+              - vinyl_plank_flooring
+              - carpet
+              - flooring_fastener
+              - stair_nosing
           - label: Walls and ceiling
-            buildups: [painted-wall, painted-ceiling]
-            items: []
+            buildups:
+              - painted-wall
+              - painted-ceiling
+            items:
+              - drywall_regular
+              - drywall_type_x
+              - resilient_channel
+              - drywall_screw
+              - joint_compound
+              - drywall_tape
+              - corner_bead
+              - drywall_primer
+              - interior_paint
+              - painters_tape
+              - spackle
+              - stain_blocking_primer
+              - lead_test_kit
+              - respirator
+              - safety_glasses
           - label: Doors and trim
             buildups: []
-            items: [interior_door, door_lever, door_casing, baseboard]
+            items:
+              - interior_door
+              - door_lever
+              - door_casing
+              - baseboard
+              - trim_paint
+              - closet_door
+              - door_hinge
+              - window_casing
+              - crown_moulding
+              - acrylic_caulk
+              - wood_filler
           - label: The whole room
     facts:
       - *who-yourself
@@ -666,6 +841,62 @@ areas:
         - ceiling_light
         - smoke_co_alarm
         - baseboard_heater
+        - drywall_regular
+        - drywall_moisture
+        - drywall_type_x
+        - drywall_screw
+        - joint_compound
+        - drywall_tape
+        - corner_bead
+        - resilient_channel
+        - drywall_primer
+        - interior_paint
+        - stain_blocking_primer
+        - painters_tape
+        - spackle
+        - construction_adhesive
+        - fire_stop_sealant
+        - engineered_wood_flooring
+        - laminate_flooring
+        - vinyl_plank_flooring
+        - carpet
+        - porcelain_floor_tile
+        - basement_subfloor_panel
+        - lumber_2x6
+        - steel_stud
+        - concrete_anchor
+        - fibreglass_batt
+        - polyiso_board
+        - vapour_barrier_tape
+        - pipe_insulation
+        - foundation_waterproofing
+        - downspout
+        - mortar_mix
+        - concrete_block
+        - rebar
+        - hydraulic_cement
+        - crack_injection_kit
+        - parging_mix
+        - masonry_sealer
+        - wire_mesh
+        - weeping_tile
+        - sump_pit_liner
+        - floor_drain
+        - water_heater
+        - washer_outlet_box
+        - laundry_sink
+        - cleanout_plug
+        - recessed_light
+        - dryer_vent
+        - basement_window
+        - window_well
+        - stair_tread
+        - stair_stringer
+        - handrail
+        - respirator
+        - safety_glasses
+        - radon_test_kit
+        - fire_extinguisher
       choice:
         question: Has the basement had water or damp in the last few years?
         answers:
@@ -731,14 +962,45 @@ areas:
         - step_flashing
         - roofing_nail
         - roof_vent_flashing
+        - osb_sheathing
+        - plywood_sheathing
+        - framing_connector
+        - fibreglass_batt
+        - polyiso_board
+        - vapour_barrier_tape
+        - vapour_barrier_box
+        - metal_roofing
+        - flat_roof_membrane
+        - ridge_vent
+        - valley_flashing
+        - roofing_cement
+        - gutter
+        - downspout
+        - soffit
+        - fascia_cover
+        - skylight
+        - respirator
+        - safety_glasses
       choice:
         question: What are you redoing?
         answers:
           - label: The attic insulation
-            buildups: [attic-floor-loose-fill]
-            items: [loose_fill_insulation, rafter_vent, attic_hatch_weatherstrip, roof_vent]
+            buildups:
+              - attic-floor-loose-fill
+            items:
+              - loose_fill_insulation
+              - rafter_vent
+              - attic_hatch_weatherstrip
+              - roof_vent
+              - fibreglass_batt
+              - polyiso_board
+              - vapour_barrier_tape
+              - vapour_barrier_box
+              - respirator
+              - safety_glasses
           - label: The roof covering
-            buildups: [asphalt-roof]
+            buildups:
+              - asphalt-roof
             items:
               - roof_vent
               - roofing_underlayment
@@ -748,8 +1010,25 @@ areas:
               - step_flashing
               - roofing_nail
               - roof_vent_flashing
+              - osb_sheathing
+              - plywood_sheathing
+              - metal_roofing
+              - flat_roof_membrane
+              - ridge_vent
+              - valley_flashing
+              - roofing_cement
+              - skylight
+          - label: Gutters, soffits and fascia
+            buildups: []
+            items:
+              - gutter
+              - downspout
+              - soffit
+              - fascia_cover
           - label: Both
-            buildups: [attic-floor-loose-fill, asphalt-roof]
+            buildups:
+              - attic-floor-loose-fill
+              - asphalt-roof
     facts:
       - *who-yourself
       - kind: permit
@@ -803,8 +1082,31 @@ areas:
         - head_flashing
         - exterior_sealant
         - exterior_light
+        - exterior_paint
+        - backer_rod
+        - lumber_2x6
+        - osb_sheathing
+        - plywood_sheathing
+        - framing_nail
+        - fibreglass_batt
+        - polyiso_board
+        - vapour_barrier_tape
+        - vapour_barrier_box
+        - gutter
+        - downspout
+        - soffit
+        - fascia_cover
+        - engineered_wood_siding
+        - wood_siding
+        - siding_trim
+        - clay_brick
+        - stone_veneer
+        - mortar_mix
+        - parging_mix
+        - masonry_sealer
+        - weatherproof_box
       choice:
-        question: Which siding are you putting up?
+        question: What are you redoing on the outside walls?
         answers:
           - label: Vinyl siding
             items:
@@ -816,6 +1118,9 @@ areas:
               - head_flashing
               - exterior_sealant
               - exterior_light
+              - siding_trim
+              - backer_rod
+              - weatherproof_box
           - label: Fibre cement siding
             items:
               - exterior_insulation_board
@@ -826,6 +1131,68 @@ areas:
               - head_flashing
               - exterior_sealant
               - exterior_light
+              - siding_trim
+              - backer_rod
+              - weatherproof_box
+          - label: Wood siding
+            items:
+              - exterior_insulation_board
+              - housewrap
+              - housewrap_tape
+              - furring_strip
+              - wood_siding
+              - engineered_wood_siding
+              - siding_trim
+              - head_flashing
+              - exterior_sealant
+              - backer_rod
+              - exterior_paint
+              - exterior_light
+              - weatherproof_box
+          - label: Brick or stone
+            buildups: []
+            items:
+              - housewrap
+              - housewrap_tape
+              - clay_brick
+              - stone_veneer
+              - mortar_mix
+              - head_flashing
+              - exterior_sealant
+              - backer_rod
+              - masonry_sealer
+              - exterior_light
+              - weatherproof_box
+          - label: Insulating and sheathing the wall
+            items:
+              - lumber_2x6
+              - framing_nail
+              - fibreglass_batt
+              - polyiso_board
+              - osb_sheathing
+              - plywood_sheathing
+              - vapour_barrier_tape
+              - vapour_barrier_box
+              - exterior_insulation_board
+              - housewrap
+              - housewrap_tape
+          - label: Painting
+            buildups: []
+            items:
+              - exterior_paint
+              - exterior_sealant
+              - backer_rod
+          - label: Gutters, soffits and fascia
+            buildups: []
+            items:
+              - gutter
+              - downspout
+              - soffit
+              - fascia_cover
+          - label: The foundation above ground
+            buildups: []
+            items:
+              - parging_mix
     facts:
       - *who-yourself
       - kind: permit
@@ -872,11 +1239,28 @@ areas:
         - low_expansion_foam
         - head_flashing
         - exterior_sealant
+        - trim_paint
+        - wood_filler
+        - acrylic_caulk
+        - weatherstripping
+        - door_sweep
+        - backer_rod
+        - patio_door
+        - storm_door
+        - garage_door
+        - basement_window
+        - window_well
+        - deadbolt
+        - door_hinge
+        - closet_door
+        - window_casing
+        - lead_test_kit
       choice:
         question: What are you replacing?
         answers:
           - label: A window
-            buildups: [window-install]
+            buildups:
+              - window-install
             items:
               - window
               - window_sill
@@ -885,6 +1269,13 @@ areas:
               - low_expansion_foam
               - head_flashing
               - exterior_sealant
+              - backer_rod
+              - window_casing
+              - weatherstripping
+              - lead_test_kit
+              - trim_paint
+              - wood_filler
+              - acrylic_caulk
           - label: An entry door
             buildups: []
             items:
@@ -895,9 +1286,51 @@ areas:
               - low_expansion_foam
               - head_flashing
               - exterior_sealant
+              - weatherstripping
+              - door_sweep
+              - deadbolt
+              - storm_door
+              - door_hinge
+              - backer_rod
           - label: An interior door
             buildups: []
-            items: [interior_door, door_lever, door_casing, shims]
+            items:
+              - interior_door
+              - door_lever
+              - door_casing
+              - shims
+              - door_hinge
+              - closet_door
+              - trim_paint
+              - wood_filler
+              - acrylic_caulk
+          - label: A patio door
+            buildups: []
+            items:
+              - patio_door
+              - window_flashing_tape
+              - shims
+              - low_expansion_foam
+              - head_flashing
+              - exterior_sealant
+              - backer_rod
+              - weatherstripping
+          - label: A basement window
+            buildups: []
+            items:
+              - basement_window
+              - window_well
+              - window_flashing_tape
+              - shims
+              - low_expansion_foam
+              - head_flashing
+              - exterior_sealant
+              - backer_rod
+          - label: A garage door
+            buildups: []
+            items:
+              - garage_door
+              - weatherstripping
     facts:
       - *who-yourself
       - kind: permit
@@ -938,6 +1371,24 @@ areas:
         - floor_transition
         - floor_underlayment
         - self_levelling_compound
+        - cement_board
+        - construction_adhesive
+        - hardwood_flooring
+        - engineered_wood_flooring
+        - laminate_flooring
+        - vinyl_plank_flooring
+        - porcelain_floor_tile
+        - subfloor_plywood
+        - stair_nosing
+        - flooring_fastener
+        - floor_joist_lumber
+        - lvl_beam
+        - i_joist
+        - osb_sheathing
+        - plywood_sheathing
+        - framing_nail
+        - structural_screw
+        - stair_tread
       choice:
         question: Will this floor get wet, as in a bathroom, an entry or a laundry room?
         answers:
@@ -973,6 +1424,17 @@ areas:
         - ceiling_light
         - exterior_light
         - smoke_co_alarm
+        - fire_stop_sealant
+        - vapour_barrier_box
+        - circuit_breaker
+        - afci_breaker
+        - dimmer_switch
+        - recessed_light
+        - ev_charger
+        - weatherproof_box
+        - wire_connector
+        - pvc_conduit
+        - surge_protector
     facts:
       - *who-electrical
       - *permit-trades
@@ -1011,13 +1473,53 @@ areas:
         - abs_sanitary_tee
         - p_trap
         - abs_cement
+        - fire_stop_sealant
+        - pipe_insulation
+        - floor_drain
+        - copper_pipe
+        - dielectric_union
+        - pex_manifold
+        - water_heater
+        - mixing_valve
+        - expansion_tank
+        - frost_free_hose_bib
+        - washer_outlet_box
+        - laundry_sink
+        - air_admittance_valve
+        - cleanout_plug
       choice:
         question: Which pipes are you working on?
         answers:
           - label: Water supply
-            items: [pex_pipe_3_4, pex_pipe_1_2, pex_tee, pex_crimp_ring, shutoff_valve]
+            items:
+              - pex_pipe_3_4
+              - pex_pipe_1_2
+              - pex_tee
+              - pex_crimp_ring
+              - shutoff_valve
+              - copper_pipe
+              - dielectric_union
+              - pex_manifold
+              - water_heater
+              - mixing_valve
+              - expansion_tank
+              - frost_free_hose_bib
+              - washer_outlet_box
+              - pipe_insulation
+              - fire_stop_sealant
           - label: Drains and vents
-            items: [abs_pipe_3, abs_pipe_2, abs_pipe_1_1_2, abs_sanitary_tee, p_trap, abs_cement]
+            items:
+              - abs_pipe_3
+              - abs_pipe_2
+              - abs_pipe_1_1_2
+              - abs_sanitary_tee
+              - p_trap
+              - abs_cement
+              - floor_drain
+              - laundry_sink
+              - air_admittance_valve
+              - cleanout_plug
+              - fire_stop_sealant
           - label: Both
             items:
               - pex_pipe_3_4
@@ -1031,6 +1533,20 @@ areas:
               - abs_sanitary_tee
               - p_trap
               - abs_cement
+              - copper_pipe
+              - dielectric_union
+              - pex_manifold
+              - water_heater
+              - mixing_valve
+              - expansion_tank
+              - frost_free_hose_bib
+              - washer_outlet_box
+              - pipe_insulation
+              - fire_stop_sealant
+              - floor_drain
+              - laundry_sink
+              - air_admittance_valve
+              - cleanout_plug
     facts:
       - *backflow-valves
       - *grant-flood
@@ -1081,6 +1597,19 @@ areas:
         - exhaust_wall_cap_4
         - foil_duct_tape
         - duct_clamp
+        - pipe_insulation
+        - cold_climate_heat_pump
+        - heat_pump_stand
+        - refrigerant_line_set
+        - electric_furnace
+        - hrv
+        - furnace_filter
+        - supply_register
+        - return_grille
+        - sheet_metal_duct
+        - duct_mastic
+        - dryer_vent
+        - condensate_pump
     facts:
       - *who-yourself
       - *co-alarms
@@ -1156,11 +1685,46 @@ areas:
         - concrete_mix
         - concrete_repair_mortar
         - exterior_light
+        - deck_stain
+        - wood_filler
+        - construction_adhesive
+        - lumber_2x6
+        - floor_joist_lumber
+        - framing_nail
+        - structural_screw
+        - framing_connector
+        - concrete_anchor
+        - stone_veneer
+        - mortar_mix
+        - concrete_block
+        - rebar
+        - masonry_sealer
+        - wire_mesh
+        - weeping_tile
+        - frost_free_hose_bib
+        - ev_charger
+        - weatherproof_box
+        - pvc_conduit
+        - garage_door
+        - stair_stringer
+        - handrail
+        - baluster
+        - composite_decking
+        - ledger_flashing
+        - post_base
+        - fence_panel
+        - interlocking_paver
+        - crushed_stone
+        - polymeric_sand
+        - landscape_fabric
+        - retaining_wall_block
+        - landscape_edging
       choice:
         question: What are you building or fixing?
         answers:
           - label: A deck
-            buildups: [wood-deck]
+            buildups:
+              - wood-deck
             items:
               - pressure_treated_lumber
               - deck_board
@@ -1169,9 +1733,66 @@ areas:
               - guard_railing
               - concrete_form_tube
               - concrete_mix
+              - composite_decking
+              - ledger_flashing
+              - post_base
+              - framing_connector
+              - structural_screw
+              - floor_joist_lumber
+              - lumber_2x6
+              - framing_nail
+              - deck_stain
+              - stair_stringer
+              - handrail
+              - baluster
+              - wood_filler
+              - concrete_anchor
           - label: Concrete steps
             buildups: []
-            items: [concrete_repair_mortar]
+            items:
+              - concrete_repair_mortar
+              - rebar
+              - wire_mesh
+              - masonry_sealer
+              - concrete_anchor
+              - handrail
+              - concrete_block
+              - mortar_mix
+              - stone_veneer
+              - construction_adhesive
+          - label: A fence
+            buildups: []
+            items:
+              - fence_panel
+              - post_base
+              - concrete_form_tube
+              - concrete_mix
+              - framing_nail
+              - deck_stain
+          - label: A walkway or patio
+            buildups: []
+            items:
+              - interlocking_paver
+              - crushed_stone
+              - polymeric_sand
+              - landscape_fabric
+              - landscape_edging
+          - label: A retaining wall
+            buildups: []
+            items:
+              - retaining_wall_block
+              - crushed_stone
+              - landscape_fabric
+              - weeping_tile
+          - label: Outdoor power, water and the garage
+            buildups: []
+            items:
+              - weatherproof_box
+              - pvc_conduit
+              - ev_charger
+              - frost_free_hose_bib
+              - garage_door
+              - exterior_light
     facts:
       - *who-yourself
       - kind: permit

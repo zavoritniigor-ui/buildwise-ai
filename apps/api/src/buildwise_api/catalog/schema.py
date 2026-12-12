@@ -321,6 +321,14 @@ ItemCategory = Literal[
     "concrete",
     "drainage",
     "tile",
+    "drywall",
+    "flooring",
+    "paint",
+    "sealant",
+    "masonry",
+    "stairs",
+    "landscaping",
+    "safety",
 ]
 
 

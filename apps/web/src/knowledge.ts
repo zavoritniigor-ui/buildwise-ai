@@ -172,7 +172,15 @@ export type ItemCategory =
   | "decking"
   | "concrete"
   | "drainage"
-  | "tile";
+  | "tile"
+  | "drywall"
+  | "flooring"
+  | "paint"
+  | "sealant"
+  | "masonry"
+  | "stairs"
+  | "landscaping"
+  | "safety";
 
 /** Something in the house a person can click and go and buy (data/items.yaml). */
 export interface Item {
