@@ -178,6 +178,7 @@ const en = {
   houseListTitle: "Your list for the whole house",
   houseListIntro: "What you sized or counted in each part of the house, gathered in one place.",
   copyHouseList: "Copy the whole list",
+  inYourList: "In your list",
   itemsTitle: "Items to buy",
   itemCountIntro: "Enter how many you need of each, and your list collects them below.",
   itemCountLabel: (name: string) => `How many: ${name}`,
@@ -356,6 +357,7 @@ const uk: Messages = {
   houseListIntro:
     "Усе, що ви виміряли чи порахували в кожній частині будинку, зібране в одному місці.",
   copyHouseList: "Скопіювати весь список",
+  inYourList: "У вашому списку",
   itemsTitle: "Що купити",
   itemCountIntro: "Вкажіть, скільки потрібно кожного, і список збереться нижче.",
   itemCountLabel: (name) => `Скільки: ${name}`,
@@ -535,6 +537,7 @@ const ru: Messages = {
   houseListTitle: "Ваш список для всего дома",
   houseListIntro: "Всё, что вы измерили или посчитали в каждой части дома, собрано в одном месте.",
   copyHouseList: "Скопировать весь список",
+  inYourList: "В вашем списке",
   itemsTitle: "Что купить",
   itemCountIntro: "Укажите, сколько нужно каждого, и список соберётся ниже.",
   itemCountLabel: (name) => `Сколько: ${name}`,
@@ -719,6 +722,7 @@ const fr: Messages = {
   houseListIntro:
     "Ce que vous avez mesuré ou compté dans chaque partie de la maison, réuni au même endroit.",
   copyHouseList: "Copier toute la liste",
+  inYourList: "Dans votre liste",
   itemsTitle: "À acheter",
   itemCountIntro: "Indiquez combien il vous en faut, et la liste se forme plus bas.",
   itemCountLabel: (name) => `Combien : ${name}`,
