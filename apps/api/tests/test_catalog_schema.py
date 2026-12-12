@@ -1,6 +1,9 @@
 from decimal import Decimal
 from pathlib import Path
 
+import pytest
+import yaml
+
 from buildwise_api.catalog.schema import (
     DerivedOptions,
     Dimension,
@@ -9,6 +12,7 @@ from buildwise_api.catalog.schema import (
     Variant,
     load_catalog_files,
     load_vocabulary,
+    read_yaml,
 )
 from buildwise_api.catalog.validate import problems
 from buildwise_api.db.models import VerificationStatus
@@ -60,3 +64,13 @@ def test_variant_below_every_minimum_is_reported() -> None:
         update={"families": [family.model_copy(update={"variants": [thin]})]}
     )
     assert any("qualifies for no" in p for p in problems(broken, load_vocabulary(data_dir)))
+
+
+def test_a_key_written_twice_is_refused(tmp_path: Path) -> None:
+    twice = tmp_path / "twice.yaml"
+    twice.write_text('texts:\n  "Tile grout": "a"\n  "Tile grout": "b"\n', encoding="utf-8")
+    with pytest.raises(yaml.constructor.ConstructorError, match="repeated"):
+        read_yaml(twice)
+    once = tmp_path / "once.yaml"
+    once.write_text("a: &x [1]\nb: *x\n", encoding="utf-8")
+    assert read_yaml(once) == {"a": [1], "b": [1]}
