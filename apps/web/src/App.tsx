@@ -1,3 +1,4 @@
+import { type PipeSystem, systemStyle } from "./materialSystems";
 import { Suspense, lazy, useState } from "react";
 import { isTexts, useSavedState } from "./saved";
 import { LANGUAGES, type Language, useI18n } from "./i18n";
@@ -48,6 +49,8 @@ function House() {
   const [xray, setXray] = useState(false);
   /** the framing view, which replaces the pipe view while it is on */
   const [framing, setFraming] = useState(false);
+  /** the pipe view shows only these systems, as picked from a materials list */
+  const [onlyPipes, setOnlyPipes] = useState<readonly PipeSystem[] | null>(null);
   const [calculating, setCalculating] = useState(false);
   const [carting, setCarting] = useState(false);
   /** the "What are we renovating?" panel is open */
@@ -109,6 +112,7 @@ function House() {
               selected={selection?.object ?? null}
               xray={xray && !framing}
               framing={framing}
+              only={onlyPipes}
               onRoom={selectRoom}
               onSurface={selectSurface}
               onItem={selectItem}
@@ -126,7 +130,7 @@ function House() {
           )}
         </div>
       </Suspense>
-      {has3D && (room || floor3D) && xray && !framing && <SystemsLegend />}
+      {has3D && (room || floor3D) && xray && !framing && <SystemsLegend only={onlyPipes} />}
 
       <header className="topbar">
         <div className="brand">
@@ -310,6 +314,7 @@ function House() {
               onClick={() => {
                 setXray(framing || !xray);
                 setFraming(false);
+                setOnlyPipes(null);
               }}
             >
               {t.showPipes}
@@ -323,6 +328,7 @@ function House() {
               onClick={() => {
                 setFraming((on) => !on);
                 setXray(false);
+                setOnlyPipes(null);
               }}
             >
               {t.showFraming}
@@ -373,6 +379,14 @@ function House() {
           onPlan={(next) => {
             setExploring(false);
             selectRoom(next);
+          }}
+          onShow3D={(next, system) => {
+            const style = systemStyle(system);
+            setExploring(false);
+            selectRoom(next);
+            setFraming(!!style.framing);
+            setXray(!!style.pipes);
+            setOnlyPipes(style.pipes ?? null);
           }}
           onClose={() => setExploring(false)}
         />

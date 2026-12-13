@@ -19,12 +19,13 @@ const COLOURS: readonly [System, string][] = [
   ["refrigerant", SERVICE_SYSTEMS.refrigerant.color],
 ];
 
-export function SystemsLegend() {
+export function SystemsLegend({ only = null }: { only?: readonly string[] | null }) {
   const { t } = useI18n();
+  const shown = only === null ? COLOURS : COLOURS.filter(([system]) => only.includes(system));
   return (
     <section className="systems-legend" aria-label={t.legendTitle}>
       <ul>
-        {COLOURS.map(([system, colour]) => (
+        {shown.map(([system, colour]) => (
           <li key={system}>
             <span className="swatch" style={{ background: colour }} aria-hidden="true" />
             {t.systems[system]}
