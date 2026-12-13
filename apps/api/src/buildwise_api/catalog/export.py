@@ -728,6 +728,7 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
     for thing in _list(snap["items"]):
         add(_dict(thing)["name"])
         add(_dict(thing)["summary"])
+        add(_dict(thing).get("use"))
     for area in _list(snap["areas"]):
         add(_dict(area)["name"])
         add(_dict(area)["summary"])

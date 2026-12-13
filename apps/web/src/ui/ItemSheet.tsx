@@ -44,6 +44,12 @@ export function ItemSheet({ selection, onClose }: { selection: Selection; onClos
         </button>
       </header>
       <p className="muted small">{t.itemSize(dims)}</p>
+      {item.use && (
+        <section className="item-advice">
+          <h2>{t.whereUsed}</h2>
+          <p>{d(item.use)}</p>
+        </section>
+      )}
       <section className="item-advice">
         <h2>{t.beforeBuying}</h2>
         <p>{d(item.summary)}</p>

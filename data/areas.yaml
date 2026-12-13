@@ -514,6 +514,12 @@ areas:
         - epoxy_grout
         - cabinet_hinge
         - vanity_light
+        - dust_barrier
+        - drawer_slide
+        - drywall_anchor
+        - led_bulb
+        - plumbers_putty
+        - thread_seal_tape
       choice:
         question: Which part of the bathroom are you redoing?
         answers:
@@ -574,6 +580,10 @@ areas:
               - silicone_sealant
               - grab_bar
               - cabinet_hinge
+              - drawer_slide
+              - drywall_anchor
+              - plumbers_putty
+              - thread_seal_tape
           - label: The whole bathroom
     facts:
       - *who-yourself
@@ -647,6 +657,15 @@ areas:
         - cabinet_filler
         - cabinet_hinge
         - pendant_light
+        - dust_barrier
+        - floor_protection
+        - drawer_slide
+        - drywall_anchor
+        - led_strip_light
+        - led_bulb
+        - plumbers_putty
+        - thread_seal_tape
+        - usb_receptacle
       choice:
         question: Which part of the kitchen are you redoing?
         answers:
@@ -672,6 +691,8 @@ areas:
               - spackle
               - stain_blocking_primer
               - lead_test_kit
+              - drywall_anchor
+              - usb_receptacle
           - label: Cabinets, counter and sink
             buildups: []
             items:
@@ -688,6 +709,10 @@ areas:
               - cabinet_filler
               - cabinet_hinge
               - pendant_light
+              - drawer_slide
+              - led_strip_light
+              - plumbers_putty
+              - thread_seal_tape
           - label: The backsplash
             buildups: []
             items:
@@ -778,6 +803,26 @@ areas:
         - wainscoting_panel
         - stair_riser
         - newel_post
+        - hearing_protection
+        - work_gloves
+        - dust_barrier
+        - floor_protection
+        - first_aid_kit
+        - stair_skirt_board
+        - handrail_bracket
+        - pocket_door_frame
+        - door_stopper
+        - closet_rod
+        - drywall_anchor
+        - finish_nail
+        - chair_rail
+        - outside_corner_moulding
+        - ceiling_fan
+        - led_strip_light
+        - led_bulb
+        - outlet_gasket
+        - wall_plate
+        - usb_receptacle
       choice:
         question: What are you redoing?
         answers:
@@ -813,6 +858,10 @@ areas:
               - lead_test_kit
               - respirator
               - safety_glasses
+              - drywall_anchor
+              - outlet_gasket
+              - wall_plate
+              - usb_receptacle
           - label: Doors and trim
             buildups: []
             items:
@@ -830,6 +879,14 @@ areas:
               - closet_light
               - door_stop_moulding
               - wainscoting_panel
+              - stair_skirt_board
+              - handrail_bracket
+              - pocket_door_frame
+              - door_stopper
+              - closet_rod
+              - finish_nail
+              - chair_rail
+              - outside_corner_moulding
           - label: The whole room
     facts:
       - *who-yourself
@@ -935,6 +992,9 @@ areas:
         - fire_extinguisher
         - stair_riser
         - newel_post
+        - sump_check_valve
+        - backup_sump_pump
+        - window_well_cover
       choice:
         question: Has the basement had water or damp in the last few years?
         answers:
@@ -1020,6 +1080,10 @@ areas:
         - skylight
         - respirator
         - safety_glasses
+        - chimney_cap
+        - downspout_extension
+        - splash_block
+        - gutter_guard
       choice:
         question: What are you redoing?
         answers:
@@ -1057,6 +1121,7 @@ areas:
               - valley_flashing
               - roofing_cement
               - skylight
+              - chimney_cap
           - label: Gutters, soffits and fascia
             buildups: []
             items:
@@ -1064,6 +1129,9 @@ areas:
               - downspout
               - soffit
               - fascia_cover
+              - downspout_extension
+              - splash_block
+              - gutter_guard
           - label: Both
             buildups:
               - attic-floor-loose-fill
@@ -1145,6 +1213,15 @@ areas:
         - parging_mix
         - masonry_sealer
         - weatherproof_box
+        - brick_tie
+        - weep_vent
+        - masonry_flashing
+        - steel_lintel
+        - downspout_extension
+        - splash_block
+        - gutter_guard
+        - motion_sensor_light
+        - polyurethane_sealant
       choice:
         question: What are you redoing on the outside walls?
         answers:
@@ -1203,6 +1280,10 @@ areas:
               - masonry_sealer
               - exterior_light
               - weatherproof_box
+              - brick_tie
+              - weep_vent
+              - masonry_flashing
+              - steel_lintel
           - label: Insulating and sheathing the wall
             items:
               - lumber_2x6
@@ -1222,6 +1303,7 @@ areas:
               - exterior_paint
               - exterior_sealant
               - backer_rod
+              - motion_sensor_light
           - label: Gutters, soffits and fascia
             buildups: []
             items:
@@ -1229,10 +1311,14 @@ areas:
               - downspout
               - soffit
               - fascia_cover
+              - downspout_extension
+              - splash_block
+              - gutter_guard
           - label: The foundation above ground
             buildups: []
             items:
               - parging_mix
+              - polyurethane_sealant
     facts:
       - *who-yourself
       - kind: permit
@@ -1298,6 +1384,15 @@ areas:
         - window_screen
         - storm_window
         - door_stop_moulding
+        - steel_lintel
+        - window_well_cover
+        - door_threshold
+        - pocket_door_frame
+        - door_jamb
+        - sill_pan
+        - door_closer
+        - door_stopper
+        - doorbell
       choice:
         question: What are you replacing?
         answers:
@@ -1321,6 +1416,8 @@ areas:
               - acrylic_caulk
               - window_screen
               - storm_window
+              - steel_lintel
+              - sill_pan
           - label: An entry door
             buildups: []
             items:
@@ -1337,6 +1434,9 @@ areas:
               - storm_door
               - door_hinge
               - backer_rod
+              - door_threshold
+              - door_closer
+              - doorbell
           - label: An interior door
             buildups: []
             items:
@@ -1350,6 +1450,9 @@ areas:
               - wood_filler
               - acrylic_caulk
               - door_stop_moulding
+              - pocket_door_frame
+              - door_jamb
+              - door_stopper
           - label: A patio door
             buildups: []
             items:
@@ -1361,6 +1464,8 @@ areas:
               - exterior_sealant
               - backer_rod
               - weatherstripping
+              - door_threshold
+              - sill_pan
           - label: A basement window
             buildups: []
             items:
@@ -1372,6 +1477,7 @@ areas:
               - head_flashing
               - exterior_sealant
               - backer_rod
+              - window_well_cover
           - label: A garage door
             buildups: []
             items:
@@ -1437,6 +1543,8 @@ areas:
         - stair_tread
         - tile_leveling_clips
         - stair_riser
+        - floor_protection
+        - finish_nail
       choice:
         question: Will this floor get wet, as in a bathroom, an entry or a laundry room?
         answers:
@@ -1491,6 +1599,11 @@ areas:
         - pendant_light
         - closet_light
         - cable_staple
+        - outlet_gasket
+        - in_use_cover
+        - wall_plate
+        - usb_receptacle
+        - doorbell
     facts:
       - *who-electrical
       - *permit-trades
@@ -1545,6 +1658,8 @@ areas:
         - cleanout_plug
         - pressure_reducing_valve
         - whole_house_water_filter
+        - plumbers_putty
+        - thread_seal_tape
       choice:
         question: Which pipes are you working on?
         answers:
@@ -1567,6 +1682,7 @@ areas:
               - fire_stop_sealant
               - pressure_reducing_valve
               - whole_house_water_filter
+              - thread_seal_tape
           - label: Drains and vents
             items:
               - abs_pipe_3
@@ -1580,6 +1696,7 @@ areas:
               - air_admittance_valve
               - cleanout_plug
               - fire_stop_sealant
+              - plumbers_putty
           - label: Both
             items:
               - pex_pipe_3_4
@@ -1784,6 +1901,24 @@ areas:
         - landscape_fabric
         - retaining_wall_block
         - landscape_edging
+        - joist_tape
+        - hidden_deck_fastener
+        - lattice_panel
+        - carriage_bolt
+        - fence_post
+        - gate_kit
+        - fast_setting_concrete
+        - topsoil
+        - grass_seed
+        - mulch
+        - catch_basin
+        - hearing_protection
+        - work_gloves
+        - first_aid_kit
+        - handrail_bracket
+        - motion_sensor_light
+        - polyurethane_sealant
+        - in_use_cover
       choice:
         question: What are you building or fixing?
         answers:
@@ -1812,6 +1947,13 @@ areas:
               - baluster
               - wood_filler
               - concrete_anchor
+              - joist_tape
+              - hidden_deck_fastener
+              - lattice_panel
+              - carriage_bolt
+              - hearing_protection
+              - work_gloves
+              - first_aid_kit
           - label: Concrete steps
             buildups: []
             items:
@@ -1825,6 +1967,8 @@ areas:
               - mortar_mix
               - stone_veneer
               - construction_adhesive
+              - handrail_bracket
+              - polyurethane_sealant
           - label: A fence
             buildups: []
             items:
@@ -1834,6 +1978,9 @@ areas:
               - concrete_mix
               - framing_nail
               - deck_stain
+              - fence_post
+              - gate_kit
+              - fast_setting_concrete
           - label: A walkway or patio
             buildups: []
             items:
@@ -1842,6 +1989,10 @@ areas:
               - polymeric_sand
               - landscape_fabric
               - landscape_edging
+              - topsoil
+              - grass_seed
+              - mulch
+              - catch_basin
           - label: A retaining wall
             buildups: []
             items:
@@ -1858,6 +2009,8 @@ areas:
               - frost_free_hose_bib
               - garage_door
               - exterior_light
+              - motion_sensor_light
+              - in_use_cover
     facts:
       - *who-yourself
       - kind: permit

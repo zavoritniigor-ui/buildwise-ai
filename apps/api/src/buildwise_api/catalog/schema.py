@@ -388,6 +388,8 @@ class Item(_Strict):
     measure: Literal["each", "length"] = "each"
     """each: counted in pieces; length: bought by the metre, such as baseboard."""
     summary: str
+    use: str | None = None
+    """Where it goes and what it does, in a sentence, for someone new to the work."""
     search: str = Field(min_length=2)
     slot: str | None = None
     """A product slot (products.yaml item_products): the person may pick the brand."""

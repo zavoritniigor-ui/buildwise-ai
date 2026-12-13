@@ -525,6 +525,11 @@ function AreaDetails({
                   return (
                     <li key={item.id} className="purchase-line">
                       <span className="purchase-name">{d(item.name)}</span>
+                      {item.use && (
+                        <span className="item-use small">
+                          <strong>{t.whereUsed}:</strong> {d(item.use)}
+                        </span>
+                      )}
                       <span className="muted small">{d(item.summary)}</span>
                       <label className="item-count">
                         <input

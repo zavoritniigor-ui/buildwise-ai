@@ -211,6 +211,7 @@ const en = {
   feet: (n: string) => `${n} ft`,
   itemSize: (dims: string) => `Size in the model: ${dims} cm`,
   beforeBuying: "Before buying",
+  whereUsed: "Where it goes and what for",
   storesTitle: "Find it in stores",
   kitTitle: "What it takes to install or replace it",
   kitEstimate:
@@ -576,6 +577,7 @@ const uk: Messages = {
   feet: (n) => `${n} фут`,
   itemSize: (dims) => `Розмір у моделі: ${dims} см`,
   beforeBuying: "Перед купівлею",
+  whereUsed: "Де і для чого",
   storesTitle: "Знайти в магазинах",
   kitTitle: "Що потрібно, щоб встановити чи замінити",
   kitEstimate:
@@ -946,6 +948,7 @@ const ru: Messages = {
   feet: (n) => `${n} фут`,
   itemSize: (dims) => `Размер в модели: ${dims} см`,
   beforeBuying: "Перед покупкой",
+  whereUsed: "Где и для чего",
   storesTitle: "Найти в магазинах",
   kitTitle: "Что нужно, чтобы установить или заменить",
   kitEstimate:
@@ -1330,6 +1333,7 @@ const fr: Messages = {
   feet: (n) => `${n} pi`,
   itemSize: (dims) => `Taille dans le modèle : ${dims} cm`,
   beforeBuying: "Avant d'acheter",
+  whereUsed: "Où ça va et à quoi ça sert",
   storesTitle: "Trouver en magasin",
   kitTitle: "Ce qu'il faut pour l'installer ou le remplacer",
   kitEstimate:
