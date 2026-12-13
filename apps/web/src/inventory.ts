@@ -28,6 +28,7 @@ import {
 import { plumbingAmounts } from "./plumbing";
 import { servicesAmounts } from "./services";
 import { structureAmounts } from "./structure";
+import { newFrameAmounts } from "./newFrame";
 import { ventilationAmounts } from "./ventilation";
 import { type PurchaseLine, mergePurchases, purchaseList } from "./quantities";
 import { type ObjectSize, kitLines } from "./kits";
@@ -62,6 +63,7 @@ const COUNTED_ELSEWHERE: ReadonlySet<string> = new Set([
   ...ventilationAmounts(ALL_ROOMS).keys(),
   ...servicesAmounts(ALL_ROOMS).keys(),
   ...structureAmounts(ALL_ROOMS).keys(),
+  ...newFrameAmounts(ALL_ROOMS).keys(),
 ]);
 
 /** The size of an object made of these parts, in metres. */
@@ -107,7 +109,15 @@ const CATEGORY_ORDER: readonly ItemCategory[] = [
   "safety",
 ];
 
-export function inventory(rooms: readonly RoomId[], picks: ProductPicks = {}): InventoryLine[] {
+/**
+ * newHouse counts the frame of a new house built to today's code (newFrame.ts:
+ * roof trusses, I-joists) in place of the model's own frame.
+ */
+export function inventory(
+  rooms: readonly RoomId[],
+  picks: ProductPicks = {},
+  newHouse = false,
+): InventoryLine[] {
   const amounts = new Map<string, number>();
   const add = (id: string, n: number) => amounts.set(id, (amounts.get(id) ?? 0) + n);
   const measure = (id: string) => findItem(id)?.measure ?? "each";
@@ -151,7 +161,7 @@ export function inventory(rooms: readonly RoomId[], picks: ProductPicks = {}): I
   for (const [id, n] of plumbingAmounts(rooms)) add(id, n);
   for (const [id, n] of ventilationAmounts(rooms)) add(id, n);
   for (const [id, n] of servicesAmounts(rooms)) add(id, n);
-  for (const [id, n] of structureAmounts(rooms)) add(id, n);
+  for (const [id, n] of (newHouse ? newFrameAmounts : structureAmounts)(rooms)) add(id, n);
 
   for (const room of rooms) {
     const length = baseboardRuns(findRoom(room)).reduce((sum, r) => sum + (r.to - r.from), 0);

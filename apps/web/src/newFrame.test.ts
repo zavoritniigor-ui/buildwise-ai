@@ -1,5 +1,6 @@
 import { describe, expect, test } from "vitest";
-import { FOOTPRINT } from "./house/model";
+import { FOOTPRINT, ROOMS } from "./house/model";
+import { inventory } from "./inventory";
 import { existingSection, findItem } from "./knowledge";
 import {
   FRAME_LEGEND,
@@ -9,10 +10,11 @@ import {
   deckY,
   memberMatrix,
   memberSize,
+  newFrameAmounts,
   truss,
   trussPositions,
 } from "./newFrame";
-import { MEMBERS } from "./structure";
+import { MEMBERS, memberLength, structureAmounts } from "./structure";
 
 const Z0 = FOOTPRINT.z;
 const Z1 = FOOTPRINT.z + FOOTPRINT.depth;
@@ -91,5 +93,40 @@ describe("the frame of a new house", () => {
       expect(part?.source?.document).toBe("nbc-2020");
       expect(part?.clause).toBeTruthy();
     }
+  });
+
+  test("a new house's frame is counted from today's frame: trusses whole, I-joists by length", () => {
+    const all = ROOMS.map((r) => r.id);
+    const amounts = newFrameAmounts(all);
+    expect(amounts.get("roof_truss")).toBe(trussPositions().length);
+    const solid = MEMBERS.filter((m) => m.kind === "joist" || m.kind === "trimmer");
+    const metres = solid.reduce((sum, m) => sum + memberLength(m), 0);
+    expect(amounts.get("i_joist")).toBeCloseTo(metres, 1);
+    // solid joist lumber is left only in the rim boards and the opening headers
+    const rims = MEMBERS.filter(
+      (m) => m.item === "floor_joist_lumber" && m.kind !== "joist" && m.kind !== "trimmer",
+    );
+    expect(amounts.get("floor_joist_lumber")).toBeCloseTo(
+      rims.reduce((sum, m) => sum + memberLength(m), 0),
+      1,
+    );
+    // the attic's ceiling joists and rafters are gone; its roof sheathing stays
+    const attic = newFrameAmounts(["attic"]);
+    expect(attic.has("lumber_2x6")).toBe(false);
+    expect(attic.get("osb_sheathing")).toBe(structureAmounts(["attic"]).get("osb_sheathing"));
+    // the walls are the same in both
+    expect(amounts.get("lumber_2x6")).toBeLessThan(structureAmounts(all).get("lumber_2x6") ?? 0);
+    expect(newFrameAmounts(["living"]).get("framing_stud")).toBe(
+      structureAmounts(["living"]).get("framing_stud"),
+    );
+  });
+
+  test("the house's list counts trusses and I-joists for a new house only", () => {
+    const all = ROOMS.map((r) => r.id);
+    const ids = (lines: ReturnType<typeof inventory>) => new Set(lines.map((l) => l.item.id));
+    const today = ids(inventory(all, {}, true));
+    const model = ids(inventory(all));
+    expect(today.has("roof_truss")).toBe(true);
+    expect(model.has("roof_truss")).toBe(false);
   });
 });
