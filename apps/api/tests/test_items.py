@@ -64,3 +64,23 @@ def test_every_plumbing_ventilation_and_heating_item_says_where_it_goes() -> Non
         if item.category in {"plumbing", "ventilation", "heating"} and not item.use
     ]
     assert missing == []
+
+
+def test_every_fitting_and_finish_item_says_where_it_goes() -> None:
+    categories = {
+        "electrical",
+        "lighting",
+        "hardware",
+        "safety",
+        "door",
+        "window",
+        "stairs",
+        "trim",
+        "cabinetry",
+    }
+    missing = [
+        item.id
+        for item in load_items(DATA_DIR).items
+        if item.category in categories and not item.use
+    ]
+    assert missing == []

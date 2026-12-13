@@ -21,18 +21,21 @@ items:
     category: cabinetry
     measure: length
     summary: "Base cabinets come in standard widths: plan the run around the sink and the appliances first."
+    use: "Stands on the kitchen floor along the wall and holds the countertop; the sink, cooktop and dishwasher line up with it, and it stores pots and dishes."
     search: "kitchen base cabinet"
   - id: wall_cabinet
     name: "Kitchen wall cabinet"
     category: cabinetry
     measure: length
     summary: "Screw it to the studs, never only into the drywall."
+    use: "Hangs on the kitchen wall above the counter and stores dishes and food within reach."
     search: "kitchen wall cabinet"
   - id: countertop
     name: "Countertop"
     category: cabinetry
     measure: length
     summary: "Order it once the base cabinets are installed and level, with the cut-outs for the sink and the cooktop."
+    use: "Lies on top of the base cabinets and is the work surface of the kitchen; the sink and cooktop sit in cut-outs in it."
     search: "kitchen countertop"
   - id: kitchen_sink
     name: "Kitchen sink"
@@ -56,11 +59,13 @@ items:
     name: "Cabinet pull"
     category: hardware
     summary: "When replacing pulls, match the hole spacing, centre to centre."
+    use: "Screws to a cabinet door or drawer front so you can grip it and open it."
     search: "cabinet pull"
   - id: bathroom_vanity
     name: "Bathroom vanity"
     category: cabinetry
     summary: "Check the water and drain positions in the wall against the open back of the cabinet."
+    use: "Stands against the bathroom wall over the water and drain pipes; it holds the vanity top and basin and hides the plumbing."
     search: "bathroom vanity"
   - id: vanity_top
     name: "Vanity top with sink"
@@ -78,6 +83,7 @@ items:
     name: "Bathroom mirror"
     category: hardware
     summary: "Pick one no wider than the vanity and fix it to studs or rated anchors."
+    use: "Hangs on the wall above the bathroom vanity."
     search: "bathroom mirror"
   - id: toilet
     name: "Toilet"
@@ -113,56 +119,67 @@ items:
     name: "Towel bar"
     category: hardware
     summary: "Fix it into studs or with anchors rated for pulling loads."
+    use: "Mounts on the bathroom wall near the shower or vanity to hang towels to dry."
     search: "towel bar"
   - id: interior_door
     name: "Prehung interior door"
     category: door
     summary: "Measure the rough opening and the wall thickness, and choose the hand from the side it opens toward."
+    use: "Comes already hung in its frame and fits into a rough opening in an inside wall, between rooms or to a closet."
     search: "prehung interior door"
   - id: entry_door
     name: "Exterior entry door"
     category: door
     summary: "Choose an insulated steel or fibreglass door with weatherstripping; measure the rough opening and choose the hand."
+    use: "Fits in the opening of an outside wall; it lets you in and keeps the cold, wind and rain out."
     search: "exterior door"
   - id: door_lever
     name: "Door lever"
     category: hardware
     summary: "Passage for halls; privacy, with a lock, for bathrooms and bedrooms."
+    use: "Fits through the bored hole in an inside door; you push it down to open the door, and a privacy one locks."
     search: "door lever"
   - id: entry_handleset
     name: "Entry door handleset"
     category: hardware
     summary: "Pair it with a deadbolt and check the door's bore hole and backset."
+    use: "Mounts on the entry door: the handle on the outside and a lever on the inside open the latch."
     search: "entry door handleset"
   - id: window
     name: "Window"
     category: window
     summary: "Order by the rough opening; a bedroom needs a window that opens wide enough to get out through."
+    use: "Fits in a framed opening in an outside wall; it lets light and fresh air in and keeps the weather out."
     search: "window"
   - id: window_sill
     name: "Window sill"
     category: window
     summary: "Buy the board deeper than the wall so it overhangs the trim."
+    use: "The board at the bottom of the window inside the room; it finishes the opening and gives a ledge."
     search: "window stool moulding"
   - id: door_casing
     name: "Door casing"
     category: door
     summary: "Measure both sides of the opening; casing is sold in lengths to cut at 45°."
+    use: "The trim nailed around a door opening on both sides; it covers the gap between the door frame and the wall."
     search: "door casing moulding"
   - id: duplex_receptacle
     name: "Duplex receptacle"
     category: electrical
     summary: "Match the circuit's amperage (15 A or 20 A) and choose tamper-resistant receptacles."
+    use: "Fits in an electrical box in the wall; you plug lamps and appliances into it."
     search: "tamper resistant receptacle"
   - id: gfci_receptacle
     name: "GFCI receptacle"
     category: electrical
     summary: "Near a sink, a ground-fault receptacle protects against shocks, and also protects the receptacles wired after it."
+    use: "Fits in the box nearest a sink, tub or outdoors; it cuts the power in a split second if current leaks to ground."
     search: "gfci receptacle"
   - id: light_switch
     name: "Light switch"
     category: electrical
     summary: "Use a 3-way switch where a light is controlled from two places; a dimmer needs dimmable bulbs."
+    use: "Fits in a box by the door of the room and turns the light on and off."
     search: "light switch"
   - id: thermostat
     name: "Line-voltage thermostat"
@@ -180,16 +197,19 @@ items:
     name: "Electrical panel"
     category: electrical
     summary: "Only a licensed electrician may install or change it; plan spare spaces for future circuits."
+    use: "Mounted on a basement or utility room wall; the power from the meter comes in, and its breakers send it out to each circuit in the house."
     search: "electrical panel"
   - id: ceiling_light
     name: "Ceiling light fixture"
     category: lighting
     summary: "Check the fixture's weight against the electrical box, and choose the colour temperature of the light."
+    use: "Mounts on an electrical box in the ceiling and lights the room."
     search: "ceiling light fixture"
   - id: smoke_co_alarm
     name: "Smoke and CO alarm"
     category: electrical
     summary: "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide."
+    use: "Mounts on the ceiling or high on the wall on every floor and near bedrooms; it sounds when it senses smoke or carbon monoxide."
     search: "smoke carbon monoxide alarm"
   - id: bathroom_exhaust_fan
     name: "Bathroom exhaust fan"
@@ -253,12 +273,14 @@ items:
     name: "Exterior entrance light"
     category: lighting
     summary: "Every entrance needs an outdoor light controlled by a wall switch inside; choose a fixture rated for wet locations."
+    use: "Mounts on the outside wall beside the entry door and lights the steps and the door at night."
     search: "exterior wall light"
   - id: baseboard
     name: "Baseboard"
     category: trim
     measure: length
     summary: "Buy a little more than the measured length to allow for the corner cuts."
+    use: "The trim along the bottom of the walls; it covers the gap at the floor and protects the wall from bumps."
     search: "baseboard moulding"
   - id: backsplash_tile
     name: "Backsplash tile"
@@ -285,11 +307,13 @@ items:
     category: trim
     measure: length
     summary: "It covers the gap a floating floor leaves along the walls; nail it to the baseboard, not to the floor."
+    use: "A small rounded strip nailed along the bottom of the baseboard to hide the gap left at the edge of the floor."
     search: "quarter round moulding"
   - id: floor_transition
     name: "Floor transition strip"
     category: trim
     summary: "Pick the profile by the two floors it joins: flush, reducer or end cap."
+    use: "Sits in a doorway where two floors meet; it covers the joint and smooths any height difference."
     search: "floor transition strip"
   - id: floor_underlayment
     name: "Floor underlayment"
@@ -465,12 +489,14 @@ items:
     name: "Electrical box"
     category: electrical
     summary: "Size the box for the number of wires and devices it holds; use a box rated for the fixture's weight under a ceiling light."
+    use: "Fixed to a stud or joist; the wires end inside it, and a receptacle, switch or light fixture mounts on it."
     search: "electrical box"
   - id: nmd90_cable
     name: "NMD90 cable 14/2"
     category: electrical
     measure: length
     summary: "14/2 copper NMD90 suits 15 A lighting and receptacle circuits; heavier loads need 12/2 on a 20 A breaker."
+    use: "Runs inside walls and ceilings from the panel to lights and receptacles on 15 A circuits."
     search: "NMD90 14/2"
     slot: nmd90-cable
   - id: nmd90_cable_14_3
@@ -478,18 +504,21 @@ items:
     category: electrical
     measure: length
     summary: "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit."
+    use: "Runs between three-way switches, or between smoke alarms so they all sound together."
     search: "NMD90 14/3"
   - id: nmd90_cable_12_2
     name: "NMD90 cable 12/2"
     category: electrical
     measure: length
     summary: "For 20 A circuits such as kitchen counter receptacles and the laundry; it takes a 20 A breaker."
+    use: "Runs from the panel to kitchen counter receptacles, the laundry and other 20 A circuits."
     search: "NMD90 12/2"
   - id: nmd90_cable_10_2
     name: "NMD90 cable 10/2"
     category: electrical
     measure: length
     summary: "For 30 A loads such as a water heater, on a two-pole 30 A breaker; check the appliance's nameplate."
+    use: "Runs from the panel to a single big appliance, such as the water heater."
     search: "NMD90 10/2"
   - id: rigid_foam_board
     name: "Rigid foam insulation board"
@@ -674,11 +703,13 @@ items:
     name: "Deck screws"
     category: hardware
     summary: "Coated or stainless, rated for the treated wood or the composite boards you use."
+    use: "Holds the deck boards down to the joists, and the deck framing together."
     search: "deck screws"
   - id: joist_hanger
     name: "Joist hanger"
     category: hardware
     summary: "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute."
+    use: "A metal bracket nailed to a beam or ledger that holds the end of a joist."
     search: "joist hanger"
   - id: guard_railing
     name: "Guard and railing kit"
@@ -934,21 +965,25 @@ items:
     name: "Framing nails"
     category: hardware
     summary: "Galvanized nails for treated or outdoor wood; plain nails rust there."
+    use: "Driven by hand or nail gun to join studs, plates, joists and rafters into the frame of the house."
     search: "framing nails"
   - id: structural_screw
     name: "Structural screws"
     category: hardware
     summary: "Use them only where the maker's table gives a value; they do not replace every nail or bolt."
+    use: "Long screws that join heavy framing, such as a ledger to the house or plies of a beam, where the maker's table allows them."
     search: "structural wood screw"
   - id: framing_connector
     name: "Framing connector"
     category: hardware
     summary: "On treated wood take the maker's corrosion-rated version and its own nails."
+    use: "Metal plates and ties that hold framing joints together, such as a rafter to its wall or a post to its beam."
     search: "rafter tie framing connector"
   - id: concrete_anchor
     name: "Concrete anchors"
     category: hardware
     summary: "Drill the hole size printed on the box and keep the distance from the edge it asks for."
+    use: "Set in holes drilled in concrete to fasten wood, brackets or posts to the foundation or slab."
     search: "concrete anchor screw"
   - id: fibreglass_batt
     name: "Fibreglass batt insulation"
@@ -969,6 +1004,7 @@ items:
     name: "Airtight electrical box"
     category: electrical
     summary: "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box."
+    use: "Takes the place of a regular electrical box on outside walls and top-floor ceilings; its flange seals to the vapour barrier."
     search: "vapour barrier electrical box"
   - id: pipe_insulation
     name: "Pipe insulation"
@@ -1036,6 +1072,7 @@ items:
     name: "Skylight"
     category: window
     summary: "Use the maker's flashing kit for your roofing type."
+    use: "Fits in an opening in the roof and brings daylight into the room or hallway below."
     search: "skylight"
   - id: engineered_wood_siding
     name: "Engineered wood siding"
@@ -1194,6 +1231,7 @@ items:
     name: "Grab bar"
     category: hardware
     summary: "Screw it into blocking or studs, never only into drywall anchors."
+    use: "Mounts on the wall by the toilet, tub or shower so you can hold on and keep your balance."
     search: "bathroom grab bar"
   - id: air_admittance_valve
     name: "Air admittance valve"
@@ -1211,52 +1249,62 @@ items:
     name: "Circuit breaker"
     category: electrical
     summary: "Only the breaker types listed on the panel's label fit it; work in the panel is for an electrician."
+    use: "Snaps into the electrical panel; each one feeds one circuit and trips to cut the power if the wire is overloaded."
     search: "circuit breaker"
   - id: afci_breaker
     name: "Arc-fault breaker (AFCI)"
     category: electrical
     summary: "Protects bedroom and living area circuits from arcing in damaged wire."
+    use: "Snaps into the panel in place of a regular breaker for bedroom and living area circuits; it trips when it senses sparking in a wire."
     search: "arc fault breaker AFCI"
   - id: dimmer_switch
     name: "Dimmer switch"
     category: electrical
     summary: "Check it is rated for LED and that the bulbs are marked dimmable."
+    use: "Takes the place of a regular switch and lets you turn the light up or down."
     search: "LED dimmer switch"
   - id: recessed_light
     name: "LED recessed light"
     category: lighting
     summary: "Under an insulated ceiling use an IC-rated, airtight model."
+    use: "Fits in a round hole in the ceiling, so the light sits flush and lights the room from above."
     search: "LED recessed light IC rated"
   - id: under_cabinet_light
     name: "Under-cabinet light"
     category: lighting
     summary: "Plan where its wire or plug comes out before the backsplash goes up."
+    use: "Mounts under the kitchen wall cabinets and lights the counter where you work."
     search: "under cabinet LED light"
   - id: ev_charger
     name: "Level 2 EV charger"
     category: electrical
     summary: "Needs its own circuit installed by an electrician; check the grant before buying."
+    use: "Mounts on the garage or outside wall near where you park and charges an electric car."
     search: "level 2 EV charger"
   - id: weatherproof_box
     name: "Weatherproof box and in-use cover"
     category: electrical
     summary: "An in-use cover stays closed while something is plugged in outside."
+    use: "Mounts on the outside wall and holds an outdoor receptacle, keeping rain and snow out."
     search: "weatherproof outlet box in use cover"
   - id: wire_connector
     name: "Wire connectors"
     category: electrical
     summary: "Pick the size from the package chart by the number and gauge of wires."
+    use: "Twists onto the ends of wires inside an electrical box to join them safely."
     search: "wire connectors"
   - id: pvc_conduit
     name: "PVC electrical conduit"
     category: electrical
     measure: length
     summary: "For wire outdoors or underground; use the fittings and cement made for conduit."
+    use: "A rigid tube that protects wires run outside, along a wall or in the ground."
     search: "PVC electrical conduit"
   - id: surge_protector
     name: "Whole-house surge protector"
     category: electrical
     summary: "Mounts at the panel, so an electrician installs it."
+    use: "Mounts at the electrical panel and protects everything in the house from voltage spikes, such as from lightning."
     search: "whole house surge protector"
   - id: cold_climate_heat_pump
     name: "Cold-climate heat pump"
@@ -1280,6 +1328,7 @@ items:
     name: "Outdoor disconnect switch for a heat pump"
     category: electrical
     summary: "Mounted within sight of the outdoor unit so it can be shut off for service; its rating follows the unit's nameplate."
+    use: "Mounts on the outside wall beside the heat pump's outdoor unit; pulling it cuts the unit's power for service."
     search: "AC disconnect switch outdoor"
   - id: line_set_cover
     name: "Line set cover kit"
@@ -1354,21 +1403,25 @@ items:
     name: "Sliding patio door"
     category: door
     summary: "Measure the rough opening and order the same flashing details as a window."
+    use: "Fits in a wide opening in an outside wall and slides open to a deck, patio or yard."
     search: "sliding patio door"
   - id: storm_door
     name: "Storm door"
     category: door
     summary: "Check the hinge side and that the frame is square before ordering."
+    use: "Hangs on the outside of the entry door frame; it adds a layer against wind and cold, and with a screen lets air in."
     search: "storm door"
   - id: garage_door
     name: "Garage door"
     category: door
     summary: "The springs hold great force: leave spring work to a technician."
+    use: "Fills the big opening in the garage wall and rolls up on tracks, lifted by springs and an opener."
     search: "garage door"
   - id: basement_window
     name: "Basement window"
     category: window
     summary: "A bedroom window must stay big enough to escape; check before choosing a smaller one."
+    use: "Fits in an opening in the foundation wall and brings light and fresh air into the basement."
     search: "basement window"
   - id: window_well
     name: "Window well"
@@ -1379,49 +1432,58 @@ items:
     name: "Deadbolt"
     category: hardware
     summary: "Check the door's thickness and backset; long screws in the strike plate reach the stud."
+    use: "Fits in the entry door above the handle; its bolt goes deep into the frame to lock the door."
     search: "deadbolt lock"
   - id: door_hinge
     name: "Door hinges"
     category: hardware
     summary: "Match the size and corner shape of the old hinge, round or square."
+    use: "Joins the door to its frame so it swings open and shut."
     search: "door hinges"
   - id: closet_door
     name: "Closet door"
     category: door
     summary: "Bifold or sliding: measure the finished opening, not the old door."
+    use: "Closes the opening of a closet, folding or sliding so it takes little room."
     search: "bifold closet door"
   - id: crown_moulding
     name: "Crown moulding"
     category: trim
     measure: length
     summary: "Inside corners are coped, not mitred, for a joint that stays closed."
+    use: "Trim nailed where the walls meet the ceiling; it hides the joint and finishes the room."
     search: "crown moulding"
   - id: window_casing
     name: "Window casing"
     category: trim
     measure: length
     summary: "Match the profile of the door casing for a room that looks finished."
+    use: "The trim nailed around a window inside the room; it covers the gap between the window frame and the wall."
     search: "window casing"
   - id: stair_tread
     name: "Stair tread"
     category: stairs
     summary: "Every step must be the same height: measure all of them before ordering."
+    use: "The flat board of each step that you walk on; it rests on the stringers."
     search: "stair tread"
   - id: stair_stringer
     name: "Stair stringer"
     category: stairs
     summary: "Cut from the measured total rise so every step comes out equal."
+    use: "The notched boards on each side and in the middle of a stair; they hold the treads and risers."
     search: "stair stringer"
   - id: handrail
     name: "Handrail"
     category: stairs
     measure: length
     summary: "Fix its brackets into studs or blocking, at a height you can grip along the whole stair."
+    use: "Runs along the stair wall or the open side so you have something to hold going up and down."
     search: "stair handrail"
   - id: baluster
     name: "Balusters"
     category: stairs
     summary: "Space them so a small child's head cannot pass between them."
+    use: "The upright spindles under the handrail on the open side of a stair or deck; they keep people from falling through."
     search: "stair baluster spindle"
   - id: composite_decking
     name: "Composite deck boards"
@@ -1439,6 +1501,7 @@ items:
     name: "Post base"
     category: hardware
     summary: "Holds the post off the concrete so its end does not rot."
+    use: "A metal bracket anchored to the concrete footing or slab that holds the bottom of a wood post."
     search: "deck post base"
   - id: fence_panel
     name: "Fence panels and posts"
@@ -1481,26 +1544,31 @@ items:
     name: "Respirator"
     category: safety
     summary: "P100 filters for dust and insulation; add organic-vapour cartridges for solvents and spray foam."
+    use: "Worn over your nose and mouth while sanding, cutting insulation or spraying, to keep dust and fumes out of your lungs."
     search: "half mask respirator P100"
   - id: safety_glasses
     name: "Safety glasses"
     category: safety
     summary: "Wear them for every cut, drill and overhead job."
+    use: "Worn while cutting, drilling or working overhead to keep chips and dust out of your eyes."
     search: "safety glasses"
   - id: lead_test_kit
     name: "Lead paint test kit"
     category: safety
     summary: "Paint in houses built before 1990 may hold lead; test before sanding or scraping."
+    use: "Rubbed on old paint before you sand or scrape it; it changes colour if the paint holds lead."
     search: "lead paint test kit"
   - id: radon_test_kit
     name: "Radon test kit"
     category: safety
     summary: "A long test of at least three months, over the cold season, gives the useful reading."
+    use: "Left in the lowest lived-in room of the house for months, then sent to a lab to measure the radon gas."
     search: "radon test kit"
   - id: fire_extinguisher
     name: "Fire extinguisher"
     category: safety
     summary: "An ABC extinguisher near the kitchen exit, not over the stove."
+    use: "Hangs on the wall near the kitchen exit, ready to put out a small fire."
     search: "ABC fire extinguisher"
   - id: tile_edge_trim
     name: "Tile edge trim"
@@ -1527,63 +1595,75 @@ items:
     name: "Tall pantry cabinet"
     category: cabinetry
     summary: "Check the ceiling height and the swing of its doors before you order."
+    use: "Stands floor to near ceiling at the end of a kitchen run and stores food and supplies."
     search: "pantry cabinet"
   - id: cabinet_filler
     name: "Cabinet filler strip"
     category: cabinetry
     summary: "Fills the gap between a cabinet and a wall that isn't straight; cut it to fit on site."
+    use: "Screws between the end cabinet and the wall to close the gap and let doors and drawers open clear of the wall."
     search: "cabinet filler strip"
   - id: cabinet_hinge
     name: "Cabinet hinge"
     category: hardware
     summary: "Match the hinge to the door's overlay and the cabinet's frame, and buy a soft-close one if you want quiet doors."
+    use: "Joins a cabinet door to the cabinet box so it opens and closes."
     search: "cabinet hinge soft close"
   - id: vanity_light
     name: "Vanity light"
     category: lighting
     summary: "Light from both sides or above the mirror; in a bathroom choose one rated for damp locations."
+    use: "Mounts on the wall above or beside the bathroom mirror and lights your face."
     search: "bathroom vanity light"
   - id: pendant_light
     name: "Pendant light"
     category: lighting
     summary: "Over an island or a table, hang it low enough to light the surface but high enough to see past."
+    use: "Hangs from a ceiling box over a kitchen island or dining table and lights it."
     search: "pendant light"
   - id: closet_light
     name: "Closet light"
     category: lighting
     summary: "Choose a fully enclosed fixture, kept clear of the shelves and whatever is stored on them."
+    use: "Mounts on the ceiling or above the door inside a closet so you can see what is stored."
     search: "closet light enclosed LED"
   - id: window_screen
     name: "Window screen"
     category: window
     summary: "Measure the frame's opening, not the glass, and match the screen's frame to the window's make."
+    use: "Fits in the window frame on the outside of the opening sash; it lets air in and keeps insects out."
     search: "window screen"
   - id: storm_window
     name: "Storm window"
     category: window
     summary: "An interior or exterior storm window over an old single-pane window cuts drafts without replacing it."
+    use: "Fits inside or outside an old window and adds a second layer of glass against drafts and cold."
     search: "storm window"
   - id: door_stop_moulding
     name: "Door stop moulding"
     category: trim
     measure: length
     summary: "The strip the door closes against; set it so the closed door sits evenly along the jamb."
+    use: "A thin strip nailed along the inside of the door jamb; the door rests against it when closed."
     search: "door stop moulding"
   - id: wainscoting_panel
     name: "Wainscoting panel"
     category: trim
     measure: length
     summary: "Find the studs first, and let the panels acclimatize in the room before you put them up."
+    use: "Covers the lower part of a wall, often in a dining room, hallway or bathroom, to protect it and dress it up."
     search: "wainscoting panel"
   - id: stair_riser
     name: "Stair riser"
     category: stairs
     summary: "Every riser on a stair must be the same height: measure each step before cutting."
+    use: "The upright board at the front of each step, between one tread and the next."
     search: "stair riser"
   - id: newel_post
     name: "Newel post"
     category: stairs
     summary: "It anchors the handrail at the bottom and the turns, so it must be bolted solidly to the framing."
+    use: "The heavy post at the bottom of a stair and at its turns; the handrail starts and ends on it."
     search: "newel post"
   - id: pressure_reducing_valve
     name: "Pressure reducing valve"
@@ -1601,6 +1681,7 @@ items:
     name: "Cable staple"
     category: electrical
     summary: "Use staples sized for the cable, driven so they hold it without crushing its jacket."
+    use: "Hammered into studs and joists to hold electrical cable in place along its run."
     search: "NMD90 cable staple"
   - id: joist_tape
     name: "Deck joist tape"
