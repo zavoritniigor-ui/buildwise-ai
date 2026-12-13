@@ -23,8 +23,8 @@ describe("the frame of a new house", () => {
     const xs = trussPositions();
     expect(xs.length).toBeGreaterThan(10);
     for (let i = 1; i < xs.length; i++)
-      expect(close(xs[i]! - xs[i - 1]!, TRUSS_SPACING)).toBe(true);
-    expect(xs[xs.length - 1]!).toBeLessThan(FOOTPRINT.x + FOOTPRINT.width);
+      expect(close((xs[i] ?? 0) - (xs[i - 1] ?? 0), TRUSS_SPACING)).toBe(true);
+    expect(xs.at(-1) ?? Infinity).toBeLessThan(FOOTPRINT.x + FOOTPRINT.width);
     const trusses = NEW_HOUSE_FRAME.filter((m) => m.part === "trusses");
     expect(trusses.length).toBe(xs.length * 9);
   });
@@ -40,8 +40,8 @@ describe("the frame of a new house", () => {
       const peak = top.a[2] === top.b[2] ? undefined : close(top.a[2], ridge) ? top.a : top.b;
       expect(peak).toBeDefined();
       // the chord's centre is half a 2x4 below the deck, so it stays under the roof
-      expect(peak![1]).toBeLessThan(deckY(ridge));
-      expect(peak![1]).toBeGreaterThan(deckY(ridge) - 0.089);
+      expect(peak?.[1]).toBeLessThan(deckY(ridge));
+      expect(peak?.[1]).toBeGreaterThan(deckY(ridge) - 0.089);
     }
     expect(pieces.filter((p) => p.kind === "web")).toHaveLength(4);
     expect(pieces.filter((p) => p.kind === "heel")).toHaveLength(2);
@@ -68,17 +68,19 @@ describe("the frame of a new house", () => {
   });
 
   test("a box is placed along its member at the member's size", () => {
-    const joist = MEMBERS.find((m) => m.kind === "joist")!;
+    const joist = MEMBERS.find((m) => m.kind === "joist");
+    if (!joist) throw new Error("no joist");
     const m = memberMatrix(joist);
-    expect(close(m[14]!, (joist.a[2] + joist.b[2]) / 2)).toBe(true);
-    const column = (i: number) => Math.hypot(m[i]!, m[i + 1]!, m[i + 2]!);
+    expect(close(m[14] ?? NaN, (joist.a[2] + joist.b[2]) / 2)).toBe(true);
+    const column = (i: number) => Math.hypot(m[i] ?? 0, m[i + 1] ?? 0, m[i + 2] ?? 0);
     const length = Math.abs(joist.b[2] - joist.a[2]);
     expect([column(0), column(4), column(8)].map((v) => Math.round(v * 1000))).toEqual([
       Math.round(joist.size[0] * 1000),
       Math.round(joist.size[1] * 1000),
       Math.round(length * 1000),
     ]);
-    const stud = MEMBERS.find((s) => s.kind === "stud")!;
+    const stud = MEMBERS.find((s) => s.kind === "stud");
+    if (!stud) throw new Error("no stud");
     expect(memberSize(stud)[2]).toBeGreaterThan(200);
   });
 
@@ -86,8 +88,8 @@ describe("the frame of a new house", () => {
     for (const line of FRAME_LEGEND) {
       const part = existingSection("new", line.kind)?.framing.find((f) => f.part === line.name);
       expect(part, line.name).toBeDefined();
-      expect(part!.source?.document).toBe("nbc-2020");
-      expect(part!.clause).toBeTruthy();
+      expect(part?.source?.document).toBe("nbc-2020");
+      expect(part?.clause).toBeTruthy();
     }
   });
 });
