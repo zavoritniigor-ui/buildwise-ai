@@ -1,5 +1,5 @@
 {
-  "_comment": "The services of the example house other than plumbing: each electrical circuit from the panel to its devices (placements of fixtures.json, by index), the HRV's ducts and the heat pump's line set, as polylines of [x, y, z] points in metres (plan x east, z south, y up from the ground floor's finished floor). Ground floor circuits leave the top of the panel and run in the attic; basement and outside circuits leave its bottom and run in the floor framing above the basement. Breaker sizes and cable gauges are those of a typical installation, for the materials list; an electrician sizes them for the actual loads. Built in 3D by tools/house-model/build_house.py and counted by apps/web/src/services.ts.",
+  "_comment": "The services of the example house other than plumbing: each electrical circuit from the panel to its devices (placements of fixtures.json, by index), the central heating's ducts (an electric furnace with a heat pump coil in the basement: supply and return plenums, rectangular trunks under the joists, round branches up to floor registers, returns on each floor), the HRV joined to the return trunk, the outdoor heat pump's line set to the coil, the coil's condensate line and pump, and the thermostat's cable, as polylines of [x, y, z] points in metres (plan x east, z south, y up from the ground floor's finished floor). Ground floor circuits leave the top of the panel and run in the attic; basement and outside circuits leave its bottom and run in the floor framing above the basement. Breaker sizes and cable gauges are those of a typical installation, for the materials list; an electrician sizes them for the actual loads. Built in 3D by tools/house-model/build_house.py and counted by apps/web/src/services.ts.",
   "systems": {
     "power": {
       "color": "#f0c24b",
@@ -24,6 +24,14 @@
     "refrigerant": {
       "color": "#b87333",
       "radius": 0.025
+    },
+    "control": {
+      "color": "#7a9a3a",
+      "radius": 0.004
+    },
+    "condensate": {
+      "color": "#5aa9b5",
+      "radius": 0.008
     }
   },
   "runs": [
@@ -74,7 +82,7 @@
         "amps": 15,
         "poles": 1
       },
-      "devices": [40, 30, 28, 29, 31],
+      "devices": [33, 25, 23, 24, 26],
       "points": [
         [5.99, 1.6, 5.3],
         [5.99, 2.66, 5.3],
@@ -108,7 +116,7 @@
         "amps": 15,
         "poles": 1
       },
-      "devices": [38, 41, 39, 43, 13, 17, 32, 35, 24, 27, 45, 50, 46, 49],
+      "devices": [31, 34, 32, 36, 13, 14, 27, 28, 21, 22, 38, 43, 39, 42],
       "points": [
         [5.99, 1.6, 5.3],
         [5.99, 2.66, 5.3],
@@ -179,7 +187,7 @@
         "amps": 20,
         "poles": 1
       },
-      "devices": [18, 19],
+      "devices": [15, 16],
       "points": [
         [5.99, 1.6, 5.3],
         [5.99, 2.66, 5.3],
@@ -201,7 +209,7 @@
         "amps": 20,
         "poles": 1
       },
-      "devices": [20, 21],
+      "devices": [17, 18],
       "points": [
         [5.99, 1.6, 5.3],
         [5.99, 2.66, 5.3],
@@ -223,7 +231,7 @@
         "amps": 15,
         "poles": 1
       },
-      "devices": [22, 23],
+      "devices": [19, 20],
       "points": [
         [5.99, 1.6, 5.3],
         [5.99, 2.66, 5.3],
@@ -246,7 +254,7 @@
         "amps": 15,
         "poles": 1
       },
-      "devices": [44],
+      "devices": [37],
       "points": [
         [5.99, 1.6, 5.3],
         [5.99, 2.66, 5.3],
@@ -265,7 +273,7 @@
         "amps": 15,
         "poles": 1
       },
-      "devices": [42, 36],
+      "devices": [35, 29],
       "points": [
         [5.99, 1.6, 5.3],
         [5.99, 2.66, 5.3],
@@ -289,7 +297,7 @@
         "amps": 15,
         "poles": 1
       },
-      "devices": [73, 60],
+      "devices": [63, 50],
       "points": [
         [5.99, 1.0, 5.3],
         [5.99, -0.03, 5.3],
@@ -303,78 +311,6 @@
       "note": "interconnected with the ground floor alarms"
     },
     {
-      "id": "living_heat",
-      "room": "living",
-      "system": "power",
-      "item": "nmd90_cable_12_2",
-      "breaker": {
-        "item": "circuit_breaker",
-        "amps": 20,
-        "poles": 2
-      },
-      "devices": [14, 16, 15],
-      "points": [
-        [5.99, 1.6, 5.3],
-        [5.99, 2.66, 5.3],
-        [5.49, 2.66, 5.3],
-        [5.49, 2.66, 1.2],
-        [5.49, 1.51, 1.2],
-        [5.49, 2.66, 1.2],
-        [4.5, 2.66, 1.2],
-        [4.5, 2.66, 0.01],
-        [4.5, 0.145, 0.01],
-        [4.5, 2.66, 0.01],
-        [0.01, 2.66, 0.01],
-        [0.01, 2.66, 2.25],
-        [0.01, 0.145, 2.25]
-      ]
-    },
-    {
-      "id": "kitchen_heat",
-      "room": "kitchen",
-      "system": "power",
-      "item": "nmd90_cable",
-      "breaker": {
-        "item": "circuit_breaker",
-        "amps": 15,
-        "poles": 2
-      },
-      "devices": [25, 26],
-      "points": [
-        [5.99, 1.6, 5.3],
-        [5.99, 2.66, 5.3],
-        [8.3, 2.66, 5.3],
-        [8.3, 2.66, 4.49],
-        [8.3, 1.51, 4.49],
-        [8.3, 2.66, 4.49],
-        [7.25, 2.66, 4.49],
-        [7.25, 0.145, 4.49]
-      ]
-    },
-    {
-      "id": "bedroom_heat",
-      "room": "bedroom",
-      "system": "power",
-      "item": "nmd90_cable",
-      "breaker": {
-        "item": "circuit_breaker",
-        "amps": 15,
-        "poles": 2
-      },
-      "devices": [33, 34],
-      "points": [
-        [5.99, 1.6, 5.3],
-        [5.99, 2.66, 5.3],
-        [3.5, 2.66, 5.3],
-        [3.5, 2.66, 4.51],
-        [3.5, 1.51, 4.51],
-        [3.5, 2.66, 4.51],
-        [2.2, 2.66, 4.51],
-        [2.2, 2.66, 6.99],
-        [2.2, 0.145, 6.99]
-      ]
-    },
-    {
       "id": "bathroom_heat",
       "room": "bathroom",
       "system": "power",
@@ -384,7 +320,7 @@
         "amps": 15,
         "poles": 2
       },
-      "devices": [47, 48],
+      "devices": [40, 41],
       "points": [
         [5.99, 1.6, 5.3],
         [5.99, 2.66, 5.3],
@@ -398,32 +334,6 @@
       ]
     },
     {
-      "id": "family_heat",
-      "room": "family",
-      "system": "power",
-      "item": "nmd90_cable",
-      "breaker": {
-        "item": "circuit_breaker",
-        "amps": 15,
-        "poles": 2
-      },
-      "devices": [56, 57, 58],
-      "points": [
-        [5.99, 1.0, 5.3],
-        [5.99, -0.03, 5.3],
-        [0.01, -0.03, 5.3],
-        [0.01, -0.03, 2.6],
-        [0.01, -0.94, 2.6],
-        [0.01, -0.03, 2.6],
-        [0.01, -0.03, 1.4],
-        [0.01, -2.305, 1.4],
-        [0.01, -0.03, 1.4],
-        [1.2, -0.03, 1.4],
-        [1.2, -0.03, 6.99],
-        [1.2, -2.305, 6.99]
-      ]
-    },
-    {
       "id": "basement_general",
       "room": "family",
       "system": "power",
@@ -433,7 +343,7 @@
         "amps": 15,
         "poles": 1
       },
-      "devices": [55, 59, 52, 53, 54, 71, 72, 65],
+      "devices": [48, 49, 45, 46, 47, 61, 62, 55],
       "points": [
         [5.99, 1.0, 5.3],
         [5.99, -0.03, 5.3],
@@ -480,7 +390,7 @@
         "amps": 20,
         "poles": 1
       },
-      "devices": [64],
+      "devices": [54],
       "points": [
         [5.99, 1.0, 5.3],
         [5.99, -0.03, 5.3],
@@ -499,7 +409,7 @@
         "amps": 30,
         "poles": 2
       },
-      "devices": [61],
+      "devices": [51],
       "points": [
         [5.99, 1.0, 5.3],
         [5.99, -0.03, 5.3],
@@ -507,6 +417,28 @@
         [8.55, -0.03, 0.5],
         [8.55, -1.0, 0.5]
       ]
+    },
+    {
+      "id": "furnace",
+      "room": "utility",
+      "system": "power",
+      "item": "nmd90_cable_6_2",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 60,
+        "poles": 2
+      },
+      "devices": [80],
+      "points": [
+        [5.99, 1.0, 5.3],
+        [5.99, -0.03, 5.3],
+        [6.1, -0.03, 5.3],
+        [6.1, -0.03, 2.1],
+        [6.1, -1.25, 2.1],
+        [6.45, -1.25, 2.1],
+        [6.45, -1.25, 2.5]
+      ],
+      "note": "a furnace of about 10 kW; a bigger one takes a bigger breaker and wire, or a second circuit, from its nameplate"
     },
     {
       "id": "heat_pump",
@@ -518,7 +450,7 @@
         "amps": 20,
         "poles": 2
       },
-      "devices": [82],
+      "devices": [72],
       "points": [
         [5.99, 1.0, 5.3],
         [5.99, -0.03, 5.3],
@@ -557,22 +489,12 @@
       "system": "supply",
       "item": "sheet_metal_duct",
       "points": [
-        [7.0, -0.15, 1.6],
-        [7.0, -0.12, 1.6],
-        [7.0, -0.12, 1.2],
-        [3.0, -0.12, 1.2],
-        [3.0, 0.0, 1.2]
-      ]
-    },
-    {
-      "id": "hrv_supply_bedroom",
-      "room": "utility",
-      "system": "supply",
-      "item": "sheet_metal_duct",
-      "points": [
-        [3.5, -0.12, 1.2],
-        [3.5, -0.12, 6.3],
-        [3.5, 0.0, 6.3]
+        [7.0, -0.5, 1.5],
+        [6.85, -0.5, 1.5],
+        [6.85, -0.7, 1.5],
+        [3.4, -0.7, 1.5],
+        [3.4, -0.7, 3.4],
+        [3.4, -0.515, 3.4]
       ]
     },
     {
@@ -581,25 +503,259 @@
       "system": "return",
       "item": "sheet_metal_duct",
       "points": [
-        [7.2, -0.15, 1.6],
-        [7.2, -0.12, 1.6],
-        [7.2, -0.12, 2.8],
-        [5.0, -0.12, 2.8],
-        [5.0, -0.12, 5.6],
-        [5.0, 0.0, 5.6]
+        [7.0, -0.5, 1.7],
+        [6.9, -0.5, 1.7],
+        [6.9, -0.62, 1.7],
+        [1.6, -0.62, 1.7],
+        [1.6, -0.62, 3.4],
+        [1.6, -0.515, 3.4]
       ]
     },
     {
       "id": "heat_pump_lines",
-      "room": "living",
+      "room": "utility",
       "system": "refrigerant",
       "item": "refrigerant_line_set",
       "points": [
         [7.05, 0.3, -0.37],
-        [7.05, 0.3, -0.12],
-        [2.6, 0.3, -0.12],
-        [2.6, 2.1, -0.12],
-        [2.6, 2.1, 0.06]
+        [7.05, -0.2, -0.37],
+        [7.05, -0.2, 0.1],
+        [7.15, -0.2, 0.1],
+        [7.15, -0.2, 1.95],
+        [7.15, -1.0, 1.95],
+        [7.15, -1.0, 2.5],
+        [6.725, -1.0, 2.5]
+      ]
+    },
+    {
+      "id": "coil_condensate",
+      "room": "utility",
+      "system": "condensate",
+      "item": "condensate_tube",
+      "points": [
+        [6.8, -1.2, 2.55],
+        [6.8, -2.25, 2.55]
+      ],
+      "note": "from the coil's drain pan down to the condensate pump"
+    },
+    {
+      "id": "condensate_pump_discharge",
+      "room": "utility",
+      "system": "condensate",
+      "item": "condensate_tube",
+      "points": [
+        [6.95, -2.25, 2.55],
+        [6.95, -0.8, 2.55],
+        [6.95, -0.8, 0.6],
+        [6.3, -0.8, 0.6],
+        [6.3, -1.45, 0.6]
+      ],
+      "note": "pumped up under the joists and over to the laundry sink"
+    },
+    {
+      "id": "thermostat_wire",
+      "room": "hallway",
+      "system": "control",
+      "item": "thermostat_wire",
+      "points": [
+        [4.01, 1.45, 6.0],
+        [4.01, -0.34, 6.0],
+        [4.01, -0.34, 4.3],
+        [6.2, -0.34, 4.3],
+        [6.2, -0.25, 4.3],
+        [6.2, -0.25, 2.12],
+        [6.2, -1.3, 2.12]
+      ],
+      "note": "low-voltage thermostat cable from the hallway thermostat to the furnace's controls"
+    },
+    {
+      "id": "supply_trunk_utility",
+      "room": "utility",
+      "system": "supply",
+      "item": "trunk_duct",
+      "section": [0.4, 0.2],
+      "points": [
+        [6.175, -0.415, 2.5],
+        [5.5, -0.415, 2.5]
+      ]
+    },
+    {
+      "id": "supply_trunk_family",
+      "room": "family",
+      "system": "supply",
+      "item": "trunk_duct",
+      "section": [0.4, 0.2],
+      "points": [
+        [5.5, -0.415, 2.5],
+        [0.1, -0.415, 2.5]
+      ]
+    },
+    {
+      "id": "return_trunk_family",
+      "room": "family",
+      "system": "return",
+      "item": "trunk_duct",
+      "section": [0.4, 0.2],
+      "points": [
+        [0.55, -0.415, 3.4],
+        [5.5, -0.415, 3.4]
+      ]
+    },
+    {
+      "id": "return_trunk_utility",
+      "room": "utility",
+      "system": "return",
+      "item": "trunk_duct",
+      "section": [0.4, 0.2],
+      "points": [
+        [5.5, -0.415, 3.4],
+        [6.45, -0.415, 3.4],
+        [6.45, -0.415, 2.925]
+      ]
+    },
+    {
+      "id": "supply_living_north",
+      "room": "living",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [4.6, -0.315, 2.5],
+        [4.6, -0.2, 2.5],
+        [4.6, -0.2, 0.3],
+        [4.6, 0.0, 0.3]
+      ]
+    },
+    {
+      "id": "supply_living_west",
+      "room": "living",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [0.2, -0.315, 2.4],
+        [0.2, -0.2, 2.4],
+        [0.2, -0.2, 1.7],
+        [0.2, 0.0, 1.7]
+      ]
+    },
+    {
+      "id": "supply_kitchen_counter",
+      "room": "kitchen",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [6.6, -0.45, 2.2],
+        [6.6, -0.45, 2.0],
+        [7.0, -0.45, 2.0],
+        [7.0, -0.2, 2.0],
+        [7.0, -0.2, 0.66],
+        [7.0, 0.0, 0.66]
+      ]
+    },
+    {
+      "id": "supply_kitchen_east",
+      "room": "kitchen",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [6.725, -0.45, 2.5],
+        [8.6, -0.45, 2.5],
+        [8.6, -0.2, 2.5],
+        [8.6, -0.2, 3.6],
+        [8.6, 0.0, 3.6]
+      ]
+    },
+    {
+      "id": "supply_bedroom",
+      "room": "bedroom",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [2.2, -0.515, 2.5],
+        [2.2, -0.62, 2.5],
+        [2.2, -0.62, 4.75],
+        [2.2, -0.2, 4.75],
+        [2.2, -0.2, 6.7],
+        [2.2, 0.0, 6.7]
+      ]
+    },
+    {
+      "id": "supply_hallway",
+      "room": "hallway",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [5.8, -0.515, 2.5],
+        [5.8, -0.62, 2.5],
+        [5.8, -0.62, 4.75],
+        [5.8, -0.2, 4.75],
+        [5.8, -0.2, 6.7],
+        [5.8, 0.0, 6.7]
+      ]
+    },
+    {
+      "id": "supply_bathroom",
+      "room": "bathroom",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [6.05, -0.515, 2.5],
+        [6.05, -0.62, 2.5],
+        [6.05, -0.62, 4.0],
+        [6.6, -0.62, 4.0],
+        [6.6, -0.62, 4.75],
+        [6.6, -0.2, 4.75],
+        [6.6, -0.2, 6.7],
+        [6.6, 0.0, 6.7]
+      ]
+    },
+    {
+      "id": "supply_family_north",
+      "room": "family",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [2.6, -0.315, 2.5],
+        [2.6, -0.2, 2.5],
+        [2.6, -0.2, 0.4],
+        [2.6, -0.33, 0.4]
+      ]
+    },
+    {
+      "id": "supply_family_west",
+      "room": "family",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [0.2, -0.315, 2.6],
+        [0.2, -0.2, 2.6],
+        [0.2, -0.2, 3.5],
+        [0.2, -0.33, 3.5]
+      ]
+    },
+    {
+      "id": "return_living",
+      "room": "living",
+      "system": "return",
+      "item": "sheet_metal_duct",
+      "radius": 0.1,
+      "points": [
+        [3.0, 0.0, 4.2],
+        [3.0, -0.2, 4.2],
+        [3.0, -0.2, 3.4],
+        [3.0, -0.315, 3.4]
+      ]
+    },
+    {
+      "id": "return_bedroom",
+      "room": "bedroom",
+      "system": "return",
+      "item": "sheet_metal_duct",
+      "radius": 0.1,
+      "points": [
+        [1.0, 0.0, 4.85],
+        [1.0, -0.62, 4.85],
+        [1.0, -0.62, 3.4],
+        [1.0, -0.515, 3.4]
       ]
     }
   ],
@@ -630,24 +786,6 @@
     },
     {
       "room": "living",
-      "item": "supply_register",
-      "count": 1,
-      "note": "HRV fresh air"
-    },
-    {
-      "room": "bedroom",
-      "item": "supply_register",
-      "count": 1,
-      "note": "HRV fresh air"
-    },
-    {
-      "room": "hallway",
-      "item": "return_grille",
-      "count": 1,
-      "note": "HRV return"
-    },
-    {
-      "room": "living",
       "item": "line_set_cover",
       "count": 1,
       "note": "outside, over the line set and drain"
@@ -663,6 +801,72 @@
       "item": "wire_connector",
       "count": 1,
       "note": "one box for the house"
+    },
+    {
+      "room": "family",
+      "item": "duct_takeoff",
+      "count": 9,
+      "note": "branch and HRV take-offs on the trunks, a damper in each supply branch"
+    },
+    {
+      "room": "utility",
+      "item": "duct_takeoff",
+      "count": 4,
+      "note": "branch take-offs on the trunk and the plenum"
+    },
+    {
+      "room": "living",
+      "item": "register_boot",
+      "count": 3,
+      "note": "two supply registers and the return"
+    },
+    {
+      "room": "kitchen",
+      "item": "register_boot",
+      "count": 2,
+      "note": "under the window and at the counter's toe kick"
+    },
+    {
+      "room": "bedroom",
+      "item": "register_boot",
+      "count": 2,
+      "note": "supply under the window and the return"
+    },
+    {
+      "room": "bathroom",
+      "item": "register_boot",
+      "count": 1,
+      "note": "supply"
+    },
+    {
+      "room": "hallway",
+      "item": "register_boot",
+      "count": 1,
+      "note": "supply by the entry"
+    },
+    {
+      "room": "family",
+      "item": "register_boot",
+      "count": 2,
+      "note": "ceiling supplies"
+    },
+    {
+      "room": "family",
+      "item": "duct_hanger",
+      "count": 8,
+      "note": "straps under the trunks, about every 1.5 m"
+    },
+    {
+      "room": "utility",
+      "item": "duct_hanger",
+      "count": 3,
+      "note": "straps under the trunks"
+    },
+    {
+      "room": "utility",
+      "item": "duct_mastic",
+      "count": 1,
+      "note": "trunk, plenum and branch joints"
     }
   ]
 }

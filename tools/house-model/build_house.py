@@ -31,8 +31,10 @@ Each surface a person can click is a separately named mesh:
                                      the duct's outlet on the outside wall
                                      (ventilation.json)
     fixture__<room>__services_<run>__<item>
-                                     electrical circuits, HRV ducts and the
-                                     heat pump's line set (services.json)
+                                     electrical circuits, the furnace's
+                                     trunks and branches, the HRV's ducts,
+                                     the heat pump's line set and the
+                                     thermostat's cable (services.json)
     fixture__<room>__structure_<kind>__<item>
                                      footings, sill, joists, beam and posts,
                                      studs, plates and headers, ceiling
@@ -751,6 +753,35 @@ def tube(points_xyz, radius: float, mat) -> Parts:
     return parts
 
 
+def rect_duct(points_xyz, width: float, height: float, mat) -> Parts:
+    """A rectangular duct, such as a trunk under the joists, through plan
+    points (x, up, z): a box per straight run, width across the run and height
+    up, each stretched by half the width at a bend so the corners close."""
+    parts = Parts()
+    n = len(points_xyz)
+    for i, (a, b) in enumerate(itertools.pairwise(points_xyz)):
+        axis = max(range(3), key=lambda k: abs(b[k] - a[k]))
+        lo, hi = sorted((a[axis], b[axis]))
+        if hi - lo < 1e-6:
+            continue
+        reach = width / 2
+        if i > 0:
+            lo, hi = (lo - reach, hi) if a[axis] < b[axis] else (lo, hi + reach)
+        if i + 2 < n:
+            lo, hi = (lo, hi + reach) if a[axis] < b[axis] else (lo - reach, hi)
+        centre = list(a)
+        centre[axis] = (lo + hi) / 2
+        x, y, z = centre
+        if axis == 0:
+            size = (hi - lo, width, height)
+        elif axis == 2:
+            size = (width, hi - lo, height)
+        else:
+            size = (width, height, hi - lo)
+        parts.add("box", to_blender(x, z, y), size, mat)
+    return parts
+
+
 def room_levels(layout: dict) -> dict[str, str]:
     return {room["id"]: level_of(room) for room in layout["rooms"]}
 
@@ -772,17 +803,22 @@ def build_plumbing(layout: dict, plumbing: dict) -> None:
 
 
 def build_services(layout: dict, services: dict) -> None:
-    """Electrical circuits from the panel, the HRV's ducts and the heat pump's
-    line set (services.json), one object per run, coloured by system and
-    tagged with the cable's, duct's or line set's item."""
+    """Electrical circuits from the panel, the furnace's ducts, the HRV's ducts,
+    the heat pump's line set and the thermostat's cable (services.json), one
+    object per run, coloured by system and tagged with the cable's, duct's or
+    line set's item. A run with a section is a rectangular duct."""
     level = room_levels(layout)
     mats = {
         system: flat_material(f"mat_service_{system}", {"color": spec["color"], "roughness": 0.5})
         for system, spec in services["systems"].items()
     }
     for run in services["runs"]:
-        radius = services["systems"][run["system"]]["radius"]
-        tube(run["points"], radius, mats[run["system"]]).object(
+        radius = run.get("radius", services["systems"][run["system"]]["radius"])
+        if "section" in run:
+            parts = rect_duct(run["points"], *run["section"], mats[run["system"]])
+        else:
+            parts = tube(run["points"], radius, mats[run["system"]])
+        parts.object(
             f"fixture__{run['room']}__services_{run['id']}__{run['item']}",
             extras={"item": run["item"], "room": run["room"], "level": level[run["room"]]},
         )

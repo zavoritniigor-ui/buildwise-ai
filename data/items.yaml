@@ -526,6 +526,13 @@ items:
     summary: "For 30 A loads such as a water heater, on a two-pole 30 A breaker; check the appliance's nameplate."
     use: "Runs from the panel to a single big appliance, such as the water heater."
     search: "NMD90 10/2"
+  - id: nmd90_cable_6_2
+    name: "NMD90 cable 6/2"
+    category: electrical
+    measure: length
+    summary: "For a 60 A load such as an electric furnace, on a two-pole breaker; the furnace's nameplate gives the size it needs."
+    use: "Runs from the panel to a single heavy appliance, such as an electric furnace."
+    search: "NMD90 6/2"
   - id: rigid_foam_board
     name: "Rigid foam insulation board"
     category: insulation
@@ -1470,6 +1477,63 @@ items:
     summary: "Often paired with a heat pump coil; check the breaker size it needs at the panel."
     use: "Stands in the basement or a closet and heats air that its fan pushes through the ducts to every room."
     search: "electric furnace"
+  - id: heat_pump_coil
+    name: "Heat pump indoor coil"
+    category: heating
+    summary: "Matched to the outdoor unit by the maker; it sits on the furnace's outlet and needs a condensate drain."
+    use: "A finned coil in a box on top of the furnace; refrigerant from the outdoor unit warms or cools the air the furnace's fan blows through it."
+    search: "heat pump evaporator coil"
+  - id: condensate_tube
+    name: "Condensate drain tubing"
+    category: heating
+    measure: length
+    summary: "Clear vinyl or PVC tubing; it must drain to a floor drain, a sink or a condensate pump, never into a duct or the ground outside in winter."
+    use: "Carries the water that drips off the heat pump's indoor coil to a pump or a drain."
+    search: "condensate drain tubing"
+  - id: furnace_plenum
+    name: "Furnace plenum"
+    category: ventilation
+    summary: "Made to the furnace's own outlet or inlet size; seal every seam with mastic, and keep registers off the supply plenum in finished rooms."
+    use: "The sheet metal box on the furnace that every supply trunk leaves from, or that brings the return air down to the filter."
+    search: "furnace plenum"
+  - id: trunk_duct
+    name: "Rectangular trunk duct"
+    category: ventilation
+    measure: length
+    summary: "Sized from the airflow each part of the trunk carries; seal the seams with mastic and hang it with straps."
+    use: "The main rectangular duct hung under the floor joists from the furnace; the round branches to each room start from it."
+    search: "rectangular duct"
+  - id: duct_takeoff
+    name: "Round duct take-off with damper"
+    category: ventilation
+    summary: "A supply branch with no balancing register needs its own damper, with a handle that shows its position."
+    use: "The round collar fixed to the trunk where a branch starts; its damper lets the installer balance the air to each room."
+    search: "duct take off damper"
+  - id: register_boot
+    name: "Register boot"
+    category: ventilation
+    summary: "Match its face to the register and its collar to the branch; seal it to the floor opening."
+    use: "The fitting at the end of a branch that turns the round duct into the rectangular opening under a floor or ceiling register."
+    search: "register boot"
+  - id: duct_hanger
+    name: "Duct hanger strap"
+    category: ventilation
+    summary: "Galvanized strap fixed to the joists on both sides of the duct so the trunk cannot sag or rattle."
+    use: "Holds the trunk and branches up under the floor joists in the basement."
+    search: "duct hanger strap"
+  - id: central_thermostat
+    name: "Low-voltage thermostat"
+    category: heating
+    summary: "Choose one made for a furnace with a heat pump, so it uses the heat pump first and the furnace's elements only when needed."
+    use: "Mounts on an inside wall of the main floor and tells the furnace and the heat pump when to heat or cool the whole house."
+    search: "heat pump thermostat"
+  - id: thermostat_wire
+    name: "Thermostat wire"
+    category: heating
+    measure: length
+    summary: "Buy one with a spare conductor or two beyond what the thermostat needs today."
+    use: "The thin low-voltage cable from the thermostat to the furnace's control board."
+    search: "thermostat wire 18/5"
   - id: hrv
     name: "Heat recovery ventilator (HRV)"
     category: ventilation

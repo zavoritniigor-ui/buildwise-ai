@@ -33,11 +33,13 @@ export type PipeSystem =
   | "vent"
   | "pumped"
   | "power"
+  | "control"
   | "fresh"
   | "exhaust"
   | "supply"
   | "return"
-  | "refrigerant";
+  | "refrigerant"
+  | "condensate";
 
 export interface SystemStyle {
   id: MaterialSystem;
@@ -53,13 +55,13 @@ export interface SystemStyle {
 export const MATERIAL_SYSTEMS: readonly SystemStyle[] = [
   { id: "water", color: plumbing.systems.cold.color, pipes: ["cold", "hot"] },
   { id: "drain", color: plumbing.systems.drain.color, pipes: ["drain", "vent", "pumped"] },
-  { id: "power", color: services.systems.power.color, pipes: ["power"] },
+  { id: "power", color: services.systems.power.color, pipes: ["power", "control"] },
   {
     id: "air",
     color: services.systems.exhaust.color,
     pipes: ["fresh", "exhaust", "supply", "return"],
   },
-  { id: "heat", color: services.systems.refrigerant.color, pipes: ["refrigerant"] },
+  { id: "heat", color: services.systems.refrigerant.color, pipes: ["refrigerant", "condensate"] },
   { id: "structure", color: "#9c7a3c", framing: true },
   { id: "envelope", color: "#138d90" },
   { id: "finish", color: "#8e5cc4" },
@@ -110,11 +112,13 @@ const PIPE_TO_SYSTEM: Record<PipeSystem, MaterialSystem> = {
   vent: "drain",
   pumped: "drain",
   power: "power",
+  control: "power",
   fresh: "air",
   exhaust: "air",
   supply: "air",
   return: "air",
   refrigerant: "heat",
+  condensate: "heat",
 };
 
 /** Plumbing parts that belong to the drains, though their category is plumbing. */

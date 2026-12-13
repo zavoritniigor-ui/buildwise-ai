@@ -33,18 +33,18 @@ test("runs bend at right angles only", () => {
 
 test("the kitchen counts its cable, breakers and boxes", () => {
   const a = Object.fromEntries(servicesAmounts(["kitchen"]));
-  // two 20 A counter circuits, a 15 A AFCI one and the heaters' two-pole breaker
-  expect(a.circuit_breaker).toBe(3);
+  // two 20 A counter circuits and a 15 A AFCI one; the furnace heats the kitchen
+  expect(a.circuit_breaker).toBe(2);
   expect(a.afci_breaker).toBe(1);
   expect(a.nmd90_cable_12_2).toBeCloseTo(27.82, 2);
-  // six counter and wall receptacles, the light, its switch and the thermostat
-  expect(a.electrical_box).toBe(9);
+  // six counter and wall receptacles, the light and its switch
+  expect(a.electrical_box).toBe(8);
 });
 
 test("the utility room carries the HRV's ducts and the water heater's circuit", () => {
   const a = Object.fromEntries(servicesAmounts(["utility"]));
   expect(a.nmd90_cable_10_2).toBeCloseTo(9.36, 2);
   expect(a.insulated_flex_duct_6).toBeCloseTo(3.88, 2);
-  expect(a.sheet_metal_duct).toBeCloseTo(16.12, 2);
+  expect(a.sheet_metal_duct).toBeCloseTo(13.21, 2);
   expect(a.exhaust_wall_cap_6).toBe(2);
 });

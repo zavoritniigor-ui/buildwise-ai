@@ -1784,8 +1784,17 @@ areas:
         - heat_pump_indoor_unit
         - line_set_cover
         - electric_furnace
+        - heat_pump_coil
+        - condensate_tube
+        - central_thermostat
+        - thermostat_wire
         - hrv
         - furnace_filter
+        - furnace_plenum
+        - trunk_duct
+        - duct_takeoff
+        - register_boot
+        - duct_hanger
         - supply_register
         - return_grille
         - sheet_metal_duct
