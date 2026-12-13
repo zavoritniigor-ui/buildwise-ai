@@ -57,30 +57,6 @@ def test_new_store_materials_say_where_they_go_and_what_for() -> None:
         assert by_id[item_id].use, item_id
 
 
-def test_every_plumbing_ventilation_and_heating_item_says_where_it_goes() -> None:
-    missing = [
-        item.id
-        for item in load_items(DATA_DIR).items
-        if item.category in {"plumbing", "ventilation", "heating"} and not item.use
-    ]
-    assert missing == []
-
-
-def test_every_fitting_and_finish_item_says_where_it_goes() -> None:
-    categories = {
-        "electrical",
-        "lighting",
-        "hardware",
-        "safety",
-        "door",
-        "window",
-        "stairs",
-        "trim",
-        "cabinetry",
-    }
-    missing = [
-        item.id
-        for item in load_items(DATA_DIR).items
-        if item.category in categories and not item.use
-    ]
+def test_every_item_says_where_it_goes_and_what_for() -> None:
+    missing = [item.id for item in load_items(DATA_DIR).items if not item.use]
     assert missing == []

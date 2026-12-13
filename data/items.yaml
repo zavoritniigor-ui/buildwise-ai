@@ -286,21 +286,25 @@ items:
     name: "Backsplash tile"
     category: tile
     summary: "Buy about a tenth more than the wall's area for cuts, and every box from the same lot so the colour matches."
+    use: "Covers the wall between the kitchen counter and the wall cabinets, so splashes wipe off easily."
     search: "backsplash tile"
   - id: tile_adhesive
     name: "Tile adhesive (thin-set mortar)"
     category: tile
     summary: "Use one the tile's maker names for its size and material; large or heavy tiles need a stronger mortar."
+    use: "Spread with a notched trowel on the floor or wall; the tiles are pressed into it and it holds them in place."
     search: "thinset mortar tile"
   - id: tile_grout
     name: "Tile grout"
     category: tile
     summary: "Check on the bag which joint widths it is made for before you choose the spacers."
+    use: "Pressed into the joints between tiles once the adhesive has set; it fills them and locks the tiles together."
     search: "tile grout"
   - id: tile_spacer
     name: "Tile spacers"
     category: tile
     summary: "Pick them for the joint width the tile's maker recommends."
+    use: "Small plastic crosses set between tiles as you lay them, so every joint is the same width."
     search: "tile spacers"
   - id: quarter_round
     name: "Quarter round moulding"
@@ -319,11 +323,13 @@ items:
     name: "Floor underlayment"
     category: membrane
     summary: "Check that the floor's maker accepts it; some floors come with an underlayment already attached."
+    use: "A thin layer laid on the subfloor under a floating floor; it smooths small bumps and softens footstep noise."
     search: "flooring underlayment"
   - id: self_levelling_compound
     name: "Self-levelling compound"
     category: concrete
     summary: "Prime the subfloor as the bag says, and mix only what you can pour before it starts to set."
+    use: "Poured on an uneven subfloor or slab; it spreads out flat before you lay tile or a floating floor."
     search: "self leveling compound"
   - id: pex_pipe_3_4
     name: "PEX pipe, 3/4 in"
@@ -524,52 +530,62 @@ items:
     name: "Rigid foam insulation board"
     category: insulation
     summary: "Check the R-value printed on the board; indoors, most foam boards must be covered, usually with drywall."
+    use: "Glued or fastened to foundation walls, under slabs or over sheathing to keep heat in."
     search: "rigid foam insulation board"
   - id: mineral_wool_batt
     name: "Mineral wool batt"
     category: insulation
     summary: "Match the batt width to the stud spacing and its thickness to the stud depth, so it fills the cavity without being squeezed."
+    use: "Fits snugly between studs or joists to keep heat in and quiet noise; it also slows fire."
     search: "mineral wool batt insulation"
   - id: spray_foam_kit
     name: "Spray foam kit for rim joists"
     category: insulation
     summary: "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for."
+    use: "Sprayed onto the rim joists around the top of the basement walls, where it seals air leaks and insulates."
     search: "spray foam insulation kit"
   - id: framing_stud
     name: "Framing stud (2x4)"
     category: framing
     summary: "Sight down each stud and keep the straight ones for walls that get drywall."
+    use: "The upright pieces of wood in a wall, nailed between the top and bottom plates; drywall and sheathing fasten to them."
     search: "2x4 stud"
   - id: sill_gasket
     name: "Foam sill gasket"
     category: membrane
     measure: length
     summary: "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint."
+    use: "A foam strip laid on the concrete before the wood sill plate goes down on it."
     search: "sill gasket"
   - id: poly_vapour_barrier
     name: "Polyethylene vapour barrier"
     category: membrane
     summary: "Check whether your insulation needs one: some foam boards already stop vapour, and two barriers can trap moisture between them."
+    use: "Stapled over the studs on the warm side of the insulation, before the drywall; it keeps indoor moisture out of the wall."
     search: "6 mil poly vapour barrier"
   - id: acoustic_sealant
     name: "Acoustic sealant"
     category: membrane
     summary: "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later."
+    use: "Squeezed into the laps of the vapour barrier and around boxes and pipes to seal them airtight."
     search: "acoustic sealant"
   - id: dimpled_membrane
     name: "Dimpled membrane"
     category: membrane
     summary: "Lets the concrete slab dry under a finished basement floor; lay it dimples down and float the subfloor on top."
+    use: "Laid over the basement slab or against the foundation wall; its dimples leave a gap so moisture can dry and drain."
     search: "dimpled membrane basement floor"
   - id: sump_pump
     name: "Sump pump"
     category: drainage
     summary: "Size it for the height it has to lift the water; a battery backup keeps it running in a power cut."
+    use: "Sits in the sump pit in the basement floor and pumps out the water that the weeping tile collects."
     search: "sump pump"
   - id: backwater_valve
     name: "Backwater valve"
     category: drainage
     summary: "Stops sewer water from backing up into the basement; it goes in the building drain, so check your city's rules before installing it."
+    use: "Fitted in the main drain under the basement floor; it closes if sewer water tries to flow back into the house."
     search: "backwater valve"
   - id: dehumidifier
     name: "Dehumidifier"
@@ -581,16 +597,19 @@ items:
     name: "Loose-fill attic insulation"
     category: insulation
     summary: "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value."
+    use: "Blown over the attic floor between and over the joists to keep heat in the rooms below."
     search: "blown in attic insulation"
   - id: rafter_vent
     name: "Rafter vent baffle"
     category: insulation
     summary: "Keeps the insulation off the soffit vents, so air can flow from the eaves to the roof vents."
+    use: "Stapled between the rafters at the eaves, above the attic insulation, to keep an air path open from the soffit."
     search: "rafter vent baffle"
   - id: attic_hatch_weatherstrip
     name: "Attic hatch weatherstripping"
     category: membrane
     summary: "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too."
+    use: "Sticks around the edge of the attic hatch so it closes tight and warm air stays in the house."
     search: "attic hatch weatherstrip"
   - id: roof_vent
     name: "Roof vent"
@@ -602,102 +621,121 @@ items:
     name: "Asphalt shingles"
     category: roofing
     summary: "Each bundle covers the area printed on its wrapper; nail where and as often as the wrapper shows, or the warranty may not hold."
+    use: "Nailed in overlapping rows over the underlayment; they are the top layer of the roof that sheds rain and snow."
     search: "asphalt shingles"
   - id: roofing_underlayment
     name: "Synthetic roofing underlayment"
     category: roofing
     summary: "Covers the roof deck under the shingles; overlap the rows as the lines printed on the roll show."
+    use: "Rolled over the roof sheathing before the shingles; it is a second barrier if water gets under them."
     search: "synthetic roofing underlayment"
   - id: ice_water_membrane
     name: "Ice and water membrane"
     category: roofing
     summary: "Self-adhering membrane for the eaves, valleys and around chimneys, where ice dams push water back under the shingles."
+    use: "Stuck to the roof deck along the eaves, in valleys and around chimneys and skylights, under the shingles."
     search: "ice and water shield"
   - id: drip_edge
     name: "Drip edge"
     category: roofing
     measure: length
     summary: "At the eaves it goes under the underlayment; along the gable ends it goes over it."
+    use: "A metal strip along the roof edges that leads water off the roof into the gutter instead of behind the fascia."
     search: "drip edge"
   - id: step_flashing
     name: "Step flashing"
     category: roofing
     summary: "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below."
+    use: "Small bent metal pieces woven into the shingles where a roof meets a wall or chimney, to keep water out of the joint."
     search: "step flashing"
   - id: roofing_nail
     name: "Roofing nails"
     category: roofing
     summary: "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs."
+    use: "Short wide-headed nails that hold the shingles and underlayment to the roof deck."
     search: "roofing nails"
   - id: housewrap
     name: "Housewrap"
     category: membrane
     summary: "Lap it like shingles, upper over lower, so water runs off; it stops air and water but lets vapour out."
+    use: "Wrapped over the outside sheathing before the siding; it stops wind and rain but lets the wall dry."
     search: "house wrap"
   - id: housewrap_tape
     name: "Housewrap tape"
     category: membrane
     measure: length
     summary: "Use the tape the housewrap's maker sells for its seams; ordinary tape lets go."
+    use: "Seals the seams and cuts in the housewrap so it stays one continuous layer."
     search: "house wrap tape"
   - id: exterior_insulation_board
     name: "Exterior insulation board"
     category: insulation
     summary: "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring."
+    use: "Fastened over the wall sheathing outside, under the siding, to wrap the house in insulation."
     search: "exterior insulation board"
   - id: furring_strip
     name: "Furring strip"
     category: framing
     measure: length
     summary: "Leaves an air gap behind the cladding, so water that gets behind it can drain and the wall can dry."
+    use: "Thin wood strips nailed over the housewrap; the siding fastens to them, leaving an air gap behind it."
     search: "furring strip"
   - id: vinyl_siding
     name: "Vinyl siding"
     category: cladding
     summary: "Nail it loosely in the middle of the slots, so it can move as the temperature changes."
+    use: "Panels hung in rows on the outside walls; they are the outer skin that sheds rain."
     search: "vinyl siding"
   - id: fibre_cement_siding
     name: "Fibre cement siding"
     category: cladding
     summary: "Cutting it makes silica dust: cut outdoors with a blade made for it and wear a dust mask."
+    use: "Heavy boards nailed in rows on the outside walls; a durable outer skin that does not burn or rot."
     search: "fiber cement siding"
   - id: head_flashing
     name: "Window head flashing"
     category: cladding
     summary: "Sheds water over windows and doors; tuck its top under the housewrap above it."
+    use: "A bent metal strip over the top of a window or door outside; it sends water out over the frame."
     search: "window head flashing"
   - id: window_flashing_tape
     name: "Self-adhered window flashing tape"
     category: membrane
     measure: length
     summary: "Lap it like shingles around the rough opening, sill first, so water runs out and never behind it."
+    use: "Stuck around the rough opening before the window goes in, so water that gets past the window runs back out."
     search: "window flashing tape"
   - id: low_expansion_foam
     name: "Low-expansion window and door foam"
     category: insulation
     summary: "Only the low-expansion kind; ordinary foam can bow the frame and jam the sash."
+    use: "Sprayed into the gap between a window or door frame and the wall framing to seal and insulate it."
     search: "window and door foam"
   - id: shims
     name: "Shims"
     category: framing
     summary: "Composite shims don't rot or swell; set them at the frame's fixing points."
+    use: "Thin wedges slipped between a door or window frame and the framing to set it plumb and level."
     search: "shims"
   - id: exterior_sealant
     name: "Exterior sealant"
     category: cladding
     summary: "Pick one made for outdoor use and for both materials it joins."
+    use: "Seals the joints outside around windows, doors, trims and where siding meets other materials."
     search: "exterior sealant"
   - id: pressure_treated_lumber
     name: "Pressure-treated lumber"
     category: framing
     measure: length
     summary: "Use nails, screws and hangers rated for treated wood; ordinary steel corrodes in it."
+    use: "Wood treated against rot, used for decks, posts, sill plates on concrete and anything near the ground."
     search: "pressure treated lumber"
   - id: deck_board
     name: "Deck board"
     category: decking
     measure: length
     summary: "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use."
+    use: "Laid across the deck joists and screwed down; it is the surface you walk on."
     search: "deck board"
   - id: deck_screw
     name: "Deck screws"
@@ -716,250 +754,298 @@ items:
     category: decking
     measure: length
     summary: "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying."
+    use: "Mounted around the edges of a deck and along its stairs so nobody falls off."
     search: "deck railing kit"
   - id: concrete_form_tube
     name: "Concrete form tube"
     category: concrete
     summary: "Shapes the pier above its footing; the footing must sit below the frost line, so ask your city how deep that is."
+    use: "A cardboard tube set in a hole and filled with concrete to make a round pier for a deck post."
     search: "concrete form tube"
   - id: concrete_mix
     name: "Concrete mix"
     category: concrete
     summary: "Each bag says how much volume it fills; mix only what you can place before it starts to set."
+    use: "Mixed with water and poured into forms, holes or slabs, where it hardens into concrete."
     search: "concrete mix"
   - id: concrete_repair_mortar
     name: "Concrete repair mortar"
     category: concrete
     summary: "For patching chipped steps and slabs: remove the loose concrete and prepare the surface as the bag says."
+    use: "Troweled into chipped steps, spalled slabs and broken edges to rebuild the concrete."
     search: "concrete repair mortar"
   - id: drywall_regular
     name: "Gypsum board, 1/2 in"
     category: drywall
     summary: "Regular board for dry rooms; walls the code asks to be fire-rated take Type X board instead."
+    use: "Screwed to the studs and joists of walls and ceilings in dry rooms; it makes the smooth surface you paint."
     search: "1/2 in drywall sheet"
   - id: drywall_moisture
     name: "Moisture-resistant gypsum board"
     category: drywall
     summary: "For bathrooms and laundry rooms outside the shower; it is not a tile backer inside the shower."
+    use: "Screwed to the walls and ceilings of bathrooms and laundry rooms, away from direct water, where the air gets damp."
     search: "moisture resistant drywall"
   - id: drywall_type_x
     name: "Fire-rated gypsum board, Type X 5/8 in"
     category: drywall
     summary: "For walls and ceilings that must resist fire, such as between an attached garage and the house."
+    use: "Screwed to the walls and ceiling between an attached garage and the house, and other places that must hold back fire."
     search: "type x drywall 5/8"
   - id: cement_board
     name: "Cement backer board"
     category: drywall
     summary: "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it."
+    use: "Screwed to the shower walls or the subfloor as the base that tile sticks to."
     search: "cement backer board"
   - id: drywall_screw
     name: "Drywall screws"
     category: drywall
     summary: "Coarse thread for wood studs, fine thread for steel studs."
+    use: "Drive drywall sheets onto studs and joists, sunk just below the paper so they can be covered."
     search: "drywall screws"
   - id: joint_compound
     name: "Joint compound"
     category: drywall
     summary: "Setting-type powder for the first coat and patches, premixed lightweight for the finish coats."
+    use: "Spread over drywall seams, tape and screw heads in thin coats and sanded smooth, so the wall looks like one surface."
     search: "drywall joint compound"
   - id: drywall_tape
     name: "Drywall joint tape"
     category: drywall
     summary: "Paper tape is strongest in inside corners; fibreglass mesh needs setting-type compound."
+    use: "Bedded in joint compound over the seams between drywall sheets so they do not crack."
     search: "drywall tape"
   - id: corner_bead
     name: "Drywall corner bead"
     category: drywall
     summary: "Protects outside corners; paper-faced bead cracks less than bare metal."
+    use: "Fastened over the outside corners of drywall and covered with compound, so the corners stay straight and resist bumps."
     search: "drywall corner bead"
   - id: resilient_channel
     name: "Resilient channel"
     category: drywall
     summary: "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it."
+    use: "Thin metal strips screwed across the ceiling joists; the drywall hangs from them so less sound passes to the floor above."
     search: "resilient channel"
   - id: drywall_primer
     name: "Drywall primer"
     category: paint
     summary: "Seals new board and compound so the paint dries to one even sheen."
+    use: "The first coat rolled on new drywall and compound before the paint."
     search: "drywall primer"
   - id: interior_paint
     name: "Interior wall paint"
     category: paint
     summary: "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings."
+    use: "Rolled and brushed onto walls and ceilings inside the house to give them colour and a cleanable surface."
     search: "interior wall paint"
   - id: trim_paint
     name: "Trim and door paint"
     category: paint
     summary: "Semi-gloss stands up to knocks and washing on doors, casings and baseboards."
+    use: "Brushed onto doors, casings, baseboards and other trim."
     search: "semi gloss trim paint"
   - id: stain_blocking_primer
     name: "Stain-blocking primer"
     category: paint
     summary: "Covers water stains, smoke and knots that bleed through ordinary paint; fix the leak first."
+    use: "Painted over water stains, smoke marks and wood knots before the finish paint, so they do not show through."
     search: "stain blocking primer"
   - id: exterior_paint
     name: "Exterior paint"
     category: paint
     summary: "Paint only within the temperature range on the can, and never on damp wood."
+    use: "Painted on wood siding, trim, doors and other outside surfaces to protect them from sun and rain."
     search: "exterior house paint"
   - id: deck_stain
     name: "Deck and fence stain"
     category: paint
     summary: "New pressure-treated wood must dry before staining; the can says how to check."
+    use: "Brushed or rolled onto deck boards, railings and fences to protect the wood from water and sun."
     search: "deck stain"
   - id: painters_tape
     name: "Painter's tape"
     category: paint
     summary: "Pull it off while the last coat is still slightly soft for a clean line."
+    use: "Stuck along trim, ceilings and windows before painting so the paint stops in a clean line."
     search: "painters tape"
   - id: spackle
     name: "Spackling compound"
     category: paint
     summary: "For nail holes and small dents; larger holes need a drywall patch."
+    use: "Pressed into nail holes and small dents in walls with a putty knife before painting."
     search: "spackling compound"
   - id: wood_filler
     name: "Wood filler"
     category: paint
     summary: "Check whether it takes stain or only paint, and whether it is for outdoor use."
+    use: "Fills nail holes, cracks and gouges in wood trim, doors or decks before sanding and finishing."
     search: "wood filler"
   - id: silicone_sealant
     name: "Kitchen and bath silicone"
     category: sealant
     summary: "Mould-resistant and waterproof, but paint will not stick to it."
+    use: "Seals the joints around tubs, showers, sinks and counters so water cannot get behind them."
     search: "kitchen bath silicone sealant"
   - id: acrylic_caulk
     name: "Paintable acrylic caulk"
     category: sealant
     summary: "For gaps along trim and casings indoors that will be painted."
+    use: "Fills the small gaps where trim meets walls and where casings meet doors, before you paint."
     search: "paintable acrylic caulk"
   - id: construction_adhesive
     name: "Construction adhesive"
     category: sealant
     summary: "Check it is safe on foam board before gluing insulation: solvent-based glue can melt polystyrene."
+    use: "Squeezed from a caulking gun onto joists, studs or concrete to glue subfloor, panels or foam board in place."
     search: "construction adhesive"
   - id: fire_stop_sealant
     name: "Fire-stop sealant"
     category: sealant
     summary: "Seals holes where pipes and cables pass through a fire-rated wall or floor."
+    use: "Packed around pipes and cables where they pass through fire-rated walls or floors, so fire and smoke cannot follow them."
     search: "fire stop sealant"
   - id: weatherstripping
     name: "Door and window weatherstripping"
     category: sealant
     summary: "Match the profile to the groove in the frame, or take a piece of the old one to the store."
+    use: "Fits in the groove or along the edge of door and window frames so they close tight against drafts."
     search: "door weatherstripping"
   - id: door_sweep
     name: "Door sweep"
     category: sealant
     summary: "Closes the gap under an entry door; measure the door's width and thickness."
+    use: "Screws to the bottom of the entry door and closes the gap at the threshold."
     search: "door sweep"
   - id: backer_rod
     name: "Foam backer rod"
     category: sealant
     summary: "Goes into deep or wide joints first so the sealant stays thin and flexible."
+    use: "A soft foam rope pushed into a joint before the sealant, so the sealant has the right depth."
     search: "foam backer rod"
   - id: hardwood_flooring
     name: "Solid hardwood flooring"
     category: flooring
     measure: length
     summary: "Above-grade floors only; let it sit in the room to acclimate before installing."
+    use: "Nailed to the subfloor in rooms above ground; the finished floor you walk on."
     search: "solid hardwood flooring"
   - id: engineered_wood_flooring
     name: "Engineered wood flooring"
     category: flooring
     measure: length
     summary: "More stable than solid wood; some can float over a basement slab on a moisture barrier."
+    use: "Laid over the subfloor, nailed, glued or floating, as the finished wood floor."
     search: "engineered hardwood flooring"
   - id: laminate_flooring
     name: "Laminate flooring"
     category: flooring
     measure: length
     summary: "Floats on its underlay; most types swell if water stands on the seams."
+    use: "Planks clicked together and floated over an underlay on the subfloor; the finished floor."
     search: "laminate flooring"
   - id: vinyl_plank_flooring
     name: "Luxury vinyl plank"
     category: flooring
     measure: length
     summary: "A waterproof core suits basements and bathrooms; a rigid core still needs a flat subfloor."
+    use: "Planks clicked together over the subfloor or slab, as a finished floor that stands up to water."
     search: "luxury vinyl plank flooring"
   - id: carpet
     name: "Carpet and underpad"
     category: flooring
     summary: "In a basement choose a synthetic carpet and keep the slab dry first."
+    use: "Stretched over its pad across the floor of bedrooms and family rooms for a soft, warm surface."
     search: "carpet and underpad"
   - id: porcelain_floor_tile
     name: "Porcelain floor tile"
     category: flooring
     summary: "Check it is rated for floors; large tiles need a flatter floor and more adhesive coverage."
+    use: "Set in adhesive on a floor in kitchens, bathrooms and entries; a hard finished floor that resists water."
     search: "porcelain floor tile"
   - id: ceramic_wall_tile
     name: "Ceramic wall tile"
     category: tile
     summary: "Wall tile is softer than floor tile: never use it on a floor."
+    use: "Set in adhesive on bathroom walls, shower walls or backsplashes."
     search: "ceramic wall tile"
   - id: subfloor_plywood
     name: "Tongue-and-groove subfloor panel"
     category: flooring
     summary: "Its thickness depends on the joist spacing; glue and screw it to stop squeaks."
+    use: "Glued and screwed across the floor joists; it is the solid deck the finished floor goes on."
     search: "tongue and groove plywood subfloor"
   - id: basement_subfloor_panel
     name: "Basement subfloor panels"
     category: flooring
     summary: "Raised panels leave an air gap over the slab; fix any water entry before covering the slab."
+    use: "Laid over the basement slab; the panels leave an air gap so the floor above stays warm and dry."
     search: "basement subfloor panels"
   - id: stair_nosing
     name: "Stair nosing"
     category: flooring
     summary: "Order the nosing made for the exact flooring and its thickness."
+    use: "Fits on the front edge of each step where the flooring meets it, finishing the edge you step over."
     search: "stair nosing"
   - id: flooring_fastener
     name: "Flooring cleats and staples"
     category: flooring
     summary: "Use the size the flooring maker names for your thickness."
+    use: "Driven through the tongue of each hardwood board into the subfloor to hold it down out of sight."
     search: "flooring cleats staples"
   - id: lumber_2x6
     name: "Lumber 2x6"
     category: framing
     measure: length
     summary: "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation."
+    use: "Used for outside wall studs and plates, which leaves room for thicker insulation."
     search: "2x6 lumber"
   - id: floor_joist_lumber
     name: "Joist lumber 2x8 to 2x12"
     category: framing
     measure: length
     summary: "Size and spacing come from the span tables in the code or the deck plans."
+    use: "Set on edge across the foundation or beams; joists carry the floor or deck above."
     search: "2x10 lumber"
   - id: lvl_beam
     name: "Laminated veneer lumber (LVL) beam"
     category: framing
     measure: length
     summary: "Size it from the maker's tables or an engineer, never by eye, when a wall comes out."
+    use: "A strong engineered beam set over an opening, such as where a wall was removed, to carry the load above."
     search: "LVL beam"
   - id: adjustable_steel_post
     name: "Adjustable steel post (teleposte)"
     category: framing
     summary: "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends."
+    use: "Stands on a footing in the basement under the main beam and holds it up."
     search: "adjustable steel post"
   - id: i_joist
     name: "Engineered I-joist"
     category: framing
     measure: length
     summary: "Never cut or notch the flanges; holes go only where the maker's chart allows."
+    use: "An engineered joist shaped like an I, set across the walls or beams to carry a floor over a long span."
     search: "engineered I-joist"
   - id: osb_sheathing
     name: "OSB sheathing panel"
     category: framing
     summary: "Leave the gap printed on the panel between sheets; the stamped face says which side goes out."
+    use: "Nailed over the studs, rafters or joists to stiffen the frame and give a base for siding, roofing or flooring."
     search: "OSB sheathing panel"
   - id: plywood_sheathing
     name: "Plywood sheathing"
     category: framing
     summary: "Pick the grade for the job: sheathing for walls and roofs, sanded faces only where it shows."
+    use: "Nailed over the frame of walls and roofs, or used where a panel must hold up to water better than OSB."
     search: "plywood sheathing"
   - id: steel_stud
     name: "Steel stud and track"
     category: framing
     measure: length
     summary: "Good for basement partitions that must not rot; it takes fine-thread screws."
+    use: "Metal studs and track that frame inside walls, often in basements, in place of wood."
     search: "steel stud"
   - id: framing_nail
     name: "Framing nails"
@@ -989,16 +1075,19 @@ items:
     name: "Fibreglass batt insulation"
     category: insulation
     summary: "Fill the cavity fully without squashing it; squeezed batts lose their R-value."
+    use: "Fits between studs, joists or rafters to keep heat in the house."
     search: "fiberglass batt insulation"
   - id: polyiso_board
     name: "Foil-faced polyiso board"
     category: insulation
     summary: "The foil stops vapour, so check where the house's vapour barrier must be before using it."
+    use: "Fastened to walls or roofs as insulation; its foil face reflects heat and stops vapour."
     search: "foil faced polyiso board"
   - id: vapour_barrier_tape
     name: "Vapour barrier tape"
     category: membrane
     summary: "Seals laps and tears in the polyethylene; laps also go over a framing member."
+    use: "Sticks over laps, tears and cuts in the plastic vapour barrier so it stays sealed."
     search: "vapour barrier tape"
   - id: vapour_barrier_box
     name: "Airtight electrical box"
@@ -1011,62 +1100,73 @@ items:
     category: insulation
     measure: length
     summary: "Wrap hot water pipes and any pipe that runs through an unheated space."
+    use: "Foam sleeves slipped over water pipes to keep hot water hot and stop pipes in cold spaces from freezing or sweating."
     search: "pipe insulation foam"
   - id: foundation_waterproofing
     name: "Foundation waterproofing coating"
     category: membrane
     summary: "Goes on the outside of the foundation below grade, before backfilling."
+    use: "Brushed or sprayed on the outside of the foundation walls below ground to keep water out of the basement."
     search: "foundation waterproofing coating"
   - id: metal_roofing
     name: "Metal roofing panels"
     category: roofing
     summary: "Check the lowest slope the maker allows and use its own screws, trims and underlay."
+    use: "Long panels screwed over the roof deck and underlay; a durable top layer that sheds snow and rain."
     search: "metal roofing panel"
   - id: flat_roof_membrane
     name: "Flat roof membrane"
     category: roofing
     summary: "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers."
+    use: "Covers a flat or nearly flat roof in one sealed sheet, so water that sits on it cannot get in."
     search: "flat roof membrane"
   - id: ridge_vent
     name: "Ridge vent"
     category: roofing
     measure: length
     summary: "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby."
+    use: "Runs along the peak of the roof under the cap shingles and lets warm, damp attic air out."
     search: "ridge vent"
   - id: valley_flashing
     name: "Valley flashing"
     category: roofing
     measure: length
     summary: "Lay it over ice and water membrane where two roof slopes meet."
+    use: "A metal sheet laid in the valley where two roof slopes meet, which carries the water running down both."
     search: "roof valley flashing"
   - id: roofing_cement
     name: "Roofing cement"
     category: roofing
     summary: "For small repairs around flashings; it does not replace a flashing that is missing."
+    use: "A thick black paste for sealing around flashings, nail heads and small holes in the roof."
     search: "roofing cement"
   - id: gutter
     name: "Eavestrough"
     category: roofing
     measure: length
     summary: "Slope it toward the downspout; guards keep leaves out."
+    use: "Hangs along the eaves and catches rain running off the roof, leading it to the downspouts."
     search: "aluminum eavestrough gutter"
   - id: downspout
     name: "Downspout and extension"
     category: roofing
     measure: length
     summary: "Carry the water well away from the foundation, never into the sewer where the city forbids it."
+    use: "Runs down the wall from the gutter and carries the roof water away from the foundation."
     search: "downspout extension"
   - id: soffit
     name: "Vented soffit"
     category: cladding
     measure: length
     summary: "Keep the vents clear of insulation inside the attic so air can flow."
+    use: "Covers the underside of the roof overhang; its small holes let outside air into the attic."
     search: "vented soffit"
   - id: fascia_cover
     name: "Fascia cover"
     category: cladding
     measure: length
     summary: "Fix rotten wood behind it first; the aluminium only hides it."
+    use: "Bent aluminium that covers the wood board along the roof edge, where the gutter hangs."
     search: "aluminum fascia"
   - id: skylight
     name: "Skylight"
@@ -1079,80 +1179,95 @@ items:
     category: cladding
     measure: length
     summary: "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends."
+    use: "Boards or panels nailed on the outside walls that look like wood and form the outer skin."
     search: "engineered wood siding"
   - id: wood_siding
     name: "Wood siding"
     category: cladding
     measure: length
     summary: "Needs a ventilated gap behind it and a finish renewed every few years."
+    use: "Boards nailed on the outside walls, painted or stained, as the outer skin of the house."
     search: "cedar siding"
   - id: siding_trim
     name: "Siding trims and corners"
     category: cladding
     measure: length
     summary: "Buy the trims made for the same siding brand and profile."
+    use: "Finishes the corners, windows, doors and edges of the siding and hides the cut ends."
     search: "siding J channel trim"
   - id: clay_brick
     name: "Clay brick"
     category: masonry
     summary: "Brick veneer needs an air space and weep holes behind it so water can drain out."
+    use: "Laid in mortar as the outer face of the walls, standing a little away from the house's frame."
     search: "clay brick"
   - id: stone_veneer
     name: "Manufactured stone veneer"
     category: masonry
     summary: "Follow the maker's wall layers: barrier, lath and drainage gap behind the stone."
+    use: "Thin stones set in mortar on a prepared wall, inside or out, for the look of stone."
     search: "manufactured stone veneer"
   - id: mortar_mix
     name: "Mortar mix"
     category: masonry
     summary: "Use the type the brick maker names; old soft brick needs a softer mortar when repointing."
+    use: "Mixed with water and spread between bricks, blocks or stones to bond them, or pressed into old joints when repointing."
     search: "mortar mix"
   - id: concrete_block
     name: "Concrete block"
     category: masonry
     summary: "Fill the cores with concrete and rebar where the plans ask for a reinforced wall."
+    use: "Stacked in mortar to build foundation walls, retaining walls or a garage wall."
     search: "concrete block"
   - id: rebar
     name: "Reinforcing bar (rebar)"
     category: concrete
     measure: length
     summary: "Keep it inside the concrete with the cover the plans give, never touching the soil."
+    use: "Steel bars set inside concrete footings, walls and slabs to make them strong and stop cracks from opening."
     search: "rebar"
   - id: hydraulic_cement
     name: "Hydraulic cement"
     category: concrete
     summary: "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist."
+    use: "Pressed into a hole or crack in a foundation wall where water is coming in; it sets in minutes, even wet."
     search: "hydraulic cement"
   - id: crack_injection_kit
     name: "Foundation crack injection kit"
     category: concrete
     summary: "Polyurethane stops leaks; epoxy bonds the crack. Ask a specialist if the crack moves."
+    use: "Injected into a crack in a poured foundation wall from inside the basement to seal it."
     search: "foundation crack injection kit"
   - id: parging_mix
     name: "Parging mix"
     category: concrete
     summary: "Finishes the foundation above grade; it does not waterproof the wall below."
+    use: "Troweled onto the part of the foundation wall that shows above ground for a smooth, finished look."
     search: "parging mix"
   - id: masonry_sealer
     name: "Concrete and masonry sealer"
     category: concrete
     summary: "Breathable sealer only on brick; a film can trap water and break the face in frost."
+    use: "Brushed or sprayed on concrete, brick or pavers to slow water from soaking in."
     search: "concrete masonry sealer"
   - id: wire_mesh
     name: "Welded wire mesh"
     category: concrete
     summary: "Lift it into the middle of the slab as you pour; mesh left on the ground does nothing."
+    use: "A steel grid set in the middle of a concrete slab to hold it together if it cracks."
     search: "welded wire mesh"
   - id: weeping_tile
     name: "Perforated drain pipe (weeping tile)"
     category: drainage
     measure: length
     summary: "Wrap it in filter sock and bed it in clean stone so soil does not clog it."
+    use: "Laid in stone around the bottom of the foundation; it collects ground water and carries it to the sump or the drain."
     search: "perforated drain pipe sock"
   - id: sump_pit_liner
     name: "Sump pit and lid"
     category: drainage
     summary: "An airtight lid keeps moisture and soil gas out of the basement."
+    use: "Set into a hole in the basement floor where the weeping tile empties; the sump pump sits in it."
     search: "sump pit liner basin"
   - id: floor_drain
     name: "Floor drain"
@@ -1427,6 +1542,7 @@ items:
     name: "Window well"
     category: drainage
     summary: "Drain its bottom to the weeping tile or gravel, and keep it clear of snow."
+    use: "Set in the ground outside a basement window; it holds back the soil so light reaches the window."
     search: "window well"
   - id: deadbolt
     name: "Deadbolt"
@@ -1490,12 +1606,14 @@ items:
     category: decking
     measure: length
     summary: "Use the maker's fasteners and the joist spacing it gives."
+    use: "Boards made of wood fibre and plastic, screwed or clipped to the deck joists as the walking surface."
     search: "composite deck boards"
   - id: ledger_flashing
     name: "Deck ledger flashing"
     category: decking
     measure: length
     summary: "Keeps water from getting behind the ledger board into the house wall."
+    use: "A bent metal or membrane strip over the ledger board where the deck attaches to the house."
     search: "deck ledger flashing"
   - id: post_base
     name: "Post base"
@@ -1508,37 +1626,44 @@ items:
     category: landscaping
     measure: length
     summary: "Check the city's height limits and where your lot line is before setting posts."
+    use: "Panels fixed between posts set in the ground along the lot line, for privacy and to keep pets and children in."
     search: "wood fence panel"
   - id: interlocking_paver
     name: "Interlocking pavers"
     category: landscaping
     summary: "Most of the work is the compacted stone base under them."
+    use: "Laid on a compacted base of stone and sand to make a driveway, path or patio."
     search: "interlocking paver"
   - id: crushed_stone
     name: "Crushed stone"
     category: landscaping
     summary: "0-3/4 compacts into a base; clean 3/4 stone drains around pipes."
+    use: "Spread and compacted as the base under pavers, slabs and footings, or around drain pipes."
     search: "crushed stone 0-3/4"
   - id: polymeric_sand
     name: "Polymeric sand"
     category: landscaping
     summary: "Sweep it into dry joints, then wet it as the bag says so it sets."
+    use: "Swept into the joints between pavers; once wet, it hardens and keeps weeds and ants out."
     search: "polymeric sand"
   - id: landscape_fabric
     name: "Landscape fabric"
     category: landscaping
     summary: "Separates soil from stone so the base does not sink."
+    use: "Laid on the soil under stone, gravel or pavers; it keeps the soil and stone from mixing."
     search: "landscape fabric"
   - id: retaining_wall_block
     name: "Retaining wall blocks"
     category: landscaping
     summary: "Walls taller than the maker's limit need an engineer and geogrid."
+    use: "Stacked to build a low wall that holds back soil on a slope or around a garden bed."
     search: "retaining wall block"
   - id: landscape_edging
     name: "Landscape edging"
     category: landscaping
     measure: length
     summary: "Holds pavers and beds in place; stake it below frost heave."
+    use: "Set along the edge of pavers, paths and garden beds to hold them in place."
     search: "landscape edging"
   - id: respirator
     name: "Respirator"
@@ -1575,21 +1700,25 @@ items:
     category: tile
     measure: length
     summary: "Pick the trim by the tile's thickness, and set it in the mortar as the tile goes down."
+    use: "A metal or plastic strip set at the exposed edge of tile, so the edge is finished and protected."
     search: "tile edge trim profile"
   - id: tile_leveling_clips
     name: "Tile levelling clips"
     category: tile
     summary: "They keep the edges of large tiles flush while the mortar sets; take them out once it has cured."
+    use: "Slipped under the edges of neighbouring tiles as they are laid, then tightened so the tile faces stay even."
     search: "tile leveling system clips"
   - id: grout_sealer
     name: "Grout sealer"
     category: tile
     summary: "Cement grout soaks up water and stains; seal it once it has cured, as the grout's maker says."
+    use: "Brushed onto cured cement grout lines so they shed water and stains."
     search: "grout sealer"
   - id: epoxy_grout
     name: "Epoxy grout"
     category: tile
     summary: "It needs no sealer and resists stains, but it sets fast: mix small batches and clean as you go."
+    use: "Fills the joints between tiles in showers, kitchens and other wet or messy places, where it stays clean and waterproof."
     search: "epoxy grout"
   - id: tall_pantry_cabinet
     name: "Tall pantry cabinet"
