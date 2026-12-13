@@ -5,7 +5,7 @@ import { SERVICE_SYSTEMS } from "../services";
 type System = keyof ReturnType<typeof useI18n>["t"]["systems"];
 
 /** The colours of the pipe view: water, drains and vents, then the wiring,
- * the HRV's air and the heat pump's lines. */
+ * the thermostat's cable, the heating and HRV air and the heat pump's lines. */
 const COLOURS: readonly [System, string][] = [
   ["cold", plumbing.systems.cold.color],
   ["hot", plumbing.systems.hot.color],
@@ -13,10 +13,13 @@ const COLOURS: readonly [System, string][] = [
   ["vent", plumbing.systems.vent.color],
   ["pumped", plumbing.systems.pumped.color],
   ["power", SERVICE_SYSTEMS.power.color],
+  ["control", SERVICE_SYSTEMS.control.color],
   ["fresh", SERVICE_SYSTEMS.fresh.color],
   ["exhaust", SERVICE_SYSTEMS.exhaust.color],
   ["supply", SERVICE_SYSTEMS.supply.color],
+  ["return", SERVICE_SYSTEMS.return.color],
   ["refrigerant", SERVICE_SYSTEMS.refrigerant.color],
+  ["condensate", SERVICE_SYSTEMS.condensate.color],
 ];
 
 export function SystemsLegend({ only = null }: { only?: readonly string[] | null }) {

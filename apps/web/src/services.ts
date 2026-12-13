@@ -1,10 +1,12 @@
 /**
  * The house's services other than plumbing (house/services.json): every
- * electrical circuit from the panel to its devices, the HRV's ducts and the
- * heat pump's line set, counted for the materials list.
+ * electrical circuit from the panel to its devices, the central heating's
+ * ducts from the furnace in the basement, the HRV joined to them, the heat
+ * pump's line set and the thermostat's cable, counted for the materials list.
  *
  * Counting, for the rooms asked about:
- * - cable, duct and line set: the developed length of each run, per item;
+ * - cable, duct and line set: the developed length of each run, per item
+ *   (a rectangular trunk by its centreline);
  * - breakers: one per circuit, of the kind the circuit names (a two-pole
  *   breaker is one item);
  * - electrical boxes: one at every receptacle, switch, thermostat, light and
@@ -20,7 +22,15 @@ import { type RoomId, WALL_HEIGHT, findLevel, findRoom } from "./house/model";
 
 export type Point = readonly [number, number, number];
 
-export type ServiceSystem = "power" | "fresh" | "exhaust" | "supply" | "return" | "refrigerant";
+export type ServiceSystem =
+  | "power"
+  | "control"
+  | "fresh"
+  | "exhaust"
+  | "supply"
+  | "return"
+  | "refrigerant"
+  | "condensate";
 
 export interface Breaker {
   item: string;
@@ -38,6 +48,10 @@ export interface ServiceRun {
   breaker?: Breaker;
   /** for a circuit: the placements (fixtures.json, by index) it feeds, in order */
   devices?: readonly number[];
+  /** for a rectangular duct: its width and height in metres */
+  section?: readonly [number, number];
+  /** for a round duct of another size than its system's */
+  radius?: number;
   note?: string;
 }
 
@@ -88,6 +102,7 @@ export const POWERED_PIECES = new Set([
   ...CEILING_PIECES,
   "water_heater",
   "heat_pump",
+  "furnace",
 ]);
 /** Devices mounted in an electrical box. */
 const BOXED = new Set([
