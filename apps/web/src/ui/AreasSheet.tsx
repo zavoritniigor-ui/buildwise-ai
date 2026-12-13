@@ -1,3 +1,5 @@
+import { type MaterialSystem, groupBySystem } from "../materialSystems";
+import { SystemIcon } from "./SystemIcon";
 import { useEffect, useState } from "react";
 import { useI18n } from "../i18n";
 import { ROOMS, type RoomId } from "../house/model";
@@ -100,10 +102,13 @@ function useUnfoldForPrint() {
  * rules the app checks. */
 export function AreasSheet({
   onPlan,
+  onShow3D,
   onClose,
 }: {
   /** open the 3D planner of a room */
   onPlan: (room: RoomId) => void;
+  /** open a room in 3D with one system of the house shown */
+  onShow3D: (room: RoomId, system: MaterialSystem) => void;
   onClose: () => void;
 }) {
   const { t, d, language } = useI18n();
@@ -309,7 +314,14 @@ export function AreasSheet({
       )}
 
       {area && (
-        <AreaDetails key={area.id} area={area} built={built} onBuilt={setBuilt} onPlan={onPlan} />
+        <AreaDetails
+          key={area.id}
+          area={area}
+          built={built}
+          onBuilt={setBuilt}
+          onPlan={onPlan}
+          onShow3D={onShow3D}
+        />
       )}
 
       {area && (
@@ -326,11 +338,13 @@ function AreaDetails({
   built,
   onBuilt,
   onPlan,
+  onShow3D,
 }: {
   area: Area;
   built: HouseAge;
   onBuilt: (age: HouseAge) => void;
   onPlan: (room: RoomId) => void;
+  onShow3D: (room: RoomId, system: MaterialSystem) => void;
 }) {
   const { t, d, language } = useI18n();
   useUnfoldForPrint();
@@ -517,47 +531,76 @@ function AreaDetails({
             <>
               <h3>{t.itemsTitle}</h3>
               <p className="muted small">{t.itemCountIntro}</p>
-              <ul className="purchase-lines">
-                {items.map((item) => {
-                  const length = item.measure === "length";
-                  const factor = length && units === "imperial" ? FEET.perimeter : 1;
-                  const shown = Number(((counts[item.id] ?? 0) * factor).toFixed(2));
-                  return (
-                    <li key={item.id} className="purchase-line">
-                      <span className="purchase-name">{d(item.name)}</span>
-                      {item.use && (
-                        <span className="item-use small">
-                          <strong>{t.whereUsed}:</strong> {d(item.use)}
-                        </span>
-                      )}
-                      <span className="muted small">{d(item.summary)}</span>
-                      <label className="item-count">
-                        <input
-                          type="number"
-                          min={0}
-                          step={length && factor === 1 ? 0.1 : 1}
-                          inputMode="decimal"
-                          value={shown > 0 ? shown : ""}
-                          aria-label={t.itemCountLabel(d(item.name))}
-                          onChange={(e) => {
-                            const amount = Number(e.target.value);
-                            setCounts((all) => ({
-                              ...all,
-                              [item.id]:
-                                Number.isFinite(amount) && amount > 0 ? amount / factor : 0,
-                            }));
-                          }}
-                        />
-                        <span>
-                          {length ? (factor === 1 ? t.units.m : t.feetShort) : t.units.pcs}
-                        </span>
-                      </label>
-                      <StoreLinks query={item.search} label={t.findIn(d(item.name))} />
-                      <ItemPairings item={item.id} folded />
-                    </li>
-                  );
-                })}
-              </ul>
+              <p className="muted small">{t.systemsIntro}</p>
+              {groupBySystem(items).map(({ system, items: group }) => (
+                <section
+                  key={system.id}
+                  className="system-group"
+                  aria-label={t.materialSystems[system.id]}
+                >
+                  <h4 className="system-head">
+                    <SystemIcon system={system.id} color={system.color} />
+                    <span>{t.materialSystems[system.id]}</span>
+                    {room && (system.pipes || system.framing) && (
+                      <button
+                        type="button"
+                        className="link-button"
+                        onClick={() => onShow3D(room, system.id)}
+                      >
+                        {t.showIn3D}
+                      </button>
+                    )}
+                  </h4>
+                  <ul className="purchase-lines">
+                    {group.map((item) => {
+                      const length = item.measure === "length";
+                      const factor = length && units === "imperial" ? FEET.perimeter : 1;
+                      const shown = Number(((counts[item.id] ?? 0) * factor).toFixed(2));
+                      return (
+                        <li
+                          key={item.id}
+                          className="purchase-line system-line"
+                          style={{ borderInlineStartColor: system.color }}
+                        >
+                          <span className="purchase-name">
+                            <SystemIcon system={system.id} color={system.color} />
+                            {d(item.name)}
+                          </span>
+                          {item.use && (
+                            <span className="item-use small">
+                              <strong>{t.whereUsed}:</strong> {d(item.use)}
+                            </span>
+                          )}
+                          <span className="muted small">{d(item.summary)}</span>
+                          <label className="item-count">
+                            <input
+                              type="number"
+                              min={0}
+                              step={length && factor === 1 ? 0.1 : 1}
+                              inputMode="decimal"
+                              value={shown > 0 ? shown : ""}
+                              aria-label={t.itemCountLabel(d(item.name))}
+                              onChange={(e) => {
+                                const amount = Number(e.target.value);
+                                setCounts((all) => ({
+                                  ...all,
+                                  [item.id]:
+                                    Number.isFinite(amount) && amount > 0 ? amount / factor : 0,
+                                }));
+                              }}
+                            />
+                            <span>
+                              {length ? (factor === 1 ? t.units.m : t.feetShort) : t.units.pcs}
+                            </span>
+                          </label>
+                          <StoreLinks query={item.search} label={t.findIn(d(item.name))} />
+                          <ItemPairings item={item.id} folded />
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </section>
+              ))}
             </>
           )}
           {counted.length > 0 && (

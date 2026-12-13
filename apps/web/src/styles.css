@@ -562,6 +562,41 @@ select:focus-visible {
   line-height: 1.35;
 }
 
+.system-group {
+  margin-top: 12px;
+}
+
+.system-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+}
+
+.system-head .link-button {
+  margin-inline-start: auto;
+}
+
+.system-line {
+  border-inline-start: 4px solid transparent;
+  padding-inline-start: 8px;
+}
+
+.system-line .purchase-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* a light chip behind the icon, so the dark drain colour shows in dark mode too */
+.system-icon {
+  flex: none;
+  padding: 2px;
+  border-radius: 6px;
+  background: #f4f2ee;
+}
+
 .store-links {
   list-style: none;
   margin: 2px 0 0;

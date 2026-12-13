@@ -1,4 +1,5 @@
 import { CameraControls, Html, useGLTF } from "@react-three/drei";
+import { type PipeSystem, pipeSystemOf } from "../materialSystems";
 import { Canvas, type ThreeEvent, useFrame, useThree } from "@react-three/fiber";
 import {
   type RefObject,
@@ -59,6 +60,8 @@ export interface HouseSceneProps {
   xray?: boolean;
   /** Take the walls away and see through the floors, to show the framing. */
   framing?: boolean;
+  /** In the pipe view, show only these systems; null shows them all. */
+  only?: readonly PipeSystem[] | null;
   onRoom: (room: RoomId) => void;
   onSurface: (surface: SurfaceId) => void;
   onItem: (selection: Selection) => void;
@@ -260,13 +263,19 @@ function showLevels(
   view: LevelId,
   xray: boolean,
   framing: boolean,
+  only: readonly PipeSystem[] | null,
 ) {
   const shown = levelsShown(view);
+  const inFocus = (node: Object3D) => {
+    if (only === null) return true;
+    const system = pipeSystemOf(node.name);
+    return system !== null && only.includes(system);
+  };
   const below = BELOW[view];
   for (const { node, level } of tagged) {
     if (structureNodes.has(node)) node.visible = framing && (shown.has(level) || level === below);
     else if (!shown.has(level)) node.visible = false;
-    else if (pipeNodes.has(node)) node.visible = xray && !framing;
+    else if (pipeNodes.has(node)) node.visible = xray && !framing && inFocus(node);
     else node.visible = !framing || !/^(fixture|shower)__/.test(node.name) || isRafter(node);
   }
 }
@@ -364,6 +373,7 @@ function Model({
   selected,
   xray,
   framing,
+  only,
   onRoom,
   onSurface,
   onItem,
@@ -377,6 +387,8 @@ function Model({
   xray: boolean;
   /** take the walls away and see through the floors, to show the framing */
   framing: boolean;
+  /** in the pipe view, only these systems; null for all */
+  only: readonly PipeSystem[] | null;
   onRoom: (room: RoomId) => void;
   onSurface: (surface: SurfaceId) => void;
   onItem: (selection: Selection) => void;
@@ -479,8 +491,8 @@ function Model({
   useEffect(() => paint(items, hovered, selected), [items, hovered, selected]);
   useEffect(() => seeThrough(floors, pipes, xray || framing), [floors, pipes, xray, framing]);
   useEffect(
-    () => showLevels(tagged, pipeNodes, structureNodes, view, xray, framing),
-    [tagged, pipeNodes, structureNodes, view, xray, framing],
+    () => showLevels(tagged, pipeNodes, structureNodes, view, xray, framing, only),
+    [tagged, pipeNodes, structureNodes, view, xray, framing, only],
   );
   useEffect(() => () => cursor(false), []);
 
@@ -720,6 +732,7 @@ export default function HouseScene({
   selected,
   xray = false,
   framing = false,
+  only = null,
   onRoom,
   onSurface,
   onItem,
@@ -752,6 +765,7 @@ export default function HouseScene({
               selected={selected}
               xray={xray}
               framing={framing}
+              only={only}
               onRoom={onRoom}
               onSurface={onSurface}
               onItem={onItem}
