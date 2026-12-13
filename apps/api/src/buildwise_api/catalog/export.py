@@ -235,6 +235,16 @@ def _quantity(quantity: schema.Quantity) -> Json:
     return out
 
 
+def _framing_part(part: schema.FramingPart) -> dict[str, Json]:
+    out: dict[str, Json] = {"part": part.part, "size": part.size}
+    if part.spacing_mm:
+        out["spacingMm"] = _number(part.spacing_mm)
+    if part.source and part.clause:
+        out["source"] = {"document": part.source.document, "page": part.source.page}
+        out["clause"] = part.clause
+    return out
+
+
 def _buildup(buildup: schema.Buildup) -> Json:
     return {
         "id": buildup.id,
@@ -638,16 +648,7 @@ def snapshot(data_dir: Path) -> Json:
                     {"role": x.role, "label": x.label, "thicknessMm": _number(x.thickness_mm)}
                     for x in e.layers
                 ],
-                "framing": [
-                    {"part": f.part, "size": f.size}
-                    | ({"spacingMm": _number(f.spacing_mm)} if f.spacing_mm else {})
-                    | (
-                        {"source": f.source.model_dump(), "clause": f.clause}
-                        if f.source and f.clause
-                        else {}
-                    )
-                    for f in e.framing
-                ],
+                "framing": [_framing_part(f) for f in e.framing],
             }
             for e in buildups.existing
         ],
