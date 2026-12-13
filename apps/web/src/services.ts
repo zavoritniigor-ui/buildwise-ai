@@ -22,15 +22,8 @@ import { type RoomId, WALL_HEIGHT, findLevel, findRoom } from "./house/model";
 
 export type Point = readonly [number, number, number];
 
-export type ServiceSystem =
-  | "power"
-  | "control"
-  | "fresh"
-  | "exhaust"
-  | "supply"
-  | "return"
-  | "refrigerant"
-  | "condensate";
+type AirSystem = "fresh" | "exhaust" | "supply" | "return";
+export type ServiceSystem = "power" | "control" | AirSystem | "refrigerant" | "condensate";
 
 export interface Breaker {
   item: string;
