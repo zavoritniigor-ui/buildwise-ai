@@ -154,3 +154,16 @@ test("a basement's foundation walls and slab", () => {
   expect(line(lines, "dimpled membrane basement floor")?.need.total).toBe(88);
   expect(line(lines, "tongue and groove plywood subfloor")?.need.packages).toBe(30);
 });
+
+test("an L-shaped room loses its corner cut from the floor and ceiling, not the walls", () => {
+  const box = { length: 3, width: 2.5, height: 2.4, doors: 1, windows: 0 };
+  const l = areas({ ...box, notch: { length: 1, width: 0.9 } });
+  // 3 x 2.5 = 7.5 m² less the 1 x 0.9 m cut
+  expect(l.floor).toBe(6.6);
+  expect(l.ceiling).toBe(6.6);
+  // the two inner walls of the L add up to the two outer walls they replace
+  expect(l.walls).toBe(areas(box).walls);
+  expect(l.perimeter).toBe(11);
+  // a cut as large as the room is ignored
+  expect(areas({ ...box, notch: { length: 3, width: 1 } }).floor).toBe(7.5);
+});
