@@ -1013,6 +1013,42 @@ select:focus-visible {
   }
 }
 
+/* "Save as PDF" in My bathroom prints only that sheet, in full. */
+@media print {
+  body.print-bathroom * {
+    visibility: hidden;
+  }
+
+  body.print-bathroom .print-area,
+  body.print-bathroom .print-area * {
+    visibility: visible;
+  }
+
+  body.print-bathroom .print-area {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    box-shadow: none;
+    color: #000;
+    background: #fff;
+  }
+
+  body.print-bathroom .print-area .no-print,
+  body.print-bathroom .print-area .store-links,
+  body.print-bathroom .print-area button {
+    display: none;
+  }
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
 .house-before {
   border-top: 1px solid var(--border);
   margin-top: 0.75rem;

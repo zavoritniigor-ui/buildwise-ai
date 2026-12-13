@@ -9,6 +9,7 @@ import { supportsWebGL } from "./house/webgl";
 
 import { AreasSheet } from "./ui/AreasSheet";
 import { CalculatorSheet } from "./ui/CalculatorSheet";
+import { MyBathroomSheet } from "./ui/MyBathroomSheet";
 import { InventorySheet } from "./ui/InventorySheet";
 import { CartSheet } from "./ui/CartSheet";
 import { CartButton, CartProvider } from "./ui/CartContext";
@@ -55,13 +56,14 @@ function House() {
   /** the pipe view shows only these systems, as picked from a materials list */
   const [onlyPipes, setOnlyPipes] = useState<readonly PipeSystem[] | null>(null);
   const [calculating, setCalculating] = useState(false);
+  const [bathing, setBathing] = useState(false);
   const [carting, setCarting] = useState(false);
   /** the "What are we renovating?" panel is open */
   const [exploring, setExploring] = useState(false);
   /** the beginner's step-by-step guide is open */
   const [guiding, setGuiding] = useState(false);
   /** another panel covers the room's sheets */
-  const covered = calculating || exploring || carting || guiding;
+  const covered = calculating || exploring || carting || guiding || bathing;
   /** tradesperson or beginner, chosen on the first visit; null until then */
   const [mode, setMode] = useSavedState<Mode | null>(MODE_KEY, null, isMode);
   const pro = mode === "pro";
@@ -146,6 +148,20 @@ function House() {
           <span>{t.tagline}</span>
         </div>
         <div className="topbar-actions">
+          <button
+            type="button"
+            className="calc-button"
+            aria-expanded={bathing}
+            onClick={() => {
+              setBathing((open) => !open);
+              setExploring(false);
+              setCalculating(false);
+              setCarting(false);
+              setGuiding(false);
+            }}
+          >
+            {t.myBathroom}
+          </button>
           {mode === "beginner" && (
             <button
               type="button"
@@ -156,6 +172,7 @@ function House() {
                 setExploring(false);
                 setCalculating(false);
                 setCarting(false);
+                setBathing(false);
               }}
             >
               {t.guideButton}
@@ -170,6 +187,7 @@ function House() {
               setCalculating(false);
               setCarting(false);
               setGuiding(false);
+              setBathing(false);
             }}
           >
             {t.areasButton}
@@ -183,6 +201,7 @@ function House() {
               setExploring(false);
               setCarting(false);
               setGuiding(false);
+              setBathing(false);
             }}
           >
             {t.calculator}
@@ -194,6 +213,7 @@ function House() {
               setExploring(false);
               setCalculating(false);
               setGuiding(false);
+              setBathing(false);
             }}
           />
           {mode && (
@@ -417,6 +437,8 @@ function House() {
       {calculating && (
         <CalculatorSheet picks={picks} onPick={pick} onClose={() => setCalculating(false)} />
       )}
+
+      {bathing && <MyBathroomSheet picks={picks} onPick={pick} onClose={() => setBathing(false)} />}
 
       {carting && <CartSheet onClose={() => setCarting(false)} />}
 

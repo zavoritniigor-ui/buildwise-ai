@@ -21,6 +21,9 @@ export interface RoomSize {
   height: number;
   doors: number;
   windows: number;
+  /** for an L-shaped room: the rectangle cut from one corner of the
+   * length x width box, m */
+  notch?: { length: number; width: number };
 }
 
 export const DOOR = { width: 0.76, height: 2.03 };
@@ -67,13 +70,30 @@ export interface Areas {
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
 
+/** The corner cut of an L-shaped room, kept smaller than the room itself so
+ * that both legs of the L stay. */
+export function cornerCut(size: RoomSize): { length: number; width: number } {
+  const n = size.notch;
+  if (!n || n.length <= 0 || n.width <= 0 || n.length >= size.length || n.width >= size.width)
+    return { length: 0, width: 0 };
+  return n;
+}
+
+/**
+ * The room's areas. An L-shaped room is its length x width box less the
+ * corner cut: the floor and ceiling lose the cut, while the walls run round
+ * the same perimeter as the box (the two inner walls of the L add up to the
+ * two outer walls they replace).
+ */
 export function areas(size: RoomSize): Areas {
   const { length, width, height, doors, windows } = size;
   const perimeter = 2 * (length + width);
   const openings = doors * DOOR.width * DOOR.height + windows * WINDOW.width * WINDOW.height;
+  const cut = cornerCut(size);
+  const plan = length * width - cut.length * cut.width;
   return {
-    floor: round2(length * width),
-    ceiling: round2(length * width),
+    floor: round2(plan),
+    ceiling: round2(plan),
     walls: round2(Math.max(0, perimeter * height - openings)),
     perimeter: round2(perimeter),
     baseboard: round2(Math.max(0, perimeter - doors * DOOR.width)),

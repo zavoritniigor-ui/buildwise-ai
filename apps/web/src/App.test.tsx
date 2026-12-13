@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, expect, test, vi } from "vitest";
 import { App } from "./App";
+import { areas } from "./calculator";
 import type { HouseSceneProps } from "./house/HouseScene";
 import { I18nProvider, type Language, MESSAGES } from "./i18n";
 
@@ -295,6 +296,42 @@ test("the calculator offers products for each slot and follows the pick", async 
       .getByRole("link", { name: "RONA" })
       .getAttribute("href"),
   ).toBe("https://www.rona.ca/en/search?q=Sico%20Evolution%20semi%20gloss");
+});
+
+test("my bathroom takes an L-shaped size, keeps the project and prints it", () => {
+  const print = vi.spyOn(window, "print").mockImplementation(() => undefined);
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "My bathroom" }));
+  fireEvent.change(screen.getByRole("textbox", { name: "Project name" }), {
+    target: { value: "Upstairs bath" },
+  });
+  fireEvent.click(screen.getByRole("radio", { name: "L-shaped" }));
+  fireEvent.change(screen.getByRole("spinbutton", { name: "Length, m" }), {
+    target: { value: "3" },
+  });
+  fireEvent.change(screen.getByRole("spinbutton", { name: "Width, m" }), {
+    target: { value: "2.5" },
+  });
+  fireEvent.change(screen.getByRole("spinbutton", { name: "Cut-out length, m" }), {
+    target: { value: "1" },
+  });
+  // 3 x 2.5 m less the 1 x 0.8 m corner: 6.7 m² of floor and ceiling
+  const fmt = (n: number) => n.toLocaleString("en", { maximumFractionDigits: 2 });
+  const box = areas({ length: 3, width: 2.5, height: 2.4, doors: 1, windows: 0 });
+  expect(screen.getByText(MESSAGES.en.calcAreas("6.7", fmt(box.walls), "6.7"))).toBeTruthy();
+
+  fireEvent.click(screen.getByRole("button", { name: "Save as PDF or print" }));
+  expect(print).toHaveBeenCalledTimes(1);
+  print.mockRestore();
+
+  // closing and opening again, as on the next visit, finds the same project
+  fireEvent.click(screen.getByRole("button", { name: "My bathroom" }));
+  fireEvent.click(screen.getByRole("button", { name: "My bathroom" }));
+  expect(screen.getByRole("heading", { name: "Upstairs bath" })).toBeTruthy();
+  expect(
+    (screen.getByRole("spinbutton", { name: "Cut-out length, m" }) as HTMLInputElement).value,
+  ).toBe("1");
+  expect(localStorage.getItem("buildwise:projects")).toContain("Upstairs bath");
 });
 
 test("the renovation panel lists every part of the house", () => {
