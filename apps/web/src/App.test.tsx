@@ -1004,5 +1004,9 @@ test("a new house shows today's layers", async () => {
     within(inside).getByText("Floor between storeys of a new house built to today's standards"),
   ).toBeDefined();
   expect(within(inside).getByText(/not checked against the code yet/)).toBeDefined();
-  expect(within(inside).getByText(/will come from the building code text/)).toBeDefined();
+  expect(within(inside).getByText(/National Building Code of Canada 2020/)).toBeDefined();
+  const subfloor = within(inside).getByText("Subfloor").closest("div");
+  expect(subfloor?.textContent).toContain("15.5 mm");
+  const link = within(inside).getByRole("link", { name: "Table 9.23.15.5.-A, p. 971" });
+  expect(link.getAttribute("href")).toContain("#page=971");
 });

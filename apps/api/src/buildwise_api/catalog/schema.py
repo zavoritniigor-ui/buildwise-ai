@@ -264,11 +264,22 @@ class SectionLayer(_Strict):
 
 
 class FramingPart(_Strict):
-    """One member of the framing, with its usual size and spacing for the era."""
+    """One member of the framing: its usual size and spacing for an older era,
+    or what the building code asks for today, with the page it comes from."""
 
     part: str
     size: str
     spacing_mm: Decimal | None = Field(default=None, gt=0)
+    source: SourceRef | None = None
+    """The code page the size comes from; None for a typical value of an era."""
+    clause: str | None = None
+    """The article or table on that page, such as Table 9.23.10.1."""
+
+    @model_validator(mode="after")
+    def _cited_with_its_clause(self) -> Self:
+        if (self.source is None) != (self.clause is None):
+            raise ValueError("a framing part cites both a page and a clause, or neither")
+        return self
 
 
 class ExistingSection(_Strict):
@@ -284,7 +295,7 @@ class ExistingSection(_Strict):
     summary: str
     layers: list[SectionLayer] = Field(min_length=2)
     framing: list[FramingPart] = []
-    """The framing members, typical for the era; today's sizes wait on the code text."""
+    """The framing members: typical for an older era, cited from the code for today's."""
 
 
 class BuildupFile(_Strict):

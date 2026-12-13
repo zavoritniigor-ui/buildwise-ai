@@ -2298,6 +2298,31 @@ existing:
       - { role: membrane, label: "Weather barrier with taped seams", thickness_mm: 1 }
       - { role: substrate, label: "Strapping that leaves a drained air space", thickness_mm: 19 }
       - { role: covering, label: "Siding", thickness_mm: 20 }
+    framing:
+      - part: "Studs"
+        size: "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports"
+        source: { document: nbc-2020, page: 959 }
+        clause: "Table 9.23.10.1"
+      - part: "Top plates"
+        size: "Two, at least 38 mm thick and as wide as the studs, with joints staggered by at least one stud space"
+        source: { document: nbc-2020, page: 960 }
+        clause: "9.23.11.1, 9.23.11.3 and 9.23.11.4"
+      - part: "Bottom plate"
+        size: "One, at least 38 mm thick, overhanging its support by no more than a third of its width"
+        source: { document: nbc-2020, page: 960 }
+        clause: "9.23.11.2"
+      - part: "Corners"
+        size: "At least the equivalent of 2 studs"
+        source: { document: nbc-2020, page: 960 }
+        clause: "9.23.10.5"
+      - part: "Studs beside openings"
+        size: "Doubled on each side under a lintel up to 3 m long, tripled under a longer one"
+        source: { document: nbc-2020, page: 960 }
+        clause: "9.23.10.6"
+      - part: "Wall sheathing"
+        size: "OSB O-2 or exterior plywood at least 6.0 mm thick on studs 400 mm apart, 7.5 mm on studs 600 mm apart"
+        source: { document: nbc-2020, page: 974 }
+        clause: "Table 9.23.17.2.-A"
   - era: new
     kind: floor
     title: Floor between storeys of a new house built to today's standards
@@ -2315,6 +2340,19 @@ existing:
           thickness_mm: 302,
         }
       - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+    framing:
+      - part: "Floor joists"
+        size: "Wood I-joists or floor trusses sized by their maker's design for the load and for vibration"
+        source: { document: nbc-2020, page: 952 }
+        clause: "9.23.4.2.(2)"
+      - part: "Subfloor"
+        size: "Plywood or OSB O-2 at least 15.5 mm thick on joists up to 500 mm apart, 18.5 mm on joists up to 600 mm apart"
+        source: { document: nbc-2020, page: 971 }
+        clause: "Table 9.23.15.5.-A"
+      - part: "Laying the subfloor"
+        size: "Panels across the joists, with the joints that run along the joists staggered"
+        source: { document: nbc-2020, page: 970 }
+        clause: "9.23.15.4"
   - era: new
     kind: attic
     title: Attic floor of a new house built to today's standards
@@ -2329,6 +2367,11 @@ existing:
       - { role: membrane, label: "Vapour barrier, sealed at every joint", thickness_mm: 1 }
       - { role: substrate, label: "Strapping that leaves room for wiring", thickness_mm: 19 }
       - { role: finish, label: "Gypsum board on the ceiling below", thickness_mm: 12.7 }
+    framing:
+      - part: "Roof trusses"
+        size: "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m"
+        source: { document: nbc-2020, page: 970 }
+        clause: "9.23.14.11"
   - era: new
     kind: roof
     title: Roof of a new house built to today's standards
@@ -2342,3 +2385,12 @@ existing:
         }
       - { role: substrate, label: "OSB roof deck", thickness_mm: 11 }
       - { role: structure, label: "Roof trusses, 2x4 top chords, 600 mm apart", thickness_mm: 89 }
+    framing:
+      - part: "Roof trusses"
+        size: "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m"
+        source: { document: nbc-2020, page: 970 }
+        clause: "9.23.14.11"
+      - part: "Roof sheathing"
+        size: "Plywood or OSB O-2 at least 9.5 mm thick on trusses 600 mm apart with supported edges, 12.5 mm with unsupported edges"
+        source: { document: nbc-2020, page: 973 }
+        clause: "Table 9.23.16.7.-A"

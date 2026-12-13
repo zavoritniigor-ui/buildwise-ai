@@ -24,6 +24,16 @@ describe("what is inside an older house", () => {
     expect(old?.framing.find((f) => f.part === "Studs")?.spacingMm).toBe(400);
   });
 
+  test("today's framing cites the National Building Code page by page", () => {
+    const wall = existingSection("new", "exterior-wall");
+    const studs = wall?.framing.find((f) => f.part === "Studs");
+    expect(studs?.clause).toBe("Table 9.23.10.1");
+    expect(studs?.source).toEqual({ document: "nbc-2020", page: 959 });
+    for (const kind of ["exterior-wall", "floor", "attic", "roof"] as const)
+      for (const part of existingSection("new", kind)?.framing ?? [])
+        expect(part.source?.document).toBe("nbc-2020");
+  });
+
   test("a new house shows today's wall, with insulation outside the studs", () => {
     const today = existingSection("new", "exterior-wall");
     const roles = today?.layers.map((layer) => layer.role);

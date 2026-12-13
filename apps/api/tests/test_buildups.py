@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from buildwise_api.catalog.schema import BuildupFile, Quantity, load_buildups
+from buildwise_api.catalog.schema import BuildupFile, FramingPart, Quantity, load_buildups
 
 DATA_DIR = Path(__file__).resolve().parents[3] / "data"
 
@@ -209,15 +209,35 @@ def test_every_era_shows_the_layers_of_each_part_of_the_house() -> None:
         assert [layer.role for layer in section.layers].count("structure") == 1, section.title
 
 
-def test_each_older_era_names_its_framing_and_today_waits_on_the_code() -> None:
+def test_each_older_era_names_its_framing_and_today_cites_the_code() -> None:
     existing = load_buildups(DATA_DIR).existing
     for section in existing:
+        assert section.framing, section.title
         if section.era == "new":
-            # today's sizes come from the code text, not from trade practice
-            assert section.framing == [], section.title
+            # today's sizes come from the National Building Code, page by page
+            for part in section.framing:
+                assert part.source is not None and part.source.document == "nbc-2020", part.part
+                assert part.clause, part.part
         else:
-            assert section.framing, section.title
             assert any(f.spacing_mm for f in section.framing), section.title
+            assert all(f.source is None for f in section.framing), section.title
+
+
+def test_todays_wall_studs_come_from_the_stud_table() -> None:
+    wall = next(
+        s for s in load_buildups(DATA_DIR).existing if s.era == "new" and s.kind == "exterior-wall"
+    )
+    studs = next(f for f in wall.framing if f.part == "Studs")
+    assert studs.clause == "Table 9.23.10.1"
+    assert studs.source is not None and studs.source.page == 959
+    assert "600 mm" in studs.size
+
+
+def test_a_framing_part_cites_a_page_and_a_clause_together() -> None:
+    with pytest.raises(ValidationError, match="both a page and a clause"):
+        FramingPart.model_validate(
+            {"part": "Studs", "size": "2x6", "source": {"document": "nbc-2020", "page": 959}}
+        )
 
 
 def test_an_era_and_kind_has_one_existing_section() -> None:

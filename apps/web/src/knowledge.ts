@@ -738,6 +738,10 @@ export interface FramingPart {
   part: string;
   size: string;
   spacingMm?: number;
+  /** the code page today's size comes from; absent for an older era's typical value */
+  source?: SourceRef;
+  /** the article or table on that page */
+  clause?: string;
 }
 
 export interface ExistingSection {
