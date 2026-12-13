@@ -641,6 +641,11 @@ def snapshot(data_dir: Path) -> Json:
                 "framing": [
                     {"part": f.part, "size": f.size}
                     | ({"spacingMm": _number(f.spacing_mm)} if f.spacing_mm else {})
+                    | (
+                        {"source": f.source.model_dump(), "clause": f.clause}
+                        if f.source and f.clause
+                        else {}
+                    )
                     for f in e.framing
                 ],
             }

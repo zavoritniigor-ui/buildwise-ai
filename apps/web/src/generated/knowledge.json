@@ -145,6 +145,11 @@
       "url": "https://www.nexans.ca/.rest/eservice/dam/v1/file/259277/Nexans%20NMD90%20Canadex.pdf",
       "version": "2024-08-06"
     },
+    "nbc-2020": {
+      "title": "National Building Code of Canada 2020",
+      "url": "https://publications.gc.ca/collections/collection_2022/cnrc-nrc/NR24-28-2020-eng.pdf",
+      "version": "2020, 1st printing"
+    },
     "npc-2020": {
       "title": "National Plumbing Code of Canada 2020",
       "url": "https://publications.gc.ca/collections/collection_2022/cnrc-nrc/NR24-29-2020-eng.pdf",
@@ -13665,7 +13670,62 @@
           "thicknessMm": 20
         }
       ],
-      "framing": []
+      "framing": [
+        {
+          "part": "Studs",
+          "size": "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports",
+          "source": {
+            "document": "nbc-2020",
+            "page": 959
+          },
+          "clause": "Table 9.23.10.1"
+        },
+        {
+          "part": "Top plates",
+          "size": "Two, at least 38 mm thick and as wide as the studs, with joints staggered by at least one stud space",
+          "source": {
+            "document": "nbc-2020",
+            "page": 960
+          },
+          "clause": "9.23.11.1, 9.23.11.3 and 9.23.11.4"
+        },
+        {
+          "part": "Bottom plate",
+          "size": "One, at least 38 mm thick, overhanging its support by no more than a third of its width",
+          "source": {
+            "document": "nbc-2020",
+            "page": 960
+          },
+          "clause": "9.23.11.2"
+        },
+        {
+          "part": "Corners",
+          "size": "At least the equivalent of 2 studs",
+          "source": {
+            "document": "nbc-2020",
+            "page": 960
+          },
+          "clause": "9.23.10.5"
+        },
+        {
+          "part": "Studs beside openings",
+          "size": "Doubled on each side under a lintel up to 3 m long, tripled under a longer one",
+          "source": {
+            "document": "nbc-2020",
+            "page": 960
+          },
+          "clause": "9.23.10.6"
+        },
+        {
+          "part": "Wall sheathing",
+          "size": "OSB O-2 or exterior plywood at least 6.0 mm thick on studs 400 mm apart, 7.5 mm on studs 600 mm apart",
+          "source": {
+            "document": "nbc-2020",
+            "page": 974
+          },
+          "clause": "Table 9.23.17.2.-A"
+        }
+      ]
     },
     {
       "era": "new",
@@ -13694,7 +13754,35 @@
           "thicknessMm": 12.7
         }
       ],
-      "framing": []
+      "framing": [
+        {
+          "part": "Floor joists",
+          "size": "Wood I-joists or floor trusses sized by their maker's design for the load and for vibration",
+          "source": {
+            "document": "nbc-2020",
+            "page": 952
+          },
+          "clause": "9.23.4.2.(2)"
+        },
+        {
+          "part": "Subfloor",
+          "size": "Plywood or OSB O-2 at least 15.5 mm thick on joists up to 500 mm apart, 18.5 mm on joists up to 600 mm apart",
+          "source": {
+            "document": "nbc-2020",
+            "page": 971
+          },
+          "clause": "Table 9.23.15.5.-A"
+        },
+        {
+          "part": "Laying the subfloor",
+          "size": "Panels across the joists, with the joints that run along the joists staggered",
+          "source": {
+            "document": "nbc-2020",
+            "page": 970
+          },
+          "clause": "9.23.15.4"
+        }
+      ]
     },
     {
       "era": "new",
@@ -13728,7 +13816,17 @@
           "thicknessMm": 12.7
         }
       ],
-      "framing": []
+      "framing": [
+        {
+          "part": "Roof trusses",
+          "size": "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m",
+          "source": {
+            "document": "nbc-2020",
+            "page": 970
+          },
+          "clause": "9.23.14.11"
+        }
+      ]
     },
     {
       "era": "new",
@@ -13757,7 +13855,26 @@
           "thicknessMm": 89
         }
       ],
-      "framing": []
+      "framing": [
+        {
+          "part": "Roof trusses",
+          "size": "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m",
+          "source": {
+            "document": "nbc-2020",
+            "page": 970
+          },
+          "clause": "9.23.14.11"
+        },
+        {
+          "part": "Roof sheathing",
+          "size": "Plywood or OSB O-2 at least 9.5 mm thick on trusses 600 mm apart with supported edges, 12.5 mm with unsupported edges",
+          "source": {
+            "document": "nbc-2020",
+            "page": 973
+          },
+          "clause": "Table 9.23.16.7.-A"
+        }
+      ]
     }
   ],
   "surfaceBuildups": {
@@ -16974,6 +17091,7 @@
       "2x8 or 2x10 joists, 400 mm apart": "Лаги 2x8 або 2x10 через 400 мм",
       "2x8, 38 x 184 mm": "2x8, 38 x 184 мм",
       "3 in (75 mm) waste pipe": "Каналізаційна труба 75 мм (3 дюйми)",
+      "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 мм (2x6), не далі ніж через 600 мм під дахом і одним поверхом, висотою між опорами не більше 3,0 м",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, разом зі швами, клеять розчином Schluter або немодифікованим клеєм для плитки, що підходить до основи. Перед купівлею перевірте, який розчин називає виробник мембрани.",
       "A basement window": "Вікно підвалу",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Стеля ванної з вологостійкого й стійкого до плісняви гіпсокартону, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
@@ -17089,6 +17207,7 @@
       "Asphalt shingles over a synthetic underlayment, with a self-adhered ice and water membrane at the eaves and in the valleys, on OSB and trusses over a vented attic.": "Асфальтова черепиця по синтетичному підкладковому шару, із самоклейною мембраною від льоду й води на звисах і в ендовах, на OSB і фермах над вентильованим горищем.",
       "Asphalt shingles over underlayment and an ice and water membrane at the eaves, on OSB and trusses.": "Асфальтова черепиця по підкладковому шару і мембрані від льоду й води біля карнизів, на OSB і фермах.",
       "Asphalt shingles, with step flashing where the roof meets a wall": "Асфальтова черепиця з покроковими фартухами там, де дах прилягає до стіни",
+      "At least the equivalent of 2 studs": "Щонайменше еквівалент 2 стійок",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизі вона йде під підпокрівельний килим, а на фронтонах — поверх нього.",
       "Attached directly to the waste line with solvent cement.": "Приєднується прямо до каналізації на клей для труб.",
       "Attic and roof": "Горище і дах",
@@ -17132,6 +17251,7 @@
       "Bonded waterproofing at joints and corners": "Приклеювана гідроізоляція на стиках і кутах",
       "Bonds the membrane to the wood.": "Приклеює мембрану до дерев'яної основи.",
       "Both": "Обидва",
+      "Bottom plate": "Нижня обв'язка",
       "Bottom plate, pressure-treated 2x4": "Нижня обв'язка, просочений брус 2x4",
       "Bracing": "Розкріплення",
       "Bracing nailed across the truss webs": "Розкоси, прибиті поперек решітки ферм",
@@ -17259,6 +17379,7 @@
       "Connect new braided supply lines, hand-tight plus a quarter turn.": "Під'єднайте нові шланги в обплетенні: затягніть рукою й ще на чверть оберту.",
       "Construction adhesive": "Монтажний клей",
       "Copper water pipe": "Мідна водопровідна труба",
+      "Corners": "Кути",
       "Countertop": "Стільниця",
       "Country": "Країна",
       "Cover the gap with baseboards fixed to the wall, never through the floor.": "Закрийте зазор плінтусами, прикріпленими до стіни, а не крізь підлогу.",
@@ -17303,6 +17424,7 @@
       "Door stop moulding": "Притворний штапик дверей",
       "Door sweep": "Поріжкове ущільнення для дверей",
       "Doors and trim": "Двері та лиштви",
+      "Doubled on each side under a lintel up to 3 m long, tripled under a longer one": "Подвійні з кожного боку під перемичкою до 3 м, потрійні під довшою",
       "Downspout and extension": "Водостічна труба з відводом",
       "Downspouts, about one for every 10 m of eavestrough": "Водостічні труби, приблизно одна на кожні 10 м ринви",
       "Drain body material": "Матеріал корпусу трапа",
@@ -17347,6 +17469,7 @@
       "Electrical panel": "Електричний щиток",
       "Electrical work must be done by a contractor holding the right licence, even on your own house.": "Електромонтаж має виконувати підрядник із відповідною ліцензією, навіть у власному будинку.",
       "Engineered I-joist": "Двотаврова клеєна балка",
+      "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Розраховані за TPIC 2019, з в'язями за кресленнями ферм, поздовжні в'язі закріплені щонайменше кожні 6,10 м",
       "Engineered wood flooring": "Інженерна дерев'яна підлога",
       "Engineered wood siding": "Обшивка з інженерної деревини",
       "Entry door handleset": "Ручка для вхідних дверей",
@@ -17642,6 +17765,7 @@
       "Lay it over ice and water membrane where two roof slopes meet.": "Кладуть поверх мембрани від льоду й води там, де сходяться два схили даху.",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Укладіть або видуйте утеплювач рівним шаром, із мітками товщини для перевірки.",
       "Lay the underlayment, joints taped.": "Покладіть підкладку, проклеївши стики.",
+      "Laying the subfloor": "Укладання чорнової підлоги",
       "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Тест на свинець у фарбі",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Лишай зазор між дошками, щоб стікала вода, і кріпи їх шурупами для зовнішніх робіт.",
@@ -17784,6 +17908,7 @@
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Не для основної зовнішньої гідроізоляції, парильних кімнат постійного використання, чутливого до вологи каменю чи гідростатичного тиску.",
       "Not intended for exterior applications. Floors are not listed as a use.": "Не призначено для зовнішніх робіт. Підлоги серед застосувань не названо.",
       "Note what was running when it tripped, and whether it trips at once or after a while.": "Запишіть, що працювало, коли вибило, і чи вибиває одразу, чи через деякий час.",
+      "OSB O-2 or exterior plywood at least 6.0 mm thick on studs 400 mm apart, 7.5 mm on studs 600 mm apart": "OSB O-2 або фасадна фанера товщиною не менше 6,0 мм на стійках через 400 мм, 7,5 мм на стійках через 600 мм",
       "OSB or plywood sheathing": "Обшивка з OSB або фанери",
       "OSB roof deck": "Настил даху з OSB",
       "OSB sheathing": "Обшивка з OSB",
@@ -17800,6 +17925,7 @@
       "One line per fixture makes each easy to shut off; label the valves.": "Окрема лінія на кожен прилад дає змогу легко його перекрити; підпишіть крани.",
       "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below.": "Де дах примикає до стіни, в кожен ряд черепиці йде по одній деталі з напуском, щоб вода стікала на черепицю нижче.",
       "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in.": "Одне кільце на кожен кінець труби у фітингу; купуйте кільця обох розмірів, 1/2 і 3/4 дюйма.",
+      "One, at least 38 mm thick, overhanging its support by no more than a third of its width": "Одна дошка, товщиною не менше 38 мм, що звисає з опори не більше ніж на третину своєї ширини",
       "Only a licensed electrician may install or change it; plan spare spaces for future circuits.": "Встановлювати чи змінювати його може лише ліцензований електрик; передбачте вільні місця для майбутніх ліній.",
       "Only dimensional lumber is supported; it must not be ripped down.": "Підходять лише лаги з цільного пиломатеріалу; розпилювати їх уздовж не можна.",
       "Only the breaker types listed on the panel's label fit it; work in the panel is for an electrician.": "До щита підходять лише типи, указані на його етикетці; роботи в щиті виконує електрик.",
@@ -17846,6 +17972,7 @@
       "Painter's tape": "Малярна стрічка",
       "Painting": "Фарбування",
       "Pair it with a deadbolt and check the door's bore hole and backset.": "Поєднайте із засувним замком і перевірте отвір у дверях та відступ від краю.",
+      "Panels across the joists, with the joints that run along the joists staggered": "Плити впоперек балок, стики вздовж балок зміщені",
       "Paper joint tape": "Паперова стрічка для швів",
       "Paper tape is strongest in inside corners; fibreglass mesh needs setting-type compound.": "Паперова стрічка найміцніша у внутрішніх кутах; сітку зі скловолокна кладуть лише на швидкотвердну шпаклівку.",
       "Parging mix": "Штукатурна суміш для цоколя",
@@ -17874,6 +18001,8 @@
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Затикає активну течу у фундаменті; тріщина, що росте, потребує фахівця.",
       "Plumbing": "Сантехніка",
       "Plywood": "Фанера",
+      "Plywood or OSB O-2 at least 15.5 mm thick on joists up to 500 mm apart, 18.5 mm on joists up to 600 mm apart": "Фанера або OSB O-2 товщиною не менше 15,5 мм на балках з кроком до 500 мм, 18,5 мм з кроком до 600 мм",
+      "Plywood or OSB O-2 at least 9.5 mm thick on trusses 600 mm apart with supported edges, 12.5 mm with unsupported edges": "Фанера або OSB O-2 товщиною не менше 9,5 мм на фермах через 600 мм з опертими краями, 12,5 мм без опори країв",
       "Plywood or fibreboard": "Фанера або деревоволокниста плита",
       "Plywood or particleboard underlay": "Підкладка з фанери або ДСП",
       "Plywood roof deck": "Фанерний настил даху",
@@ -17985,6 +18114,7 @@
       "Roof of a house built in 1990 or later": "Дах будинку, збудованого з 1990",
       "Roof of a house built in the 1960s": "Дах будинку, збудованого в 1960-х",
       "Roof of a new house built to today's standards": "Дах нового будинку за сучасними стандартами",
+      "Roof sheathing": "Обшивка даху",
       "Roof trusses": "Кроквяні ферми",
       "Roof trusses, 2x4 bottom chords, 600 mm apart": "Кроквяні ферми, нижні пояси 2x4, через 600 мм",
       "Roof trusses, 2x4 top chords, 600 mm apart": "Кроквяні ферми, верхні пояси 2x4, через 600 мм",
@@ -18139,6 +18269,7 @@
       "Strapping that leaves room for wiring": "Рейки, що лишають місце для проводки",
       "Structural screws": "Конструкційні шурупи",
       "Studs": "Стійки",
+      "Studs beside openings": "Стійки біля отворів",
       "Studs, 2x4, one every 400 mm": "Стійки 2x4, кожні 400 мм",
       "Subfloor": "Чорнова підлога",
       "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Клей для чорнової підлоги, смуга 6 мм на кожну лагу, одна туба 295 мл на 9,3 м",
@@ -18257,12 +18388,14 @@
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Розшийте шви під старі, коли розчин затвердіє так, що лишає лише слід пальця.",
       "Top plate": "Верхня обв'язка",
       "Top plate, 2x4": "Верхня обв'язка, брус 2x4",
+      "Top plates": "Верхня обв'язка",
       "Towel bar": "Тримач для рушника",
       "Transition strip at the doorway": "Поріг-перехід біля дверей",
       "Trim and door paint": "Фарба для дверей і лиштви",
       "Turn the unit off and unplug it.": "Вимкніть пристрій і витягніть вилку з розетки.",
       "Two 2x4": "Два 2x4",
       "Two 2x6": "Два 2x6",
+      "Two, at least 38 mm thick and as wide as the studs, with joints staggered by at least one stud space": "Дві дошки, товщиною не менше 38 мм і завширшки як стійки, стики зміщені щонайменше на один проміжок між стійками",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Розподільна й гідроізоляційна мембрана, рулони шириною 1 м укладені встик",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Розділювальна й гідроізоляційна мембрана; стики підлоги зі стінами закривають KERDI-BAND",
       "Uncoupling membrane": "Розділювальна мембрана",
@@ -18361,6 +18494,7 @@
       "Wire connectors": "З'єднувачі для проводів",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Електропроводка підпадає під розділ V (Електрика), чинний з 26 березня 2026 року; у розрахунку навантаження тепер ураховують зарядку електромобіля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "З піддонами T, TS чи TT навколо корпусу трапа й труби потрібна компенсаційна плита KERDI-SHOWER-CB 89 мм (с. 2).",
+      "Wood I-joists or floor trusses sized by their maker's design for the load and for vibration": "Дерев'яні двотаврові балки або ферми перекриття, підібрані за розрахунком виробника на навантаження і вібрацію",
       "Wood I-joists or open-web floor trusses, 400 mm apart": "Дерев'яні двотаврові балки або решітчасті ферми перекриття, через 400 мм",
       "Wood clapboard siding": "Дерев'яна обшивка внакладку",
       "Wood deck on concrete piers": "Дерев'яна тераса на бетонних опорах",
@@ -18412,6 +18546,7 @@
       "2x8 or 2x10 joists, 400 mm apart": "Лаги 2x8 или 2x10 через 400 мм",
       "2x8, 38 x 184 mm": "2x8, 38 x 184 мм",
       "3 in (75 mm) waste pipe": "Канализационная труба 75 мм (3 дюйма)",
+      "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 мм (2x6), не реже чем через 600 мм под крышей и одним этажом, высотой между опорами не более 3,0 м",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, вместе со швами, клеят раствором Schluter или немодифицированным плиточным клеем, подходящим к основанию. Перед покупкой проверьте, какой раствор называет производитель мембраны.",
       "A basement window": "Окно подвала",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Потолок ванной из влагостойкого и устойчивого к плесени гипсокартона, с лентой на швах, шпаклёвкой и краской для ванных.",
@@ -18527,6 +18662,7 @@
       "Asphalt shingles over a synthetic underlayment, with a self-adhered ice and water membrane at the eaves and in the valleys, on OSB and trusses over a vented attic.": "Асфальтовая черепица по синтетическому подкладочному слою, с самоклеящейся мембраной от льда и воды на свесах и в ендовах, на OSB и фермах над вентилируемым чердаком.",
       "Asphalt shingles over underlayment and an ice and water membrane at the eaves, on OSB and trusses.": "Асфальтовая черепица по подкладочному слою и мембране от льда и воды у карнизов, на OSB и фермах.",
       "Asphalt shingles, with step flashing where the roof meets a wall": "Асфальтовая черепица с пошаговыми фартуками там, где крыша примыкает к стене",
+      "At least the equivalent of 2 studs": "Не менее эквивалента 2 стоек",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "На карнизе она идёт под подкровельный ковёр, а на фронтонах — поверх него.",
       "Attached directly to the waste line with solvent cement.": "Присоединяется прямо к канализации на клей для труб.",
       "Attic and roof": "Чердак и крыша",
@@ -18570,6 +18706,7 @@
       "Bonded waterproofing at joints and corners": "Приклеиваемая гидроизоляция на стыках и углах",
       "Bonds the membrane to the wood.": "Приклеивает мембрану к деревянному основанию.",
       "Both": "Оба",
+      "Bottom plate": "Нижняя обвязка",
       "Bottom plate, pressure-treated 2x4": "Нижняя обвязка, пропитанный брус 2x4",
       "Bracing": "Раскрепление",
       "Bracing nailed across the truss webs": "Раскосы, прибитые поперёк решётки ферм",
@@ -18697,6 +18834,7 @@
       "Connect new braided supply lines, hand-tight plus a quarter turn.": "Подсоедините новые шланги в оплётке: затяните рукой и ещё на четверть оборота.",
       "Construction adhesive": "Монтажный клей",
       "Copper water pipe": "Медная водопроводная труба",
+      "Corners": "Углы",
       "Countertop": "Столешница",
       "Country": "Страна",
       "Cover the gap with baseboards fixed to the wall, never through the floor.": "Закройте зазор плинтусами, прикреплёнными к стене, а не через пол.",
@@ -18741,6 +18879,7 @@
       "Door stop moulding": "Притворный штапик двери",
       "Door sweep": "Уплотнитель под дверь",
       "Doors and trim": "Двери и наличники",
+      "Doubled on each side under a lintel up to 3 m long, tripled under a longer one": "Двойные с каждой стороны под перемычкой до 3 м, тройные под более длинной",
       "Downspout and extension": "Водосточная труба с отводом",
       "Downspouts, about one for every 10 m of eavestrough": "Водосточные трубы, примерно одна на каждые 10 м желоба",
       "Drain body material": "Материал корпуса трапа",
@@ -18785,6 +18924,7 @@
       "Electrical panel": "Электрический щиток",
       "Electrical work must be done by a contractor holding the right licence, even on your own house.": "Электромонтаж должен выполнять подрядчик с соответствующей лицензией, даже в собственном доме.",
       "Engineered I-joist": "Двутавровая клеёная балка",
+      "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Рассчитаны по TPIC 2019, со связями по чертежам ферм, продольные связи закреплены не реже чем каждые 6,10 м",
       "Engineered wood flooring": "Инженерная деревянная доска",
       "Engineered wood siding": "Обшивка из инженерной древесины",
       "Entry door handleset": "Ручка для входной двери",
@@ -19080,6 +19220,7 @@
       "Lay it over ice and water membrane where two roof slopes meet.": "Кладут поверх мембраны от льда и воды там, где сходятся два ската крыши.",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Уложите или выдуйте утеплитель ровным слоем, с метками толщины для проверки.",
       "Lay the underlayment, joints taped.": "Положите подложку, проклеив стыки.",
+      "Laying the subfloor": "Укладка чернового пола",
       "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Тест на свинец в краске",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Оставляй зазор между досками, чтобы стекала вода, и крепи их шурупами для наружных работ.",
@@ -19222,6 +19363,7 @@
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Не для основной наружной гидроизоляции, парилок постоянного использования, чувствительного к влаге камня или гидростатического давления.",
       "Not intended for exterior applications. Floors are not listed as a use.": "Не предназначено для наружных работ. Полы среди применений не указаны.",
       "Note what was running when it tripped, and whether it trips at once or after a while.": "Запишите, что работало, когда выбило, и выбивает ли сразу или через некоторое время.",
+      "OSB O-2 or exterior plywood at least 6.0 mm thick on studs 400 mm apart, 7.5 mm on studs 600 mm apart": "OSB O-2 или фасадная фанера толщиной не менее 6,0 мм на стойках через 400 мм, 7,5 мм на стойках через 600 мм",
       "OSB or plywood sheathing": "Обшивка из OSB или фанеры",
       "OSB roof deck": "Настил крыши из OSB",
       "OSB sheathing": "Обшивка из OSB",
@@ -19238,6 +19380,7 @@
       "One line per fixture makes each easy to shut off; label the valves.": "Отдельная линия на каждый прибор позволяет легко его перекрыть; подпишите краны.",
       "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below.": "Где крыша примыкает к стене, в каждый ряд черепицы идёт по одной детали с нахлёстом, чтобы вода стекала на черепицу ниже.",
       "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in.": "Одно кольцо на каждый конец трубы в фитинге; покупайте кольца обоих размеров, 1/2 и 3/4 дюйма.",
+      "One, at least 38 mm thick, overhanging its support by no more than a third of its width": "Одна доска толщиной не менее 38 мм, свисающая с опоры не более чем на треть своей ширины",
       "Only a licensed electrician may install or change it; plan spare spaces for future circuits.": "Устанавливать или менять его может только лицензированный электрик; предусмотрите свободные места для будущих линий.",
       "Only dimensional lumber is supported; it must not be ripped down.": "Подходят только лаги из цельного пиломатериала; распиливать их вдоль нельзя.",
       "Only the breaker types listed on the panel's label fit it; work in the panel is for an electrician.": "К щиту подходят только типы, указанные на его этикетке; работы в щите выполняет электрик.",
@@ -19284,6 +19427,7 @@
       "Painter's tape": "Малярная лента",
       "Painting": "Покраску",
       "Pair it with a deadbolt and check the door's bore hole and backset.": "Совместите с засовным замком и проверьте отверстие в двери и отступ от края.",
+      "Panels across the joists, with the joints that run along the joists staggered": "Плиты поперёк балок, стыки вдоль балок смещены",
       "Paper joint tape": "Бумажная лента для швов",
       "Paper tape is strongest in inside corners; fibreglass mesh needs setting-type compound.": "Бумажная лента прочнее всего во внутренних углах; стеклосетку кладут только на быстротвердеющую шпаклёвку.",
       "Parging mix": "Штукатурная смесь для цоколя",
@@ -19312,6 +19456,8 @@
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Затыкает активную течь в фундаменте; растущая трещина требует специалиста.",
       "Plumbing": "Сантехника",
       "Plywood": "Фанера",
+      "Plywood or OSB O-2 at least 15.5 mm thick on joists up to 500 mm apart, 18.5 mm on joists up to 600 mm apart": "Фанера или OSB O-2 толщиной не менее 15,5 мм на балках с шагом до 500 мм, 18,5 мм с шагом до 600 мм",
+      "Plywood or OSB O-2 at least 9.5 mm thick on trusses 600 mm apart with supported edges, 12.5 mm with unsupported edges": "Фанера или OSB O-2 толщиной не менее 9,5 мм на фермах через 600 мм с опёртыми краями, 12,5 мм без опоры краёв",
       "Plywood or fibreboard": "Фанера или древесноволокнистая плита",
       "Plywood or particleboard underlay": "Подложка из фанеры или ДСП",
       "Plywood roof deck": "Фанерный настил крыши",
@@ -19423,6 +19569,7 @@
       "Roof of a house built in 1990 or later": "Крыша дома, построенного с 1990",
       "Roof of a house built in the 1960s": "Крыша дома, построенного в 1960-х",
       "Roof of a new house built to today's standards": "Крыша нового дома по современным стандартам",
+      "Roof sheathing": "Обшивка крыши",
       "Roof trusses": "Стропильные фермы",
       "Roof trusses, 2x4 bottom chords, 600 mm apart": "Стропильные фермы, нижние пояса 2x4, через 600 мм",
       "Roof trusses, 2x4 top chords, 600 mm apart": "Стропильные фермы, верхние пояса 2x4, через 600 мм",
@@ -19577,6 +19724,7 @@
       "Strapping that leaves room for wiring": "Рейки, оставляющие место для проводки",
       "Structural screws": "Конструкционные саморезы",
       "Studs": "Стойки",
+      "Studs beside openings": "Стойки у проёмов",
       "Studs, 2x4, one every 400 mm": "Стойки 2x4, через каждые 400 мм",
       "Subfloor": "Черновой пол",
       "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Клей для чернового пола, полоса 6 мм на каждую лагу, один тюбик 295 мл на 9,3 м",
@@ -19695,12 +19843,14 @@
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Расшейте швы под старые, когда раствор затвердеет так, что оставляет лишь след пальца.",
       "Top plate": "Верхняя обвязка",
       "Top plate, 2x4": "Верхняя обвязка, брус 2x4",
+      "Top plates": "Верхняя обвязка",
       "Towel bar": "Держатель для полотенца",
       "Transition strip at the doorway": "Порог-переход у двери",
       "Trim and door paint": "Краска для дверей и наличников",
       "Turn the unit off and unplug it.": "Выключите устройство и выньте вилку из розетки.",
       "Two 2x4": "Два 2x4",
       "Two 2x6": "Два 2x6",
+      "Two, at least 38 mm thick and as wide as the studs, with joints staggered by at least one stud space": "Две доски толщиной не менее 38 мм и шириной как стойки, стыки смещены минимум на один пролёт между стойками",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Разделительная и гидроизоляционная мембрана, рулоны шириной 1 м уложены встык",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Разделительная и гидроизоляционная мембрана; стыки пола со стенами закрывают KERDI-BAND",
       "Uncoupling membrane": "Разделительная мембрана",
@@ -19799,6 +19949,7 @@
       "Wire connectors": "Соединители для проводов",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Электропроводка подпадает под главу V (Электричество), действующую с 26 марта 2026 года; в расчёте нагрузки теперь учитывают зарядку электромобиля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "С поддонами T, TS или TT вокруг корпуса трапа и трубы нужна компенсационная плита KERDI-SHOWER-CB 89 мм (с. 2).",
+      "Wood I-joists or floor trusses sized by their maker's design for the load and for vibration": "Деревянные двутавровые балки или фермы перекрытия, подобранные по расчёту производителя на нагрузку и вибрацию",
       "Wood I-joists or open-web floor trusses, 400 mm apart": "Деревянные двутавровые балки или решётчатые фермы перекрытия, через 400 мм",
       "Wood clapboard siding": "Деревянная обшивка внахлёст",
       "Wood deck on concrete piers": "Деревянная терраса на бетонных опорах",
@@ -19850,6 +20001,7 @@
       "2x8 or 2x10 joists, 400 mm apart": "Solives 2x8 ou 2x10 à 400 mm",
       "2x8, 38 x 184 mm": "2x8, 38 x 184 mm",
       "3 in (75 mm) waste pipe": "Tuyau d'évacuation de 75 mm (3 po)",
+      "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 mm (2x6), espacés d'au plus 600 mm sous un toit et un étage, d'une hauteur d'au plus 3,0 m entre appuis",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "La membrane KERDI, joints compris, se colle avec le mortier de Schluter ou un mortier-colle non modifié adapté au support. Vérifiez quel mortier le fabricant de la membrane indique avant d'acheter.",
       "A basement window": "Une fenêtre de sous-sol",
       "A bathroom ceiling of moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Plafond de salle de bain en panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
@@ -19965,6 +20117,7 @@
       "Asphalt shingles over a synthetic underlayment, with a self-adhered ice and water membrane at the eaves and in the valleys, on OSB and trusses over a vented attic.": "Bardeaux d'asphalte sur une sous-couche synthétique, avec une membrane autocollante contre la glace et l'eau aux avant-toits et dans les noues, sur OSB et fermes au-dessus d'un comble ventilé.",
       "Asphalt shingles over underlayment and an ice and water membrane at the eaves, on OSB and trusses.": "Bardeaux d'asphalte sur sous-couche et membrane de protection contre la glace aux avant-toits, sur OSB et fermes.",
       "Asphalt shingles, with step flashing where the roof meets a wall": "Bardeaux d'asphalte, avec solins à gradins là où le toit rencontre un mur",
+      "At least the equivalent of 2 studs": "Au moins l'équivalent de 2 montants",
       "At the eaves it goes under the underlayment; along the gable ends it goes over it.": "Aux avant-toits, il passe sous la sous-couche; le long des pignons, il passe par-dessus.",
       "Attached directly to the waste line with solvent cement.": "Raccordé directement à la conduite d'évacuation avec de la colle à solvant.",
       "Attic and roof": "Entretoit et toiture",
@@ -20008,6 +20161,7 @@
       "Bonded waterproofing at joints and corners": "Imperméabilisation collée aux joints et aux coins",
       "Bonds the membrane to the wood.": "Colle la membrane au support en bois.",
       "Both": "Les deux",
+      "Bottom plate": "Lisse basse",
       "Bottom plate, pressure-treated 2x4": "Lisse basse, 2x4 traité sous pression",
       "Bracing": "Contreventement",
       "Bracing nailed across the truss webs": "Entretoises clouées en travers des membrures des fermes",
@@ -20135,6 +20289,7 @@
       "Connect new braided supply lines, hand-tight plus a quarter turn.": "Raccordez des conduites tressées neuves, serrées à la main plus un quart de tour.",
       "Construction adhesive": "Adhésif de construction",
       "Copper water pipe": "Tuyau de cuivre",
+      "Corners": "Coins",
       "Countertop": "Comptoir",
       "Country": "Pays",
       "Cover the gap with baseboards fixed to the wall, never through the floor.": "Couvrez le jeu avec des plinthes fixées au mur, jamais à travers le plancher.",
@@ -20179,6 +20334,7 @@
       "Door stop moulding": "Moulure d'arrêt de porte",
       "Door sweep": "Bas de porte",
       "Doors and trim": "Les portes et les moulures",
+      "Doubled on each side under a lintel up to 3 m long, tripled under a longer one": "Doublés de chaque côté sous un linteau d'au plus 3 m, triplés sous un plus long",
       "Downspout and extension": "Descente pluviale et rallonge",
       "Downspouts, about one for every 10 m of eavestrough": "Descentes pluviales, environ une pour chaque 10 m de gouttière",
       "Drain body material": "Matériau du corps du drain",
@@ -20223,6 +20379,7 @@
       "Electrical panel": "Panneau électrique",
       "Electrical work must be done by a contractor holding the right licence, even on your own house.": "Les travaux d'électricité doivent être faits par un entrepreneur qui détient la bonne licence, même dans votre propre maison.",
       "Engineered I-joist": "Poutrelle en I",
+      "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Calculées selon TPIC 2019, contreventées selon leurs dessins, entretoises latérales ancrées au moins tous les 6,10 m",
       "Engineered wood flooring": "Plancher en bois d'ingénierie",
       "Engineered wood siding": "Revêtement de bois d'ingénierie",
       "Entry door handleset": "Poignée de porte d'entrée",
@@ -20518,6 +20675,7 @@
       "Lay it over ice and water membrane where two roof slopes meet.": "Se pose sur la membrane de protection contre la glace là où deux versants se rencontrent.",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Posez ou soufflez l'isolant sur une épaisseur égale, avec des repères de profondeur pour la vérifier.",
       "Lay the underlayment, joints taped.": "Posez la sous-couche, joints rubanés.",
+      "Laying the subfloor": "Pose du support de revêtement de sol",
       "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Trousse de détection du plomb",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Laissez un espace entre les planches pour que l'eau s'écoule, et fixez-les avec des vis pour l'extérieur.",
@@ -20660,6 +20818,7 @@
       "Not for primary exterior waterproofing, continuous-use steam rooms, moisture-sensitive stone, or hydrostatic pressure.": "Ne convient pas à l'imperméabilisation extérieure principale, aux hammams à usage continu, à la pierre sensible à l'humidité ni à la pression hydrostatique.",
       "Not intended for exterior applications. Floors are not listed as a use.": "Non destiné à l'extérieur. Les planchers ne figurent pas parmi les usages.",
       "Note what was running when it tripped, and whether it trips at once or after a while.": "Notez ce qui fonctionnait quand il a sauté, et s'il saute tout de suite ou après un moment.",
+      "OSB O-2 or exterior plywood at least 6.0 mm thick on studs 400 mm apart, 7.5 mm on studs 600 mm apart": "OSB O-2 ou contreplaqué extérieur d'au moins 6,0 mm sur montants à 400 mm, 7,5 mm sur montants à 600 mm",
       "OSB or plywood sheathing": "Revêtement intermédiaire en OSB ou en contreplaqué",
       "OSB roof deck": "Pontage de toit en OSB",
       "OSB sheathing": "Revêtement intermédiaire en OSB",
@@ -20676,6 +20835,7 @@
       "One line per fixture makes each easy to shut off; label the valves.": "Une ligne par appareil permet de couper chacun facilement; identifiez les robinets.",
       "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below.": "Là où le toit rencontre un mur, une pièce va dans chaque rang de bardeaux, en chevauchement pour que l'eau coule sur le bardeau du dessous.",
       "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in.": "Une bague par bout de tuyau dans chaque raccord; prenez-en des deux tailles, 1/2 po et 3/4 po.",
+      "One, at least 38 mm thick, overhanging its support by no more than a third of its width": "Une, d'au moins 38 mm d'épaisseur, en porte-à-faux d'au plus le tiers de sa largeur",
       "Only a licensed electrician may install or change it; plan spare spaces for future circuits.": "Seul un maître électricien peut l'installer ou le modifier; prévoyez des espaces libres pour de futurs circuits.",
       "Only dimensional lumber is supported; it must not be ripped down.": "Seul le bois de sciage convient; il ne doit pas être refendu.",
       "Only the breaker types listed on the panel's label fit it; work in the panel is for an electrician.": "Seuls les types inscrits sur l'étiquette du panneau conviennent; le travail dans le panneau est pour un électricien.",
@@ -20722,6 +20882,7 @@
       "Painter's tape": "Ruban de peintre",
       "Painting": "La peinture",
       "Pair it with a deadbolt and check the door's bore hole and backset.": "Associez-la à un pêne dormant et vérifiez le trou de la porte et l'écartement.",
+      "Panels across the joists, with the joints that run along the joists staggered": "Panneaux perpendiculaires aux solives, joints parallèles aux solives décalés",
       "Paper joint tape": "Ruban à joints en papier",
       "Paper tape is strongest in inside corners; fibreglass mesh needs setting-type compound.": "Le ruban de papier est le plus solide dans les angles intérieurs; la bande de fibre de verre demande un composé à prise.",
       "Parging mix": "Mélange à crépi",
@@ -20750,6 +20911,8 @@
       "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist.": "Bouche une fuite active dans une fondation; une fissure qui s'agrandit demande un spécialiste.",
       "Plumbing": "Plomberie",
       "Plywood": "Contreplaqué",
+      "Plywood or OSB O-2 at least 15.5 mm thick on joists up to 500 mm apart, 18.5 mm on joists up to 600 mm apart": "Contreplaqué ou OSB O-2 d'au moins 15,5 mm sur solives espacées d'au plus 500 mm, 18,5 mm jusqu'à 600 mm",
+      "Plywood or OSB O-2 at least 9.5 mm thick on trusses 600 mm apart with supported edges, 12.5 mm with unsupported edges": "Contreplaqué ou OSB O-2 d'au moins 9,5 mm sur fermes à 600 mm avec rives appuyées, 12,5 mm sans appui des rives",
       "Plywood or fibreboard": "Contreplaqué ou panneau de fibres",
       "Plywood or particleboard underlay": "Sous-finition de contreplaqué ou d'aggloméré",
       "Plywood roof deck": "Pontage de toit en contreplaqué",
@@ -20861,6 +21024,7 @@
       "Roof of a house built in 1990 or later": "Toit d'une maison construite en 1990 ou après",
       "Roof of a house built in the 1960s": "Toit d'une maison construite dans les années 1960",
       "Roof of a new house built to today's standards": "Toit d'une maison neuve selon les normes d'aujourd'hui",
+      "Roof sheathing": "Support de couverture",
       "Roof trusses": "Fermes de toit",
       "Roof trusses, 2x4 bottom chords, 600 mm apart": "Fermes de toit, entraits 2x4, à 600 mm",
       "Roof trusses, 2x4 top chords, 600 mm apart": "Fermes de toit, arbalétriers 2x4, à 600 mm",
@@ -21015,6 +21179,7 @@
       "Strapping that leaves room for wiring": "Fourrures qui laissent place au filage",
       "Structural screws": "Vis structurales",
       "Studs": "Montants",
+      "Studs beside openings": "Montants aux ouvertures",
       "Studs, 2x4, one every 400 mm": "Montants de 2x4, un aux 400 mm",
       "Subfloor": "Sous-plancher",
       "Subfloor adhesive, a 6 mm bead on every joist, one 295 ml tube for 9.3 m": "Adhésif à sous-plancher, cordon de 6 mm sur chaque solive, un tube de 295 ml pour 9,3 m",
@@ -21133,12 +21298,14 @@
       "Tool the joints to match the old ones once the mortar is thumbprint-hard.": "Façonnez les joints comme les anciens quand le mortier garde à peine l'empreinte du pouce.",
       "Top plate": "Sablière",
       "Top plate, 2x4": "Sablière, 2x4",
+      "Top plates": "Sablières",
       "Towel bar": "Porte-serviettes",
       "Transition strip at the doorway": "Seuil de transition à la porte",
       "Trim and door paint": "Peinture pour boiseries et portes",
       "Turn the unit off and unplug it.": "Arrêtez l'appareil et débranchez-le.",
       "Two 2x4": "Deux 2x4",
       "Two 2x6": "Deux 2x6",
+      "Two, at least 38 mm thick and as wide as the studs, with joints staggered by at least one stud space": "Deux, d'au moins 38 mm d'épaisseur et de la largeur des montants, joints décalés d'au moins un espacement de montants",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Membrane de désolidarisation et d'étanchéité, rouleaux de 1 m de large posés bord à bord",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Membrane de désolidarisation et d'imperméabilisation; jonctions plancher/mur scellées avec KERDI-BAND",
       "Uncoupling membrane": "Membrane de désolidarisation",
@@ -21237,6 +21404,7 @@
       "Wire connectors": "Connecteurs de fils",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Le câblage suit le chapitre V (Électricité), en vigueur depuis le 26 mars 2026; le calcul de charge compte désormais la recharge des véhicules électriques.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "Avec les receveurs T, TS ou TT, le panneau de compensation KERDI-SHOWER-CB de 89 mm est requis autour du corps du drain et du tuyau (p. 2).",
+      "Wood I-joists or floor trusses sized by their maker's design for the load and for vibration": "Poutrelles en I ou fermes de plancher dimensionnées par le calcul du fabricant pour la charge et les vibrations",
       "Wood I-joists or open-web floor trusses, 400 mm apart": "Poutrelles en I ou fermes de plancher ajourées, à 400 mm",
       "Wood clapboard siding": "Clin de bois",
       "Wood deck on concrete piers": "Terrasse en bois sur piliers de béton",

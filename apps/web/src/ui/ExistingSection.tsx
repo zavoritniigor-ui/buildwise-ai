@@ -1,6 +1,6 @@
 import { useI18n } from "../i18n";
 import { useHouseAge } from "../houseAge";
-import { type SectionKind, type SectionLayer, existingSection } from "../knowledge";
+import { type SectionKind, type SectionLayer, citationUrl, existingSection } from "../knowledge";
 
 /** Pixels per millimetre of the drawing, and the thinnest band that still reads. */
 const SCALE = 0.9;
@@ -76,12 +76,28 @@ export function ExistingSectionView({ kind }: { kind: SectionKind }) {
                     {member.spacingMm !== undefined && (
                       <span className="muted small"> · {t.framingSpacing(member.spacingMm)}</span>
                     )}
+                    {member.source && member.clause && (
+                      <>
+                        {" "}
+                        <a
+                          className="citation"
+                          href={citationUrl(member.source)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {member.clause}, {t.page(member.source.page)}
+                        </a>
+                      </>
+                    )}
                   </dd>
                 </div>
               ))}
             </dl>
           ) : (
             <p className="muted small">{t.framingAwaitsCode}</p>
+          )}
+          {section.framing.some((member) => member.source) && (
+            <p className="muted small">{t.framingFromCode}</p>
           )}
           <p className="guide-hint">{fresh ? t.newSectionNote : t.existingNote}</p>
         </>

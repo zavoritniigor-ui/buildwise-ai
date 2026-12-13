@@ -291,6 +291,8 @@ const en = {
   sectionLayers: "Layers, from one face to the other",
   framingTitle: "Framing",
   framingSpacing: (mm: number) => `${mm} mm apart`,
+  framingFromCode:
+    "Today's sizes come from the National Building Code of Canada 2020, Part 9. Quebec's amendments to it are not checked yet.",
   framingAwaitsCode:
     "Today's sizes and spacing will come from the building code text, with its pages, once it is read.",
   sectionFaces: {
@@ -658,6 +660,8 @@ const uk: Messages = {
   sectionLayers: "Шари, від одного боку до іншого",
   framingTitle: "Каркас",
   framingSpacing: (mm: number) => `крок ${mm} мм`,
+  framingFromCode:
+    "Сучасні розміри взято з Національного будівельного кодексу Канади 2020, частина 9. Квебекські зміни до нього ще не звірено.",
   framingAwaitsCode:
     "Сучасні розміри й крок з'являться з тексту будівельного кодексу, зі сторінками, щойно його прочитаю.",
   sectionFaces: {
@@ -1028,6 +1032,8 @@ const ru: Messages = {
   sectionLayers: "Слои, от одной стороны к другой",
   framingTitle: "Каркас",
   framingSpacing: (mm: number) => `шаг ${mm} мм`,
+  framingFromCode:
+    "Современные размеры взяты из Национального строительного кодекса Канады 2020, часть 9. Квебекские изменения к нему ещё не сверены.",
   framingAwaitsCode:
     "Современные размеры и шаг появятся из текста строительного кодекса, со страницами, как только я его прочитаю.",
   sectionFaces: {
@@ -1419,6 +1425,8 @@ const fr: Messages = {
   sectionLayers: "Couches, d'une face à l'autre",
   framingTitle: "Ossature",
   framingSpacing: (mm: number) => `${mm} mm entre axes`,
+  framingFromCode:
+    "Les dimensions d'aujourd'hui viennent du Code national du bâtiment du Canada 2020, partie 9. Les modifications du Québec ne sont pas encore vérifiées.",
   framingAwaitsCode:
     "Les dimensions et espacements d'aujourd'hui viendront du texte du code, avec ses pages, une fois lu.",
   sectionFaces: {
