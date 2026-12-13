@@ -38,16 +38,19 @@ items:
     name: "Kitchen sink"
     category: plumbing
     summary: "Check the smallest cabinet it fits and whether it mounts under or on top of the counter."
+    use: "Sits in a cutout in the kitchen counter over the sink cabinet; you wash dishes and food in it, and it drains through a trap into the wall."
     search: "kitchen sink"
   - id: kitchen_faucet
     name: "Kitchen faucet"
     category: plumbing
     summary: "Match the number of holes in the sink or the counter."
+    use: "Mounts on the sink or counter and connects under it to the hot and cold shut-off valves; it gives you water at the kitchen sink."
     search: "kitchen faucet"
   - id: range_hood
     name: "Range hood"
     category: ventilation
     summary: "A hood ducted to the outside works best; make it at least as wide as the cooktop."
+    use: "Hangs over the stove and pulls out smoke, grease and moisture from cooking, through a duct to the outside."
     search: "range hood"
   - id: cabinet_pull
     name: "Cabinet pull"
@@ -63,11 +66,13 @@ items:
     name: "Vanity top with sink"
     category: plumbing
     summary: "Match the top to the cabinet width and its faucet holes to the faucet."
+    use: "Sits on the bathroom vanity cabinet; its built-in basin is where you wash your hands, and it holds the faucet."
     search: "vanity top"
   - id: bathroom_faucet
     name: "Bathroom faucet"
     category: plumbing
     summary: "Single-hole or widespread: match the holes in the vanity top."
+    use: "Mounts on the vanity top and connects under it to the shut-off valves; it gives you water at the bathroom basin."
     search: "bathroom faucet"
   - id: bathroom_mirror
     name: "Bathroom mirror"
@@ -78,26 +83,31 @@ items:
     name: "Toilet"
     category: plumbing
     summary: "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain."
+    use: "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank."
     search: "toilet"
   - id: shower_glass_panel
     name: "Shower glass panel"
     category: plumbing
     summary: "Use tempered safety glass; a fixed panel mounts in a floor channel with a wall bracket."
+    use: "Stands at the open side of the shower and keeps the water in the shower area instead of on the bathroom floor."
     search: "shower glass panel"
   - id: shower_valve
     name: "Shower valve"
     category: plumbing
     summary: "Buy the valve body and its trim from the same brand; a pressure-balancing valve keeps the temperature steady."
+    use: "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head."
     search: "shower valve"
   - id: rain_shower_head
     name: "Rain shower head"
     category: plumbing
     summary: "Check that the arm and the thread match the valve's outlet."
+    use: "Screws onto the shower arm above you and spreads the water into a wide, gentle spray."
     search: "rain shower head"
   - id: linear_drain
     name: "Linear shower drain"
     category: plumbing
     summary: "The drain must belong to the waterproofing system used on the shower floor."
+    use: "Set into a tiled shower floor along one wall; the floor slopes toward it and it carries the shower water to the drain pipe."
     search: "linear shower drain"
   - id: towel_bar
     name: "Towel bar"
@@ -158,11 +168,13 @@ items:
     name: "Line-voltage thermostat"
     category: heating
     summary: "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage."
+    use: "Mounts on the wall of the room and switches the electric baseboard heater on and off to keep the temperature you set."
     search: "line voltage thermostat"
   - id: baseboard_heater
     name: "Electric baseboard heater"
     category: heating
     summary: "Size it to the room's heat loss, not only its area, and keep it clear of curtains."
+    use: "Screws to the wall low down, usually under a window, and warms the room; a wall thermostat controls it."
     search: "electric baseboard heater"
   - id: electrical_panel
     name: "Electrical panel"
@@ -183,6 +195,7 @@ items:
     name: "Bathroom exhaust fan"
     category: ventilation
     summary: "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic."
+    use: "Fits in the bathroom ceiling and pulls out the steam and smells through a duct to the outside, so mould does not grow."
     search: "bathroom exhaust fan"
     slot: bathroom-fan
   - id: insulated_flex_duct_3
@@ -190,43 +203,51 @@ items:
     category: ventilation
     measure: length
     summary: "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag."
+    use: "Runs from a small exhaust fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic."
     search: "insulated flexible duct 3 in"
   - id: exhaust_wall_cap_3
     name: "Exhaust wall cap, 3 in"
     category: ventilation
     summary: "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits."
+    use: "Fits on the outside wall at the end of a 3 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in."
     search: "exhaust wall cap 3 in damper"
   - id: insulated_flex_duct_4
     name: "Insulated flexible duct, 4 in"
     category: ventilation
     measure: length
     summary: "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag."
+    use: "Runs from the bathroom fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic."
     search: "insulated flexible duct 4 in"
   - id: exhaust_wall_cap_4
     name: "Exhaust wall cap, 4 in"
     category: ventilation
     summary: "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits."
+    use: "Fits on the outside wall at the end of a 4 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in."
     search: "exhaust wall cap 4 in damper"
   - id: insulated_flex_duct_6
     name: "Insulated flexible duct, 6 in"
     category: ventilation
     measure: length
     summary: "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag."
+    use: "Runs from a large fan or range hood to its outside wall cap; the insulation stops moist air from condensing in the duct in cold space."
     search: "insulated flexible duct 6 in"
   - id: exhaust_wall_cap_6
     name: "Exhaust wall cap, 6 in"
     category: ventilation
     summary: "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits."
+    use: "Fits on the outside wall at the end of a 6 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in."
     search: "exhaust wall cap 6 in damper"
   - id: foil_duct_tape
     name: "Foil duct tape"
     category: ventilation
     summary: "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify."
+    use: "Wraps around duct joints and seams so the air goes where it should instead of leaking into the attic or walls."
     search: "foil duct tape"
   - id: duct_clamp
     name: "Duct clamp"
     category: ventilation
     summary: "One at each end holds the flexible duct tight on the fan collar and on the wall cap."
+    use: "Tightens around the end of a flexible duct to hold it on the fan collar or the wall cap so it cannot slip off."
     search: "duct clamp"
   - id: exterior_light
     name: "Exterior entrance light"
@@ -285,6 +306,7 @@ items:
     category: plumbing
     measure: length
     summary: "Red for hot and blue for cold water make the runs easy to trace; support it every 0.8 m when it runs horizontally."
+    use: "The main water line inside the walls and floors, from the meter or the water heater to the branches; it carries hot or cold water."
     search: "PEX pipe 3/4"
     slot: pex-pipe
   - id: pex_pipe_1_2
@@ -292,48 +314,57 @@ items:
     category: plumbing
     measure: length
     summary: "Buy the same PEX type (A, B or C) as the fittings and tools you will use."
+    use: "The branch lines inside the walls that bring hot and cold water from the main line to each sink, shower or toilet."
     search: "PEX pipe 1/2"
     slot: pex-pipe
   - id: pex_elbow_3_4
     name: "PEX elbow, 3/4 in"
     category: plumbing
     summary: "Match the fitting system (crimp, clamp or expansion) to your tool."
+    use: "Joins two pieces of 3/4 in PEX where the water line turns a corner."
     search: "PEX elbow 3/4"
   - id: pex_elbow_1_2
     name: "PEX elbow, 1/2 in"
     category: plumbing
     summary: "Match the fitting system (crimp, clamp or expansion) to your tool."
+    use: "Joins two pieces of 1/2 in PEX where a branch line turns a corner."
     search: "PEX elbow 1/2"
   - id: pex_tee
     name: "PEX tee"
     category: plumbing
     summary: "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee."
+    use: "Splits one water line into two, where a branch leaves the main line toward a fixture."
     search: "PEX tee 3/4 x 1/2"
   - id: pex_crimp_ring
     name: "PEX crimp ring"
     category: plumbing
     summary: "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in."
+    use: "A copper ring squeezed with a crimp tool over the pipe and fitting, so the joint holds water under pressure."
     search: "PEX crimp ring"
   - id: pex_expansion_ring
     name: "ProPEX expansion ring"
     category: plumbing
     summary: "PEX-a pipe such as Uponor AquaPEX is joined by expanding the pipe end with a ring over it; one ring per pipe end, in the pipe's size."
+    use: "Slides over the end of PEX-a pipe before it is expanded onto the fitting; as it shrinks back it seals the joint."
     search: "Uponor ProPEX ring"
   - id: pex_pipe_clip
     name: "PEX pipe clip"
     category: plumbing
     summary: "Clips must hold the pipe without pinching or cutting it."
+    use: "Screws to studs and joists to hold the PEX pipe in place so it does not sag, rub or bang."
     search: "PEX pipe clip"
   - id: pex_stub_elbow
     name: "PEX drop-ear elbow"
     category: plumbing
     summary: "Screwed to blocking, it holds the stub-out firmly where the shut-off valve will go."
+    use: "Screws to a block in the wall behind a sink or toilet, where the pipe comes out of the wall to its shut-off valve."
     search: "PEX drop ear elbow"
   - id: abs_pipe_3
     name: "ABS pipe, 3 in"
     category: plumbing
     measure: length
     summary: "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m."
+    use: "The main drain pipe under the floor; the toilet and the other drains empty into it on their way to the sewer."
     search: "ABS pipe 3"
     slot: abs-pipe
   - id: abs_pipe_2
@@ -341,6 +372,7 @@ items:
     category: plumbing
     measure: length
     summary: "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe."
+    use: "Drain pipe for a shower, tub or kitchen sink, from the trap to the main drain."
     search: "ABS pipe 2"
     slot: abs-pipe
   - id: abs_pipe_1_1_2
@@ -348,72 +380,86 @@ items:
     category: plumbing
     measure: length
     summary: "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory."
+    use: "Small drain pipe from a bathroom basin, and the vent pipe that lets air into the drains so traps keep their water."
     search: "ABS pipe 1 1/2"
     slot: abs-pipe
   - id: abs_elbow_3
     name: "ABS elbow, 3 in"
     category: plumbing
     summary: "Use long-sweep bends where the flow changes from vertical to horizontal."
+    use: "Turns the 3 in drain pipe, for example where the toilet drain goes from down to sideways."
     search: "ABS elbow 3"
   - id: abs_elbow_2
     name: "ABS elbow, 2 in"
     category: plumbing
     summary: "Use long-sweep bends where the flow changes from vertical to horizontal."
+    use: "Turns the 2 in drain pipe where it changes direction under a shower, tub or sink."
     search: "ABS elbow 2"
   - id: abs_elbow_1_1_2
     name: "ABS elbow, 1-1/2 in"
     category: plumbing
     summary: "Use long-sweep bends where the flow changes from vertical to horizontal."
+    use: "Turns the 1-1/2 in drain or vent pipe where it changes direction."
     search: "ABS elbow 1 1/2"
   - id: abs_sanitary_tee
     name: "ABS sanitary tee"
     category: plumbing
     summary: "Match the run and branch sizes, and point the sweep in the direction of flow."
+    use: "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly."
     search: "ABS sanitary tee"
   - id: abs_pipe_hanger
     name: "ABS pipe hanger"
     category: plumbing
     summary: "Hangers must not compress, cut or abrade the pipe; add one at each change of direction."
+    use: "Hangs drain pipe from the floor joists so it keeps its slope and does not sag."
     search: "ABS pipe hanger"
   - id: shutoff_valve
     name: "Shut-off valve"
     category: plumbing
     summary: "Quarter-turn valves let you close each fixture without shutting off the house."
+    use: "Sits where the water pipe comes out of the wall under a sink or behind a toilet; close it to work on that fixture."
     search: "quarter turn shut off valve"
   - id: faucet_supply_line
     name: "Braided supply line"
     category: plumbing
     summary: "Measure from the valve to the fixture inlet and check both thread sizes."
+    use: "The flexible hose from the shut-off valve to the faucet or toilet tank."
     search: "braided faucet supply line"
   - id: p_trap
     name: "P-trap, 1-1/4 in"
     category: plumbing
     summary: "Every fixture needs a trap; a lavatory takes a 1-1/4 in trap."
+    use: "The U-shaped pipe under a sink; the water left in its bend keeps sewer gas out of the room."
     search: "P-trap 1 1/4"
   - id: closet_flange
     name: "Toilet flange, 3 in"
     category: plumbing
     summary: "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall."
+    use: "Fixed to the floor over the toilet drain pipe; the toilet bolts to it and sits on it."
     search: "ABS closet flange 3"
   - id: toilet_wax_ring
     name: "Toilet seal with closet bolts"
     category: plumbing
     summary: "Use a thicker or wax-free seal if the flange sits below the finished floor."
+    use: "Sits between the toilet and the flange and seals the joint so nothing leaks onto the floor; the bolts hold the toilet down."
     search: "toilet wax ring with bolts"
   - id: abs_cement
     name: "ABS cement"
     category: plumbing
     summary: "Use cement made for ABS; never join ABS and PVC with it unless the can says so."
+    use: "Brushed on the pipe end and inside the fitting; it welds black ABS drain pipe and fittings together for good."
     search: "ABS cement"
   - id: roof_vent_flashing
     name: "Roof vent flashing"
     category: plumbing
     summary: "Match the boot to the vent pipe size and the roof slope."
+    use: "Slips over the plumbing vent pipe where it comes through the roof and sits under the shingles to keep rain out."
     search: "plumbing vent flashing"
   - id: riser_clamp
     name: "Riser clamp"
     category: plumbing
     summary: "A vertical stack rests on a clamp at its base, and again at least every 7.5 m."
+    use: "Clamps around a vertical drain pipe and rests on the floor framing, so the pipe's weight does not hang on its joints."
     search: "riser clamp 3 inch"
   - id: electrical_box
     name: "Electrical box"
@@ -500,6 +546,7 @@ items:
     name: "Dehumidifier"
     category: ventilation
     summary: "Size it for the basement's area and how damp it is, and drain it to a floor drain if one is close."
+    use: "Stands in the basement and pulls moisture out of the air, which keeps musty smells and mould away."
     search: "dehumidifier"
   - id: loose_fill_insulation
     name: "Loose-fill attic insulation"
@@ -520,6 +567,7 @@ items:
     name: "Roof vent"
     category: ventilation
     summary: "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic."
+    use: "Sits on the roof near the ridge and lets warm, damp air out of the attic, so the roof deck stays dry and ice dams are less likely."
     search: "roof vent"
   - id: asphalt_shingle
     name: "Asphalt shingles"
@@ -1073,62 +1121,74 @@ items:
     name: "Floor drain"
     category: plumbing
     summary: "Its trap must never dry out: pour water in now and then, or fit a trap primer."
+    use: "Set in the basement or utility room floor at its lowest point; water from a leak or a drain hose runs into it."
     search: "floor drain"
   - id: copper_pipe
     name: "Copper water pipe"
     category: plumbing
     measure: length
     summary: "Join it to galvanized steel only through a dielectric fitting."
+    use: "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings."
     search: "copper pipe"
   - id: dielectric_union
     name: "Dielectric union"
     category: plumbing
     summary: "Separates two different metals so the joint does not corrode."
+    use: "Joins copper pipe to steel pipe or a steel tank, such as a water heater, with an insulating piece between them."
     search: "dielectric union"
   - id: pex_manifold
     name: "PEX manifold"
     category: plumbing
     summary: "One line per fixture makes each easy to shut off; label the valves."
+    use: "Mounts on a wall near the water heater; the main line feeds it and one PEX line leaves it for each fixture."
     search: "PEX manifold"
   - id: water_heater
     name: "Electric water heater"
     category: plumbing
     summary: "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve."
+    use: "Stands in the basement or utility room; cold water goes in, it heats and stores it, and hot water goes out to the house."
     search: "electric water heater"
   - id: mixing_valve
     name: "Thermostatic mixing valve"
     category: plumbing
     summary: "Lowers the water temperature that reaches the faucets after a hot tank."
+    use: "Fitted at the water heater's hot outlet; it mixes in cold water so the taps never get water hot enough to scald."
     search: "thermostatic mixing valve"
   - id: expansion_tank
     name: "Thermal expansion tank"
     category: plumbing
     summary: "Needed when a check valve or backflow device closes the water system; size it to the heater."
+    use: "Mounted on the cold pipe near the water heater; it takes up the extra volume as water heats, so pressure does not build up."
     search: "thermal expansion tank"
   - id: frost_free_hose_bib
     name: "Frost-free outdoor faucet"
     category: plumbing
     summary: "Slope it down to the outside so it drains, and take the hose off before frost."
+    use: "Goes through the outside wall where you connect a garden hose; its valve sits inside the warm wall so it does not freeze."
     search: "frost free outdoor faucet"
   - id: washer_outlet_box
     name: "Washing machine outlet box"
     category: plumbing
     summary: "Keeps the valves and drain together in the wall; quarter-turn valves close fast in a leak."
+    use: "Set in the wall behind the washing machine; its hot and cold valves feed the washer and its drain takes the washer's hose."
     search: "washing machine outlet box"
   - id: laundry_sink
     name: "Laundry sink"
     category: plumbing
     summary: "Free-standing tubs are the quickest to install next to the washer drain."
+    use: "Stands next to the washing machine for soaking, rinsing and filling buckets; it drains into the same drain pipe."
     search: "laundry tub sink"
   - id: bathtub
     name: "Bathtub"
     category: plumbing
     summary: "Check the drain side, left or right, against your plumbing before ordering."
+    use: "Set against the bathroom walls on a level floor; it holds bath water and drains through a trap into the drain pipe."
     search: "alcove bathtub"
   - id: shower_base
     name: "Shower base"
     category: plumbing
     summary: "Its drain position must match the drain under the floor."
+    use: "Sits on the floor of a shower stall; it is sloped to its drain, so the water runs away and the floor stays dry."
     search: "shower base"
   - id: grab_bar
     name: "Grab bar"
@@ -1139,11 +1199,13 @@ items:
     name: "Air admittance valve"
     category: plumbing
     summary: "Only where the plumbing code accepts one, and it must stay reachable."
+    use: "Screws onto a drain's vent pipe under a sink or in a wall; it lets air in when water drains, so the trap does not get sucked dry."
     search: "air admittance valve"
   - id: cleanout_plug
     name: "Cleanout plug"
     category: plumbing
     summary: "Leave every cleanout reachable; do not close it in behind a finished wall."
+    use: "Screws into an opening on the drain pipe; you take it out to push a snake through and clear a blockage."
     search: "ABS cleanout plug"
   - id: circuit_breaker
     name: "Circuit breaker"
@@ -1200,16 +1262,19 @@ items:
     name: "Cold-climate heat pump"
     category: heating
     summary: "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it."
+    use: "The outdoor unit sits beside the house and moves heat in winter and out in summer; it heats and cools the rooms through its indoor units."
     search: "cold climate heat pump"
   - id: heat_pump_stand
     name: "Heat pump stand or wall bracket"
     category: heating
     summary: "Lift the outdoor unit above the snow so it can defrost and drain."
+    use: "Holds the heat pump's outdoor unit on the ground or on the wall, off the snow and away from water dripping from the roof."
     search: "heat pump wall bracket stand"
   - id: heat_pump_indoor_unit
     name: "Heat pump wall head (indoor unit)"
     category: heating
     summary: "It comes matched to its outdoor unit; mount it high on an outside wall with room for the line set and its condensate drain."
+    use: "Hangs high on a wall inside the room and blows warm or cool air; refrigerant lines connect it to the outdoor unit."
     search: "mini split indoor wall unit"
   - id: ac_disconnect
     name: "Outdoor disconnect switch for a heat pump"
@@ -1220,59 +1285,70 @@ items:
     name: "Line set cover kit"
     category: heating
     summary: "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice."
+    use: "Runs up the outside wall from the outdoor unit to where the lines go through the wall, covering the lines and cable."
     search: "line set cover kit"
   - id: refrigerant_line_set
     name: "Refrigerant line set"
     category: heating
     measure: length
     summary: "Its size and length come from the heat pump's manual; only a licensed technician charges it."
+    use: "The two insulated copper lines that carry refrigerant between the heat pump's outdoor and indoor units."
     search: "mini split line set"
   - id: electric_furnace
     name: "Electric furnace"
     category: heating
     summary: "Often paired with a heat pump coil; check the breaker size it needs at the panel."
+    use: "Stands in the basement or a closet and heats air that its fan pushes through the ducts to every room."
     search: "electric furnace"
   - id: hrv
     name: "Heat recovery ventilator (HRV)"
     category: ventilation
     summary: "Have its airflows balanced after installation, and give it a drain."
+    use: "Hangs in the basement and swaps stale indoor air for fresh outdoor air, warming the incoming air with the heat of the outgoing air."
     search: "heat recovery ventilator HRV"
   - id: furnace_filter
     name: "Furnace and air handler filter"
     category: ventilation
     summary: "Match the exact size printed on the old filter and check it every few months."
+    use: "Slides into the furnace or air handler where the return air enters; it catches dust before the air is heated and sent back."
     search: "furnace filter"
   - id: supply_register
     name: "Supply register"
     category: ventilation
     summary: "Measure the duct opening, not the old register's face."
+    use: "Covers the end of a supply duct in the floor, wall or ceiling; warm or cool air comes into the room through it."
     search: "floor register"
   - id: return_grille
     name: "Return air grille"
     category: ventilation
     summary: "Never block returns with furniture; the system needs the air back."
+    use: "Covers the return duct opening in a wall or floor; room air goes back through it to the furnace or heat pump."
     search: "return air grille"
   - id: sheet_metal_duct
     name: "Sheet metal duct"
     category: ventilation
     measure: length
     summary: "Seal every joint with mastic, and insulate it where it runs through cold space."
+    use: "Runs in the basement ceiling, walls and floors and carries heated or cooled air from the furnace to each room."
     search: "galvanized duct pipe"
   - id: duct_mastic
     name: "Duct mastic"
     category: ventilation
     summary: "Seals duct joints for good; cloth duct tape dries out and lets go."
+    use: "A paste brushed over duct seams and joints that dries into an airtight seal."
     search: "duct mastic sealant"
   - id: dryer_vent
     name: "Dryer vent duct"
     category: ventilation
     measure: length
     summary: "Use rigid or semi-rigid metal, never plastic or foil accordion duct."
+    use: "Runs from the back of the clothes dryer to a wall cap outside and carries the hot, damp air and lint out of the house."
     search: "rigid dryer vent duct"
   - id: condensate_pump
     name: "Condensate pump"
     category: heating
     summary: "Needed where the heat pump or HRV drain cannot flow down to a floor drain."
+    use: "Sits next to the heat pump, air handler or HRV; it collects the water they drip and pumps it to a drain."
     search: "condensate pump"
   - id: patio_door
     name: "Sliding patio door"
@@ -1513,11 +1589,13 @@ items:
     name: "Pressure reducing valve"
     category: plumbing
     summary: "Fitted after the main shut-off, it lowers high street pressure; check the house pressure with a gauge first."
+    use: "Fitted on the main water line just inside the house; it lowers the street pressure so pipes, valves and appliances last longer."
     search: "water pressure reducing valve"
   - id: whole_house_water_filter
     name: "Whole-house water filter"
     category: plumbing
     summary: "Put it after the main shut-off with a bypass, and size it for the house's flow, not just one tap."
+    use: "Mounted on the main water line inside the house; it catches sand, rust and sediment before the water reaches the taps."
     search: "whole house water filter"
   - id: cable_staple
     name: "Cable staple"

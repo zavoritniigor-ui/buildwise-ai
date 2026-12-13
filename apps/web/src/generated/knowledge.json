@@ -14148,6 +14148,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Check the smallest cabinet it fits and whether it mounts under or on top of the counter.",
+      "use": "Sits in a cutout in the kitchen counter over the sink cabinet; you wash dishes and food in it, and it drains through a trap into the wall.",
       "search": "kitchen sink"
     },
     {
@@ -14156,6 +14157,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Match the number of holes in the sink or the counter.",
+      "use": "Mounts on the sink or counter and connects under it to the hot and cold shut-off valves; it gives you water at the kitchen sink.",
       "search": "kitchen faucet"
     },
     {
@@ -14164,6 +14166,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "A hood ducted to the outside works best; make it at least as wide as the cooktop.",
+      "use": "Hangs over the stove and pulls out smoke, grease and moisture from cooking, through a duct to the outside.",
       "search": "range hood"
     },
     {
@@ -14188,6 +14191,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Match the top to the cabinet width and its faucet holes to the faucet.",
+      "use": "Sits on the bathroom vanity cabinet; its built-in basin is where you wash your hands, and it holds the faucet.",
       "search": "vanity top"
     },
     {
@@ -14196,6 +14200,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Single-hole or widespread: match the holes in the vanity top.",
+      "use": "Mounts on the vanity top and connects under it to the shut-off valves; it gives you water at the bathroom basin.",
       "search": "bathroom faucet"
     },
     {
@@ -14212,6 +14217,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain.",
+      "use": "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank.",
       "search": "toilet"
     },
     {
@@ -14220,6 +14226,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Use tempered safety glass; a fixed panel mounts in a floor channel with a wall bracket.",
+      "use": "Stands at the open side of the shower and keeps the water in the shower area instead of on the bathroom floor.",
       "search": "shower glass panel"
     },
     {
@@ -14228,6 +14235,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Buy the valve body and its trim from the same brand; a pressure-balancing valve keeps the temperature steady.",
+      "use": "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head.",
       "search": "shower valve"
     },
     {
@@ -14236,6 +14244,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Check that the arm and the thread match the valve's outlet.",
+      "use": "Screws onto the shower arm above you and spreads the water into a wide, gentle spray.",
       "search": "rain shower head"
     },
     {
@@ -14244,6 +14253,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "The drain must belong to the waterproofing system used on the shower floor.",
+      "use": "Set into a tiled shower floor along one wall; the floor slopes toward it and it carries the shower water to the drain pipe.",
       "search": "linear shower drain"
     },
     {
@@ -14340,6 +14350,7 @@
       "category": "heating",
       "measure": "each",
       "summary": "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage.",
+      "use": "Mounts on the wall of the room and switches the electric baseboard heater on and off to keep the temperature you set.",
       "search": "line voltage thermostat"
     },
     {
@@ -14348,6 +14359,7 @@
       "category": "heating",
       "measure": "each",
       "summary": "Size it to the room's heat loss, not only its area, and keep it clear of curtains.",
+      "use": "Screws to the wall low down, usually under a window, and warms the room; a wall thermostat controls it.",
       "search": "electric baseboard heater"
     },
     {
@@ -14380,6 +14392,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic.",
+      "use": "Fits in the bathroom ceiling and pulls out the steam and smells through a duct to the outside, so mould does not grow.",
       "search": "bathroom exhaust fan",
       "slot": "bathroom-fan"
     },
@@ -14389,6 +14402,7 @@
       "category": "ventilation",
       "measure": "length",
       "summary": "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.",
+      "use": "Runs from a small exhaust fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic.",
       "search": "insulated flexible duct 3 in"
     },
     {
@@ -14397,6 +14411,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.",
+      "use": "Fits on the outside wall at the end of a 3 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.",
       "search": "exhaust wall cap 3 in damper"
     },
     {
@@ -14405,6 +14420,7 @@
       "category": "ventilation",
       "measure": "length",
       "summary": "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.",
+      "use": "Runs from the bathroom fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic.",
       "search": "insulated flexible duct 4 in"
     },
     {
@@ -14413,6 +14429,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.",
+      "use": "Fits on the outside wall at the end of a 4 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.",
       "search": "exhaust wall cap 4 in damper"
     },
     {
@@ -14421,6 +14438,7 @@
       "category": "ventilation",
       "measure": "length",
       "summary": "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.",
+      "use": "Runs from a large fan or range hood to its outside wall cap; the insulation stops moist air from condensing in the duct in cold space.",
       "search": "insulated flexible duct 6 in"
     },
     {
@@ -14429,6 +14447,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits.",
+      "use": "Fits on the outside wall at the end of a 6 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.",
       "search": "exhaust wall cap 6 in damper"
     },
     {
@@ -14437,6 +14456,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify.",
+      "use": "Wraps around duct joints and seams so the air goes where it should instead of leaking into the attic or walls.",
       "search": "foil duct tape"
     },
     {
@@ -14445,6 +14465,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "One at each end holds the flexible duct tight on the fan collar and on the wall cap.",
+      "use": "Tightens around the end of a flexible duct to hold it on the fan collar or the wall cap so it cannot slip off.",
       "search": "duct clamp"
     },
     {
@@ -14533,6 +14554,7 @@
       "category": "plumbing",
       "measure": "length",
       "summary": "Red for hot and blue for cold water make the runs easy to trace; support it every 0.8 m when it runs horizontally.",
+      "use": "The main water line inside the walls and floors, from the meter or the water heater to the branches; it carries hot or cold water.",
       "search": "PEX pipe 3/4",
       "slot": "pex-pipe"
     },
@@ -14542,6 +14564,7 @@
       "category": "plumbing",
       "measure": "length",
       "summary": "Buy the same PEX type (A, B or C) as the fittings and tools you will use.",
+      "use": "The branch lines inside the walls that bring hot and cold water from the main line to each sink, shower or toilet.",
       "search": "PEX pipe 1/2",
       "slot": "pex-pipe"
     },
@@ -14551,6 +14574,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Match the fitting system (crimp, clamp or expansion) to your tool.",
+      "use": "Joins two pieces of 3/4 in PEX where the water line turns a corner.",
       "search": "PEX elbow 3/4"
     },
     {
@@ -14559,6 +14583,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Match the fitting system (crimp, clamp or expansion) to your tool.",
+      "use": "Joins two pieces of 1/2 in PEX where a branch line turns a corner.",
       "search": "PEX elbow 1/2"
     },
     {
@@ -14567,6 +14592,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.",
+      "use": "Splits one water line into two, where a branch leaves the main line toward a fixture.",
       "search": "PEX tee 3/4 x 1/2"
     },
     {
@@ -14575,6 +14601,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in.",
+      "use": "A copper ring squeezed with a crimp tool over the pipe and fitting, so the joint holds water under pressure.",
       "search": "PEX crimp ring"
     },
     {
@@ -14583,6 +14610,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "PEX-a pipe such as Uponor AquaPEX is joined by expanding the pipe end with a ring over it; one ring per pipe end, in the pipe's size.",
+      "use": "Slides over the end of PEX-a pipe before it is expanded onto the fitting; as it shrinks back it seals the joint.",
       "search": "Uponor ProPEX ring"
     },
     {
@@ -14591,6 +14619,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Clips must hold the pipe without pinching or cutting it.",
+      "use": "Screws to studs and joists to hold the PEX pipe in place so it does not sag, rub or bang.",
       "search": "PEX pipe clip"
     },
     {
@@ -14599,6 +14628,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Screwed to blocking, it holds the stub-out firmly where the shut-off valve will go.",
+      "use": "Screws to a block in the wall behind a sink or toilet, where the pipe comes out of the wall to its shut-off valve.",
       "search": "PEX drop ear elbow"
     },
     {
@@ -14607,6 +14637,7 @@
       "category": "plumbing",
       "measure": "length",
       "summary": "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m.",
+      "use": "The main drain pipe under the floor; the toilet and the other drains empty into it on their way to the sewer.",
       "search": "ABS pipe 3",
       "slot": "abs-pipe"
     },
@@ -14616,6 +14647,7 @@
       "category": "plumbing",
       "measure": "length",
       "summary": "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe.",
+      "use": "Drain pipe for a shower, tub or kitchen sink, from the trap to the main drain.",
       "search": "ABS pipe 2",
       "slot": "abs-pipe"
     },
@@ -14625,6 +14657,7 @@
       "category": "plumbing",
       "measure": "length",
       "summary": "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory.",
+      "use": "Small drain pipe from a bathroom basin, and the vent pipe that lets air into the drains so traps keep their water.",
       "search": "ABS pipe 1 1/2",
       "slot": "abs-pipe"
     },
@@ -14634,6 +14667,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Use long-sweep bends where the flow changes from vertical to horizontal.",
+      "use": "Turns the 3 in drain pipe, for example where the toilet drain goes from down to sideways.",
       "search": "ABS elbow 3"
     },
     {
@@ -14642,6 +14676,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Use long-sweep bends where the flow changes from vertical to horizontal.",
+      "use": "Turns the 2 in drain pipe where it changes direction under a shower, tub or sink.",
       "search": "ABS elbow 2"
     },
     {
@@ -14650,6 +14685,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Use long-sweep bends where the flow changes from vertical to horizontal.",
+      "use": "Turns the 1-1/2 in drain or vent pipe where it changes direction.",
       "search": "ABS elbow 1 1/2"
     },
     {
@@ -14658,6 +14694,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Match the run and branch sizes, and point the sweep in the direction of flow.",
+      "use": "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly.",
       "search": "ABS sanitary tee"
     },
     {
@@ -14666,6 +14703,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.",
+      "use": "Hangs drain pipe from the floor joists so it keeps its slope and does not sag.",
       "search": "ABS pipe hanger"
     },
     {
@@ -14674,6 +14712,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Quarter-turn valves let you close each fixture without shutting off the house.",
+      "use": "Sits where the water pipe comes out of the wall under a sink or behind a toilet; close it to work on that fixture.",
       "search": "quarter turn shut off valve"
     },
     {
@@ -14682,6 +14721,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Measure from the valve to the fixture inlet and check both thread sizes.",
+      "use": "The flexible hose from the shut-off valve to the faucet or toilet tank.",
       "search": "braided faucet supply line"
     },
     {
@@ -14690,6 +14730,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Every fixture needs a trap; a lavatory takes a 1-1/4 in trap.",
+      "use": "The U-shaped pipe under a sink; the water left in its bend keeps sewer gas out of the room.",
       "search": "P-trap 1 1/4"
     },
     {
@@ -14698,6 +14739,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.",
+      "use": "Fixed to the floor over the toilet drain pipe; the toilet bolts to it and sits on it.",
       "search": "ABS closet flange 3"
     },
     {
@@ -14706,6 +14748,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Use a thicker or wax-free seal if the flange sits below the finished floor.",
+      "use": "Sits between the toilet and the flange and seals the joint so nothing leaks onto the floor; the bolts hold the toilet down.",
       "search": "toilet wax ring with bolts"
     },
     {
@@ -14714,6 +14757,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Use cement made for ABS; never join ABS and PVC with it unless the can says so.",
+      "use": "Brushed on the pipe end and inside the fitting; it welds black ABS drain pipe and fittings together for good.",
       "search": "ABS cement"
     },
     {
@@ -14722,6 +14766,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Match the boot to the vent pipe size and the roof slope.",
+      "use": "Slips over the plumbing vent pipe where it comes through the roof and sits under the shingles to keep rain out.",
       "search": "plumbing vent flashing"
     },
     {
@@ -14730,6 +14775,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.",
+      "use": "Clamps around a vertical drain pipe and rests on the floor framing, so the pipe's weight does not hang on its joints.",
       "search": "riser clamp 3 inch"
     },
     {
@@ -14859,6 +14905,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "Size it for the basement's area and how damp it is, and drain it to a floor drain if one is close.",
+      "use": "Stands in the basement and pulls moisture out of the air, which keeps musty smells and mould away.",
       "search": "dehumidifier"
     },
     {
@@ -14891,6 +14938,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic.",
+      "use": "Sits on the roof near the ridge and lets warm, damp air out of the attic, so the roof deck stays dry and ice dams are less likely.",
       "search": "roof vent"
     },
     {
@@ -15731,6 +15779,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Its trap must never dry out: pour water in now and then, or fit a trap primer.",
+      "use": "Set in the basement or utility room floor at its lowest point; water from a leak or a drain hose runs into it.",
       "search": "floor drain"
     },
     {
@@ -15739,6 +15788,7 @@
       "category": "plumbing",
       "measure": "length",
       "summary": "Join it to galvanized steel only through a dielectric fitting.",
+      "use": "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings.",
       "search": "copper pipe"
     },
     {
@@ -15747,6 +15797,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Separates two different metals so the joint does not corrode.",
+      "use": "Joins copper pipe to steel pipe or a steel tank, such as a water heater, with an insulating piece between them.",
       "search": "dielectric union"
     },
     {
@@ -15755,6 +15806,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "One line per fixture makes each easy to shut off; label the valves.",
+      "use": "Mounts on a wall near the water heater; the main line feeds it and one PEX line leaves it for each fixture.",
       "search": "PEX manifold"
     },
     {
@@ -15763,6 +15815,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve.",
+      "use": "Stands in the basement or utility room; cold water goes in, it heats and stores it, and hot water goes out to the house.",
       "search": "electric water heater"
     },
     {
@@ -15771,6 +15824,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Lowers the water temperature that reaches the faucets after a hot tank.",
+      "use": "Fitted at the water heater's hot outlet; it mixes in cold water so the taps never get water hot enough to scald.",
       "search": "thermostatic mixing valve"
     },
     {
@@ -15779,6 +15833,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Needed when a check valve or backflow device closes the water system; size it to the heater.",
+      "use": "Mounted on the cold pipe near the water heater; it takes up the extra volume as water heats, so pressure does not build up.",
       "search": "thermal expansion tank"
     },
     {
@@ -15787,6 +15842,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Slope it down to the outside so it drains, and take the hose off before frost.",
+      "use": "Goes through the outside wall where you connect a garden hose; its valve sits inside the warm wall so it does not freeze.",
       "search": "frost free outdoor faucet"
     },
     {
@@ -15795,6 +15851,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Keeps the valves and drain together in the wall; quarter-turn valves close fast in a leak.",
+      "use": "Set in the wall behind the washing machine; its hot and cold valves feed the washer and its drain takes the washer's hose.",
       "search": "washing machine outlet box"
     },
     {
@@ -15803,6 +15860,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Free-standing tubs are the quickest to install next to the washer drain.",
+      "use": "Stands next to the washing machine for soaking, rinsing and filling buckets; it drains into the same drain pipe.",
       "search": "laundry tub sink"
     },
     {
@@ -15811,6 +15869,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Check the drain side, left or right, against your plumbing before ordering.",
+      "use": "Set against the bathroom walls on a level floor; it holds bath water and drains through a trap into the drain pipe.",
       "search": "alcove bathtub"
     },
     {
@@ -15819,6 +15878,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Its drain position must match the drain under the floor.",
+      "use": "Sits on the floor of a shower stall; it is sloped to its drain, so the water runs away and the floor stays dry.",
       "search": "shower base"
     },
     {
@@ -15835,6 +15895,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Only where the plumbing code accepts one, and it must stay reachable.",
+      "use": "Screws onto a drain's vent pipe under a sink or in a wall; it lets air in when water drains, so the trap does not get sucked dry.",
       "search": "air admittance valve"
     },
     {
@@ -15843,6 +15904,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Leave every cleanout reachable; do not close it in behind a finished wall.",
+      "use": "Screws into an opening on the drain pipe; you take it out to push a snake through and clear a blockage.",
       "search": "ABS cleanout plug"
     },
     {
@@ -15931,6 +15993,7 @@
       "category": "heating",
       "measure": "each",
       "summary": "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it.",
+      "use": "The outdoor unit sits beside the house and moves heat in winter and out in summer; it heats and cools the rooms through its indoor units.",
       "search": "cold climate heat pump"
     },
     {
@@ -15939,6 +16002,7 @@
       "category": "heating",
       "measure": "each",
       "summary": "Lift the outdoor unit above the snow so it can defrost and drain.",
+      "use": "Holds the heat pump's outdoor unit on the ground or on the wall, off the snow and away from water dripping from the roof.",
       "search": "heat pump wall bracket stand"
     },
     {
@@ -15947,6 +16011,7 @@
       "category": "heating",
       "measure": "each",
       "summary": "It comes matched to its outdoor unit; mount it high on an outside wall with room for the line set and its condensate drain.",
+      "use": "Hangs high on a wall inside the room and blows warm or cool air; refrigerant lines connect it to the outdoor unit.",
       "search": "mini split indoor wall unit"
     },
     {
@@ -15963,6 +16028,7 @@
       "category": "heating",
       "measure": "each",
       "summary": "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice.",
+      "use": "Runs up the outside wall from the outdoor unit to where the lines go through the wall, covering the lines and cable.",
       "search": "line set cover kit"
     },
     {
@@ -15971,6 +16037,7 @@
       "category": "heating",
       "measure": "length",
       "summary": "Its size and length come from the heat pump's manual; only a licensed technician charges it.",
+      "use": "The two insulated copper lines that carry refrigerant between the heat pump's outdoor and indoor units.",
       "search": "mini split line set"
     },
     {
@@ -15979,6 +16046,7 @@
       "category": "heating",
       "measure": "each",
       "summary": "Often paired with a heat pump coil; check the breaker size it needs at the panel.",
+      "use": "Stands in the basement or a closet and heats air that its fan pushes through the ducts to every room.",
       "search": "electric furnace"
     },
     {
@@ -15987,6 +16055,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "Have its airflows balanced after installation, and give it a drain.",
+      "use": "Hangs in the basement and swaps stale indoor air for fresh outdoor air, warming the incoming air with the heat of the outgoing air.",
       "search": "heat recovery ventilator HRV"
     },
     {
@@ -15995,6 +16064,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "Match the exact size printed on the old filter and check it every few months.",
+      "use": "Slides into the furnace or air handler where the return air enters; it catches dust before the air is heated and sent back.",
       "search": "furnace filter"
     },
     {
@@ -16003,6 +16073,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "Measure the duct opening, not the old register's face.",
+      "use": "Covers the end of a supply duct in the floor, wall or ceiling; warm or cool air comes into the room through it.",
       "search": "floor register"
     },
     {
@@ -16011,6 +16082,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "Never block returns with furniture; the system needs the air back.",
+      "use": "Covers the return duct opening in a wall or floor; room air goes back through it to the furnace or heat pump.",
       "search": "return air grille"
     },
     {
@@ -16019,6 +16091,7 @@
       "category": "ventilation",
       "measure": "length",
       "summary": "Seal every joint with mastic, and insulate it where it runs through cold space.",
+      "use": "Runs in the basement ceiling, walls and floors and carries heated or cooled air from the furnace to each room.",
       "search": "galvanized duct pipe"
     },
     {
@@ -16027,6 +16100,7 @@
       "category": "ventilation",
       "measure": "each",
       "summary": "Seals duct joints for good; cloth duct tape dries out and lets go.",
+      "use": "A paste brushed over duct seams and joints that dries into an airtight seal.",
       "search": "duct mastic sealant"
     },
     {
@@ -16035,6 +16109,7 @@
       "category": "ventilation",
       "measure": "length",
       "summary": "Use rigid or semi-rigid metal, never plastic or foil accordion duct.",
+      "use": "Runs from the back of the clothes dryer to a wall cap outside and carries the hot, damp air and lint out of the house.",
       "search": "rigid dryer vent duct"
     },
     {
@@ -16043,6 +16118,7 @@
       "category": "heating",
       "measure": "each",
       "summary": "Needed where the heat pump or HRV drain cannot flow down to a floor drain.",
+      "use": "Sits next to the heat pump, air handler or HRV; it collects the water they drip and pumps it to a drain.",
       "search": "condensate pump"
     },
     {
@@ -16411,6 +16487,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Fitted after the main shut-off, it lowers high street pressure; check the house pressure with a gauge first.",
+      "use": "Fitted on the main water line just inside the house; it lowers the street pressure so pipes, valves and appliances last longer.",
       "search": "water pressure reducing valve"
     },
     {
@@ -16419,6 +16496,7 @@
       "category": "plumbing",
       "measure": "each",
       "summary": "Put it after the main shut-off with a bypass, and size it for the house's flow, not just one tap.",
+      "use": "Mounted on the main water line inside the house; it catches sand, rust and sediment before the water reaches the taps.",
       "search": "whole house water filter"
     },
     {
@@ -17729,6 +17807,7 @@
       "A bathroom fan is no louder than 3.5 sones.": "Вентилятор у ванній не гучніший за 3,5 сона.",
       "A bedroom window must stay big enough to escape; check before choosing a smaller one.": "Вікно спальні має лишатися достатньо великим для евакуації; перевірте це, перш ніж брати менше.",
       "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Договір, підписаний у вас удома з продавцем, який прийшов до вас, навіть на ваше запрошення, можна скасувати письмовим повідомленням продавцю протягом 10 днів після отримання вашої підписаної копії; у ці 10 днів продавець не може брати оплату чи завдаток або виконувати роботу. За рідкими винятками продавці вдома не можуть укладати договори на опалювальні чи кондиціонувальні прилади, як-от теплові насоси й печі, або на утеплення чи дезактивацію. Підрядник, який так продає двері, вікна, утеплення, покрівлю чи обшивку, мусить мати дозвіл Office de la protection du consommateur.",
+      "A copper ring squeezed with a crimp tool over the pipe and fitting, so the joint holds water under pressure.": "Мідне кільце, яке обтискають інструментом на трубі й фітингу, щоб з'єднання тримало воду під тиском.",
       "A deck": "Терасу",
       "A deep layer of blown cellulose or glass fibre over the trusses, a polyethylene vapour barrier and drywall.": "Товстий шар задутої целюлози чи скловолокна над фермами, поліетиленова пароізоляція і гіпсокартон.",
       "A deeper layer of blown insulation that reaches the outside walls over raised-heel trusses, a sealed vapour barrier and strapping that leaves room for wiring.": "Товстіший шар задутої ізоляції, що доходить до зовнішніх стін над фермами з піднятою п'ятою, герметична пароізоляція і рейки, які лишають місце для проводки.",
@@ -17746,6 +17825,7 @@
       "A long test of at least three months, over the cold season, gives the useful reading.": "Корисний результат дає довгий тест щонайменше на три місяці в холодний сезон.",
       "A moulding run around the room at about chair-back height, to protect the wall or cap wainscoting.": "Молдинг по периметру кімнати приблизно на висоті спинки стільця: захищає стіну або закриває верх панелей.",
       "A pair of rails screwed to the drawer and the cabinet so the drawer opens fully and closes smoothly.": "Пара напрямних, що прикручуються до шухляди й корпусу, щоб шухляда висувалась повністю і плавно закривалась.",
+      "A paste brushed over duct seams and joints that dries into an airtight seal.": "Паста, яку наносять пензлем на шви й стики повітропроводів; висихає в герметичний шар.",
       "A patio door": "Двері на терасу",
       "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice.": "Пластиковий короб, що захищає холодильні трубки й кабель на зовнішній стіні від сонця та льоду.",
       "A pre-charged line set comes in set lengths; buy the one that reaches between the two units.": "Заправлена фреоном траса продається фіксованими довжинами; беріть ту, що дістає між двома блоками.",
@@ -17885,6 +17965,7 @@
       "Boards that line the rough opening and carry the hinges and the latch strike of a door.": "Дошки, що обрамлюють отвір і тримають петлі та відповідну планку замка дверей.",
       "Boards, about 19 mm, often on the diagonal": "Дошки, близько 19 мм, часто по діагоналі",
       "Boards, about 19 mm, sometimes with gaps": "Дошки, близько 19 мм, іноді з проміжками",
+      "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank.": "Кріпиться болтами до фланця в підлозі ванної і зливає в каналізаційну трубу під підлогою; бачок наповнюється шлангом від крана в стіні.",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеять на ALL-SET, FAST-SET або модифікований клейовий розчин.",
       "Bonded waterproofing at joints and corners": "Приклеювана гідроізоляція на стиках і кутах",
       "Bonds the membrane to the wood.": "Приклеює мембрану до дерев'яної основи.",
@@ -17900,6 +17981,7 @@
       "Brick veneer tie": "Анкер для цегляного облицювання",
       "Brick weep vent": "Вентиляційна вставка для цегли",
       "Brush out the dust and dampen the brick.": "Вичистіть пил щіткою й зволожте цеглу.",
+      "Brushed on the pipe end and inside the fitting; it welds black ABS drain pipe and fittings together for good.": "Наноситься на кінець труби й усередину фітинга; назавжди зварює чорні труби й фітинги ABS.",
       "Build a deck on posts": "Збудувати терасу на стовпах",
       "Build a new partition wall": "Збудувати нову перегородку",
       "Build a tiled shower": "Збудувати душ із плиткою",
@@ -17996,6 +18078,7 @@
       "Choose vinyl or treated wood, and leave the bottom open a little so air moves under the deck.": "Обирайте вініл або оброблене дерево і лишайте знизу невеликий проміжок, щоб під терасою ходило повітря.",
       "Circuit breaker": "Автоматичний вимикач",
       "Circuits, outlets, lighting, the panel and smoke alarms.": "Лінії, розетки, освітлення, щиток і димові сповіщувачі.",
+      "Clamps around a vertical drain pipe and rests on the floor framing, so the pipe's weight does not hang on its joints.": "Обхоплює вертикальну каналізаційну трубу і спирається на перекриття, щоб вага труби не висіла на стиках.",
       "Clay brick": "Глиняна цегла",
       "Clean the core as its manual says, and check that the drain line runs freely.": "Почистіть теплообмінник, як сказано в інструкції, і перевірте, чи вільно стікає дренаж.",
       "Clean the crack and set the injection ports along it.": "Очистіть тріщину й поставте вздовж неї пакери для ін'єкції.",
@@ -18043,6 +18126,8 @@
       "Cover the gap with baseboards fixed to the wall, never through the floor.": "Закрийте зазор плінтусами, прикріпленими до стіни, а не крізь підлогу.",
       "Cover the walls with cement board or foam board and slope the floor to the drain.": "Обшийте стіни цементною або пінною плитою та зробіть ухил підлоги до трапу.",
       "Covers a wall's outside corner to protect it from knocks and hide a rough edge.": "Закриває зовнішній кут стіни, захищає його від ударів і ховає нерівний край.",
+      "Covers the end of a supply duct in the floor, wall or ceiling; warm or cool air comes into the room through it.": "Закриває кінець припливного повітропроводу в підлозі, стіні чи стелі; через нього в кімнату йде тепле або прохолодне повітря.",
+      "Covers the return duct opening in a wall or floor; room air goes back through it to the furnace or heat pump.": "Закриває отвір зворотного повітропроводу в стіні чи підлозі; через неї повітря кімнати повертається до пічки чи теплового насоса.",
       "Covers the roof deck under the shingles; overlap the rows as the lines printed on the roll show.": "Покриває настил даху під черепицею; роби напуски рядів за лініями, надрукованими на рулоні.",
       "Covers water stains, smoke and knots that bleed through ordinary paint; fix the leak first.": "Закриває плями від води, кіптяву й сучки, які проступають крізь звичайну фарбу; спершу усуньте протікання.",
       "Crown moulding": "Стельовий карниз",
@@ -18095,6 +18180,7 @@
       "Downspouts, about one for every 10 m of eavestrough": "Водостічні труби, приблизно одна на кожні 10 м ринви",
       "Drain body material": "Матеріал корпусу трапа",
       "Drain its bottom to the weeping tile or gravel, and keep it clear of snow.": "Дно має відводити воду до дренажу чи гравію; тримайте його вільним від снігу.",
+      "Drain pipe for a shower, tub or kitchen sink, from the trap to the main drain.": "Каналізаційна труба для душу, ванни чи кухонної мийки, від сифона до головної труби.",
       "Drain placement": "Розташування трапа",
       "Drain system": "Тип трапа",
       "Drain, waste and vent piping, water supply and fixtures.": "Каналізаційні й вентиляційні труби, водопостачання і прилади.",
@@ -18205,8 +18291,14 @@
       "Fit rafter vents at the eaves so the insulation can't block the soffit vents.": "Поставте вентиляційні канали між кроквами біля карниза, щоб утеплювач не закрив вентиляцію софітів.",
       "Fit the stairs and the guard.": "Встановіть сходи й огородження.",
       "Fit the trap, the shutoff valves and the sink.": "Встановіть сифон, запірні крани й мийку.",
+      "Fits in the bathroom ceiling and pulls out the steam and smells through a duct to the outside, so mould does not grow.": "Ставиться в стелю ванної і витягує пару й запахи через повітропровід назовні, щоб не з'являлася пліснява.",
+      "Fits on the outside wall at the end of a 3 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Ставиться на зовнішню стіну в кінці витяжного повітропроводу 3 дюйми; випускає повітря, а клапан не пускає вітер, дощ і шкідників.",
+      "Fits on the outside wall at the end of a 4 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Ставиться на зовнішню стіну в кінці витяжного повітропроводу 4 дюйми; випускає повітря, а клапан не пускає вітер, дощ і шкідників.",
+      "Fits on the outside wall at the end of a 6 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Ставиться на зовнішню стіну в кінці витяжного повітропроводу 6 дюймів; випускає повітря, а клапан не пускає вітер, дощ і шкідників.",
       "Fitted after the main shut-off, it lowers high street pressure; check the house pressure with a gauge first.": "Ставиться після головного крана й знижує високий тиск із мережі; спершу перевірте тиск у будинку манометром.",
+      "Fitted at the water heater's hot outlet; it mixes in cold water so the taps never get water hot enough to scald.": "Ставиться на виході гарячої води з бойлера; підмішує холодну, щоб з кранів не йшла вода, якою можна обпектися.",
       "Fitted in the discharge pipe above the pump, it stops the water in the pipe from falling back into the pit each time the pump stops.": "Його ставлять на напірну трубу над насосом: вода з труби не стікає назад у приямок щоразу, коли насос зупиняється.",
+      "Fitted on the main water line just inside the house; it lowers the street pressure so pipes, valves and appliances last longer.": "Ставиться на головну водяну лінію одразу після вводу в будинок; знижує тиск з вулиці, щоб труби, крани й техніка служили довше.",
       "Fitted on top of the flue, it keeps rain, snow and animals out of the chimney.": "Його ставлять на верх димоходу: він не пускає в димар дощ, сніг і тварин.",
       "Fitted over a window well, it keeps out rain, snow and leaves while still letting in light.": "Її кладуть на приямок вікна: дощ, сніг і листя не потрапляють усередину, а світло проходить.",
       "Fitted over the gutter, it keeps leaves out while the water still runs in, so the gutter clogs less.": "Її ставлять зверху на ринву: листя лишається зовні, а вода стікає всередину, тож ринва менше забивається.",
@@ -18216,6 +18308,7 @@
       "Fix it into studs or with anchors rated for pulling loads.": "Кріпіть до стійок або дюбелями, розрахованими на навантаження на виривання.",
       "Fix its brackets into studs or blocking, at a height you can grip along the whole stair.": "Кріпіть кронштейни до стійок чи закладних, на висоті, за яку зручно триматися вздовж усіх сходів.",
       "Fix rotten wood behind it first; the aluminium only hides it.": "Спершу замініть гниле дерево під нею; алюміній лише ховає його.",
+      "Fixed to the floor over the toilet drain pipe; the toilet bolts to it and sits on it.": "Кріпиться до підлоги над трубою зливу унітаза; унітаз прикручується до нього і стоїть на ньому.",
       "Flash the head of every window and door.": "Поставте відлив-фартух над кожним вікном і дверима.",
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Спершу загерметизуйте віконний проріз стрічкою: підвіконня, потім боки, потім верх, щоб вода, яка пройде повз вікно, витікала назовні. Поставте вікно на клини, заповніть зазор піною з малим розширенням зсередини, а зверху накрийте відливом, заведеним під вітрозахисну мембрану. Де інструкція виробника вікна відрізняється, першою йде вона.",
       "Flashing over windows and doors, exterior sealant at the joints": "Відливи над вікнами й дверима, фасадний герметик у стиках",
@@ -18305,6 +18398,7 @@
       "Goes on the outside of the foundation below grade, before backfilling.": "Наносять ззовні на фундамент нижче рівня землі, перед зворотною засипкою.",
       "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring.": "Кладеться поверх обшивки, ззовні стійок, щоб каркас лишався теплим; потрібні кріплення, досить довгі, щоб крізь обрешітку дістати до стійок.",
       "Goes through a post and a beam, or a ledger and the rim joist, and is tightened with a nut, so the joint holds without relying on nails.": "Проходить крізь стовп і балку або опорну дошку й обв'язку і затягується гайкою, тож з'єднання тримається не на цвяхах.",
+      "Goes through the outside wall where you connect a garden hose; its valve sits inside the warm wall so it does not freeze.": "Проходить крізь зовнішню стіну, де під'єднують садовий шланг; його клапан стоїть усередині теплої стіни, тому не замерзає.",
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Кладеться під кожну дерев'яну обв'язку на бетоні, щоб волога й повітря не проходили через стик.",
       "Good for basement partitions that must not rot; it takes fine-thread screws.": "Добре для перегородок у підвалі, що не мають гнити; кріплять шурупами з дрібною різьбою.",
       "Grab bar": "Поручень для ванної",
@@ -18327,6 +18421,10 @@
       "Hang the joists in hangers, then lay the boards with an even gap.": "Повісьте балки на кріплення, потім покладіть дошки з рівним зазором.",
       "Hang the wall cabinets first, screwing through their rails into the studs.": "Спершу повісьте навісні шафи, прикручуючи їх крізь планки до стійок.",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Підвіс не має перетискати, різати чи стирати трубу; ставте його й на кожному повороті.",
+      "Hangs drain pipe from the floor joists so it keeps its slope and does not sag.": "Підвішує каналізаційну трубу до балок перекриття, щоб вона тримала ухил і не провисала.",
+      "Hangs high on a wall inside the room and blows warm or cool air; refrigerant lines connect it to the outdoor unit.": "Висить високо на стіні в кімнаті й дме теплим або прохолодним повітрям; холодильні труби з'єднують його із зовнішнім блоком.",
+      "Hangs in the basement and swaps stale indoor air for fresh outdoor air, warming the incoming air with the heat of the outgoing air.": "Висить у підвалі й міняє застояне повітря на свіже ззовні, підігріваючи вхідне повітря теплом вихідного.",
+      "Hangs over the stove and pulls out smoke, grease and moisture from cooking, through a duct to the outside.": "Висить над плитою і витягує дим, жир і вологу від готування через повітропровід назовні.",
       "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it.": "Відділяє стельовий лист від балок, щоб менше чути між поверхами; жоден шуруп не має доходити крізь нього до балки.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Дротові з'єднані між собою датчики спрацьовують разом; комбінований датчик виявляє й чадний газ.",
       "Hardwood or vinyl tiles on plywood over 2x8 joists. Vinyl floor tiles and their glue from this time may contain asbestos.": "Паркет або вінілова плитка на фанері по лагах 2x8. Вінілова плитка та її клей тих часів можуть містити азбест.",
@@ -18346,9 +18444,11 @@
       "Heating, ventilation and air conditioning": "Опалення, вентиляція і кондиціювання",
       "Height compensation board": "Плита для вирівнювання висоти",
       "Hidden deck fasteners": "Приховане кріплення для тераси",
+      "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head.": "Захований у стіні душу; до нього підходять труби гарячої і холодної води, а ручка задає температуру води в лійці.",
       "Hip and ridge cap shingles over the ridge": "Гребеневі й реброві гонти над гребенем",
       "Holds a wall-mounted handrail along the stairs, a bracket every metre or so as its maker shows.": "Тримає настінний поручень уздовж сходів: кронштейн приблизно через кожен метр, як показує виробник.",
       "Holds pavers and beds in place; stake it below frost heave.": "Тримає бруківку й клумби на місці; закріплюйте кілками глибше від здимання ґрунту.",
+      "Holds the heat pump's outdoor unit on the ground or on the wall, off the snow and away from water dripping from the roof.": "Тримає зовнішній блок теплового насоса на землі чи на стіні, вище снігу й подалі від води з даху.",
       "Holds the post off the concrete so its end does not rot.": "Тримає стовп над бетоном, щоб його торець не гнив.",
       "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends.": "Підтримує головну балку в підвалі, стоїть на власному фундаменті; підкручуйте її щільно, а не щоб підняти підлогу, і кріпіть з обох кінців.",
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальне підключення до труби збоку від трапа",
@@ -18418,6 +18518,10 @@
       "Its thickness depends on the joist spacing; glue and screw it to stop squeaks.": "Товщина залежить від кроку лаг; клей і шурупи прибирають рипіння.",
       "Its trap must never dry out: pour water in now and then, or fit a trap primer.": "Його сифон ніколи не має пересихати: час від часу доливайте воду або поставте пристрій підживлення сифона.",
       "Join it to galvanized steel only through a dielectric fitting.": "З'єднуйте її з оцинкованою сталлю лише через діелектричний перехідник.",
+      "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly.": "Вводить злив приладу у вертикальну каналізаційну трубу з вигином, щоб вода плавно йшла вниз.",
+      "Joins copper pipe to steel pipe or a steel tank, such as a water heater, with an insulating piece between them.": "З'єднує мідну трубу зі сталевою трубою чи баком, наприклад бойлером, з ізолювальною вставкою між ними.",
+      "Joins two pieces of 1/2 in PEX where a branch line turns a corner.": "З'єднує два шматки труби PEX 1/2 дюйма там, де відгалуження повертає.",
+      "Joins two pieces of 3/4 in PEX where the water line turns a corner.": "З'єднує два шматки труби PEX 3/4 дюйма там, де лінія повертає.",
       "Joint compound": "Шпаклівка для швів гіпсокартону",
       "Joist hanger": "Опора для лаги",
       "Joist lumber 2x8 to 2x12": "Брус для лаг 2x8–2x12",
@@ -18600,9 +18704,15 @@
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Кріпиться вгорі дверей і сам м'яко їх зачиняє, не даючи грюкати.",
       "Mounted beside the entry door, it rings a chime inside, and a video one also shows who is there on your phone.": "Кріпиться біля вхідних дверей і дзвонить усередині, а відеодзвінок ще й показує на телефоні, хто прийшов.",
       "Mounted on an outside wall over a weatherproof box, it turns on when someone walks by.": "Кріпиться на зовнішній стіні над вологозахищеною коробкою і вмикається, коли хтось проходить.",
+      "Mounted on the cold pipe near the water heater; it takes up the extra volume as water heats, so pressure does not build up.": "Ставиться на трубу холодної води біля бойлера; приймає зайвий об'єм, коли вода нагрівається, щоб не зростав тиск.",
+      "Mounted on the main water line inside the house; it catches sand, rust and sediment before the water reaches the taps.": "Ставиться на головну водяну лінію в будинку; ловить пісок, іржу й осад до того, як вода дійде до кранів.",
       "Mounted over an outdoor receptacle, it keeps rain and snow out even while something is plugged in.": "Ставиться над вуличною розеткою: дощ і сніг не потрапляють усередину, навіть коли щось увімкнено.",
       "Mounted within sight of the outdoor unit so it can be shut off for service; its rating follows the unit's nameplate.": "Ставиться в полі зору зовнішнього блока, щоб вимкнути його для обслуговування; номінал береться з таблички блока.",
       "Mounts at the panel, so an electrician installs it.": "Ставиться біля щита, тому монтує його електрик.",
+      "Mounts on a wall near the water heater; the main line feeds it and one PEX line leaves it for each fixture.": "Кріпиться на стіні біля бойлера; головна лінія живить його, а від нього йде окрема труба PEX до кожного приладу.",
+      "Mounts on the sink or counter and connects under it to the hot and cold shut-off valves; it gives you water at the kitchen sink.": "Ставиться на мийку або стільницю і знизу під'єднується до кранів гарячої й холодної води; дає воду на кухонній мийці.",
+      "Mounts on the vanity top and connects under it to the shut-off valves; it gives you water at the bathroom basin.": "Ставиться на стільницю тумби і знизу під'єднується до кранів; дає воду в раковину у ванній.",
+      "Mounts on the wall of the room and switches the electric baseboard heater on and off to keep the temperature you set.": "Кріпиться на стіні кімнати і вмикає й вимикає електричний конвектор, щоб тримати задану температуру.",
       "Mulch": "Мульча",
       "NMD90 cable": "Кабель NMD90",
       "NMD90 cable 10/2": "Кабель NMD90 10/2",
@@ -18874,7 +18984,13 @@
       "Run the drain and the vent, one glued joint at a time, and the PEX supplies from the main.": "Прокладіть злив і вентиляцію, клеячи з'єднання по одному, та подачу PEX від магістралі.",
       "Run the water hard for a minute and check again.": "Пустіть сильний струмінь на хвилину й перевірте ще раз.",
       "Runs along the wall side of a staircase and hides the joint between the steps and the wall.": "Іде вздовж стіни сходів і закриває стик між сходинками і стіною.",
+      "Runs from a large fan or range hood to its outside wall cap; the insulation stops moist air from condensing in the duct in cold space.": "Йде від потужного вентилятора або витяжки до решітки на зовнішній стіні; утеплення не дає волозі конденсуватися в холодному місці.",
+      "Runs from a small exhaust fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic.": "Йде від невеликого витяжного вентилятора до решітки на зовнішній стіні; утеплення не дає волозі конденсуватися в холодному горищі.",
+      "Runs from the back of the clothes dryer to a wall cap outside and carries the hot, damp air and lint out of the house.": "Йде від задньої стінки сушильної машини до решітки зовні й виносить гаряче вологе повітря та ворс з дому.",
+      "Runs from the bathroom fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic.": "Йде від вентилятора у ванній до решітки на зовнішній стіні; утеплення не дає волозі конденсуватися в холодному горищі.",
+      "Runs in the basement ceiling, walls and floors and carries heated or cooled air from the furnace to each room.": "Проходить стелею підвалу, стінами й перекриттями і несе нагріте чи охолоджене повітря від пічки до кожної кімнати.",
       "Runs the cable from the panel to the boxes, fastened along the framing.": "Прокладає кабель від щитка до коробок, кріплячи його вздовж каркаса.",
+      "Runs up the outside wall from the outdoor unit to where the lines go through the wall, covering the lines and cable.": "Йде по зовнішній стіні від зовнішнього блока до місця, де труби входять у стіну, і закриває труби й кабель.",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Гранти Rénoclimat на утеплення вимагають енергетичної оцінки до початку робіт, і утеплити треба щонайменше 20% ділянки.",
       "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump.": "Rénoclimat більше не допомагає оплатити тепловий насос чи іншу систему опалення; програма відсилає до LogisVert від Hydro-Québec, переходу на подвійну енергію з Énergir або Enbridge Gaz Québec і федеральної програми заміни мазутного опалення тепловим насосом.",
       "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations.": "Rénoclimat платить від 120 до 180 $ за нову систему рекуперації тепла стічної води, якщо рейтинг EnerGuide покращиться між двома оцінками.",
@@ -18921,6 +19037,12 @@
       "Screwed to the gate and its post, the hinges carry the gate and the latch keeps it shut.": "Їх прикручують до хвіртки й стовпа: петлі тримають хвіртку, а засувка не дає їй відчинятися.",
       "Screwed to wood or metal studs at 406 mm (16 in) on centre": "На шурупах до дерев'яних чи металевих стійок через 406 мм (16 дюймів) по осях",
       "Screwed to wood or metal studs at 610 mm (24 in) on centre": "На шурупах до дерев'яних чи металевих стійок через 610 мм (24 дюйми) по осях",
+      "Screws into an opening on the drain pipe; you take it out to push a snake through and clear a blockage.": "Вкручується в отвір на каналізаційній трубі; його викручують, щоб просунути трос і прочистити засмічення.",
+      "Screws onto a drain's vent pipe under a sink or in a wall; it lets air in when water drains, so the trap does not get sucked dry.": "Накручується на вентиляційну трубу каналізації під мийкою чи в стіні; впускає повітря під час зливу, щоб сифон не висмоктувало.",
+      "Screws onto the shower arm above you and spreads the water into a wide, gentle spray.": "Накручується на кронштейн над головою і розсіює воду широким м'яким потоком.",
+      "Screws to a block in the wall behind a sink or toilet, where the pipe comes out of the wall to its shut-off valve.": "Кріпиться до бруска в стіні за мийкою чи унітазом, там де труба виходить зі стіни до крана.",
+      "Screws to studs and joists to hold the PEX pipe in place so it does not sag, rub or bang.": "Кріпиться до стійок і балок, щоб тримати трубу PEX на місці: вона не провисає, не треться і не стукає.",
+      "Screws to the wall low down, usually under a window, and warms the room; a wall thermostat controls it.": "Кріпиться низько на стіні, зазвичай під вікном, і гріє кімнату; керує ним настінний термостат.",
       "Seal a leaking foundation crack": "Закрити тріщину у фундаменті, крізь яку тече",
       "Seal every joint with mastic, and insulate it where it runs through cold space.": "Герметизуйте кожен стик мастикою й утеплюйте там, де він проходить холодним місцем.",
       "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value.": "Перед задуванням закрий щілини, через які повітря йде з кімнат унизу; на мішку написано, скільки мішків дають потрібне значення R.",
@@ -18944,10 +19066,14 @@
       "Separates soil from stone so the base does not sink.": "Відділяє ґрунт від щебеню, щоб основа не просідала.",
       "Separates two different metals so the joint does not corrode.": "Розділяє два різні метали, щоб з'єднання не кородувало.",
       "Service the air exchanger (HRV)": "Обслужити рекуператор (HRV)",
+      "Set against the bathroom walls on a level floor; it holds bath water and drains through a trap into the drain pipe.": "Ставиться біля стін ванної на рівну підлогу; тримає воду для купання і зливає через сифон у каналізацію.",
       "Set at the low point of a yard, patio or driveway, it collects surface water and sends it into an underground pipe.": "Його ставлять у найнижчій точці двору, патіо чи під'їзду: він збирає поверхневу воду і відводить її в підземну трубу.",
       "Set in a hole in drywall where there is no stud, it holds a screw for shelves, mirrors and towel bars.": "Його вставляють в отвір у гіпсокартоні там, де немає стійки, і він тримає шуруп для полиць, дзеркал і тримачів рушників.",
       "Set in concrete or on a post anchor every few metres, posts carry the fence panels and the gate.": "Стовпи ставлять у бетон або на анкер кожні кілька метрів; на них тримаються секції паркану і хвіртка.",
       "Set in open joints at the bottom of a brick wall and over windows and doors, it lets water behind the brick drain out and keeps insects out.": "Її ставлять у відкриті шви внизу цегляної стіни та над вікнами й дверима: вода з-за цегли витікає, а комахи не заходять.",
+      "Set in the basement or utility room floor at its lowest point; water from a leak or a drain hose runs into it.": "Вбудовується в підлогу підвалу чи технічної кімнати в найнижчій точці; туди стікає вода з протікання чи зливного шланга.",
+      "Set in the wall behind the washing machine; its hot and cold valves feed the washer and its drain takes the washer's hose.": "Вбудовується в стіну за пральною машиною; її крани гарячої та холодної води живлять машину, а злив приймає її шланг.",
+      "Set into a tiled shower floor along one wall; the floor slopes toward it and it carries the shower water to the drain pipe.": "Вбудовується в плиткову підлогу душу вздовж стіни; підлога має ухил до нього, і він відводить воду в каналізацію.",
       "Set it sloping away from the wall, right under the downspout's outlet.": "Кладіть його з ухилом від стіни прямо під вихід водостічної труби.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Верх фланця на рівні чистої підлоги, центр — на монтажній відстані унітаза від стіни.",
       "Set the base cabinets, shim them level, and screw them to each other and to the wall.": "Поставте нижні шафи, вирівняйте їх клинцями й скрутіть між собою та зі стіною.",
@@ -18979,7 +19105,14 @@
       "Sill plate on the foundation": "Лежень на фундаменті",
       "Single-hole or widespread: match the holes in the vanity top.": "На один отвір чи розставний: звірте з отворами в стільниці.",
       "Sister a new piece to a soft joist before laying the new board.": "Прикріпіть нову накладку до м'якої балки, перш ніж класти нову дошку.",
+      "Sits between the toilet and the flange and seals the joint so nothing leaks onto the floor; the bolts hold the toilet down.": "Лягає між унітазом і фланцем і ущільнює стик, щоб нічого не протікало на підлогу; болти тримають унітаз.",
+      "Sits in a cutout in the kitchen counter over the sink cabinet; you wash dishes and food in it, and it drains through a trap into the wall.": "Стоїть у вирізі кухонної стільниці над шафкою під мийку; у ній миють посуд і продукти, а вода йде через сифон у стіну.",
+      "Sits next to the heat pump, air handler or HRV; it collects the water they drip and pumps it to a drain.": "Стоїть біля теплового насоса, вентиляційної установки чи рекуператора; збирає воду, що з них капає, і перекачує її в злив.",
+      "Sits on the bathroom vanity cabinet; its built-in basin is where you wash your hands, and it holds the faucet.": "Лягає на тумбу у ванній; у вбудованій раковині миють руки, і на ній стоїть змішувач.",
+      "Sits on the floor of a shower stall; it is sloped to its drain, so the water runs away and the floor stays dry.": "Ставиться на підлогу душової кабіни; має ухил до зливу, тож вода стікає, а підлога лишається сухою.",
+      "Sits on the roof near the ridge and lets warm, damp air out of the attic, so the roof deck stays dry and ice dams are less likely.": "Стоїть на даху біля гребеня і випускає тепле вологе повітря з горища, щоб настил був сухим і менше намерзало криги.",
       "Sits under an exterior door, sealing the bottom with the door sweep and shedding water outward.": "Ставиться під вхідними дверима: разом з ущільнювачем знизу дверей герметизує низ і відводить воду назовні.",
+      "Sits where the water pipe comes out of the wall under a sink or behind a toilet; close it to work on that fixture.": "Стоїть там, де труба виходить зі стіни під мийкою чи за унітазом; закрийте його, щоб ремонтувати цей прилад.",
       "Size and spacing come from the span tables in the code or the deck plans.": "Переріз і крок беруть із таблиць прольотів у нормах або з креслень тераси.",
       "Size it by the opening's width and the brick above it; a wide opening needs the code's tables or an engineer.": "Підбирайте за шириною отвору і цеглою над ним; для широкого отвору потрібні таблиці кодексу або інженер.",
       "Size it for the basement's area and how damp it is, and drain it to a floor drain if one is close.": "Добирай його за площею підвалу й тим, наскільки там вогко, і виведи злив у трап, якщо він поруч.",
@@ -18991,10 +19124,14 @@
       "Size the box for the number of wires and devices it holds; use a box rated for the fixture's weight under a ceiling light.": "Підбирайте коробку за кількістю проводів і пристроїв; під стельовий світильник — коробку, розраховану на його вагу.",
       "Skylight": "Мансардне вікно",
       "Slide in the new shingle and nail it under the course above.": "Засуньте нову черепицю й приб'йте її під рядом вище.",
+      "Slides into the furnace or air handler where the return air enters; it catches dust before the air is heated and sent back.": "Вставляється в пічку чи вентиляційну установку там, де заходить зворотне повітря; ловить пил до нагріву повітря.",
+      "Slides over the end of PEX-a pipe before it is expanded onto the fitting; as it shrinks back it seals the joint.": "Надягається на кінець труби PEX-a перед розширенням на фітинг; стискаючись назад, ущільнює з'єднання.",
       "Sliding patio door": "Розсувні двері на терасу",
+      "Slips over the plumbing vent pipe where it comes through the roof and sits under the shingles to keep rain out.": "Надягається на вентиляційну трубу каналізації там, де вона виходить через дах, і лягає під черепицю, щоб не протікало.",
       "Slope it down to the outside so it drains, and take the hose off before frost.": "Ставте з ухилом назовні, щоб вода стікала, і знімайте шланг до морозів.",
       "Slope it toward the downspout; guards keep leaves out.": "Робіть ухил до водостічної труби; сітки не пускають листя.",
       "Sloped shower tray with integrated waterproofing": "Піддон з ухилом і вбудованою гідроізоляцією",
+      "Small drain pipe from a bathroom basin, and the vent pipe that lets air into the drains so traps keep their water.": "Тонка каналізаційна труба від раковини та вентиляційна труба, що впускає повітря в каналізацію, щоб сифони не висихали.",
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Малі житлові будівлі, як-от будинок, мають відповідати правилам енергоефективності частини 11 розділу I.",
       "Smaller formats need Schluter technical services (page 21).": "Для менших форматів зверніться до технічної служби Schluter (с. 21).",
       "Smoke and CO alarm": "Датчик диму та CO",
@@ -19003,6 +19140,7 @@
       "Space them so a small child's head cannot pass between them.": "Ставте їх так, щоб голова малої дитини не пролазила між ними.",
       "Spackling compound": "Шпаклівка для дрібного ремонту",
       "Splash block": "Відбійник для водостоку",
+      "Splits one water line into two, where a branch leaves the main line toward a fixture.": "Розділяє одну водяну лінію на дві там, де відгалуження йде від головної лінії до приладу.",
       "Spot-bonded with thin-set mortar on an existing wall": "Точково наклеєна на клейовий розчин на наявній стіні",
       "Spray foam kit for rim joists": "Набір напилюваної піни для обв'язки перекриття",
       "Spread a few centimetres thick over flower beds, it keeps the soil moist and slows down weeds.": "Її розсипають шаром у кілька сантиметрів по клумбах: вона зберігає вологу в ґрунті і стримує бур'яни.",
@@ -19022,6 +19160,11 @@
       "Standard build-up, joists at most 488 mm on centre.": "Стандартний варіант: лаги не частіше ніж через 488 мм по осях.",
       "Standard build-up, subfloor at least 19 mm.": "Стандартний варіант: основа щонайменше 19 мм.",
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Стандартні решітки регулюються під покриття 3–25 мм; решітки STYLE — під 6–18 мм.",
+      "Stands at the open side of the shower and keeps the water in the shower area instead of on the bathroom floor.": "Стоїть з відкритого боку душу і тримає воду в душовій зоні, а не на підлозі ванної.",
+      "Stands in the basement and pulls moisture out of the air, which keeps musty smells and mould away.": "Стоїть у підвалі й витягує вологу з повітря, щоб не було затхлого запаху й плісняви.",
+      "Stands in the basement or a closet and heats air that its fan pushes through the ducts to every room.": "Стоїть у підвалі чи коморі й гріє повітря, яке вентилятор жене повітропроводами до кожної кімнати.",
+      "Stands in the basement or utility room; cold water goes in, it heats and stores it, and hot water goes out to the house.": "Стоїть у підвалі чи технічній кімнаті; холодна вода заходить, нагрівається й зберігається, а гаряча йде в будинок.",
+      "Stands next to the washing machine for soaking, rinsing and filling buckets; it drains into the same drain pipe.": "Стоїть біля пральної машини для замочування, полоскання й набирання відер; зливає в ту саму трубу.",
       "Start along the longest wall with spacers for the expansion gap, and stagger the end joints.": "Починайте вздовж найдовшої стіни з розпірками для компенсаційного зазору й розносьте торцеві стики.",
       "Starter strip shingles along the eaves": "Стартові гонти вздовж карнизів",
       "Steel lintel": "Сталева перемичка",
@@ -19063,8 +19206,10 @@
       "Tests the circuit and labels it in the panel.": "Перевіряє лінію й підписує її в щитку.",
       "The 488 mm detail needs a thicker subfloor": "Варіант для 488 мм потребує товстішої основи",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Піддони T, TS і TT розраховані на трап KERDI-DRAIN.",
+      "The U-shaped pipe under a sink; the water left in its bend keeps sewer gas out of the room.": "U-подібна труба під мийкою; вода, що лишається у вигині, не пускає каналізаційний газ у кімнату.",
       "The attic insulation": "Утеплення горища",
       "The backsplash": "Фартух",
+      "The branch lines inside the walls that bring hot and cold water from the main line to each sink, shower or toilet.": "Відгалуження в стінах, що несуть гарячу й холодну воду від головної лінії до кожної мийки, душу чи унітаза.",
       "The ceiling box must be rated to carry a fan; pick the blade size for the room.": "Стельова коробка має бути розрахована на вентилятор; розмір лопатей обирайте під кімнату.",
       "The contractor sizes the unit from the room's heat loss.": "Підрядник підбирає потужність за тепловтратами кімнати.",
       "The drain must be made for the chosen shower base.": "Трап має підходити до вибраної основи душової.",
@@ -19079,17 +19224,21 @@
       "The fan has a manual switch in the room it serves.": "Вентилятор має ручний вимикач у кімнаті, яку обслуговує.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "Федеральні грант і позика Canada Greener Homes закриті: 31 грудня 2025 року був останнім днем подати документи на грант, а нові позики більше не схвалюють. Уже схвалені позики залишаються в силі. Федеральна сторінка вказувала для Квебеку програму Oil to Heat Pump Affordability з кінцевим строком 31 липня 2026 року.",
       "The fixtures and vanity": "Сантехнічні прилади й тумбу",
+      "The flexible hose from the shut-off valve to the faucet or toilet tank.": "Гнучкий шланг від крана до змішувача або бачка унітаза.",
       "The floor": "Підлогу",
       "The foil stops vapour, so check where the house's vapour barrier must be before using it.": "Фольга не пропускає пару, тож спершу з'ясуйте, де має бути пароізоляція будинку.",
       "The foundation above ground": "Фундамент над землею",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пінопластова опора каналу в комплекті виставляє висоту трапа під піддони LT і LTS.",
       "The line set, the cable and the condensate drain go through one sleeved hole, sloping outward.": "Траса, кабель і злив конденсату проходять крізь один отвір із гільзою, з ухилом назовні.",
+      "The main drain pipe under the floor; the toilet and the other drains empty into it on their way to the sewer.": "Головна каналізаційна труба під підлогою; у неї зливають унітаз та інші стоки на шляху до каналізації.",
+      "The main water line inside the walls and floors, from the meter or the water heater to the branches; it carries hot or cold water.": "Головна водопровідна лінія в стінах і перекриттях, від лічильника чи бойлера до відгалужень; несе гарячу або холодну воду.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можна клеїти лише на дозволену виробником основу.",
       "The membrane may only be used where the manufacturer allows it.": "Мембрану можна застосовувати лише там, де дозволяє виробник.",
       "The membrane must be DITRA or DITRA-XL.": "Мембрана має бути DITRA або DITRA-XL.",
       "The membrane must be DITRA-XL.": "Мембрана має бути DITRA-XL.",
       "The membrane must be acclimated within its working temperature range.": "Мембрана має бути витримана в межах робочих температур.",
       "The membrane must be bonded with a mortar the manufacturer names.": "Мембрану клеять лише на названий виробником розчин.",
+      "The outdoor unit sits beside the house and moves heat in winter and out in summer; it heats and cools the rooms through its indoor units.": "Зовнішній блок стоїть біля будинку й переносить тепло взимку всередину, а влітку назовні; гріє й охолоджує кімнати через внутрішні блоки.",
       "The outlet has a backdraft damper.": "Випуск має зворотний клапан.",
       "The outlet is at least 1.8 m from any air intake.": "Випуск щонайменше за 1,8 м від будь-якого забору повітря.",
       "The outlet is at least 100 mm above the ground.": "Випуск щонайменше на 100 мм вище землі.",
@@ -19109,6 +19258,7 @@
       "The thinner subfloor option is allowed in Canada only.": "Варіант із тоншою основою дозволено лише в Канаді.",
       "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it.": "Основа під плитку в душі й на підлозі; там, куди потрапляє вода, її все одно вкривають гідроізоляцією.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Піддон розрахований на один тип трапа: T, TS і TT — на точковий KERDI-DRAIN, LT і LTS — на лінійний KERDI-LINE.",
+      "The two insulated copper lines that carry refrigerant between the heat pump's outdoor and indoor units.": "Дві утеплені мідні труби, що несуть холодоагент між зовнішнім і внутрішнім блоками теплового насоса.",
       "The vapour barrier goes on the warm, inside face of the insulation. If it sits within the wall, at least two thirds of the insulation value must be on its cold side.": "Пароізоляція йде з теплого, внутрішнього боку утеплювача. Якщо вона всередині стіни, щонайменше дві третини теплоопору мають бути з її холодного боку.",
       "The wall head goes high on an outside wall, and the outdoor unit on a stand above the snow.": "Внутрішній блок кріплять високо на зовнішній стіні, а зовнішній — на підставку над снігом.",
       "The whole bathroom": "Всю ванну кімнату",
@@ -19127,6 +19277,7 @@
       "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.": "На неопалюваному горищі повітровід має бути утеплений щонайменше до RSI 0,74 (R-4,2); робіть його коротким і натягнутим та закріплюйте, щоб не провисав.",
       "Through-wall flashing": "Гідроізоляційний фартух для кладки",
       "Tighten the slip nuts by hand; plastic cracks if forced.": "Підтягніть гайки рукою: пластик тріскає від надмірного зусилля.",
+      "Tightens around the end of a flexible duct to hold it on the fan collar or the wall cap so it cannot slip off.": "Затягується на кінці гнучкого повітропроводу і тримає його на патрубку вентилятора чи решітки, щоб не зіскочив.",
       "Tile adhesive (thin-set mortar)": "Клей для плитки (тонкошаровий розчин)",
       "Tile edge profile at the doorway": "Окантовочний профіль плитки біля дверей",
       "Tile edge trim": "Профіль для краю плитки",
@@ -19165,6 +19316,9 @@
       "Transition strip at the doorway": "Поріг-перехід біля дверей",
       "Trim and door paint": "Фарба для дверей і лиштви",
       "Turn the unit off and unplug it.": "Вимкніть пристрій і витягніть вилку з розетки.",
+      "Turns the 1-1/2 in drain or vent pipe where it changes direction.": "Повертає каналізаційну чи вентиляційну трубу 1-1/2 дюйма там, де вона змінює напрям.",
+      "Turns the 2 in drain pipe where it changes direction under a shower, tub or sink.": "Повертає каналізаційну трубу 2 дюйми там, де вона змінює напрям під душем, ванною чи мийкою.",
+      "Turns the 3 in drain pipe, for example where the toilet drain goes from down to sideways.": "Повертає каналізаційну трубу 3 дюйми, наприклад там, де злив унітаза йде з вертикалі в горизонталь.",
       "Two 2x4": "Два 2x4",
       "Two 2x6": "Два 2x6",
       "Two, at least 38 mm thick and as wide as the studs, with joints staggered by at least one stud space": "Дві дошки, товщиною не менше 38 мм і завширшки як стійки, стики зміщені щонайменше на один проміжок між стійками",
@@ -19238,6 +19392,7 @@
       "Waste pipe size": "Діаметр каналізаційної труби",
       "Waste pipe sizes": "Діаметри каналізаційної труби",
       "Water supply": "Водопостачання",
+      "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings.": "Водопровідна труба, часто в старих будинках; несе гарячу і холодну воду, з'єднується паянням або швидкими фітингами.",
       "Waterproof bathroom floor on wood": "Водонепроникна підлога ванної на дереві",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Гідроізольована підлога ванної на дереві, MAPEI Mapeguard UM",
       "Waterproof building panel": "Водонепроникна будівельна плита",
@@ -19299,6 +19454,7 @@
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Обгортайте труби з гарячою водою і будь-які труби в неопалюваних місцях.",
       "Wrap it in filter sock and bed it in clean stone so soil does not clog it.": "Обгорніть її фільтрувальною тканиною й покладіть у чистий щебінь, щоб ґрунт не замулив її.",
       "Wrapped clockwise around threaded pipe ends before they are screwed together, it seals the threads.": "Її намотують за годинниковою стрілкою на різьбу труби перед з'єднанням: вона герметизує різьбу.",
+      "Wraps around duct joints and seams so the air goes where it should instead of leaking into the attic or walls.": "Обмотує стики й шви повітропроводів, щоб повітря йшло куди треба, а не витікало на горище чи в стіни.",
       "Yard catch basin": "Дворовий дощоприймач",
       "Yes": "Так",
       "Yes, damp or water": "Так, вогкість або вода",
@@ -19343,6 +19499,7 @@
       "A bathroom fan is no louder than 3.5 sones.": "Вентилятор в ванной не громче 3,5 сона.",
       "A bedroom window must stay big enough to escape; check before choosing a smaller one.": "Окно спальни должно оставаться достаточно большим для эвакуации; проверьте это, прежде чем брать меньше.",
       "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Договор, подписанный у вас дома с продавцом, который пришёл к вам, даже по вашему приглашению, можно отменить письменным уведомлением продавцу в течение 10 дней после получения вашей подписанной копии; в эти 10 дней продавец не может брать оплату или задаток или выполнять работу. За редкими исключениями продавцы на дому не могут заключать договоры на отопительные или кондиционирующие приборы, например тепловые насосы и печи, или на утепление или дезактивацию. Подрядчик, который так продаёт двери, окна, утепление, кровлю или обшивку, должен иметь разрешение Office de la protection du consommateur.",
+      "A copper ring squeezed with a crimp tool over the pipe and fitting, so the joint holds water under pressure.": "Медное кольцо, которое обжимают инструментом на трубе и фитинге, чтобы соединение держало воду под давлением.",
       "A deck": "Террасу",
       "A deep layer of blown cellulose or glass fibre over the trusses, a polyethylene vapour barrier and drywall.": "Толстый слой выдувной целлюлозы или стекловолокна над фермами, полиэтиленовая пароизоляция и гипсокартон.",
       "A deeper layer of blown insulation that reaches the outside walls over raised-heel trusses, a sealed vapour barrier and strapping that leaves room for wiring.": "Более толстый слой задутой изоляции, доходящий до наружных стен над фермами с поднятой пятой, герметичная пароизоляция и рейки, оставляющие место для проводки.",
@@ -19360,6 +19517,7 @@
       "A long test of at least three months, over the cold season, gives the useful reading.": "Полезный результат даёт долгий тест минимум на три месяца в холодный сезон.",
       "A moulding run around the room at about chair-back height, to protect the wall or cap wainscoting.": "Молдинг по периметру комнаты примерно на высоте спинки стула: защищает стену или закрывает верх панелей.",
       "A pair of rails screwed to the drawer and the cabinet so the drawer opens fully and closes smoothly.": "Пара направляющих, которые прикручиваются к ящику и корпусу, чтобы ящик выдвигался полностью и плавно закрывался.",
+      "A paste brushed over duct seams and joints that dries into an airtight seal.": "Паста, которую наносят кистью на швы и стыки воздуховодов; высыхает в герметичный слой.",
       "A patio door": "Дверь на террасу",
       "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice.": "Пластиковый короб, защищающий холодильные трубки и кабель на наружной стене от солнца и льда.",
       "A pre-charged line set comes in set lengths; buy the one that reaches between the two units.": "Заправленная фреоном трасса продаётся фиксированными длинами; берите ту, что достаёт между двумя блоками.",
@@ -19499,6 +19657,7 @@
       "Boards that line the rough opening and carry the hinges and the latch strike of a door.": "Доски, которые обрамляют проём и держат петли и ответную планку замка двери.",
       "Boards, about 19 mm, often on the diagonal": "Доски, около 19 мм, часто по диагонали",
       "Boards, about 19 mm, sometimes with gaps": "Доски, около 19 мм, иногда с промежутками",
+      "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank.": "Крепится болтами к фланцу в полу ванной и сливает в канализационную трубу под полом; бачок наполняется шлангом от крана в стене.",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Мембрану клеят на ALL-SET, FAST-SET или модифицированный плиточный клей.",
       "Bonded waterproofing at joints and corners": "Приклеиваемая гидроизоляция на стыках и углах",
       "Bonds the membrane to the wood.": "Приклеивает мембрану к деревянному основанию.",
@@ -19514,6 +19673,7 @@
       "Brick veneer tie": "Анкер для кирпичной облицовки",
       "Brick weep vent": "Вентиляционная вставка для кирпича",
       "Brush out the dust and dampen the brick.": "Вычистите пыль щёткой и увлажните кирпич.",
+      "Brushed on the pipe end and inside the fitting; it welds black ABS drain pipe and fittings together for good.": "Наносится на конец трубы и внутрь фитинга; навсегда сваривает чёрные трубы и фитинги ABS.",
       "Build a deck on posts": "Построить террасу на столбах",
       "Build a new partition wall": "Построить новую перегородку",
       "Build a tiled shower": "Построить душ с плиткой",
@@ -19610,6 +19770,7 @@
       "Choose vinyl or treated wood, and leave the bottom open a little so air moves under the deck.": "Выбирайте винил или обработанное дерево и оставляйте снизу небольшой зазор, чтобы под террасой проходил воздух.",
       "Circuit breaker": "Автоматический выключатель",
       "Circuits, outlets, lighting, the panel and smoke alarms.": "Линии, розетки, освещение, щиток и дымовые извещатели.",
+      "Clamps around a vertical drain pipe and rests on the floor framing, so the pipe's weight does not hang on its joints.": "Охватывает вертикальную канализационную трубу и опирается на перекрытие, чтобы вес трубы не висел на стыках.",
       "Clay brick": "Глиняный кирпич",
       "Clean the core as its manual says, and check that the drain line runs freely.": "Почистите теплообменник, как сказано в инструкции, и проверьте, свободно ли стекает дренаж.",
       "Clean the crack and set the injection ports along it.": "Очистите трещину и установите вдоль неё пакеры для инъекции.",
@@ -19657,6 +19818,8 @@
       "Cover the gap with baseboards fixed to the wall, never through the floor.": "Закройте зазор плинтусами, прикреплёнными к стене, а не через пол.",
       "Cover the walls with cement board or foam board and slope the floor to the drain.": "Обшейте стены цементной или пенной плитой и сделайте уклон пола к трапу.",
       "Covers a wall's outside corner to protect it from knocks and hide a rough edge.": "Закрывает наружный угол стены, защищает его от ударов и прячет неровный край.",
+      "Covers the end of a supply duct in the floor, wall or ceiling; warm or cool air comes into the room through it.": "Закрывает конец приточного воздуховода в полу, стене или потолке; через него в комнату идёт тёплый или прохладный воздух.",
+      "Covers the return duct opening in a wall or floor; room air goes back through it to the furnace or heat pump.": "Закрывает отверстие обратного воздуховода в стене или полу; через неё воздух комнаты возвращается к печи или тепловому насосу.",
       "Covers the roof deck under the shingles; overlap the rows as the lines printed on the roll show.": "Покрывает настил крыши под черепицей; делай нахлёст рядов по линиям, напечатанным на рулоне.",
       "Covers water stains, smoke and knots that bleed through ordinary paint; fix the leak first.": "Закрывает пятна от воды, копоть и сучки, которые проступают сквозь обычную краску; сначала устраните протечку.",
       "Crown moulding": "Потолочный карниз",
@@ -19709,6 +19872,7 @@
       "Downspouts, about one for every 10 m of eavestrough": "Водосточные трубы, примерно одна на каждые 10 м желоба",
       "Drain body material": "Материал корпуса трапа",
       "Drain its bottom to the weeping tile or gravel, and keep it clear of snow.": "Дно должно отводить воду к дренажу или гравию; держите его свободным от снега.",
+      "Drain pipe for a shower, tub or kitchen sink, from the trap to the main drain.": "Канализационная труба для душа, ванны или кухонной мойки, от сифона до главной трубы.",
       "Drain placement": "Расположение трапа",
       "Drain system": "Тип трапа",
       "Drain, waste and vent piping, water supply and fixtures.": "Канализационные и вентиляционные трубы, водоснабжение и приборы.",
@@ -19819,8 +19983,14 @@
       "Fit rafter vents at the eaves so the insulation can't block the soffit vents.": "Поставьте вентиляционные каналы между стропилами у карниза, чтобы утеплитель не закрыл вентиляцию софитов.",
       "Fit the stairs and the guard.": "Установите лестницу и ограждение.",
       "Fit the trap, the shutoff valves and the sink.": "Установите сифон, запорные краны и мойку.",
+      "Fits in the bathroom ceiling and pulls out the steam and smells through a duct to the outside, so mould does not grow.": "Ставится в потолок ванной и вытягивает пар и запахи через воздуховод наружу, чтобы не появлялась плесень.",
+      "Fits on the outside wall at the end of a 3 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Ставится на наружную стену в конце вытяжного воздуховода 3 дюйма; выпускает воздух, а клапан не пускает ветер, дождь и вредителей.",
+      "Fits on the outside wall at the end of a 4 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Ставится на наружную стену в конце вытяжного воздуховода 4 дюйма; выпускает воздух, а клапан не пускает ветер, дождь и вредителей.",
+      "Fits on the outside wall at the end of a 6 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Ставится на наружную стену в конце вытяжного воздуховода 6 дюймов; выпускает воздух, а клапан не пускает ветер, дождь и вредителей.",
       "Fitted after the main shut-off, it lowers high street pressure; check the house pressure with a gauge first.": "Ставится после главного крана и снижает высокое давление из сети; сначала проверьте давление в доме манометром.",
+      "Fitted at the water heater's hot outlet; it mixes in cold water so the taps never get water hot enough to scald.": "Ставится на выходе горячей воды из бойлера; подмешивает холодную, чтобы из кранов не шла вода, которой можно обжечься.",
       "Fitted in the discharge pipe above the pump, it stops the water in the pipe from falling back into the pit each time the pump stops.": "Его ставят на напорную трубу над насосом: вода из трубы не стекает обратно в приямок каждый раз, когда насос останавливается.",
+      "Fitted on the main water line just inside the house; it lowers the street pressure so pipes, valves and appliances last longer.": "Ставится на главную водяную линию сразу после ввода в дом; снижает давление с улицы, чтобы трубы, краны и техника служили дольше.",
       "Fitted on top of the flue, it keeps rain, snow and animals out of the chimney.": "Его ставят на верх дымохода: он не пускает внутрь дождь, снег и животных.",
       "Fitted over a window well, it keeps out rain, snow and leaves while still letting in light.": "Её кладут на приямок окна: дождь, снег и листья не попадают внутрь, а свет проходит.",
       "Fitted over the gutter, it keeps leaves out while the water still runs in, so the gutter clogs less.": "Её ставят сверху на желоб: листья остаются снаружи, а вода стекает внутрь, и желоб меньше забивается.",
@@ -19830,6 +20000,7 @@
       "Fix it into studs or with anchors rated for pulling loads.": "Крепите к стойкам или дюбелями, рассчитанными на нагрузку на вырыв.",
       "Fix its brackets into studs or blocking, at a height you can grip along the whole stair.": "Крепите кронштейны к стойкам или закладным, на высоте, за которую удобно держаться вдоль всей лестницы.",
       "Fix rotten wood behind it first; the aluminium only hides it.": "Сначала замените гнилое дерево под ней; алюминий лишь прячет его.",
+      "Fixed to the floor over the toilet drain pipe; the toilet bolts to it and sits on it.": "Крепится к полу над трубой слива унитаза; унитаз прикручивается к нему и стоит на нём.",
       "Flash the head of every window and door.": "Поставьте отлив-фартук над каждым окном и дверью.",
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Сначала загерметизируйте оконный проём лентой: подоконник, потом бока, потом верх, чтобы вода, прошедшая мимо окна, вытекала наружу. Поставьте окно на клинья, заполните зазор пеной с малым расширением изнутри, а сверху накройте отливом, заведённым под ветрозащитную мембрану. Где инструкция производителя окна отличается, первой идёт она.",
       "Flashing over windows and doors, exterior sealant at the joints": "Отливы над окнами и дверями, фасадный герметик в стыках",
@@ -19919,6 +20090,7 @@
       "Goes on the outside of the foundation below grade, before backfilling.": "Наносят снаружи на фундамент ниже уровня земли, перед обратной засыпкой.",
       "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring.": "Кладётся поверх обшивки, снаружи стоек, чтобы каркас оставался тёплым; нужен крепёж, достаточно длинный, чтобы сквозь обрешётку достать до стоек.",
       "Goes through a post and a beam, or a ledger and the rim joist, and is tightened with a nut, so the joint holds without relying on nails.": "Проходит сквозь столб и балку или опорную доску и обвязку и затягивается гайкой, поэтому соединение держится не на гвоздях.",
+      "Goes through the outside wall where you connect a garden hose; its valve sits inside the warm wall so it does not freeze.": "Проходит сквозь наружную стену, где подключают садовый шланг; его клапан стоит внутри тёплой стены, поэтому не замерзает.",
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Кладётся под каждую деревянную обвязку на бетоне, чтобы влага и воздух не проходили через стык.",
       "Good for basement partitions that must not rot; it takes fine-thread screws.": "Хорош для перегородок в подвале, которые не должны гнить; крепят саморезами с мелкой резьбой.",
       "Grab bar": "Поручень для ванной",
@@ -19941,6 +20113,10 @@
       "Hang the joists in hangers, then lay the boards with an even gap.": "Повесьте балки на крепления, затем уложите доски с ровным зазором.",
       "Hang the wall cabinets first, screwing through their rails into the studs.": "Сначала повесьте навесные шкафы, прикручивая их через планки к стойкам.",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Подвес не должен пережимать, резать или истирать трубу; ставьте его и на каждом повороте.",
+      "Hangs drain pipe from the floor joists so it keeps its slope and does not sag.": "Подвешивает канализационную трубу к балкам перекрытия, чтобы она держала уклон и не провисала.",
+      "Hangs high on a wall inside the room and blows warm or cool air; refrigerant lines connect it to the outdoor unit.": "Висит высоко на стене в комнате и дует тёплым или прохладным воздухом; холодильные трубы соединяют его с наружным блоком.",
+      "Hangs in the basement and swaps stale indoor air for fresh outdoor air, warming the incoming air with the heat of the outgoing air.": "Висит в подвале и меняет застоявшийся воздух на свежий снаружи, подогревая входящий воздух теплом уходящего.",
+      "Hangs over the stove and pulls out smoke, grease and moisture from cooking, through a duct to the outside.": "Висит над плитой и вытягивает дым, жир и влагу от готовки через воздуховод наружу.",
       "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it.": "Отделяет потолочный лист от балок, чтобы меньше было слышно между этажами; ни один саморез не должен доходить сквозь него до балки.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Проводные связанные между собой датчики срабатывают вместе; комбинированный датчик обнаруживает и угарный газ.",
       "Hardwood or vinyl tiles on plywood over 2x8 joists. Vinyl floor tiles and their glue from this time may contain asbestos.": "Паркет или виниловая плитка на фанере по лагам 2x8. Виниловая плитка и её клей того времени могут содержать асбест.",
@@ -19960,9 +20136,11 @@
       "Heating, ventilation and air conditioning": "Отопление, вентиляция и кондиционирование",
       "Height compensation board": "Плита для выравнивания высоты",
       "Hidden deck fasteners": "Скрытый крепёж для террасы",
+      "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head.": "Спрятан в стене душа; к нему подходят трубы горячей и холодной воды, а ручка задаёт температуру воды в лейке.",
       "Hip and ridge cap shingles over the ridge": "Коньковые и рёберные гонты над коньком",
       "Holds a wall-mounted handrail along the stairs, a bracket every metre or so as its maker shows.": "Держит настенный поручень вдоль лестницы: кронштейн примерно через каждый метр, как показывает производитель.",
       "Holds pavers and beds in place; stake it below frost heave.": "Держит брусчатку и клумбы на месте; закрепляйте кольями глубже вспучивания грунта.",
+      "Holds the heat pump's outdoor unit on the ground or on the wall, off the snow and away from water dripping from the roof.": "Держит наружный блок теплового насоса на земле или на стене, выше снега и подальше от воды с крыши.",
       "Holds the post off the concrete so its end does not rot.": "Держит столб над бетоном, чтобы его торец не гнил.",
       "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends.": "Поддерживает главную балку в подвале на собственном фундаменте; подкручивайте её плотно, а не чтобы поднять пол, и крепите с обоих концов.",
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальное подключение к трубе сбоку от трапа",
@@ -20032,6 +20210,10 @@
       "Its thickness depends on the joist spacing; glue and screw it to stop squeaks.": "Толщина зависит от шага лаг; клей и саморезы убирают скрип.",
       "Its trap must never dry out: pour water in now and then, or fit a trap primer.": "Его сифон никогда не должен пересыхать: время от времени доливайте воду или поставьте устройство подпитки сифона.",
       "Join it to galvanized steel only through a dielectric fitting.": "Соединяйте её с оцинкованной сталью только через диэлектрический переходник.",
+      "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly.": "Вводит слив прибора в вертикальную канализационную трубу с изгибом, чтобы вода плавно шла вниз.",
+      "Joins copper pipe to steel pipe or a steel tank, such as a water heater, with an insulating piece between them.": "Соединяет медную трубу со стальной трубой или баком, например бойлером, с изолирующей вставкой между ними.",
+      "Joins two pieces of 1/2 in PEX where a branch line turns a corner.": "Соединяет два куска трубы PEX 1/2 дюйма там, где ответвление поворачивает.",
+      "Joins two pieces of 3/4 in PEX where the water line turns a corner.": "Соединяет два куска трубы PEX 3/4 дюйма там, где линия поворачивает.",
       "Joint compound": "Шпаклёвка для швов гипсокартона",
       "Joist hanger": "Опора для лаги",
       "Joist lumber 2x8 to 2x12": "Брус для лаг 2x8–2x12",
@@ -20214,9 +20396,15 @@
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Крепится вверху двери и сам мягко её закрывает, не давая хлопать.",
       "Mounted beside the entry door, it rings a chime inside, and a video one also shows who is there on your phone.": "Крепится у входной двери и звонит внутри, а видеозвонок ещё и показывает на телефоне, кто пришёл.",
       "Mounted on an outside wall over a weatherproof box, it turns on when someone walks by.": "Крепится на наружной стене над влагозащищённой коробкой и включается, когда кто-то проходит.",
+      "Mounted on the cold pipe near the water heater; it takes up the extra volume as water heats, so pressure does not build up.": "Ставится на трубу холодной воды у бойлера; принимает лишний объём при нагреве воды, чтобы не рос давление.",
+      "Mounted on the main water line inside the house; it catches sand, rust and sediment before the water reaches the taps.": "Ставится на главную водяную линию в доме; ловит песок, ржавчину и осадок до того, как вода дойдёт до кранов.",
       "Mounted over an outdoor receptacle, it keeps rain and snow out even while something is plugged in.": "Ставится над уличной розеткой: дождь и снег не попадают внутрь, даже когда что-то включено.",
       "Mounted within sight of the outdoor unit so it can be shut off for service; its rating follows the unit's nameplate.": "Ставится в поле зрения наружного блока, чтобы отключать его для обслуживания; номинал берётся с таблички блока.",
       "Mounts at the panel, so an electrician installs it.": "Ставится у щита, поэтому монтирует её электрик.",
+      "Mounts on a wall near the water heater; the main line feeds it and one PEX line leaves it for each fixture.": "Крепится на стене у бойлера; главная линия питает его, а от него идёт отдельная труба PEX к каждому прибору.",
+      "Mounts on the sink or counter and connects under it to the hot and cold shut-off valves; it gives you water at the kitchen sink.": "Ставится на мойку или столешницу и снизу подключается к кранам горячей и холодной воды; даёт воду на кухонной мойке.",
+      "Mounts on the vanity top and connects under it to the shut-off valves; it gives you water at the bathroom basin.": "Ставится на столешницу тумбы и снизу подключается к кранам; даёт воду в раковину в ванной.",
+      "Mounts on the wall of the room and switches the electric baseboard heater on and off to keep the temperature you set.": "Крепится на стене комнаты и включает и выключает электрический конвектор, чтобы держать заданную температуру.",
       "Mulch": "Мульча",
       "NMD90 cable": "Кабель NMD90",
       "NMD90 cable 10/2": "Кабель NMD90 10/2",
@@ -20488,7 +20676,13 @@
       "Run the drain and the vent, one glued joint at a time, and the PEX supplies from the main.": "Проложите слив и вентиляцию, склеивая соединения по одному, и подачу PEX от магистрали.",
       "Run the water hard for a minute and check again.": "Пустите сильную струю на минуту и проверьте ещё раз.",
       "Runs along the wall side of a staircase and hides the joint between the steps and the wall.": "Идёт вдоль стены лестницы и закрывает стык между ступенями и стеной.",
+      "Runs from a large fan or range hood to its outside wall cap; the insulation stops moist air from condensing in the duct in cold space.": "Идёт от мощного вентилятора или вытяжки к решётке на наружной стене; утепление не даёт влаге конденсироваться в холодном месте.",
+      "Runs from a small exhaust fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic.": "Идёт от небольшого вытяжного вентилятора к решётке на наружной стене; утепление не даёт влаге конденсироваться на холодном чердаке.",
+      "Runs from the back of the clothes dryer to a wall cap outside and carries the hot, damp air and lint out of the house.": "Идёт от задней стенки сушильной машины к решётке снаружи и выносит горячий влажный воздух и ворс из дома.",
+      "Runs from the bathroom fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic.": "Идёт от вентилятора в ванной к решётке на наружной стене; утепление не даёт влаге конденсироваться на холодном чердаке.",
+      "Runs in the basement ceiling, walls and floors and carries heated or cooled air from the furnace to each room.": "Проходит по потолку подвала, стенам и перекрытиям и несёт нагретый или охлаждённый воздух от печи в каждую комнату.",
       "Runs the cable from the panel to the boxes, fastened along the framing.": "Прокладывает кабель от щитка к коробкам, крепя его вдоль каркаса.",
+      "Runs up the outside wall from the outdoor unit to where the lines go through the wall, covering the lines and cable.": "Идёт по наружной стене от наружного блока к месту, где трубы входят в стену, и закрывает трубы и кабель.",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Гранты Rénoclimat на утепление требуют энергетической оценки до начала работ, и утеплить нужно не меньше 20% участка.",
       "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump.": "Rénoclimat больше не помогает оплатить тепловой насос или другую систему отопления; программа отсылает к LogisVert от Hydro-Québec, переходу на двойную энергию с Énergir или Enbridge Gaz Québec и федеральной программе замены мазутного отопления тепловым насосом.",
       "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations.": "Rénoclimat платит от 120 до 180 $ за новую систему рекуперации тепла сточной воды, если рейтинг EnerGuide улучшится между двумя оценками.",
@@ -20535,6 +20729,12 @@
       "Screwed to the gate and its post, the hinges carry the gate and the latch keeps it shut.": "Их прикручивают к калитке и столбу: петли держат калитку, а задвижка не даёт ей открываться.",
       "Screwed to wood or metal studs at 406 mm (16 in) on centre": "На шурупах к деревянным или металлическим стойкам через 406 мм (16 дюймов) по осям",
       "Screwed to wood or metal studs at 610 mm (24 in) on centre": "На шурупах к деревянным или металлическим стойкам через 610 мм (24 дюйма) по осям",
+      "Screws into an opening on the drain pipe; you take it out to push a snake through and clear a blockage.": "Вкручивается в отверстие на канализационной трубе; его выкручивают, чтобы просунуть трос и прочистить засор.",
+      "Screws onto a drain's vent pipe under a sink or in a wall; it lets air in when water drains, so the trap does not get sucked dry.": "Накручивается на вентиляционную трубу канализации под мойкой или в стене; впускает воздух при сливе, чтобы сифон не высасывало.",
+      "Screws onto the shower arm above you and spreads the water into a wide, gentle spray.": "Накручивается на кронштейн над головой и рассеивает воду широким мягким потоком.",
+      "Screws to a block in the wall behind a sink or toilet, where the pipe comes out of the wall to its shut-off valve.": "Крепится к бруску в стене за мойкой или унитазом, там где труба выходит из стены к крану.",
+      "Screws to studs and joists to hold the PEX pipe in place so it does not sag, rub or bang.": "Крепится к стойкам и балкам, чтобы держать трубу PEX на месте: она не провисает, не трётся и не стучит.",
+      "Screws to the wall low down, usually under a window, and warms the room; a wall thermostat controls it.": "Крепится низко на стене, обычно под окном, и греет комнату; управляет им настенный термостат.",
       "Seal a leaking foundation crack": "Заделать протекающую трещину в фундаменте",
       "Seal every joint with mastic, and insulate it where it runs through cold space.": "Герметизируйте каждый стык мастикой и утепляйте там, где он проходит через холодное место.",
       "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value.": "Перед задувкой закрой щели, через которые воздух уходит из комнат внизу; на мешке написано, сколько мешков дают нужное значение R.",
@@ -20558,10 +20758,14 @@
       "Separates soil from stone so the base does not sink.": "Отделяет грунт от щебня, чтобы основание не проседало.",
       "Separates two different metals so the joint does not corrode.": "Разделяет два разных металла, чтобы соединение не корродировало.",
       "Service the air exchanger (HRV)": "Обслужить рекуператор (HRV)",
+      "Set against the bathroom walls on a level floor; it holds bath water and drains through a trap into the drain pipe.": "Ставится у стен ванной на ровный пол; держит воду для купания и сливает через сифон в канализацию.",
       "Set at the low point of a yard, patio or driveway, it collects surface water and sends it into an underground pipe.": "Его ставят в самой низкой точке двора, патио или подъезда: он собирает поверхностную воду и отводит её в подземную трубу.",
       "Set in a hole in drywall where there is no stud, it holds a screw for shelves, mirrors and towel bars.": "Его вставляют в отверстие в гипсокартоне там, где нет стойки, и он держит шуруп для полок, зеркал и держателей полотенец.",
       "Set in concrete or on a post anchor every few metres, posts carry the fence panels and the gate.": "Столбы ставят в бетон или на анкер каждые несколько метров; на них держатся секции забора и калитка.",
       "Set in open joints at the bottom of a brick wall and over windows and doors, it lets water behind the brick drain out and keeps insects out.": "Её ставят в открытые швы внизу кирпичной стены и над окнами и дверями: вода из-за кирпича вытекает, а насекомые не заходят.",
+      "Set in the basement or utility room floor at its lowest point; water from a leak or a drain hose runs into it.": "Встраивается в пол подвала или технической комнаты в самой низкой точке; туда стекает вода из протечки или сливного шланга.",
+      "Set in the wall behind the washing machine; its hot and cold valves feed the washer and its drain takes the washer's hose.": "Встраивается в стену за стиральной машиной; её краны горячей и холодной воды питают машину, а слив принимает её шланг.",
+      "Set into a tiled shower floor along one wall; the floor slopes toward it and it carries the shower water to the drain pipe.": "Встраивается в плиточный пол душа вдоль стены; пол имеет уклон к нему, и он отводит воду в канализацию.",
       "Set it sloping away from the wall, right under the downspout's outlet.": "Кладите его с уклоном от стены прямо под выход водосточной трубы.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Верх фланца на уровне чистого пола, центр — на монтажном расстоянии унитаза от стены.",
       "Set the base cabinets, shim them level, and screw them to each other and to the wall.": "Поставьте нижние шкафы, выровняйте их клиньями и скрутите между собой и со стеной.",
@@ -20593,7 +20797,14 @@
       "Sill plate on the foundation": "Лежень на фундаменте",
       "Single-hole or widespread: match the holes in the vanity top.": "На одно отверстие или раздельный: сверьте с отверстиями в столешнице.",
       "Sister a new piece to a soft joist before laying the new board.": "Прикрепите новую накладку к мягкой балке, прежде чем класть новую доску.",
+      "Sits between the toilet and the flange and seals the joint so nothing leaks onto the floor; the bolts hold the toilet down.": "Ложится между унитазом и фланцем и уплотняет стык, чтобы ничего не протекало на пол; болты держат унитаз.",
+      "Sits in a cutout in the kitchen counter over the sink cabinet; you wash dishes and food in it, and it drains through a trap into the wall.": "Стоит в вырезе кухонной столешницы над шкафом под мойку; в ней моют посуду и продукты, а вода уходит через сифон в стену.",
+      "Sits next to the heat pump, air handler or HRV; it collects the water they drip and pumps it to a drain.": "Стоит у теплового насоса, вентиляционной установки или рекуператора; собирает воду, которая с них капает, и перекачивает её в слив.",
+      "Sits on the bathroom vanity cabinet; its built-in basin is where you wash your hands, and it holds the faucet.": "Ложится на тумбу в ванной; во встроенной раковине моют руки, и на ней стоит смеситель.",
+      "Sits on the floor of a shower stall; it is sloped to its drain, so the water runs away and the floor stays dry.": "Ставится на пол душевой кабины; имеет уклон к сливу, поэтому вода стекает, а пол остаётся сухим.",
+      "Sits on the roof near the ridge and lets warm, damp air out of the attic, so the roof deck stays dry and ice dams are less likely.": "Стоит на крыше у конька и выпускает тёплый влажный воздух с чердака, чтобы настил был сухим и меньше намерзало льда.",
       "Sits under an exterior door, sealing the bottom with the door sweep and shedding water outward.": "Ставится под входной дверью: вместе с уплотнителем внизу двери герметизирует низ и отводит воду наружу.",
+      "Sits where the water pipe comes out of the wall under a sink or behind a toilet; close it to work on that fixture.": "Стоит там, где труба выходит из стены под мойкой или за унитазом; закройте его, чтобы ремонтировать этот прибор.",
       "Size and spacing come from the span tables in the code or the deck plans.": "Сечение и шаг берут из таблиц пролётов в нормах или из чертежей террасы.",
       "Size it by the opening's width and the brick above it; a wide opening needs the code's tables or an engineer.": "Подбирайте по ширине проёма и кирпичу над ним; для широкого проёма нужны таблицы кодекса или инженер.",
       "Size it for the basement's area and how damp it is, and drain it to a floor drain if one is close.": "Подбирай его по площади подвала и тому, насколько там сыро, и выведи слив в трап, если он рядом.",
@@ -20605,10 +20816,14 @@
       "Size the box for the number of wires and devices it holds; use a box rated for the fixture's weight under a ceiling light.": "Подбирайте коробку по количеству проводов и устройств; под потолочный светильник — коробку, рассчитанную на его вес.",
       "Skylight": "Мансардное окно",
       "Slide in the new shingle and nail it under the course above.": "Задвиньте новую черепицу и прибейте её под рядом выше.",
+      "Slides into the furnace or air handler where the return air enters; it catches dust before the air is heated and sent back.": "Вставляется в печь или вентиляционную установку там, где заходит обратный воздух; ловит пыль до нагрева воздуха.",
+      "Slides over the end of PEX-a pipe before it is expanded onto the fitting; as it shrinks back it seals the joint.": "Надевается на конец трубы PEX-a перед расширением на фитинг; сжимаясь обратно, уплотняет соединение.",
       "Sliding patio door": "Раздвижная дверь на террасу",
+      "Slips over the plumbing vent pipe where it comes through the roof and sits under the shingles to keep rain out.": "Надевается на вентиляционную трубу канализации там, где она выходит через крышу, и ложится под черепицу, чтобы не протекало.",
       "Slope it down to the outside so it drains, and take the hose off before frost.": "Ставьте с уклоном наружу, чтобы вода стекала, и снимайте шланг до морозов.",
       "Slope it toward the downspout; guards keep leaves out.": "Делайте уклон к водосточной трубе; сетки не пускают листья.",
       "Sloped shower tray with integrated waterproofing": "Поддон с уклоном и встроенной гидроизоляцией",
+      "Small drain pipe from a bathroom basin, and the vent pipe that lets air into the drains so traps keep their water.": "Тонкая канализационная труба от раковины и вентиляционная труба, которая впускает воздух в канализацию, чтобы сифоны не срывало.",
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Малые жилые здания, например дом, должны соответствовать правилам энергоэффективности части 11 главы I.",
       "Smaller formats need Schluter technical services (page 21).": "Для меньших форматов обратитесь в техническую службу Schluter (с. 21).",
       "Smoke and CO alarm": "Датчик дыма и CO",
@@ -20617,6 +20832,7 @@
       "Space them so a small child's head cannot pass between them.": "Ставьте их так, чтобы голова маленького ребёнка не пролезала между ними.",
       "Spackling compound": "Шпаклёвка для мелкого ремонта",
       "Splash block": "Отбойник для водостока",
+      "Splits one water line into two, where a branch leaves the main line toward a fixture.": "Делит одну водяную линию на две там, где ответвление уходит от главной линии к прибору.",
       "Spot-bonded with thin-set mortar on an existing wall": "Точечно наклеена на плиточный клей на существующей стене",
       "Spray foam kit for rim joists": "Набор напыляемой пены для обвязки перекрытия",
       "Spread a few centimetres thick over flower beds, it keeps the soil moist and slows down weeds.": "Её рассыпают слоем в несколько сантиметров по клумбам: она сохраняет влагу в грунте и сдерживает сорняки.",
@@ -20636,6 +20852,11 @@
       "Standard build-up, joists at most 488 mm on centre.": "Стандартный вариант: лаги с шагом не более 488 мм по осям.",
       "Standard build-up, subfloor at least 19 mm.": "Стандартный вариант: основание не менее 19 мм.",
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Стандартные решётки регулируются под покрытие 3–25 мм; решётки STYLE — под 6–18 мм.",
+      "Stands at the open side of the shower and keeps the water in the shower area instead of on the bathroom floor.": "Стоит с открытой стороны душа и удерживает воду в душевой зоне, а не на полу ванной.",
+      "Stands in the basement and pulls moisture out of the air, which keeps musty smells and mould away.": "Стоит в подвале и вытягивает влагу из воздуха, чтобы не было затхлого запаха и плесени.",
+      "Stands in the basement or a closet and heats air that its fan pushes through the ducts to every room.": "Стоит в подвале или кладовой и греет воздух, который вентилятор гонит по воздуховодам в каждую комнату.",
+      "Stands in the basement or utility room; cold water goes in, it heats and stores it, and hot water goes out to the house.": "Стоит в подвале или технической комнате; холодная вода заходит, нагревается и хранится, а горячая идёт в дом.",
+      "Stands next to the washing machine for soaking, rinsing and filling buckets; it drains into the same drain pipe.": "Стоит у стиральной машины для замачивания, полоскания и набора вёдер; сливает в ту же трубу.",
       "Start along the longest wall with spacers for the expansion gap, and stagger the end joints.": "Начинайте вдоль самой длинной стены с распорками для компенсационного зазора и разносите торцевые стыки.",
       "Starter strip shingles along the eaves": "Стартовые гонты вдоль карнизов",
       "Steel lintel": "Стальная перемычка",
@@ -20677,8 +20898,10 @@
       "Tests the circuit and labels it in the panel.": "Проверяет линию и подписывает её в щитке.",
       "The 488 mm detail needs a thicker subfloor": "Вариант для 488 мм требует более толстого основания",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Поддоны T, TS и TT рассчитаны на трап KERDI-DRAIN.",
+      "The U-shaped pipe under a sink; the water left in its bend keeps sewer gas out of the room.": "U-образная труба под мойкой; вода, остающаяся в изгибе, не пускает канализационный газ в комнату.",
       "The attic insulation": "Утепление чердака",
       "The backsplash": "Фартук",
+      "The branch lines inside the walls that bring hot and cold water from the main line to each sink, shower or toilet.": "Ответвления в стенах, которые несут горячую и холодную воду от главной линии к каждой мойке, душу или унитазу.",
       "The ceiling box must be rated to carry a fan; pick the blade size for the room.": "Потолочная коробка должна быть рассчитана на вентилятор; размер лопастей выбирайте под комнату.",
       "The contractor sizes the unit from the room's heat loss.": "Подрядчик подбирает мощность по теплопотерям комнаты.",
       "The drain must be made for the chosen shower base.": "Трап должен подходить к выбранному основанию душевой.",
@@ -20693,17 +20916,21 @@
       "The fan has a manual switch in the room it serves.": "У вентилятора есть ручной выключатель в комнате, которую он обслуживает.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "Федеральные грант и заём Canada Greener Homes закрыты: 31 декабря 2025 года был последним днём подать документы на грант, а новые займы больше не одобряют. Уже одобренные займы остаются в силе. Федеральная страница указывала для Квебека программу Oil to Heat Pump Affordability с крайним сроком 31 июля 2026 года.",
       "The fixtures and vanity": "Сантехнику и тумбу",
+      "The flexible hose from the shut-off valve to the faucet or toilet tank.": "Гибкий шланг от крана к смесителю или бачку унитаза.",
       "The floor": "Пол",
       "The foil stops vapour, so check where the house's vapour barrier must be before using it.": "Фольга не пропускает пар, поэтому сначала выясните, где должна быть пароизоляция дома.",
       "The foundation above ground": "Фундамент над землёй",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Пенопластовая опора канала в комплекте выставляет высоту трапа под поддоны LT и LTS.",
       "The line set, the cable and the condensate drain go through one sleeved hole, sloping outward.": "Трасса, кабель и слив конденсата проходят через одно отверстие с гильзой, с уклоном наружу.",
+      "The main drain pipe under the floor; the toilet and the other drains empty into it on their way to the sewer.": "Главная канализационная труба под полом; в неё сливают унитаз и другие стоки на пути в канализацию.",
+      "The main water line inside the walls and floors, from the meter or the water heater to the branches; it carries hot or cold water.": "Главная водопроводная линия в стенах и перекрытиях, от счётчика или бойлера до ответвлений; несёт горячую или холодную воду.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "Мембрану можно клеить только на допустимое производителем основание.",
       "The membrane may only be used where the manufacturer allows it.": "Мембрану можно применять только там, где разрешает производитель.",
       "The membrane must be DITRA or DITRA-XL.": "Мембрана должна быть DITRA или DITRA-XL.",
       "The membrane must be DITRA-XL.": "Мембрана должна быть DITRA-XL.",
       "The membrane must be acclimated within its working temperature range.": "Мембрана должна быть выдержана в пределах рабочих температур.",
       "The membrane must be bonded with a mortar the manufacturer names.": "Мембрану клеят только на указанный производителем клей.",
+      "The outdoor unit sits beside the house and moves heat in winter and out in summer; it heats and cools the rooms through its indoor units.": "Наружный блок стоит у дома и переносит тепло зимой внутрь, а летом наружу; греет и охлаждает комнаты через внутренние блоки.",
       "The outlet has a backdraft damper.": "У выпуска есть обратный клапан.",
       "The outlet is at least 1.8 m from any air intake.": "Выпуск не ближе 1,8 м к любому забору воздуха.",
       "The outlet is at least 100 mm above the ground.": "Выпуск не ниже 100 мм над землёй.",
@@ -20723,6 +20950,7 @@
       "The thinner subfloor option is allowed in Canada only.": "Вариант с более тонким основанием разрешён только в Канаде.",
       "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it.": "Основа под плитку в душе и на полу; там, куда попадает вода, её всё равно покрывают гидроизоляцией.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Поддон рассчитан на один тип трапа: T, TS и TT — на точечный KERDI-DRAIN, LT и LTS — на линейный KERDI-LINE.",
+      "The two insulated copper lines that carry refrigerant between the heat pump's outdoor and indoor units.": "Две утеплённые медные трубы, которые несут хладагент между наружным и внутренним блоками теплового насоса.",
       "The vapour barrier goes on the warm, inside face of the insulation. If it sits within the wall, at least two thirds of the insulation value must be on its cold side.": "Пароизоляция идёт с тёплой, внутренней стороны утеплителя. Если она внутри стены, минимум две трети теплосопротивления должны быть с её холодной стороны.",
       "The wall head goes high on an outside wall, and the outdoor unit on a stand above the snow.": "Внутренний блок крепят высоко на наружной стене, а наружный — на подставку над снегом.",
       "The whole bathroom": "Всю ванную",
@@ -20741,6 +20969,7 @@
       "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.": "На неотапливаемом чердаке воздуховод должен быть утеплён не менее чем до RSI 0,74 (R-4,2); делайте его коротким и натянутым и крепите, чтобы не провисал.",
       "Through-wall flashing": "Гидроизоляционный фартук для кладки",
       "Tighten the slip nuts by hand; plastic cracks if forced.": "Подтяните гайки рукой: пластик трескается от чрезмерного усилия.",
+      "Tightens around the end of a flexible duct to hold it on the fan collar or the wall cap so it cannot slip off.": "Затягивается на конце гибкого воздуховода и держит его на патрубке вентилятора или решётки, чтобы не соскочил.",
       "Tile adhesive (thin-set mortar)": "Клей для плитки (тонкослойный раствор)",
       "Tile edge profile at the doorway": "Окантовочный профиль плитки у двери",
       "Tile edge trim": "Профиль для края плитки",
@@ -20779,6 +21008,9 @@
       "Transition strip at the doorway": "Порог-переход у двери",
       "Trim and door paint": "Краска для дверей и наличников",
       "Turn the unit off and unplug it.": "Выключите устройство и выньте вилку из розетки.",
+      "Turns the 1-1/2 in drain or vent pipe where it changes direction.": "Поворачивает канализационную или вентиляционную трубу 1-1/2 дюйма там, где она меняет направление.",
+      "Turns the 2 in drain pipe where it changes direction under a shower, tub or sink.": "Поворачивает канализационную трубу 2 дюйма там, где она меняет направление под душем, ванной или мойкой.",
+      "Turns the 3 in drain pipe, for example where the toilet drain goes from down to sideways.": "Поворачивает канализационную трубу 3 дюйма, например там, где слив унитаза идёт из вертикали в горизонталь.",
       "Two 2x4": "Два 2x4",
       "Two 2x6": "Два 2x6",
       "Two, at least 38 mm thick and as wide as the studs, with joints staggered by at least one stud space": "Две доски толщиной не менее 38 мм и шириной как стойки, стыки смещены минимум на один пролёт между стойками",
@@ -20852,6 +21084,7 @@
       "Waste pipe size": "Диаметр канализационной трубы",
       "Waste pipe sizes": "Диаметры канализационной трубы",
       "Water supply": "Водоснабжение",
+      "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings.": "Водопроводная труба, часто в старых домах; несёт горячую и холодную воду, соединяется пайкой или быстрыми фитингами.",
       "Waterproof bathroom floor on wood": "Водонепроницаемый пол ванной на дереве",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Гидроизолированный пол ванной на дереве, MAPEI Mapeguard UM",
       "Waterproof building panel": "Водонепроницаемая строительная плита",
@@ -20913,6 +21146,7 @@
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Оборачивайте трубы с горячей водой и любые трубы в неотапливаемых местах.",
       "Wrap it in filter sock and bed it in clean stone so soil does not clog it.": "Оберните её фильтрующей тканью и уложите в чистый щебень, чтобы грунт не заилил её.",
       "Wrapped clockwise around threaded pipe ends before they are screwed together, it seals the threads.": "Её наматывают по часовой стрелке на резьбу трубы перед соединением: она герметизирует резьбу.",
+      "Wraps around duct joints and seams so the air goes where it should instead of leaking into the attic or walls.": "Обматывает стыки и швы воздуховодов, чтобы воздух шёл куда нужно, а не утекал на чердак или в стены.",
       "Yard catch basin": "Дворовый дождеприёмник",
       "Yes": "Да",
       "Yes, damp or water": "Да, сырость или вода",
@@ -20957,6 +21191,7 @@
       "A bathroom fan is no louder than 3.5 sones.": "Un ventilateur de salle de bain ne dépasse pas 3,5 sones.",
       "A bedroom window must stay big enough to escape; check before choosing a smaller one.": "Une fenêtre de chambre doit rester assez grande pour s'échapper; vérifiez avant d'en prendre une plus petite.",
       "A contract signed at your home with a seller who came to you, even at your invitation, can be cancelled by telling the seller in writing within 10 days of getting your signed copy; in those 10 days the seller may not take a payment or deposit or do the work. With few exceptions, door-to-door sellers may not sign contracts for heating or air-conditioning appliances, such as heat pumps and furnaces, or for insulation or decontamination. A contractor who sells doors, windows, insulation, roofing or siding this way needs a permit from the Office de la protection du consommateur.": "Un contrat signé chez vous avec un vendeur venu vous voir, même à votre invitation, peut être annulé par un avis écrit au vendeur dans les 10 jours suivant la réception de votre copie signée ; pendant ces 10 jours, le vendeur ne peut ni recevoir de paiement ou d'acompte, ni faire les travaux. Sauf exceptions, les vendeurs itinérants ne peuvent pas conclure de contrats pour des appareils de chauffage ou de climatisation, comme les thermopompes et les fournaises, ni pour l'isolation ou la décontamination. Un entrepreneur qui vend ainsi des portes, des fenêtres, de l'isolation, de la toiture ou du revêtement extérieur doit détenir un permis de l'Office de la protection du consommateur.",
+      "A copper ring squeezed with a crimp tool over the pipe and fitting, so the joint holds water under pressure.": "Une bague de cuivre sertie à l'outil sur le tuyau et le raccord, pour que le joint tienne l'eau sous pression.",
       "A deck": "Une terrasse",
       "A deep layer of blown cellulose or glass fibre over the trusses, a polyethylene vapour barrier and drywall.": "Une épaisse couche de cellulose ou de fibre de verre soufflée sur les fermes, un pare-vapeur de polyéthylène et du gypse.",
       "A deeper layer of blown insulation that reaches the outside walls over raised-heel trusses, a sealed vapour barrier and strapping that leaves room for wiring.": "Une couche plus épaisse d'isolant soufflé qui atteint les murs extérieurs grâce aux fermes à talon surélevé, un pare-vapeur scellé et des fourrures qui laissent place au filage.",
@@ -20974,6 +21209,7 @@
       "A long test of at least three months, over the cold season, gives the useful reading.": "Un test d'au moins trois mois, pendant la saison froide, donne la mesure utile.",
       "A moulding run around the room at about chair-back height, to protect the wall or cap wainscoting.": "Moulure posée autour de la pièce à hauteur de dossier, pour protéger le mur ou couronner un lambris.",
       "A pair of rails screwed to the drawer and the cabinet so the drawer opens fully and closes smoothly.": "Paire de rails vissés au tiroir et au caisson pour qu'il s'ouvre complètement et se ferme en douceur.",
+      "A paste brushed over duct seams and joints that dries into an airtight seal.": "Une pâte appliquée au pinceau sur les joints de conduits qui sèche en un scellant étanche.",
       "A patio door": "Une porte-patio",
       "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice.": "Une goulotte en plastique qui protège les conduites frigorifiques et le câble sur le mur extérieur contre le soleil et la glace.",
       "A pre-charged line set comes in set lengths; buy the one that reaches between the two units.": "Un jeu de conduites préchargé se vend en longueurs fixes; prenez celui qui relie les deux appareils.",
@@ -21113,6 +21349,7 @@
       "Boards that line the rough opening and carry the hinges and the latch strike of a door.": "Planches qui garnissent l'ouverture brute et portent les pentures et la gâche de la porte.",
       "Boards, about 19 mm, often on the diagonal": "Planches, environ 19 mm, souvent en diagonale",
       "Boards, about 19 mm, sometimes with gaps": "Planches, environ 19 mm, parfois espacées",
+      "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank.": "Se boulonne à la bride au plancher de la salle de bain et se vide dans le drain dessous; un tuyau d'alimentation depuis le mur remplit le réservoir.",
       "Bond the membrane with ALL-SET, FAST-SET or modified thin-set.": "Coller la membrane avec ALL-SET, FAST-SET ou un mortier-colle modifié.",
       "Bonded waterproofing at joints and corners": "Imperméabilisation collée aux joints et aux coins",
       "Bonds the membrane to the wood.": "Colle la membrane au support en bois.",
@@ -21128,6 +21365,7 @@
       "Brick veneer tie": "Attache pour parement de brique",
       "Brick weep vent": "Évent de chantepleure",
       "Brush out the dust and dampen the brick.": "Brossez la poussière et humidifiez la brique.",
+      "Brushed on the pipe end and inside the fitting; it welds black ABS drain pipe and fittings together for good.": "S'applique au bout du tuyau et dans le raccord; il soude pour de bon les tuyaux et raccords ABS noirs.",
       "Build a deck on posts": "Construire une terrasse sur poteaux",
       "Build a new partition wall": "Construire un nouveau mur de séparation",
       "Build a tiled shower": "Construire une douche en céramique",
@@ -21224,6 +21462,7 @@
       "Choose vinyl or treated wood, and leave the bottom open a little so air moves under the deck.": "Choisissez du vinyle ou du bois traité et laissez un petit jour en bas pour que l'air circule sous la terrasse.",
       "Circuit breaker": "Disjoncteur",
       "Circuits, outlets, lighting, the panel and smoke alarms.": "Circuits, prises, éclairage, panneau et avertisseurs de fumée.",
+      "Clamps around a vertical drain pipe and rests on the floor framing, so the pipe's weight does not hang on its joints.": "Serre un drain vertical et repose sur la charpente du plancher, pour que son poids ne pèse pas sur les joints.",
       "Clay brick": "Brique d'argile",
       "Clean the core as its manual says, and check that the drain line runs freely.": "Nettoyez le noyau comme l'indique le manuel et vérifiez que le drain s'écoule librement.",
       "Clean the crack and set the injection ports along it.": "Nettoyez la fissure et posez les orifices d'injection le long de celle-ci.",
@@ -21271,6 +21510,8 @@
       "Cover the gap with baseboards fixed to the wall, never through the floor.": "Couvrez le jeu avec des plinthes fixées au mur, jamais à travers le plancher.",
       "Cover the walls with cement board or foam board and slope the floor to the drain.": "Recouvrez les murs de panneaux de ciment ou de mousse et donnez au plancher une pente vers le drain.",
       "Covers a wall's outside corner to protect it from knocks and hide a rough edge.": "Couvre un coin saillant pour le protéger des coups et cacher un bord inégal.",
+      "Covers the end of a supply duct in the floor, wall or ceiling; warm or cool air comes into the room through it.": "Couvre le bout d'un conduit d'alimentation au sol, au mur ou au plafond; l'air chaud ou frais entre par là.",
+      "Covers the return duct opening in a wall or floor; room air goes back through it to the furnace or heat pump.": "Couvre l'ouverture du retour d'air au mur ou au sol; l'air de la pièce retourne par là vers la fournaise ou la thermopompe.",
       "Covers the roof deck under the shingles; overlap the rows as the lines printed on the roll show.": "Couvre le platelage sous les bardeaux; chevauchez les rangs selon les lignes imprimées sur le rouleau.",
       "Covers water stains, smoke and knots that bleed through ordinary paint; fix the leak first.": "Couvre les taches d'eau, la fumée et les nœuds qui traversent la peinture ordinaire; réparez d'abord la fuite.",
       "Crown moulding": "Moulure de corniche",
@@ -21323,6 +21564,7 @@
       "Downspouts, about one for every 10 m of eavestrough": "Descentes pluviales, environ une pour chaque 10 m de gouttière",
       "Drain body material": "Matériau du corps du drain",
       "Drain its bottom to the weeping tile or gravel, and keep it clear of snow.": "Drainez son fond vers le drain ou le gravier, et gardez-la libre de neige.",
+      "Drain pipe for a shower, tub or kitchen sink, from the trap to the main drain.": "Tuyau d'évacuation pour une douche, un bain ou un évier de cuisine, du siphon au drain principal.",
       "Drain placement": "Position du drain",
       "Drain system": "Type de drain",
       "Drain, waste and vent piping, water supply and fixtures.": "Tuyauterie de drainage et de ventilation, alimentation en eau et appareils.",
@@ -21433,8 +21675,14 @@
       "Fit rafter vents at the eaves so the insulation can't block the soffit vents.": "Posez des déflecteurs entre les chevrons à l'avant-toit pour que l'isolant ne bouche pas les soffites.",
       "Fit the stairs and the guard.": "Posez l'escalier et le garde-corps.",
       "Fit the trap, the shutoff valves and the sink.": "Posez le siphon, les robinets d'arrêt et l'évier.",
+      "Fits in the bathroom ceiling and pulls out the steam and smells through a duct to the outside, so mould does not grow.": "S'installe au plafond de la salle de bain et évacue vapeur et odeurs par un conduit vers l'extérieur, contre la moisissure.",
+      "Fits on the outside wall at the end of a 3 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Se pose sur le mur extérieur au bout d'un conduit de 3 po; il laisse sortir l'air et son clapet bloque vent, pluie et bestioles.",
+      "Fits on the outside wall at the end of a 4 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Se pose sur le mur extérieur au bout d'un conduit de 4 po; il laisse sortir l'air et son clapet bloque vent, pluie et bestioles.",
+      "Fits on the outside wall at the end of a 6 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in.": "Se pose sur le mur extérieur au bout d'un conduit de 6 po; il laisse sortir l'air et son clapet bloque vent, pluie et bestioles.",
       "Fitted after the main shut-off, it lowers high street pressure; check the house pressure with a gauge first.": "Posé après le robinet d'arrêt principal, il réduit une pression trop forte de la ville; vérifiez d'abord la pression avec un manomètre.",
+      "Fitted at the water heater's hot outlet; it mixes in cold water so the taps never get water hot enough to scald.": "Se pose à la sortie chaude du chauffe-eau; il mélange de l'eau froide pour que les robinets ne brûlent jamais.",
       "Fitted in the discharge pipe above the pump, it stops the water in the pipe from falling back into the pit each time the pump stops.": "Posé sur le tuyau au-dessus de la pompe, il empêche l'eau de retomber dans le puisard chaque fois que la pompe s'arrête.",
+      "Fitted on the main water line just inside the house; it lowers the street pressure so pipes, valves and appliances last longer.": "Se pose sur l'entrée d'eau juste à l'intérieur; il baisse la pression de la rue pour ménager tuyaux, robinets et appareils.",
       "Fitted on top of the flue, it keeps rain, snow and animals out of the chimney.": "Posé sur le conduit, il empêche la pluie, la neige et les animaux d'entrer dans la cheminée.",
       "Fitted over a window well, it keeps out rain, snow and leaves while still letting in light.": "Posé sur la margelle, il bloque la pluie, la neige et les feuilles tout en laissant passer la lumière.",
       "Fitted over the gutter, it keeps leaves out while the water still runs in, so the gutter clogs less.": "Posé sur la gouttière, il retient les feuilles tout en laissant entrer l'eau, ce qui limite les bouchons.",
@@ -21444,6 +21692,7 @@
       "Fix it into studs or with anchors rated for pulling loads.": "Fixez-le dans les montants ou avec des ancrages adaptés à l'arrachement.",
       "Fix its brackets into studs or blocking, at a height you can grip along the whole stair.": "Fixez ses supports dans les montants ou un renfort, à une hauteur qu'on agrippe tout le long.",
       "Fix rotten wood behind it first; the aluminium only hides it.": "Réparez d'abord le bois pourri derrière; l'aluminium ne fait que le cacher.",
+      "Fixed to the floor over the toilet drain pipe; the toilet bolts to it and sits on it.": "Fixée au plancher sur le drain de toilette; la toilette s'y boulonne et repose dessus.",
       "Flash the head of every window and door.": "Posez un solin au-dessus de chaque fenêtre et porte.",
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Posez d'abord la membrane autour de l'ouverture brute, l'appui, puis les côtés, puis le haut, pour que l'eau qui passe la fenêtre s'écoule vers l'extérieur. Posez la fenêtre sur des cales, remplissez le jeu de mousse à faible expansion par l'intérieur et couvrez le haut d'un solin glissé sous la membrane pare-air. Les instructions du fabricant de la fenêtre priment là où elles diffèrent.",
       "Flashing over windows and doors, exterior sealant at the joints": "Solins au-dessus des fenêtres et des portes, scellant extérieur aux joints",
@@ -21533,6 +21782,7 @@
       "Goes on the outside of the foundation below grade, before backfilling.": "Se pose sur l'extérieur de la fondation sous le niveau du sol, avant le remblai.",
       "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring.": "Se pose sur le revêtement intermédiaire, à l'extérieur des montants, pour garder la charpente au chaud; il faut des fixations assez longues pour atteindre les montants à travers les fourrures.",
       "Goes through a post and a beam, or a ledger and the rim joist, and is tightened with a nut, so the joint holds without relying on nails.": "Traverse un poteau et une poutre, ou une lambourde et la solive de rive, et se serre avec un écrou : l'assemblage ne dépend pas des clous.",
+      "Goes through the outside wall where you connect a garden hose; its valve sits inside the warm wall so it does not freeze.": "Traverse le mur extérieur pour brancher un boyau; sa valve reste dans le mur chaud, donc ne gèle pas.",
       "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint.": "Se pose sous toute lisse de bois posée sur le béton, pour empêcher l'humidité et l'air de passer.",
       "Good for basement partitions that must not rot; it takes fine-thread screws.": "Bon pour les cloisons du sous-sol qui ne doivent pas pourrir; il prend des vis à filet fin.",
       "Grab bar": "Barre d'appui",
@@ -21555,6 +21805,10 @@
       "Hang the joists in hangers, then lay the boards with an even gap.": "Suspendez les solives dans des étriers, puis posez les planches avec un espace égal.",
       "Hang the wall cabinets first, screwing through their rails into the studs.": "Accrochez d'abord les armoires murales en vissant à travers leurs traverses dans les montants.",
       "Hangers must not compress, cut or abrade the pipe; add one at each change of direction.": "Le support ne doit pas comprimer, couper ni user le tuyau; ajoutez-en un à chaque changement de direction.",
+      "Hangs drain pipe from the floor joists so it keeps its slope and does not sag.": "Suspend le drain aux solives pour qu'il garde sa pente sans s'affaisser.",
+      "Hangs high on a wall inside the room and blows warm or cool air; refrigerant lines connect it to the outdoor unit.": "Se fixe en haut d'un mur dans la pièce et souffle de l'air chaud ou frais; des lignes de réfrigérant la relient à l'unité extérieure.",
+      "Hangs in the basement and swaps stale indoor air for fresh outdoor air, warming the incoming air with the heat of the outgoing air.": "Se suspend au sous-sol et échange l'air vicié contre de l'air frais, en réchauffant l'air entrant avec la chaleur de l'air sortant.",
+      "Hangs over the stove and pulls out smoke, grease and moisture from cooking, through a duct to the outside.": "Se place au-dessus de la cuisinière et évacue fumée, graisse et humidité de cuisson par un conduit vers l'extérieur.",
       "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it.": "Suspend le gypse du plafond pour couper le bruit entre étages; aucune vis ne doit atteindre la solive à travers elle.",
       "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide.": "Des avertisseurs raccordés et reliés entre eux sonnent ensemble; un appareil combiné détecte aussi le monoxyde de carbone.",
       "Hardwood or vinyl tiles on plywood over 2x8 joists. Vinyl floor tiles and their glue from this time may contain asbestos.": "Bois franc ou tuiles de vinyle sur contreplaqué et solives 2x8. Les tuiles de vinyle et leur colle de cette époque peuvent contenir de l'amiante.",
@@ -21574,9 +21828,11 @@
       "Heating, ventilation and air conditioning": "Chauffage, ventilation et climatisation",
       "Height compensation board": "Panneau de compensation de hauteur",
       "Hidden deck fasteners": "Attaches de terrasse invisibles",
+      "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head.": "Caché dans le mur de la douche; l'eau chaude et froide y arrive, et sa poignée règle la température à la pomme de douche.",
       "Hip and ridge cap shingles over the ridge": "Bardeaux de faîte et d'arêtier sur le faîte",
       "Holds a wall-mounted handrail along the stairs, a bracket every metre or so as its maker shows.": "Tient une main courante murale le long de l'escalier, environ un support par mètre selon le fabricant.",
       "Holds pavers and beds in place; stake it below frost heave.": "Retient pavés et plates-bandes; ancrez-la sous la zone de soulèvement du gel.",
+      "Holds the heat pump's outdoor unit on the ground or on the wall, off the snow and away from water dripping from the roof.": "Tient l'unité extérieure au sol ou au mur, au-dessus de la neige et loin de l'eau qui tombe du toit.",
       "Holds the post off the concrete so its end does not rot.": "Tient le poteau au-dessus du béton pour que son bout ne pourrisse pas.",
       "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends.": "Soutient la poutre maîtresse du sous-sol sur sa propre semelle; serrez-le juste assez, sans soulever le plancher, et fixez-le aux deux bouts.",
       "Horizontal connection to a waste pipe beside the drain": "Raccord horizontal à un tuyau situé à côté du drain",
@@ -21646,6 +21902,10 @@
       "Its thickness depends on the joist spacing; glue and screw it to stop squeaks.": "Son épaisseur dépend de l'espacement des solives; collez-le et vissez-le pour éviter les craquements.",
       "Its trap must never dry out: pour water in now and then, or fit a trap primer.": "Son siphon ne doit jamais sécher: versez-y de l'eau de temps en temps ou posez un amorceur.",
       "Join it to galvanized steel only through a dielectric fitting.": "Raccordez-le à l'acier galvanisé seulement par un raccord diélectrique.",
+      "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly.": "Raccorde le drain d'un appareil à un tuyau vertical, avec une courbe pour que l'eau descende en douceur.",
+      "Joins copper pipe to steel pipe or a steel tank, such as a water heater, with an insulating piece between them.": "Relie le cuivre à un tuyau ou réservoir d'acier, comme un chauffe-eau, avec une pièce isolante entre les deux.",
+      "Joins two pieces of 1/2 in PEX where a branch line turns a corner.": "Relie deux bouts de PEX 1/2 po là où un branchement tourne.",
+      "Joins two pieces of 3/4 in PEX where the water line turns a corner.": "Relie deux bouts de PEX 3/4 po là où la conduite tourne.",
       "Joint compound": "Composé à joints",
       "Joist hanger": "Étrier à solive",
       "Joist lumber 2x8 to 2x12": "Bois de solive 2x8 à 2x12",
@@ -21828,9 +22088,15 @@
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Fixé en haut de la porte, il la referme doucement et l'empêche de claquer.",
       "Mounted beside the entry door, it rings a chime inside, and a video one also shows who is there on your phone.": "Fixée près de la porte d'entrée, elle fait sonner un carillon, et la version vidéo montre qui est là sur le téléphone.",
       "Mounted on an outside wall over a weatherproof box, it turns on when someone walks by.": "Fixé au mur extérieur sur une boîte étanche, il s'allume au passage de quelqu'un.",
+      "Mounted on the cold pipe near the water heater; it takes up the extra volume as water heats, so pressure does not build up.": "Se fixe sur l'eau froide près du chauffe-eau; il absorbe le volume en trop quand l'eau chauffe, pour éviter la surpression.",
+      "Mounted on the main water line inside the house; it catches sand, rust and sediment before the water reaches the taps.": "Se fixe sur l'entrée d'eau dans la maison; il retient sable, rouille et dépôts avant les robinets.",
       "Mounted over an outdoor receptacle, it keeps rain and snow out even while something is plugged in.": "Posé sur une prise extérieure, il garde la pluie et la neige dehors même quand un appareil est branché.",
       "Mounted within sight of the outdoor unit so it can be shut off for service; its rating follows the unit's nameplate.": "Installé à la vue de l'unité extérieure pour la couper lors de l'entretien; son calibre suit la plaque signalétique de l'unité.",
       "Mounts at the panel, so an electrician installs it.": "Il se monte au panneau, donc un électricien l'installe.",
+      "Mounts on a wall near the water heater; the main line feeds it and one PEX line leaves it for each fixture.": "Se fixe au mur près du chauffe-eau; la conduite principale l'alimente et une ligne PEX en part vers chaque appareil.",
+      "Mounts on the sink or counter and connects under it to the hot and cold shut-off valves; it gives you water at the kitchen sink.": "Se fixe sur l'évier ou le comptoir et se raccorde dessous aux robinets d'arrêt d'eau chaude et froide; il donne l'eau à l'évier de cuisine.",
+      "Mounts on the vanity top and connects under it to the shut-off valves; it gives you water at the bathroom basin.": "Se fixe sur le dessus du meuble-lavabo et se raccorde dessous aux robinets d'arrêt; il donne l'eau au lavabo.",
+      "Mounts on the wall of the room and switches the electric baseboard heater on and off to keep the temperature you set.": "Se fixe au mur de la pièce et allume ou éteint la plinthe électrique pour garder la température choisie.",
       "Mulch": "Paillis",
       "NMD90 cable": "Câble NMD90",
       "NMD90 cable 10/2": "Câble NMD90 10/2",
@@ -22102,7 +22368,13 @@
       "Run the drain and the vent, one glued joint at a time, and the PEX supplies from the main.": "Montez le drain et l'évent, un joint collé à la fois, et l'alimentation en PEX depuis la conduite principale.",
       "Run the water hard for a minute and check again.": "Faites couler l'eau à fond une minute et vérifiez de nouveau.",
       "Runs along the wall side of a staircase and hides the joint between the steps and the wall.": "Longe le côté mur d'un escalier et cache le joint entre les marches et le mur.",
+      "Runs from a large fan or range hood to its outside wall cap; the insulation stops moist air from condensing in the duct in cold space.": "Relie un gros ventilateur ou une hotte à sa sortie murale; l'isolant empêche l'air humide de condenser dans un espace froid.",
+      "Runs from a small exhaust fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic.": "Relie un petit ventilateur d'extraction à sa sortie murale; l'isolant empêche l'air humide de condenser dans un comble froid.",
+      "Runs from the back of the clothes dryer to a wall cap outside and carries the hot, damp air and lint out of the house.": "Va de l'arrière de la sécheuse à une sortie murale et évacue l'air chaud, humide et la charpie hors de la maison.",
+      "Runs from the bathroom fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic.": "Relie le ventilateur de salle de bain à sa sortie murale; l'isolant empêche l'air humide de condenser dans un comble froid.",
+      "Runs in the basement ceiling, walls and floors and carries heated or cooled air from the furnace to each room.": "Passe au plafond du sous-sol, dans les murs et planchers, et porte l'air chauffé ou climatisé de la fournaise à chaque pièce.",
       "Runs the cable from the panel to the boxes, fastened along the framing.": "Tire le câble du panneau aux boîtes, fixé le long de la charpente.",
+      "Runs up the outside wall from the outdoor unit to where the lines go through the wall, covering the lines and cable.": "Monte sur le mur extérieur depuis l'unité jusqu'à l'entrée dans le mur, en couvrant les lignes et le câble.",
       "Rénoclimat insulation grants need an energy evaluation before the work starts, and at least 20% of the section must be insulated.": "Les subventions Rénoclimat pour l'isolation exigent une évaluation énergétique avant le début des travaux, et au moins 20 % de la section doit être isolée.",
       "Rénoclimat no longer helps pay for a heat pump or any other heating system; it points to Hydro-Québec's LogisVert program, dual-energy conversion with Énergir or Enbridge Gaz Québec, and the federal program for replacing oil heating with a heat pump.": "Rénoclimat n'aide plus à payer une thermopompe ni aucun autre système de chauffage; il renvoie au programme LogisVert d'Hydro-Québec, à la conversion biénergie avec Énergir ou Enbridge Gaz Québec et au programme fédéral de remplacement du chauffage au mazout par une thermopompe.",
       "Rénoclimat pays $120 to $180 for a new drain-water heat recovery system, if the EnerGuide rating improves between two evaluations.": "Rénoclimat verse de 120 $ à 180 $ pour un nouveau système de récupération de chaleur des eaux de drainage, si la cote ÉnerGuide s'améliore entre deux évaluations.",
@@ -22149,6 +22421,12 @@
       "Screwed to the gate and its post, the hinges carry the gate and the latch keeps it shut.": "Vissés à la barrière et à son poteau, les pentures la portent et le loquet la garde fermée.",
       "Screwed to wood or metal studs at 406 mm (16 in) on centre": "Vissé sur montants de bois ou de métal à 406 mm (16 po) c/c",
       "Screwed to wood or metal studs at 610 mm (24 in) on centre": "Vissé sur montants de bois ou de métal à 610 mm (24 po) c/c",
+      "Screws into an opening on the drain pipe; you take it out to push a snake through and clear a blockage.": "Se visse dans une ouverture du drain; on l'enlève pour passer un furet et déboucher.",
+      "Screws onto a drain's vent pipe under a sink or in a wall; it lets air in when water drains, so the trap does not get sucked dry.": "Se visse sur l'évent d'un drain sous un évier ou dans un mur; il laisse entrer l'air quand l'eau s'écoule, pour ne pas vider le siphon.",
+      "Screws onto the shower arm above you and spreads the water into a wide, gentle spray.": "Se visse sur le bras de douche au-dessus de vous et répand l'eau en une pluie large et douce.",
+      "Screws to a block in the wall behind a sink or toilet, where the pipe comes out of the wall to its shut-off valve.": "Se visse à une cale dans le mur derrière un évier ou une toilette, là où le tuyau sort vers le robinet d'arrêt.",
+      "Screws to studs and joists to hold the PEX pipe in place so it does not sag, rub or bang.": "Se visse aux montants et solives pour tenir le PEX en place, sans affaissement, frottement ni coups.",
+      "Screws to the wall low down, usually under a window, and warms the room; a wall thermostat controls it.": "Se fixe bas sur le mur, souvent sous une fenêtre, et chauffe la pièce; un thermostat mural la commande.",
       "Seal a leaking foundation crack": "Colmater une fissure de fondation qui coule",
       "Seal every joint with mastic, and insulate it where it runs through cold space.": "Scellez chaque joint au mastic et isolez-le là où il passe dans un espace froid.",
       "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value.": "Scellez les fuites d'air des pièces du dessous avant de souffler l'isolant; le sac indique combien de sacs donnent une valeur R donnée.",
@@ -22172,10 +22450,14 @@
       "Separates soil from stone so the base does not sink.": "Sépare le sol de la pierre pour que la fondation ne s'enfonce pas.",
       "Separates two different metals so the joint does not corrode.": "Sépare deux métaux différents pour que le joint ne se corrode pas.",
       "Service the air exchanger (HRV)": "Entretenir l'échangeur d'air (VRC)",
+      "Set against the bathroom walls on a level floor; it holds bath water and drains through a trap into the drain pipe.": "Se pose contre les murs sur un plancher de niveau; il retient l'eau du bain et se vide par un siphon.",
       "Set at the low point of a yard, patio or driveway, it collects surface water and sends it into an underground pipe.": "Posé au point bas d'une cour, d'un patio ou d'une entrée, il recueille l'eau de surface et l'envoie dans un tuyau enterré.",
       "Set in a hole in drywall where there is no stud, it holds a screw for shelves, mirrors and towel bars.": "Posé dans un trou du gypse là où il n'y a pas de montant, il tient la vis des tablettes, miroirs et porte-serviettes.",
       "Set in concrete or on a post anchor every few metres, posts carry the fence panels and the gate.": "Posés dans le béton ou sur un ancrage tous les quelques mètres, les poteaux portent les panneaux et la barrière.",
       "Set in open joints at the bottom of a brick wall and over windows and doors, it lets water behind the brick drain out and keeps insects out.": "Posé dans les joints ouverts au bas d'un mur de brique et au-dessus des ouvertures, il laisse sortir l'eau derrière la brique et bloque les insectes.",
+      "Set in the basement or utility room floor at its lowest point; water from a leak or a drain hose runs into it.": "Se place au point bas du plancher du sous-sol ou de la salle mécanique; l'eau d'une fuite ou d'un boyau s'y écoule.",
+      "Set in the wall behind the washing machine; its hot and cold valves feed the washer and its drain takes the washer's hose.": "S'encastre dans le mur derrière la laveuse; ses robinets chaud et froid l'alimentent et son drain reçoit son boyau.",
+      "Set into a tiled shower floor along one wall; the floor slopes toward it and it carries the shower water to the drain pipe.": "S'encastre dans le plancher de douche carrelé le long d'un mur; le sol penche vers lui et il évacue l'eau vers le drain.",
       "Set it sloping away from the wall, right under the downspout's outlet.": "Posez-le en pente vers l'extérieur, juste sous la sortie de la descente.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Posez-la au niveau du plancher fini, centrée à la distance de raccordement de la toilette.",
       "Set the base cabinets, shim them level, and screw them to each other and to the wall.": "Posez les armoires du bas, mettez-les de niveau avec des cales et vissez-les entre elles et au mur.",
@@ -22207,7 +22489,14 @@
       "Sill plate on the foundation": "Lisse d'assise sur la fondation",
       "Single-hole or widespread: match the holes in the vanity top.": "Monotrou ou à trois trous : suivez les trous du dessus de meuble.",
       "Sister a new piece to a soft joist before laying the new board.": "Jumelez une pièce neuve à une solive molle avant de poser la nouvelle planche.",
+      "Sits between the toilet and the flange and seals the joint so nothing leaks onto the floor; the bolts hold the toilet down.": "Se place entre la toilette et la bride pour sceller le joint; les boulons tiennent la toilette.",
+      "Sits in a cutout in the kitchen counter over the sink cabinet; you wash dishes and food in it, and it drains through a trap into the wall.": "Se pose dans une découpe du comptoir au-dessus du meuble-évier; on y lave la vaisselle et les aliments, et l'eau part par un siphon dans le mur.",
+      "Sits next to the heat pump, air handler or HRV; it collects the water they drip and pumps it to a drain.": "Se place près de la thermopompe, de l'appareil de traitement d'air ou du VRC; elle recueille l'eau et la pompe vers un drain.",
+      "Sits on the bathroom vanity cabinet; its built-in basin is where you wash your hands, and it holds the faucet.": "Se pose sur le meuble-lavabo; on se lave les mains dans sa vasque intégrée, et elle porte le robinet.",
+      "Sits on the floor of a shower stall; it is sloped to its drain, so the water runs away and the floor stays dry.": "Se pose au sol de la douche; il penche vers son drain, donc l'eau s'écoule et le plancher reste sec.",
+      "Sits on the roof near the ridge and lets warm, damp air out of the attic, so the roof deck stays dry and ice dams are less likely.": "Se pose près du faîte et laisse sortir l'air chaud et humide du comble, pour garder le pontage sec et limiter les barrages de glace.",
       "Sits under an exterior door, sealing the bottom with the door sweep and shedding water outward.": "Posé sous une porte extérieure, il scelle le bas avec le bas de porte et renvoie l'eau vers l'extérieur.",
+      "Sits where the water pipe comes out of the wall under a sink or behind a toilet; close it to work on that fixture.": "Se place là où le tuyau sort du mur sous un évier ou derrière une toilette; on le ferme pour travailler sur l'appareil.",
       "Size and spacing come from the span tables in the code or the deck plans.": "La section et l'espacement viennent des tables de portées du code ou des plans de la terrasse.",
       "Size it by the opening's width and the brick above it; a wide opening needs the code's tables or an engineer.": "Choisissez-le selon la largeur de l'ouverture et la brique au-dessus; une grande ouverture demande les tableaux du code ou un ingénieur.",
       "Size it for the basement's area and how damp it is, and drain it to a floor drain if one is close.": "Choisissez-le selon la superficie du sous-sol et son humidité, et faites-le s'égoutter dans un drain de plancher s'il y en a un près.",
@@ -22219,10 +22508,14 @@
       "Size the box for the number of wires and devices it holds; use a box rated for the fixture's weight under a ceiling light.": "Choisissez la boîte selon le nombre de fils et de dispositifs; sous un plafonnier, prenez une boîte adaptée à son poids.",
       "Skylight": "Puits de lumière",
       "Slide in the new shingle and nail it under the course above.": "Glissez le nouveau bardeau et clouez-le sous le rang du dessus.",
+      "Slides into the furnace or air handler where the return air enters; it catches dust before the air is heated and sent back.": "Se glisse dans la fournaise ou l'appareil de traitement d'air à l'entrée du retour; il retient la poussière avant le chauffage.",
+      "Slides over the end of PEX-a pipe before it is expanded onto the fitting; as it shrinks back it seals the joint.": "Se glisse sur le bout du PEX-a avant de l'expanser sur le raccord; en se resserrant, il scelle le joint.",
       "Sliding patio door": "Porte-patio coulissante",
+      "Slips over the plumbing vent pipe where it comes through the roof and sits under the shingles to keep rain out.": "S'enfile sur l'évent de plomberie à sa sortie du toit et se glisse sous les bardeaux contre la pluie.",
       "Slope it down to the outside so it drains, and take the hose off before frost.": "Installez-le en pente vers l'extérieur pour qu'il se vide, et retirez le boyau avant le gel.",
       "Slope it toward the downspout; guards keep leaves out.": "Donnez-lui une pente vers la descente; les protège-gouttières empêchent les feuilles d'entrer.",
       "Sloped shower tray with integrated waterproofing": "Receveur en pente avec imperméabilisation intégrée",
+      "Small drain pipe from a bathroom basin, and the vent pipe that lets air into the drains so traps keep their water.": "Petit tuyau d'évacuation du lavabo, et l'évent qui laisse entrer l'air dans les drains pour que les siphons gardent leur eau.",
       "Small residential buildings, such as a house, must meet the energy-efficiency rules of Part 11 of Chapter I.": "Les petits bâtiments d'habitation, comme une maison, doivent respecter les règles d'efficacité énergétique de la partie 11 du chapitre I.",
       "Smaller formats need Schluter technical services (page 21).": "Les formats plus petits exigent l'avis du service technique de Schluter (p. 21).",
       "Smoke and CO alarm": "Avertisseur de fumée et de CO",
@@ -22231,6 +22524,7 @@
       "Space them so a small child's head cannot pass between them.": "Espacez-les pour qu'une tête de jeune enfant ne puisse passer entre eux.",
       "Spackling compound": "Pâte à reboucher",
       "Splash block": "Bloc parapluie",
+      "Splits one water line into two, where a branch leaves the main line toward a fixture.": "Divise une conduite en deux, là où un branchement part de la conduite principale vers un appareil.",
       "Spot-bonded with thin-set mortar on an existing wall": "Collé par points au mortier-colle sur un mur existant",
       "Spray foam kit for rim joists": "Trousse de mousse giclée pour solives de rive",
       "Spread a few centimetres thick over flower beds, it keeps the soil moist and slows down weeds.": "Étendu sur quelques centimètres dans les plates-bandes, il garde le sol humide et freine les mauvaises herbes.",
@@ -22250,6 +22544,11 @@
       "Standard build-up, joists at most 488 mm on centre.": "Montage standard : solives à 488 mm c/c au plus.",
       "Standard build-up, subfloor at least 19 mm.": "Montage standard : sous-plancher d'au moins 19 mm.",
       "Standard grate assemblies adjust for 3 to 25 mm coverings; STYLE grates for 6 to 18 mm.": "Les grilles standard s'ajustent aux revêtements de 3 à 25 mm; les grilles STYLE de 6 à 18 mm.",
+      "Stands at the open side of the shower and keeps the water in the shower area instead of on the bathroom floor.": "Se place du côté ouvert de la douche et garde l'eau dans la douche plutôt que sur le plancher.",
+      "Stands in the basement and pulls moisture out of the air, which keeps musty smells and mould away.": "Se place au sous-sol et retire l'humidité de l'air, contre les odeurs de moisi et la moisissure.",
+      "Stands in the basement or a closet and heats air that its fan pushes through the ducts to every room.": "Se place au sous-sol ou dans un placard et chauffe l'air que son ventilateur pousse dans les conduits vers chaque pièce.",
+      "Stands in the basement or utility room; cold water goes in, it heats and stores it, and hot water goes out to the house.": "Se place au sous-sol ou dans la salle mécanique; l'eau froide y entre, est chauffée et stockée, puis l'eau chaude part dans la maison.",
+      "Stands next to the washing machine for soaking, rinsing and filling buckets; it drains into the same drain pipe.": "Se place près de la laveuse pour tremper, rincer et remplir des seaux; il se vide dans le même drain.",
       "Start along the longest wall with spacers for the expansion gap, and stagger the end joints.": "Commencez le long du mur le plus long avec des cales pour le jeu de dilatation, et décalez les joints d'about.",
       "Starter strip shingles along the eaves": "Bardeaux de départ le long des avant-toits",
       "Steel lintel": "Linteau d'acier",
@@ -22291,8 +22590,10 @@
       "Tests the circuit and labels it in the panel.": "Teste le circuit et l'identifie dans le panneau.",
       "The 488 mm detail needs a thicker subfloor": "Le détail à 488 mm exige un sous-plancher plus épais",
       "The T, TS and TT trays are designed to integrate with KERDI-DRAIN.": "Les receveurs T, TS et TT sont conçus pour le KERDI-DRAIN.",
+      "The U-shaped pipe under a sink; the water left in its bend keeps sewer gas out of the room.": "Le tuyau en U sous un évier; l'eau qui reste dans la courbe bloque les gaz d'égout.",
       "The attic insulation": "L'isolation du grenier",
       "The backsplash": "Le dosseret",
+      "The branch lines inside the walls that bring hot and cold water from the main line to each sink, shower or toilet.": "Les branchements dans les murs qui amènent l'eau chaude et froide de la conduite principale à chaque évier, douche ou toilette.",
       "The ceiling box must be rated to carry a fan; pick the blade size for the room.": "La boîte au plafond doit être homologuée pour un ventilateur; choisissez la taille des pales selon la pièce.",
       "The contractor sizes the unit from the room's heat loss.": "L'entrepreneur dimensionne l'appareil selon les pertes de chaleur de la pièce.",
       "The drain must be made for the chosen shower base.": "Le drain doit convenir à la base de douche choisie.",
@@ -22307,17 +22608,21 @@
       "The fan has a manual switch in the room it serves.": "Le ventilateur a un interrupteur manuel dans la pièce qu'il dessert.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "La Subvention et le Prêt canadiens pour des maisons plus vertes sont fermés : le 31 décembre 2025 était le dernier jour pour envoyer les documents de la subvention, et aucun nouveau prêt ne peut être approuvé. Les prêts déjà approuvés sont maintenus. La page fédérale indiquait pour le Québec le programme Oil to Heat Pump Affordability avec une date limite du 31 juillet 2026.",
       "The fixtures and vanity": "Les appareils et le meuble-lavabo",
+      "The flexible hose from the shut-off valve to the faucet or toilet tank.": "Le tuyau flexible entre le robinet d'arrêt et le robinet ou le réservoir de toilette.",
       "The floor": "Le plancher",
       "The foil stops vapour, so check where the house's vapour barrier must be before using it.": "L'aluminium arrête la vapeur: vérifiez d'abord où doit être le pare-vapeur de la maison.",
       "The foundation above ground": "La fondation hors sol",
       "The included foam channel support sets the drain elevation to the LT and LTS trays.": "Le support de canal en mousse inclus règle la hauteur du drain pour les receveurs LT et LTS.",
       "The line set, the cable and the condensate drain go through one sleeved hole, sloping outward.": "Les conduites, le câble et le drain de condensat passent par un seul trou manchonné, en pente vers l'extérieur.",
+      "The main drain pipe under the floor; the toilet and the other drains empty into it on their way to the sewer.": "Le drain principal sous le plancher; la toilette et les autres drains s'y vident vers l'égout.",
+      "The main water line inside the walls and floors, from the meter or the water heater to the branches; it carries hot or cold water.": "La conduite d'eau principale dans les murs et planchers, du compteur ou du chauffe-eau jusqu'aux branchements; eau chaude ou froide.",
       "The membrane may only be bonded to a substrate the manufacturer allows.": "La membrane ne peut être collée que sur un support admis par le fabricant.",
       "The membrane may only be used where the manufacturer allows it.": "La membrane ne peut être utilisée qu'aux endroits admis par le fabricant.",
       "The membrane must be DITRA or DITRA-XL.": "La membrane doit être DITRA ou DITRA-XL.",
       "The membrane must be DITRA-XL.": "La membrane doit être DITRA-XL.",
       "The membrane must be acclimated within its working temperature range.": "La membrane doit être acclimatée dans sa plage de températures de pose.",
       "The membrane must be bonded with a mortar the manufacturer names.": "La membrane doit être collée avec un mortier nommé par le fabricant.",
+      "The outdoor unit sits beside the house and moves heat in winter and out in summer; it heats and cools the rooms through its indoor units.": "L'unité extérieure se place près de la maison et déplace la chaleur vers l'intérieur l'hiver et dehors l'été; elle chauffe et climatise par ses unités intérieures.",
       "The outlet has a backdraft damper.": "La sortie a un clapet antirefoulement.",
       "The outlet is at least 1.8 m from any air intake.": "La sortie est à au moins 1,8 m de toute prise d'air.",
       "The outlet is at least 100 mm above the ground.": "La sortie est à au moins 100 mm au-dessus du sol.",
@@ -22337,6 +22642,7 @@
       "The thinner subfloor option is allowed in Canada only.": "L'option de sous-plancher plus mince n'est permise qu'au Canada.",
       "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it.": "Le support de carrelage des douches et des planchers; il faut quand même une membrane là où l'eau l'atteint.",
       "The tray is made for one drain system: T, TS and TT trays take a KERDI-DRAIN point drain, LT and LTS trays take a KERDI-LINE linear drain.": "Le receveur est conçu pour un seul type de drain : T, TS et TT reçoivent le drain ponctuel KERDI-DRAIN, LT et LTS le drain linéaire KERDI-LINE.",
+      "The two insulated copper lines that carry refrigerant between the heat pump's outdoor and indoor units.": "Les deux lignes de cuivre isolées qui portent le réfrigérant entre les unités extérieure et intérieure.",
       "The vapour barrier goes on the warm, inside face of the insulation. If it sits within the wall, at least two thirds of the insulation value must be on its cold side.": "Le pare-vapeur va sur la face chaude, intérieure, de l'isolant. S'il est dans le mur, au moins les deux tiers de la valeur isolante doivent être de son côté froid.",
       "The wall head goes high on an outside wall, and the outdoor unit on a stand above the snow.": "L'unité murale se pose en haut d'un mur extérieur, et l'unité extérieure sur un support au-dessus de la neige.",
       "The whole bathroom": "Toute la salle de bain",
@@ -22355,6 +22661,7 @@
       "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag.": "Dans un entretoit non chauffé, le conduit doit être isolé à au moins RSI 0,74 (R-4,2); gardez-le court et tendu, et supportez-le pour qu’il ne s’affaisse pas.",
       "Through-wall flashing": "Solin traversant de maçonnerie",
       "Tighten the slip nuts by hand; plastic cracks if forced.": "Serrez les écrous coulissants à la main ; le plastique fend si on force.",
+      "Tightens around the end of a flexible duct to hold it on the fan collar or the wall cap so it cannot slip off.": "Se serre au bout d'un conduit flexible pour le tenir sur le collet du ventilateur ou de la sortie murale.",
       "Tile adhesive (thin-set mortar)": "Mortier-colle pour carreaux",
       "Tile edge profile at the doorway": "Profilé de bordure de carrelage à la porte",
       "Tile edge trim": "Profilé de finition pour carrelage",
@@ -22393,6 +22700,9 @@
       "Transition strip at the doorway": "Seuil de transition à la porte",
       "Trim and door paint": "Peinture pour boiseries et portes",
       "Turn the unit off and unplug it.": "Arrêtez l'appareil et débranchez-le.",
+      "Turns the 1-1/2 in drain or vent pipe where it changes direction.": "Fait tourner le drain ou l'évent de 1-1/2 po là où il change de direction.",
+      "Turns the 2 in drain pipe where it changes direction under a shower, tub or sink.": "Fait tourner le drain de 2 po là où il change de direction sous une douche, un bain ou un évier.",
+      "Turns the 3 in drain pipe, for example where the toilet drain goes from down to sideways.": "Fait tourner le drain de 3 po, par exemple où le drain de toilette passe de vertical à horizontal.",
       "Two 2x4": "Deux 2x4",
       "Two 2x6": "Deux 2x6",
       "Two, at least 38 mm thick and as wide as the studs, with joints staggered by at least one stud space": "Deux, d'au moins 38 mm d'épaisseur et de la largeur des montants, joints décalés d'au moins un espacement de montants",
@@ -22466,6 +22776,7 @@
       "Waste pipe size": "Diamètre du tuyau d'évacuation",
       "Waste pipe sizes": "Diamètres de tuyau d'évacuation",
       "Water supply": "Alimentation en eau",
+      "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings.": "Tuyau d'alimentation, fréquent dans les vieilles maisons; il porte l'eau chaude et froide et se joint par soudure ou raccords à pousser.",
       "Waterproof bathroom floor on wood": "Plancher de salle de bain étanche sur bois",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Plancher de salle de bain étanche sur bois, MAPEI Mapeguard UM",
       "Waterproof building panel": "Panneau de construction étanche",
@@ -22527,6 +22838,7 @@
       "Wrap hot water pipes and any pipe that runs through an unheated space.": "Couvrez les tuyaux d'eau chaude et tout tuyau qui passe dans un espace non chauffé.",
       "Wrap it in filter sock and bed it in clean stone so soil does not clog it.": "Entourez-le d'une chaussette filtrante et posez-le dans de la pierre nette pour qu'il ne se bouche pas.",
       "Wrapped clockwise around threaded pipe ends before they are screwed together, it seals the threads.": "Enroulé dans le sens horaire sur les filets avant le vissage, il rend le raccord étanche.",
+      "Wraps around duct joints and seams so the air goes where it should instead of leaking into the attic or walls.": "S'enroule sur les joints de conduits pour que l'air aille où il faut au lieu de fuir dans le comble ou les murs.",
       "Yard catch basin": "Puisard de cour",
       "Yes": "Oui",
       "Yes, damp or water": "Oui, de l'humidité ou de l'eau",
