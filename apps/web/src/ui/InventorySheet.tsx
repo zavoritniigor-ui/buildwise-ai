@@ -1,5 +1,6 @@
 import { useI18n } from "../i18n";
 import { useHouseAge } from "../houseAge";
+import { useHeating } from "../useHeating";
 import type { RoomId } from "../house/model";
 import { inventory, surfacePurchases } from "../inventory";
 import { RUNS, checkPlumbing } from "../plumbing";
@@ -38,7 +39,8 @@ export function InventorySheet({
   const breaches = checkPlumbing();
   const [built] = useHouseAge();
   const newHouse = built === "new";
-  const counted = inventory(rooms, picks, newHouse);
+  const [heating] = useHeating();
+  const counted = inventory(rooms, picks, newHouse, heating);
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
       <header>

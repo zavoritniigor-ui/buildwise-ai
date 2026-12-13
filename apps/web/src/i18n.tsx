@@ -339,6 +339,12 @@ const en = {
     "The app shows the layers inside the walls, floors and roof as houses were built in those years. For a new house it shows today's standards.",
   builtLater: "You can change this later in the menu at the top.",
   builtLabel: "Year built",
+  heatingLabel: "Heating",
+  heatings: {
+    central: "Central furnace",
+    baseboards: "Baseboards",
+    both: "Furnace and baseboards",
+  },
   houseAges: {
     unknown: "Not sure",
     before1960: "Before 1960",
@@ -732,6 +738,12 @@ const uk: Messages = {
     "Застосунок показує шари всередині стін, підлог і даху такими, як будували в ті роки. Для нового будинку він показує сучасні стандарти.",
   builtLater: "Це можна змінити пізніше в меню вгорі.",
   builtLabel: "Рік будинку",
+  heatingLabel: "Опалення",
+  heatings: {
+    central: "Центральна піч",
+    baseboards: "Електроплінтуси",
+    both: "Піч і плінтуси",
+  },
   houseAges: {
     unknown: "Не знаю",
     before1960: "До 1960 року",
@@ -1127,6 +1139,12 @@ const ru: Messages = {
     "Приложение показывает слои внутри стен, полов и крыши такими, как строили в те годы. Для нового дома оно показывает современные стандарты.",
   builtLater: "Это можно изменить позже в меню вверху.",
   builtLabel: "Год постройки",
+  heatingLabel: "Отопление",
+  heatings: {
+    central: "Центральная печь",
+    baseboards: "Электроплинтусы",
+    both: "Печь и плинтусы",
+  },
   houseAges: {
     unknown: "Не знаю",
     before1960: "До 1960 года",
@@ -1544,6 +1562,12 @@ const fr: Messages = {
     "L'application montre les couches des murs, des planchers et du toit telles qu'on les construisait à ces années. Pour une maison neuve, elle montre les normes d'aujourd'hui.",
   builtLater: "Vous pourrez changer ce choix plus tard dans le menu en haut.",
   builtLabel: "Année de construction",
+  heatingLabel: "Chauffage",
+  heatings: {
+    central: "Fournaise centrale",
+    baseboards: "Plinthes électriques",
+    both: "Fournaise et plinthes",
+  },
   houseAges: {
     unknown: "Je ne sais pas",
     before1960: "Avant 1960",

@@ -612,6 +612,13 @@ def build_leaf(
 # ---- fixtures --------------------------------------------------------------------
 
 
+def heating_of(entry: dict) -> dict:
+    """The heating choices a placement or run belongs to, for the app's heating
+    switch (apps/web/src/heating.ts), comma separated since a Blender custom
+    property holds no list of strings; nothing when it is always there."""
+    return {"heating": ",".join(entry["heating"])} if "heating" in entry else {}
+
+
 def build_fixtures(layout: dict, fixtures: dict, mats: dict) -> None:
     """One object per item in each placement, so a faucet is clicked apart
     from the sink cabinet it stands on. Heights are from the floor of the
@@ -645,7 +652,12 @@ def build_fixtures(layout: dict, fixtures: dict, mats: dict) -> None:
                 f"fixture__{place['room']}__{place['piece']}_{n}__{item}",
                 location=to_blender(x, z, elevation_of(layout, room)),
                 rotation_z=-math.radians(place["rotate"]),
-                extras={"item": item, "room": place["room"], "level": level_of(room)},
+                extras={
+                    "item": item,
+                    "room": place["room"],
+                    "level": level_of(room),
+                    **heating_of(place),
+                },
             )
 
 
@@ -820,7 +832,12 @@ def build_services(layout: dict, services: dict) -> None:
             parts = tube(run["points"], radius, mats[run["system"]])
         parts.object(
             f"fixture__{run['room']}__services_{run['id']}__{run['item']}",
-            extras={"item": run["item"], "room": run["room"], "level": level[run["room"]]},
+            extras={
+                "item": run["item"],
+                "room": run["room"],
+                "level": level[run["room"]],
+                **heating_of(run),
+            },
         )
 
 

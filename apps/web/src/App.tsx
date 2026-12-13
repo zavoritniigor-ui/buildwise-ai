@@ -20,6 +20,8 @@ import { ModeChooser } from "./ui/ModeChooser";
 import { GuideSheet } from "./ui/GuideSheet";
 import { MODES, MODE_KEY, type Mode, isMode } from "./mode";
 import { useHouseAge } from "./houseAge";
+import { HEATINGS, type Heating } from "./heating";
+import { useHeating } from "./useHeating";
 import { HOUSE_AGES, type HouseAge, findItem } from "./knowledge";
 
 const HouseScene = lazy(() => import("./house/HouseScene"));
@@ -64,6 +66,8 @@ function House() {
   const [mode, setMode] = useSavedState<Mode | null>(MODE_KEY, null, isMode);
   const pro = mode === "pro";
   const [built, setBuilt] = useHouseAge();
+  /** how the house is heated: the furnace, baseboards or both */
+  const [heating, setHeating] = useHeating();
   /** the product picked per slot, shared by every surface and list */
   const [picks, setPicks] = useSavedState<Record<string, string>>(
     "buildwise:planner:picks",
@@ -114,6 +118,7 @@ function House() {
               xray={xray && !framing}
               framing={framing}
               newFrame={built === "new"}
+              heating={heating}
               only={onlyPipes}
               onRoom={selectRoom}
               onSurface={selectSurface}
@@ -226,6 +231,20 @@ function House() {
               </select>
             </label>
           )}
+          <label className="language">
+            <span className="visually-hidden">{t.heatingLabel}</span>
+            <select
+              aria-label={t.heatingLabel}
+              value={heating}
+              onChange={(e) => setHeating(e.target.value as Heating)}
+            >
+              {HEATINGS.map((h) => (
+                <option key={h} value={h}>
+                  {t.heatings[h]}
+                </option>
+              ))}
+            </select>
+          </label>
           <label className="language">
             <span className="visually-hidden">{t.language}</span>
             <select value={language} onChange={(e) => setLanguage(e.target.value as Language)}>

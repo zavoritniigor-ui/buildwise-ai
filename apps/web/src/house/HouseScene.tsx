@@ -30,6 +30,7 @@ import {
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { useI18n } from "../i18n";
 import { type FrameMember, NEW_HOUSE_FRAME, colourOf, memberMatrix, memberSize } from "../newFrame";
+import { DEFAULT_HEATING, type Heating, fitsHeating } from "../heating";
 import type { Selection } from "../ui/ItemSheet";
 import houseUrl from "./house.glb?url";
 import {
@@ -67,6 +68,9 @@ export interface HouseSceneProps {
   /** In the framing view, draw the frame of a new house built to today's code
    * (newFrame.ts) in place of the model's own frame. */
   newFrame?: boolean;
+  /** How the house is heated: shows the furnace and its ducts, the baseboards
+   * or both (heating.ts). */
+  heating?: Heating;
   /** In the pipe view, show only these systems; null shows them all. */
   only?: readonly PipeSystem[] | null;
   onRoom: (room: RoomId) => void;
@@ -252,6 +256,11 @@ function seeThrough(floors: Material[], pipes: MeshStandardMaterial[], on: boole
   }
 }
 
+/** The heating choices an object belongs to, written "central,both" in the model;
+ * undefined when it is always there. */
+const heatingTags = (node: Object3D): readonly string[] | undefined =>
+  typeof node.userData.heating === "string" ? node.userData.heating.split(",") : undefined;
+
 /** The attic's rafters are structure too, drawn with the roof. */
 const isRafter = (node: Object3D) => /__rafters_/.test(node.name);
 
@@ -272,6 +281,7 @@ function showLevels(
   framing: boolean,
   only: readonly PipeSystem[] | null,
   newFrame: boolean,
+  heating: Heating,
 ) {
   const shown = levelsShown(view);
   const inFocus = (node: Object3D) => {
@@ -281,8 +291,10 @@ function showLevels(
   };
   const below = BELOW[view];
   for (const { node, level } of tagged) {
+    // the furnace and its ducts, or the baseboards, as the heating switch says
+    if (!fitsHeating(heatingTags(node), heating)) node.visible = false;
     // a new house's frame is drawn on its own (NewFrame), trusses in place of the rafters
-    if (structureNodes.has(node))
+    else if (structureNodes.has(node))
       node.visible = framing && !newFrame && (shown.has(level) || level === below);
     else if (!shown.has(level)) node.visible = false;
     else if (pipeNodes.has(node)) node.visible = xray && !framing && inFocus(node);
@@ -386,6 +398,7 @@ function Model({
   xray,
   framing,
   newFrame,
+  heating,
   only,
   onRoom,
   onSurface,
@@ -402,6 +415,8 @@ function Model({
   framing: boolean;
   /** the framing view draws a new house's frame on its own */
   newFrame: boolean;
+  /** what the heating switch shows */
+  heating: Heating;
   /** in the pipe view, only these systems; null for all */
   only: readonly PipeSystem[] | null;
   onRoom: (room: RoomId) => void;
@@ -506,8 +521,9 @@ function Model({
   useEffect(() => paint(items, hovered, selected), [items, hovered, selected]);
   useEffect(() => seeThrough(floors, pipes, xray || framing), [floors, pipes, xray, framing]);
   useEffect(
-    () => showLevels(tagged, pipeNodes, structureNodes, view, xray, framing, only, newFrame),
-    [tagged, pipeNodes, structureNodes, view, xray, framing, only, newFrame],
+    () =>
+      showLevels(tagged, pipeNodes, structureNodes, view, xray, framing, only, newFrame, heating),
+    [tagged, pipeNodes, structureNodes, view, xray, framing, only, newFrame, heating],
   );
   useEffect(() => () => cursor(false), []);
 
@@ -866,6 +882,7 @@ export default function HouseScene({
   xray = false,
   framing = false,
   newFrame = false,
+  heating = DEFAULT_HEATING,
   only = null,
   onRoom,
   onSurface,
@@ -900,6 +917,7 @@ export default function HouseScene({
               xray={xray}
               framing={framing}
               newFrame={newFrame}
+              heating={heating}
               only={only}
               onRoom={onRoom}
               onSurface={onSurface}
