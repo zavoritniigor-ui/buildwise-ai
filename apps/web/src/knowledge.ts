@@ -191,6 +191,8 @@ export interface Item {
   measure: "each" | "length";
   /** What to check before buying. */
   summary: string;
+  /** Where it goes and what it does, for someone new to the work. */
+  use?: string;
   /** The query opened in the retailers' own search. */
   search: string;
   /** a product slot: the person may pick the brand that supplies it */

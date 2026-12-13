@@ -558,6 +558,10 @@ select:focus-visible {
   font-weight: 600;
 }
 
+.item-use {
+  line-height: 1.35;
+}
+
 .store-links {
   list-style: none;
   margin: 2px 0 0;

@@ -13,6 +13,7 @@
 #           masonry | stairs | landscaping | safety
 # measure:  each (counted, the default) | length (metres, e.g. baseboard)
 # summary:  what to check before buying, in one sentence
+# use:      where it goes and what it does, for someone new to the work (optional)
 
 items:
   - id: base_cabinet
@@ -1523,3 +1524,325 @@ items:
     category: electrical
     summary: "Use staples sized for the cable, driven so they hold it without crushing its jacket."
     search: "NMD90 cable staple"
+  - id: joist_tape
+    name: "Deck joist tape"
+    category: decking
+    summary: "Pick a butyl tape wide enough to cover the top of the joist and fold down both sides."
+    use: "Laid over the tops of the joists and beams before the boards go down, it keeps water out of the screw holes so the framing lasts longer."
+    search: "deck joist tape"
+  - id: hidden_deck_fastener
+    name: "Hidden deck fasteners"
+    category: decking
+    summary: "Match the clip to the groove in your boards, and to the board's brand where its maker asks for its own clips."
+    use: "Clips sit in grooves along the board edges and screw to the joists, so no screw heads show on the deck and the gaps stay even."
+    search: "hidden deck fastener clips"
+  - id: lattice_panel
+    name: "Lattice panel"
+    category: decking
+    summary: "Choose vinyl or treated wood, and leave the bottom open a little so air moves under the deck."
+    use: "Closes the open space under a deck or porch, screwed to a frame of treated strips between the posts."
+    search: "lattice panel"
+  - id: carriage_bolt
+    name: "Carriage bolt"
+    category: hardware
+    summary: "Use hot-dip galvanized or stainless bolts with treated lumber, long enough for a washer and nut on the far side."
+    use: "Goes through a post and a beam, or a ledger and the rim joist, and is tightened with a nut, so the joint holds without relying on nails."
+    search: "galvanized carriage bolt"
+  - id: fence_post
+    name: "Fence post"
+    category: landscaping
+    summary: "Pick treated posts rated for ground contact, or steel posts, and plan the footing below the frost line for your area."
+    use: "Set in concrete or on a post anchor every few metres, posts carry the fence panels and the gate."
+    search: "fence post"
+  - id: gate_kit
+    name: "Gate hinges and latch"
+    category: hardware
+    summary: "Get hinges rated for the gate's weight, and a latch that a child can't open where the gate closes a pool."
+    use: "Screwed to the gate and its post, the hinges carry the gate and the latch keeps it shut."
+    search: "gate hinge latch kit"
+  - id: fast_setting_concrete
+    name: "Fast-setting concrete"
+    category: concrete
+    summary: "Check how long it takes to set and whether it is poured dry into the hole and then watered."
+    use: "Used to set fence and deck posts in their holes without mixing a batch, firm enough to keep working within the hour."
+    search: "fast setting concrete mix"
+  - id: topsoil
+    name: "Topsoil"
+    category: landscaping
+    summary: "Buy screened topsoil free of stones, by the bag or the cubic metre, and keep it sloping away from the house."
+    use: "Spread over the ground around the house to fill low spots, grade the yard away from the foundation and give grass a bed to grow in."
+    search: "topsoil bag"
+  - id: grass_seed
+    name: "Grass seed"
+    category: landscaping
+    summary: "Pick a mix for sun or shade as your yard gets, and sow in spring or late summer."
+    use: "Spread over raked topsoil and kept moist until it sprouts, it covers bare ground and holds the soil in place."
+    search: "grass seed"
+  - id: mulch
+    name: "Mulch"
+    category: landscaping
+    summary: "Keep it a hand's width away from the siding and the foundation so it doesn't hold moisture against the house."
+    use: "Spread a few centimetres thick over flower beds, it keeps the soil moist and slows down weeds."
+    search: "garden mulch"
+  - id: brick_tie
+    name: "Brick veneer tie"
+    category: masonry
+    summary: "Use corrosion-resistant ties made for brick veneer, spaced as the building code and the tie's maker require."
+    use: "Screwed through the sheathing into the studs and laid into the mortar joints, ties hold the brick to the wall behind its air space."
+    search: "brick veneer tie"
+  - id: weep_vent
+    name: "Brick weep vent"
+    category: masonry
+    summary: "Size it to the height and depth of your brick's head joints."
+    use: "Set in open joints at the bottom of a brick wall and over windows and doors, it lets water behind the brick drain out and keeps insects out."
+    search: "brick weep vent"
+  - id: masonry_flashing
+    name: "Through-wall flashing"
+    category: membrane
+    summary: "Choose a flexible membrane made for masonry, wide enough to run up the wall behind the weather barrier."
+    use: "Laid at the base of a brick wall and over window and door heads, it sends water in the air space out through the weep vents."
+    search: "masonry through wall flashing"
+  - id: steel_lintel
+    name: "Steel lintel"
+    category: masonry
+    summary: "Size it by the opening's width and the brick above it; a wide opening needs the code's tables or an engineer."
+    use: "A galvanized steel angle set over a window or door opening in a brick wall carries the brick above the opening."
+    search: "steel angle lintel"
+  - id: chimney_cap
+    name: "Chimney cap"
+    category: masonry
+    summary: "Measure the outside of the flue liner, and pick stainless or galvanized steel with a screen."
+    use: "Fitted on top of the flue, it keeps rain, snow and animals out of the chimney."
+    search: "chimney cap"
+  - id: downspout_extension
+    name: "Downspout extension"
+    category: drainage
+    summary: "Get enough length to put the water well away from the foundation, on ground that slopes away from the house."
+    use: "Attached to the bottom of a downspout, it carries roof water away from the foundation walls."
+    search: "downspout extension"
+  - id: splash_block
+    name: "Splash block"
+    category: drainage
+    summary: "Set it sloping away from the wall, right under the downspout's outlet."
+    use: "Placed under a downspout, it spreads the water and keeps it from digging a hole beside the foundation."
+    search: "splash block"
+  - id: catch_basin
+    name: "Yard catch basin"
+    category: drainage
+    summary: "Pick a grate for what drives or walks over it, and an outlet that fits your drain pipe."
+    use: "Set at the low point of a yard, patio or driveway, it collects surface water and sends it into an underground pipe."
+    search: "yard catch basin drain"
+  - id: gutter_guard
+    name: "Gutter guard"
+    category: roofing
+    summary: "Measure the gutter's width; fine mesh keeps out smaller debris than a plain screen."
+    use: "Fitted over the gutter, it keeps leaves out while the water still runs in, so the gutter clogs less."
+    search: "gutter guard"
+  - id: sump_check_valve
+    name: "Sump pump check valve"
+    category: drainage
+    summary: "Match it to the diameter of the pump's discharge pipe."
+    use: "Fitted in the discharge pipe above the pump, it stops the water in the pipe from falling back into the pit each time the pump stops."
+    search: "sump pump check valve"
+  - id: backup_sump_pump
+    name: "Backup sump pump"
+    category: drainage
+    summary: "Check how long its battery runs the pump, and that it fits in the pit beside the main pump."
+    use: "A second pump with its own battery that takes over when the power fails or the main pump stops."
+    search: "battery backup sump pump"
+  - id: window_well_cover
+    name: "Window well cover"
+    category: drainage
+    summary: "Measure the well; over a bedroom's escape window it must open from inside without tools or keys."
+    use: "Fitted over a window well, it keeps out rain, snow and leaves while still letting in light."
+    search: "window well cover"
+  - id: hearing_protection
+    name: "Hearing protection"
+    category: safety
+    summary: "Check the noise reduction rating on the package and pick muffs or plugs you will actually keep on."
+    use: "Worn while cutting, grinding, nailing or using any loud tool, to protect your hearing."
+    search: "hearing protection earmuffs"
+  - id: work_gloves
+    name: "Work gloves"
+    category: safety
+    summary: "Pick cut-resistant gloves for sheet metal and glass, and nitrile-coated ones for wet or chemical work."
+    use: "Worn while handling lumber, sheet metal, insulation, mortar or chemicals, to protect your hands."
+    search: "work gloves"
+  - id: dust_barrier
+    name: "Dust barrier"
+    category: safety
+    summary: "Use plastic sheeting with a zip door, held by poles or tape that won't pull off paint."
+    use: "Seals off the room you are working in so dust doesn't spread through the house."
+    search: "dust barrier zip door plastic sheeting"
+  - id: floor_protection
+    name: "Floor protection"
+    category: safety
+    summary: "Pick a breathable paper or board for new floors, and tape it to itself, never to the finish."
+    use: "Rolled out over finished floors, stairs and counters while work goes on, so they come out without scratches or paint."
+    search: "floor protection paper"
+  - id: first_aid_kit
+    name: "First aid kit"
+    category: safety
+    summary: "Keep one on site with bandages for cuts, eye wash and gloves, and restock it after use."
+    use: "Kept where the work is, for cuts, splinters and dust in the eyes."
+    search: "first aid kit"
+  - id: stair_skirt_board
+    name: "Stair skirt board"
+    category: stairs
+    measure: length
+    summary: "Pick a board wide enough to cover the ends of the treads and risers along the wall."
+    use: "Runs along the wall side of a staircase and hides the joint between the steps and the wall."
+    search: "stair skirt board"
+  - id: handrail_bracket
+    name: "Handrail bracket"
+    category: stairs
+    summary: "Screw it into studs or solid blocking, never only into drywall, and keep space for a hand behind the rail."
+    use: "Holds a wall-mounted handrail along the stairs, a bracket every metre or so as its maker shows."
+    search: "handrail bracket"
+  - id: door_threshold
+    name: "Door threshold"
+    category: door
+    summary: "Match the door's width and the gap between the door and the floor."
+    use: "Sits under an exterior door, sealing the bottom with the door sweep and shedding water outward."
+    search: "exterior door threshold"
+  - id: pocket_door_frame
+    name: "Pocket door frame"
+    category: door
+    summary: "Check the wall thickness and door size the kit takes; no pipes or wires can run where the door slides."
+    use: "Built into the wall, it holds the track and a split stud cavity the door slides into, so the door takes no floor space."
+    search: "pocket door frame kit"
+  - id: door_jamb
+    name: "Door jamb"
+    category: door
+    summary: "Match the jamb's depth to the wall's finished thickness."
+    use: "Boards that line the rough opening and carry the hinges and the latch strike of a door."
+    search: "door jamb kit"
+  - id: sill_pan
+    name: "Window sill pan"
+    category: membrane
+    summary: "Pick a moulded pan or flexible flashing that fits the width of the rough opening."
+    use: "Lines the bottom of a window or door opening so water that gets past the frame drains outward instead of into the wall."
+    search: "window sill pan flashing"
+  - id: door_closer
+    name: "Door closer"
+    category: hardware
+    summary: "Size it to the door's weight and width; a storm door takes a lighter air closer."
+    use: "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming."
+    search: "door closer"
+  - id: door_stopper
+    name: "Door stopper"
+    category: hardware
+    summary: "Pick a baseboard, hinge-pin or floor stopper by where the handle would hit."
+    use: "Keeps the door handle from hitting and denting the wall."
+    search: "door stopper"
+  - id: drawer_slide
+    name: "Drawer slide"
+    category: hardware
+    summary: "Measure the drawer's depth, and pick side or under mount, the load it carries and soft-close if you want it."
+    use: "A pair of rails screwed to the drawer and the cabinet so the drawer opens fully and closes smoothly."
+    search: "drawer slide"
+  - id: closet_rod
+    name: "Closet rod"
+    category: hardware
+    summary: "Get end brackets screwed into studs and a centre bracket on a long rod."
+    use: "Hung across a closet to hold clothes on hangers."
+    search: "closet rod and brackets"
+  - id: drywall_anchor
+    name: "Drywall anchor"
+    category: hardware
+    summary: "Pick it by the weight it has to hold; heavy cabinets, grab bars and TVs go into studs instead."
+    use: "Set in a hole in drywall where there is no stud, it holds a screw for shelves, mirrors and towel bars."
+    search: "drywall anchor"
+  - id: finish_nail
+    name: "Finish nails"
+    category: hardware
+    summary: "Match the gauge to your nailer, and pick a length that goes through the trim well into the framing."
+    use: "Used to fasten baseboard, casing and moulding with small heads that are filled and painted over."
+    search: "finish nails brad nails"
+  - id: chair_rail
+    name: "Chair rail"
+    category: trim
+    measure: length
+    summary: "Plan its height around the furniture and any wainscoting below it."
+    use: "A moulding run around the room at about chair-back height, to protect the wall or cap wainscoting."
+    search: "chair rail moulding"
+  - id: outside_corner_moulding
+    name: "Outside corner moulding"
+    category: trim
+    measure: length
+    summary: "Pick wood or PVC that matches the trim, long enough to go floor to ceiling in one piece."
+    use: "Covers a wall's outside corner to protect it from knocks and hide a rough edge."
+    search: "outside corner moulding"
+  - id: ceiling_fan
+    name: "Ceiling fan"
+    category: lighting
+    summary: "The ceiling box must be rated to carry a fan; pick the blade size for the room."
+    use: "Hung from a fan-rated ceiling box, it moves air in summer and pushes warm air down in winter."
+    search: "ceiling fan"
+  - id: motion_sensor_light
+    name: "Motion sensor light"
+    category: lighting
+    summary: "Check the sensor's range and that it is rated for wet locations outside."
+    use: "Mounted on an outside wall over a weatherproof box, it turns on when someone walks by."
+    search: "motion sensor outdoor light"
+  - id: led_strip_light
+    name: "LED strip light"
+    category: lighting
+    measure: length
+    summary: "Check that the driver's wattage covers the strip's length, and that it is rated for damp places where needed."
+    use: "Stuck under cabinets, in coves or along stairs and fed by a small driver, it gives even light where a fixture won't fit."
+    search: "LED strip light"
+  - id: led_bulb
+    name: "LED bulb"
+    category: lighting
+    summary: "Match the base and the fixture's limit, pick the colour temperature, and get dimmable ones for a dimmer."
+    use: "Screwed into fixtures and lamps, it gives the same light as an old bulb for a fraction of the power."
+    search: "LED light bulb"
+  - id: polyurethane_sealant
+    name: "Polyurethane sealant"
+    category: sealant
+    summary: "Use it where joints move, such as concrete, siding and flashing, and check it can be painted if you need to."
+    use: "Gunned into joints in concrete steps, driveways and around the outside of the house, it stays flexible and bonds to masonry."
+    search: "polyurethane sealant"
+  - id: outlet_gasket
+    name: "Outlet and switch gaskets"
+    category: sealant
+    summary: "Get the shapes that match your receptacles and switches."
+    use: "Foam pads set behind cover plates on outside walls to cut the draughts that come through electrical boxes."
+    search: "outlet switch foam gasket"
+  - id: plumbers_putty
+    name: "Plumber's putty"
+    category: plumbing
+    summary: "Use a stain-free putty on stone and marble; some sinks and drains call for silicone instead."
+    use: "Pressed under the rim of a sink drain or faucet base, it seals the joint against the sink."
+    search: "plumbers putty"
+  - id: thread_seal_tape
+    name: "Thread seal tape"
+    category: plumbing
+    summary: "Use the yellow gas-rated tape on gas lines and plain tape on water."
+    use: "Wrapped clockwise around threaded pipe ends before they are screwed together, it seals the threads."
+    search: "thread seal tape"
+  - id: in_use_cover
+    name: "In-use outlet cover"
+    category: electrical
+    summary: "Outside, pick a deep bubble cover that stays weatherproof with a cord plugged in."
+    use: "Mounted over an outdoor receptacle, it keeps rain and snow out even while something is plugged in."
+    search: "in-use weatherproof outlet cover"
+  - id: wall_plate
+    name: "Wall plate"
+    category: electrical
+    summary: "Match the plate's openings to the device: duplex, decorator or switch."
+    use: "Screwed over a receptacle or switch, it covers the box and the wiring."
+    search: "wall plate cover"
+  - id: usb_receptacle
+    name: "USB receptacle"
+    category: electrical
+    summary: "Check the USB output, and that it fits your box, since it is deeper than a plain receptacle."
+    use: "Replaces a plain receptacle so phones and tablets charge without an adapter."
+    search: "USB receptacle"
+  - id: doorbell
+    name: "Doorbell"
+    category: electrical
+    summary: "A wired or video doorbell needs a transformer of the voltage it asks for; check the old one before buying."
+    use: "Mounted beside the entry door, it rings a chime inside, and a video one also shows who is there on your phone."
+    search: "doorbell"
