@@ -420,6 +420,19 @@ test("the plumbing question keeps only the pipes being worked on", () => {
   expect(screen.getByRole("spinbutton", { name: "How many: P-trap, 1-1/4 in" })).toBeDefined();
 });
 
+test("a part of the house groups its materials by system, with a note on where each goes", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
+  fireEvent.click(screen.getByRole("button", { name: /^Porches, steps and yard/ }));
+  const outdoor = screen.getByRole("region", { name: "Yard and deck" });
+  expect(
+    within(outdoor).getByRole("spinbutton", { name: "How many: Deck joist tape" }),
+  ).toBeDefined();
+  expect(within(outdoor).getByText(/keeps water out of the screw holes/)).toBeDefined();
+  const tools = screen.getByRole("region", { name: "Hardware and safety" });
+  expect(within(tools).getByRole("spinbutton", { name: "How many: Carriage bolt" })).toBeDefined();
+});
+
 test("what was counted in a part of the house shows in the whole house's list", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));

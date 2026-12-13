@@ -49,3 +49,9 @@ def test_the_building_envelope_has_items_to_buy() -> None:
     assert {"housewrap", "poly_vapour_barrier"} <= by_category["membrane"]
     assert "asphalt_shingle" in by_category["roofing"]
     assert "sump_pump" in by_category["drainage"]
+
+
+def test_new_store_materials_say_where_they_go_and_what_for() -> None:
+    by_id = {item.id: item for item in load_items(DATA_DIR).items}
+    for item_id in ("joist_tape", "brick_tie", "sump_check_valve", "drywall_anchor", "doorbell"):
+        assert by_id[item_id].use, item_id
