@@ -1,4 +1,5 @@
 import { useI18n } from "../i18n";
+import { useHouseAge } from "../houseAge";
 import type { RoomId } from "../house/model";
 import { inventory, surfacePurchases } from "../inventory";
 import { RUNS, checkPlumbing } from "../plumbing";
@@ -35,7 +36,9 @@ export function InventorySheet({
   const fmt = (n: number) => n.toLocaleString(language, { maximumFractionDigits: 2 });
   const materials = surfacePurchases(rooms, choices, picks);
   const breaches = checkPlumbing();
-  const counted = inventory(rooms, picks);
+  const [built] = useHouseAge();
+  const newHouse = built === "new";
+  const counted = inventory(rooms, picks, newHouse);
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
       <header>
@@ -83,6 +86,7 @@ export function InventorySheet({
         </>
       )}
       <h2 className="list-section">{t.fixturesTitle}</h2>
+      {newHouse && <p className="muted small">{t.newFrameCounted}</p>}
       <ProductPicker items={counted.map((l) => l.item.id)} picks={picks} onPick={onPick} />
       <ul className="purchase-lines">
         {counted.map(({ item, amount }) => (

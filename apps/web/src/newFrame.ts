@@ -23,7 +23,16 @@
 import layout from "./house/layout.json";
 import { FOOTPRINT } from "./house/model";
 import type { SectionKind } from "./knowledge";
-import { MEMBERS, type Member, type Point, STRUCTURE_MATERIALS } from "./structure";
+import type { RoomId } from "./house/model";
+import {
+  type FrameCount,
+  MEMBERS,
+  type Member,
+  type Point,
+  STRUCTURE_COUNTS,
+  STRUCTURE_MATERIALS,
+  frameAmounts,
+} from "./structure";
 
 /** Which part of the frame a member is, for its colour and its line in the legend. */
 export type FramePart = "studs" | "plates" | "openings" | "joists" | "trusses" | "other";
@@ -108,8 +117,11 @@ export function truss(x: number): FrameMember[] {
   const top = (z: number) => deckY(z) - drop;
   const bottom = WALL_TOP + CHORD / 2;
   const span = Z1 - Z0;
-  const piece = (kind: string, a: Point, b: Point) =>
-    frameMember("trusses", kind, "roof_truss", a, b, [PLY, CHORD], "x", "attic", "attic");
+  // a truss is bought whole: its bottom chord stands for it in the count
+  const piece = (kind: string, a: Point, b: Point) => ({
+    ...frameMember("trusses", kind, "roof_truss", a, b, [PLY, CHORD], "x", "attic", "attic"),
+    ...(kind === "bottom_chord" ? {} : { counted: false }),
+  });
   const eave = (z: number) => deckY(z) - PITCH * OVERHANG - drop;
   const [third1, third2] = [Z0 + span / 3, Z0 + (2 * span) / 3];
   const [quarter1, quarter2] = [Z0 + span / 4, Z0 + (3 * span) / 4];
@@ -137,6 +149,7 @@ export function trussPositions(): number[] {
 function iJoist(m: Member): FrameMember[] {
   const h = m.size[1];
   const shift = (p: Point, dy: number): Point => at(p[0], p[1] + dy, p[2]);
+  // an I-joist is bought by length: its web stands for it in the count
   const piece = (dy: number, size: readonly [number, number]): FrameMember => ({
     ...m,
     part: "joists",
@@ -144,6 +157,7 @@ function iJoist(m: Member): FrameMember[] {
     a: shift(m.a, dy),
     b: shift(m.b, dy),
     size,
+    ...(dy === 0 ? {} : { counted: false }),
   });
   const flange = h / 2 - PLY / 2;
   return [
@@ -167,6 +181,20 @@ export function newHouseFrame(members: readonly Member[] = MEMBERS): FrameMember
 }
 
 export const NEW_HOUSE_FRAME = newHouseFrame();
+
+/**
+ * The counts with no member of their own, for a new house: joist hangers and
+ * the wall and roof sheathing stay; the rafters' lumber goes, as the trusses
+ * carry the roof.
+ */
+export const NEW_HOUSE_COUNTS: readonly FrameCount[] = STRUCTURE_COUNTS.filter(
+  (c) => !(c.room === "attic" && c.item === "lumber_2x6"),
+);
+
+/** What the frame of a new house takes, for the rooms asked about. */
+export function newFrameAmounts(rooms: readonly RoomId[]): Map<string, number> {
+  return frameAmounts(NEW_HOUSE_FRAME, NEW_HOUSE_COUNTS, rooms);
+}
 
 /**
  * The legend of the framing view: each colour, the framing part of today's

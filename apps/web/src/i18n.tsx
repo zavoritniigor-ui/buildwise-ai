@@ -311,6 +311,8 @@ const en = {
     "Today's sizes come from the National Building Code of Canada 2020, Part 9. Quebec's amendments to it are not checked yet.",
   framingAwaitsCode:
     "Today's sizes and spacing will come from the building code text, with its pages, once it is read.",
+  newFrameCounted:
+    "The framing is counted for a new house built to the National Building Code of Canada 2020, Part 9: roof trusses by the piece, I-joists by the metre, 2x6 studs 400 mm apart. Quebec's amendments are not checked yet.",
   frameLegendTitle: "Frame of a new house",
   frameLegendNote:
     "Built to the National Building Code of Canada 2020, Part 9. The studs stand 400 mm apart, where the code allows up to 600. The truss and I-joist makers size the trusses and joists; the foundation, beam and posts are typical. Quebec's amendments are not checked yet.",
@@ -699,6 +701,8 @@ const uk: Messages = {
     "Сучасні розміри взято з Національного будівельного кодексу Канади 2020, частина 9. Квебекські зміни до нього ще не звірено.",
   framingAwaitsCode:
     "Сучасні розміри й крок з'являться з тексту будівельного кодексу, зі сторінками, щойно його прочитаю.",
+  newFrameCounted:
+    "Каркас пораховано для нового будинку за Національним будівельним кодексом Канади 2020, частина 9: ферми поштучно, двотаврові балки на метри, стійки 2x6 через 400 мм. Квебекські зміни ще не звірено.",
   frameLegendTitle: "Каркас нового будинку",
   frameLegendNote:
     "За Національним будівельним кодексом Канади 2020, частина 9. Стійки стоять через 400 мм, хоча кодекс дозволяє до 600. Ферми й двотаврові балки розраховує їхній виробник; фундамент, балка й стовпи типові. Квебекські зміни ще не звірено.",
@@ -1089,6 +1093,8 @@ const ru: Messages = {
     "Современные размеры взяты из Национального строительного кодекса Канады 2020, часть 9. Квебекские изменения к нему ещё не сверены.",
   framingAwaitsCode:
     "Современные размеры и шаг появятся из текста строительного кодекса, со страницами, как только я его прочитаю.",
+  newFrameCounted:
+    "Каркас посчитан для нового дома по Национальному строительному кодексу Канады 2020, часть 9: фермы поштучно, двутавровые балки в метрах, стойки 2x6 через 400 мм. Квебекские поправки ещё не сверены.",
   frameLegendTitle: "Каркас нового дома",
   frameLegendNote:
     "По Национальному строительному кодексу Канады 2020, часть 9. Стойки стоят через 400 мм, хотя кодекс допускает до 600. Фермы и двутавровые балки рассчитывает их производитель; фундамент, балка и стойки типовые. Квебекские поправки ещё не сверены.",
@@ -1501,6 +1507,8 @@ const fr: Messages = {
     "Les dimensions d'aujourd'hui viennent du Code national du bâtiment du Canada 2020, partie 9. Les modifications du Québec ne sont pas encore vérifiées.",
   framingAwaitsCode:
     "Les dimensions et espacements d'aujourd'hui viendront du texte du code, avec ses pages, une fois lu.",
+  newFrameCounted:
+    "L'ossature est comptée pour une maison neuve selon le Code national du bâtiment du Canada 2020, partie 9 : fermes à la pièce, poutrelles en I au mètre, montants 2x6 espacés de 400 mm. Les modifications du Québec ne sont pas encore vérifiées.",
   frameLegendTitle: "Ossature d'une maison neuve",
   frameLegendNote:
     "Selon le Code national du bâtiment du Canada 2020, partie 9. Les montants sont espacés de 400 mm, alors que le code permet jusqu'à 600. Le fabricant calcule les fermes et les poutrelles en I; la fondation, la poutre et les poteaux sont typiques. Les modifications du Québec ne sont pas encore vérifiées.",
