@@ -63,7 +63,7 @@ from pathlib import Path
 
 import bmesh  # type: ignore[import-not-found]
 import bpy  # type: ignore[import-not-found]
-from mathutils import Matrix  # type: ignore[import-not-found]
+from mathutils import Matrix, Vector  # type: ignore[import-not-found]
 
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / ".cache"
@@ -280,11 +280,14 @@ class Parts:
         bevel: float = 0.0,
         rotation=None,
         segments: int = 32,
+        caps: bool = True,
     ) -> None:
         """centre and size are Blender (x, y, up); centre is the shape's middle.
         rotation, a 4x4 matrix, turns the shape after sizing (pipes along x or y).
         segments sets how round a cylinder or sphere is: thin pipes and cables
-        use fewer so the whole house's systems stay light enough for a tablet."""
+        use fewer so the whole house's systems stay light enough for a tablet.
+        caps=False leaves a cylinder's ends open, for duct pieces whose ends are
+        hidden inside the next piece."""
         matrix = (
             Matrix.Translation(centre)
             @ (rotation or Matrix.Identity(4))
@@ -308,7 +311,7 @@ class Parts:
         elif shape == "cylinder":
             bmesh.ops.create_cone(
                 self.bm,
-                cap_ends=True,
+                cap_ends=caps,
                 segments=segments,
                 radius1=0.5,
                 radius2=0.5,
@@ -339,6 +342,20 @@ class Parts:
         n = len(profile)
         for i in range(n):
             j = (i + 1) % n
+            faces.append(self.bm.faces.new((a[i], a[j], b[j], b[i])))
+        bmesh.ops.recalc_face_normals(self.bm, faces=faces)
+        slot = self._slot(mat)
+        for face in faces:
+            face.material_index = slot
+
+    def add_hull(self, ring_a, ring_b, mat: bpy.types.Material) -> None:
+        """A solid between two rings of four Blender points, matched in order:
+        a reducer between two sizes of rectangular duct."""
+        a = [self.bm.verts.new(p) for p in ring_a]
+        b = [self.bm.verts.new(p) for p in ring_b]
+        faces = [self.bm.faces.new(list(reversed(a))), self.bm.faces.new(b)]
+        for i in range(4):
+            j = (i + 1) % 4
             faces.append(self.bm.faces.new((a[i], a[j], b[j], b[i])))
         bmesh.ops.recalc_face_normals(self.bm, faces=faces)
         slot = self._slot(mat)
@@ -810,26 +827,333 @@ def build_plumbing(layout: dict, plumbing: dict) -> None:
         radius = plumbing["pipes"][run["pipe"]]["radius"]
         tube(run["points"], radius, mats[run["system"]]).object(
             f"fixture__{run['room']}__plumbing_{run['id']}__{run['pipe']}",
-            extras={"item": run["pipe"], "room": run["room"], "level": level[run["room"]]},
+            extras={
+                "item": run["pipe"],
+                "room": run["room"],
+                "level": level[run["room"]],
+            },
         )
 
 
-def build_services(layout: dict, services: dict) -> None:
+# Real-install detail on the furnace's ducts and the heat pump's line set:
+# round branches in 5 ft lengths with crimped joints, 4-piece adjustable
+# elbows, a start collar and a balancing damper at the trunk, a boot under
+# every register; the trunk in 5 ft lengths with a drive cleat at each joint,
+# a strap hanger about every 1.5 m, end caps and a reducer; the line set as an
+# insulated suction line beside a bare liquid line. Shapes are typical of a
+# Quebec basement install, not a duct design for this house.
+DUCT_JOINT = 1.524  # a 5 ft length of duct between joints
+HANGER_EVERY = 1.5
+ELBOW_GORES = 4
+JOIST_BOTTOM = -0.315
+LIQUID_OFFSET = (
+    0.03,
+    0.03,
+    0.03,
+)  # plan (x, up, z): beside the suction line on every run
+SUCTION_RADIUS = 0.024  # 7/8 in copper in 1/2 in wall insulation
+LIQUID_RADIUS = 0.006  # 3/8 in copper
+
+
+def _turn_to(direction) -> Matrix:
+    """The rotation that turns a shape built along Blender z to run along direction."""
+    return (
+        Vector((0.0, 0.0, 1.0))
+        .rotation_difference(Vector(direction).normalized())
+        .to_matrix()
+        .to_4x4()
+    )
+
+
+def _cylinder(parts: Parts, a, b, radius: float, mat, extra: float = 0.0) -> None:
+    """An open cylinder from Blender point a to b, lengthened by extra at both
+    ends: a piece of duct, whose ends hide inside the next piece."""
+    delta = b - a
+    length = delta.length
+    if length < 1e-6:
+        return
+    parts.add(
+        "cylinder",
+        tuple((a + b) / 2),
+        (2 * radius, 2 * radius, length + 2 * extra),
+        mat,
+        rotation=_turn_to(delta),
+        segments=TUBE_SEGMENTS,
+        caps=False,
+    )
+
+
+def _ring(parts: Parts, at, direction, radius: float, mat, width: float = 0.014) -> None:
+    """A crimped joint or band round a round duct."""
+    half = Vector(direction).normalized() * (width / 2)
+    _cylinder(parts, at - half, at + half, radius, mat)
+
+
+def round_duct(points_xyz, radius: float, mat, seam_mat, collars=(), damper: bool = False) -> Parts:
+    """A round sheet metal duct through plan points (x, up, z), built like a real
+    one: straight 5 ft lengths with a crimped joint between them, a 4-piece
+    adjustable elbow at every bend (a ball where a bend is too tight for one),
+    a start collar at each end in collars ("start", "end") and, with damper, a
+    balancing damper's handle just past the start collar."""
+    parts = Parts()
+    pts: list[Vector] = []
+    for x, y, z in points_xyz:
+        p = Vector(to_blender(x, z, y))
+        if not pts or (p - pts[-1]).length > 1e-6:
+            pts.append(p)
+    if len(pts) < 2:
+        return parts
+    seg = [(pts[i + 1] - pts[i]) for i in range(len(pts) - 1)]
+    dirs = [d.normalized() for d in seg]
+    lens = [d.length for d in seg]
+    last = len(seg) - 1
+    # the bend radius at each inner point: one duct diameter where the straights allow
+    bends = [0.0] * len(pts)
+    for i in range(1, len(pts) - 1):
+        u, v = dirs[i - 1], dirs[i]
+        if u.dot(v) > 0.999:
+            continue
+        share_in = 0.95 if i - 1 == 0 else 0.475
+        share_out = 0.95 if i == last else 0.475
+        bends[i] = min(2 * radius, share_in * lens[i - 1], share_out * lens[i])
+    for i in range(len(seg)):
+        a = pts[i] + dirs[i] * bends[i]
+        b = pts[i + 1] - dirs[i] * bends[i + 1]
+        _cylinder(parts, a, b, radius, mat)
+        run = (b - a).length
+        k = 1
+        while k * DUCT_JOINT < run - 0.05:
+            _ring(parts, a + dirs[i] * (k * DUCT_JOINT), dirs[i], radius * 1.07, seam_mat)
+            k += 1
+    for i in range(1, len(pts) - 1):
+        u, v, r = dirs[i - 1], dirs[i], bends[i]
+        if u.dot(v) > 0.999:
+            continue
+        if r < 0.5 * radius or u.dot(v) < -0.999:
+            size = (2.2 * radius,) * 3
+            parts.add("sphere", tuple(pts[i]), size, mat, segments=TUBE_SEGMENTS)
+            continue
+        centre = pts[i] - u * r + v * r
+        arc = [
+            centre + r * (-v * math.cos(t) + u * math.sin(t))
+            for t in (k * (math.pi / 2) / ELBOW_GORES for k in range(ELBOW_GORES + 1))
+        ]
+        for k in range(ELBOW_GORES):
+            _cylinder(parts, arc[k], arc[k + 1], radius, mat, extra=radius * 0.12)
+        for k in range(ELBOW_GORES + 1):
+            tangent = u * math.cos(k * math.pi / 2 / ELBOW_GORES) + v * math.sin(
+                k * math.pi / 2 / ELBOW_GORES
+            )
+            _ring(parts, arc[k], tangent, radius * 1.06, seam_mat, width=0.01)
+    ends = {"start": (pts[0], dirs[0]), "end": (pts[-1], -dirs[-1])}
+    for name in collars:
+        at, inward = ends[name]
+        _cylinder(parts, at, at + inward * 0.05, radius * 1.12, seam_mat)
+        _ring(parts, at + inward * 0.004, inward, radius * 1.35, seam_mat, width=0.006)
+    if damper and lens[0] > 0.25:
+        at, along = pts[0] + dirs[0] * 0.15, dirs[0]
+        side = along.cross(Vector((0.0, 0.0, 1.0)))
+        if side.length < 0.5:
+            side = along.cross(Vector((1.0, 0.0, 0.0)))
+        side.normalize()
+        handle = at + side * (radius + 0.012)
+        parts.add("box", tuple(handle), (0.02, 0.02, 0.02), seam_mat, rotation=_turn_to(side))
+        parts.add(
+            "box",
+            tuple(handle + side * 0.01 + along * 0.02),
+            (0.012, 0.012, 0.06),
+            seam_mat,
+            rotation=_turn_to(along),
+        )
+    return parts
+
+
+def trunk_details(points_xyz, width: float, height: float, mat, seam_mat, run: dict) -> Parts:
+    """A trunk's drive cleats at each 5 ft joint, strap hangers up to the joists
+    about every 1.5 m, end caps (run["caps"]) and a reducer from a larger
+    trunk (run["reducer"]: the size it reduces from, over 0.3 m)."""
+    parts = Parts()
+    pts = [Vector(to_blender(x, z, y)) for x, y, z in points_xyz]
+    down = Vector((0.0, 0.0, -1.0))
+    for a, b in itertools.pairwise(pts):
+        delta = b - a
+        length = delta.length
+        if length < 1e-6 or abs(delta.z) > 0.5 * length:
+            continue
+        along = delta.normalized()
+        across = along.cross(down).normalized()
+        k = 1
+        while k * DUCT_JOINT < length - 0.05:
+            at = a + along * (k * DUCT_JOINT)
+            band = (0.03, width + 0.014, height + 0.014)
+            parts.add("box", tuple(at), band, seam_mat, rotation=_frame(along))
+            k += 1
+        s = HANGER_EVERY / 2
+        while s < length:
+            at = a + along * s
+            bottom = at + down * (height / 2 + 0.0015)
+            strap = (0.025, width + 0.008, 0.003)
+            parts.add("box", tuple(bottom), strap, seam_mat, rotation=_frame(along))
+            for side in (1, -1):
+                post = at + across * side * (width / 2 + 0.0015) + Vector((0, 0, 0.015))
+                parts.add(
+                    "box",
+                    tuple(post),
+                    (0.025, 0.003, height + 0.03),
+                    seam_mat,
+                    rotation=_frame(along),
+                )
+            s += HANGER_EVERY
+    if len(pts) >= 2:
+        ends = {
+            "start": (pts[0], (pts[1] - pts[0]).normalized()),
+            "end": (pts[-1], (pts[-1] - pts[-2]).normalized()),
+        }
+        for name in run.get("caps", []):
+            at, along = ends[name]
+            outward = -along if name == "start" else along
+            parts.add(
+                "box",
+                tuple(at + outward * 0.005),
+                (0.01, width + 0.012, height + 0.012),
+                seam_mat,
+                rotation=_frame(along),
+            )
+        if "reducer" in run:
+            big_w, big_h = run["reducer"]
+            at, along = ends["start"]
+            across = along.cross(down).normalized()
+            top = at.z + height / 2  # both sizes hang from the joists
+
+            def rect(centre, w, h):
+                mid = Vector((centre.x, centre.y, top - h / 2))
+                return [
+                    tuple(mid + across * sx * (w / 2) + Vector((0, 0, sz * h / 2)))
+                    for sx, sz in ((1, 1), (-1, 1), (-1, -1), (1, -1))
+                ]
+
+            parts.add_hull(rect(at, big_w, big_h), rect(at + along * 0.3, width, height), mat)
+    return parts
+
+
+def _frame(along) -> Matrix:
+    """The rotation that gives a box its size as (along, across, up) for a
+    horizontal run."""
+    x = Vector(along).normalized()
+    z = Vector((0.0, 0.0, 1.0))
+    y = z.cross(x)
+    return Matrix(
+        (
+            (x.x, y.x, z.x, 0.0),
+            (x.y, y.y, z.y, 0.0),
+            (x.z, y.z, z.z, 0.0),
+            (0.0, 0.0, 0.0, 1.0),
+        )
+    )
+
+
+def register_boots(
+    layout: dict, fixtures: dict
+) -> list[tuple[float, float, float, tuple[float, float]]]:
+    """Where each floor or ceiling register and grille sits: plan x, z, the
+    height of the boot's middle and the boot's plan size (x, z)."""
+    elevation = {lv["id"]: float(lv["elevation"]) for lv in layout["levels"]}
+    rooms = {room["id"]: room for room in layout["rooms"]}
+    boots = []
+    for place in fixtures["placements"]:
+        name = place["piece"]
+        if not name.startswith(("floor_", "ceiling_")):
+            continue
+        if not any(word in name for word in ("register", "grille")):
+            continue
+        part = fixtures["pieces"][name]["parts"][0]
+        long, short = part["size"][0], part["size"][1]
+        size = (long - 0.04, short - 0.015) if "register" in name else (long - 0.04, short)
+        if round(place.get("rotate", 0)) % 180:
+            size = (size[1], size[0])
+        floor = elevation[rooms[place["room"]].get("level", GROUND)]
+        y = part["y"] + floor
+        middle = y - 0.08 if name.startswith("floor_") else y + 0.07
+        boots.append((place["at"][0], place["at"][1], middle, size))
+    return boots
+
+
+def _boot_at(point, boots):
+    x, y, z = point
+    for bx, bz, middle, size in boots:
+        if abs(bx - x) < 0.06 and abs(bz - z) < 0.06 and abs(middle - y) < 0.2:
+            return bx, bz, middle, size
+    return None
+
+
+def line_set(points_xyz, insulation_mat, copper_mat) -> Parts:
+    """A heat pump's line set: the insulated suction line and, beside it, the
+    bare liquid line."""
+    parts = tube(points_xyz, SUCTION_RADIUS, insulation_mat)
+    ox, oy, oz = LIQUID_OFFSET
+    liquid = [(x + ox, y + oy, z + oz) for x, y, z in points_xyz]
+    _merge(parts, tube(liquid, LIQUID_RADIUS, copper_mat))
+    return parts
+
+
+def build_services(layout: dict, services: dict, fixtures: dict) -> None:
     """Electrical circuits from the panel, the furnace's ducts, the HRV's ducts,
     the heat pump's line set and the thermostat's cable (services.json), one
     object per run, coloured by system and tagged with the cable's, duct's or
-    line set's item. A run with a section is a rectangular duct."""
+    line set's item. A run with a section is a rectangular duct; ducts and the
+    line set get the detail of a real install (see DUCT_JOINT above)."""
     level = room_levels(layout)
     mats = {
         system: flat_material(f"mat_service_{system}", {"color": spec["color"], "roughness": 0.5})
         for system, spec in services["systems"].items()
     }
+    seam = flat_material("mat_duct_seam", {"color": "#7f878e", "roughness": 0.45, "metallic": 0.6})
+    insulation = flat_material("mat_line_insulation", {"color": "#1e2023", "roughness": 0.85})
+    copper = mats.get("refrigerant")
+    boots = register_boots(layout, fixtures)
     for run in services["runs"]:
         radius = run.get("radius", services["systems"][run["system"]]["radius"])
+        mat = mats[run["system"]]
+        ducted = run["system"] in ("supply", "return") and run["item"] == "sheet_metal_duct"
         if "section" in run:
-            parts = rect_duct(run["points"], *run["section"], mats[run["system"]])
+            points = [list(p) for p in run["points"]]
+            if "reducer" in run:
+                # the trunk itself starts where the reducer ends
+                a, b = points[0], points[1]
+                axis = max(range(3), key=lambda k: abs(b[k] - a[k]))
+                a[axis] += math.copysign(0.3, b[axis] - a[axis])
+            parts = rect_duct(points, *run["section"], mat)
+            detail = trunk_details(run["points"], *run["section"], mat, seam, run)
+            _merge(parts, detail)
+        elif run["system"] == "refrigerant":
+            parts = line_set(run["points"], insulation, copper)
+        elif ducted:
+            first, end = run["points"][0], run["points"][-1]
+            start_boot, end_boot = _boot_at(first, boots), _boot_at(end, boots)
+            collars = [n for n, b in (("start", start_boot), ("end", end_boot)) if b is None]
+            parts = round_duct(
+                run["points"],
+                radius,
+                mat,
+                seam,
+                collars,
+                damper=run["system"] == "supply" and start_boot is None,
+            )
+            for boot in (start_boot, end_boot):
+                if boot:
+                    bx, bz, middle, (sx, sz) = boot
+                    plan_box(
+                        parts,
+                        bx - sx / 2,
+                        bx + sx / 2,
+                        bz - sz / 2,
+                        bz + sz / 2,
+                        middle - 0.06,
+                        middle + 0.06,
+                        mat,
+                    )
         else:
-            parts = tube(run["points"], radius, mats[run["system"]])
+            parts = tube(run["points"], radius, mat)
         parts.object(
             f"fixture__{run['room']}__services_{run['id']}__{run['item']}",
             extras={
@@ -839,6 +1163,19 @@ def build_services(layout: dict, services: dict) -> None:
                 **heating_of(run),
             },
         )
+
+
+def _merge(parts: Parts, extra: Parts) -> None:
+    """Moves extra's shapes into parts, keeping each face's material."""
+    mesh = bpy.data.meshes.new("merge_tmp")
+    extra.bm.to_mesh(mesh)
+    extra.bm.free()
+    slots = [parts._slot(mat) for mat in extra.slots]
+    count = len(mesh.polygons)
+    parts.bm.from_mesh(mesh)
+    for face in list(parts.bm.faces)[-count:]:
+        face.material_index = slots[face.material_index] if slots else 0
+    bpy.data.meshes.remove(mesh)
 
 
 def build_structure(structure: dict) -> None:
@@ -1251,7 +1588,7 @@ def build(
     build_baseboards(layout, flat)
     build_plumbing(layout, plumbing)
     build_ventilation(ventilation)
-    build_services(layout, services)
+    build_services(layout, services, fixtures)
     build_structure(structure)
     if "attic" in levels(layout):
         build_attic(layout, materials[TEXTURES["walls"]], flat)

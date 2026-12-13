@@ -62,7 +62,7 @@ test("every floor has a return to the furnace (NBC 9.33.6.12)", () => {
 
 test("trunks hang under the joists and every branch has a take-off", () => {
   const trunks = SERVICE_RUNS.filter((r) => r.section);
-  expect(trunks.length).toBe(4);
+  expect(trunks.length).toBe(5);
   for (const trunk of trunks) {
     const [, height = 0] = trunk.section ?? [];
     for (const [, y] of trunk.points) expect(y + height / 2).toBeCloseTo(-0.315, 3);
@@ -127,4 +127,18 @@ test("furnace and baseboards together: the ducts and the room heaters, no wall h
   expect(house.heat_pump_indoor_unit).toBeUndefined();
   expect(house.heat_pump_coil).toBe(1);
   expect(house.trunk_duct).toBe(amounts(ALL).trunk_duct);
+});
+
+test("the supply trunk reduces after the living room branch, and the coil drain has a trap", () => {
+  const run = (id: string) => SERVICE_RUNS.find((r) => r.id === id);
+  // 16 x 8 in from the plenum, 12 x 8 in for the last four branches, still hung from the joists
+  expect(run("supply_trunk_family")?.section).toEqual([0.4, 0.2]);
+  expect(run("supply_trunk_family_end")?.section).toEqual([0.3, 0.2]);
+  expect(run("supply_trunk_family")?.points.at(-1)).toEqual(
+    run("supply_trunk_family_end")?.points[0],
+  );
+  // the drain goes down, along and back up before it falls to the pump: a trap stays full of water
+  const ys = (run("coil_condensate")?.points ?? []).map(([, y]) => y);
+  const low = Math.min(...ys.slice(0, -1));
+  expect(ys.slice(ys.indexOf(low)).some((y) => y > low)).toBe(true);
 });
