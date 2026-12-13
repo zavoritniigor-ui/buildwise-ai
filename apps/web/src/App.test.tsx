@@ -841,6 +841,22 @@ test("the house's age is kept between visits", () => {
   expect(age instanceof HTMLSelectElement && age.value).toBe("from1970");
 });
 
+test("the heating switch offers the furnace, baseboards or both, and is kept", () => {
+  renderApp();
+  const heating = screen.getByRole("combobox", { name: "Heating" });
+  expect(
+    within(heating)
+      .getAllByRole("option")
+      .map((o) => o.textContent),
+  ).toEqual(["Central furnace", "Baseboards", "Furnace and baseboards"]);
+  expect(heating instanceof HTMLSelectElement && heating.value).toBe("central");
+  fireEvent.change(heating, { target: { value: "baseboards" } });
+  cleanup();
+  renderApp();
+  const again = screen.getByRole("combobox", { name: "Heating" });
+  expect(again instanceof HTMLSelectElement && again.value).toBe("baseboards");
+});
+
 test("the plan switches between storeys, and a room there opens in 3D", async () => {
   renderApp("uk");
   const levels = screen.getByRole("group", { name: "Поверх" });

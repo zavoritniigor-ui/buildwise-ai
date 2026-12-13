@@ -27,6 +27,7 @@ import {
 } from "./knowledge";
 import { plumbingAmounts } from "./plumbing";
 import { servicesAmounts } from "./services";
+import { DEFAULT_HEATING, HEATINGS, type Heating, fitsHeating } from "./heating";
 import { structureAmounts } from "./structure";
 import { newFrameAmounts } from "./newFrame";
 import { ventilationAmounts } from "./ventilation";
@@ -37,6 +38,12 @@ export interface InventoryLine {
   item: Item;
   /** Pieces for items counted each; metres for items bought by length. */
   amount: number;
+}
+
+interface Placement {
+  room: string;
+  piece: string;
+  heating?: readonly Heating[];
 }
 
 interface Part {
@@ -61,7 +68,7 @@ const COUNTED_ELSEWHERE: ReadonlySet<string> = new Set([
   ]),
   ...plumbingAmounts(ALL_ROOMS).keys(),
   ...ventilationAmounts(ALL_ROOMS).keys(),
-  ...servicesAmounts(ALL_ROOMS).keys(),
+  ...HEATINGS.flatMap((heating) => [...servicesAmounts(ALL_ROOMS, heating).keys()]),
   ...structureAmounts(ALL_ROOMS).keys(),
   ...newFrameAmounts(ALL_ROOMS).keys(),
 ]);
@@ -111,12 +118,14 @@ const CATEGORY_ORDER: readonly ItemCategory[] = [
 
 /**
  * newHouse counts the frame of a new house built to today's code (newFrame.ts:
- * roof trusses, I-joists) in place of the model's own frame.
+ * roof trusses, I-joists) in place of the model's own frame. heating counts
+ * only what that way of heating has (heating.ts).
  */
 export function inventory(
   rooms: readonly RoomId[],
   picks: ProductPicks = {},
   newHouse = false,
+  heating: Heating = DEFAULT_HEATING,
 ): InventoryLine[] {
   const amounts = new Map<string, number>();
   const add = (id: string, n: number) => amounts.set(id, (amounts.get(id) ?? 0) + n);
@@ -126,8 +135,8 @@ export function inventory(
       if (!COUNTED_ELSEWHERE.has(line.item.id)) add(line.item.id, line.amount);
   };
 
-  for (const place of fixtures.placements) {
-    if (!rooms.includes(place.room as RoomId)) continue;
+  for (const place of fixtures.placements as Placement[]) {
+    if (!rooms.includes(place.room as RoomId) || !fitsHeating(place.heating, heating)) continue;
     const piece = fixtures.pieces[place.piece as keyof typeof fixtures.pieces];
     const parts = piece.parts as Part[];
     const byItem = new Map<string, Part[]>();
@@ -160,7 +169,7 @@ export function inventory(
 
   for (const [id, n] of plumbingAmounts(rooms)) add(id, n);
   for (const [id, n] of ventilationAmounts(rooms)) add(id, n);
-  for (const [id, n] of servicesAmounts(rooms)) add(id, n);
+  for (const [id, n] of servicesAmounts(rooms, heating)) add(id, n);
   for (const [id, n] of (newHouse ? newFrameAmounts : structureAmounts)(rooms)) add(id, n);
 
   for (const room of rooms) {

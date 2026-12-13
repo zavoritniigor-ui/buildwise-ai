@@ -1,5 +1,5 @@
 {
-  "_comment": "What the builder installs in the example house, beyond walls and floors: kitchen cabinets and sink, bathroom fixtures, electrical devices, heating and ventilation. No loose furniture: the app is for building and renovating. Built by tools/house-model/build_house.py; every object is clickable and opens the item (data/items.yaml) it is sold as. A piece names its item, and a part may name its own. Parts are in local metres: at = [u, v] centre on the plan, y = bottom height, size = [width u, depth v, height]. For counting, a part with unit: true is one unit of its item (else one per placement), and an item measured by length sums the widths of its parts with length: true. A piece's front faces +v; a placement turns it by rotate degrees (0 front south, 90 west, 180 north, 270 east) and puts its origin at plan [x, z]; wall devices have their origin on the wall face. A switch placement may name the piece it controls (controls); otherwise it controls the room's lights. A placement marked exterior sits on the outer face of its room's exterior wall. Heights are from the floor of the room's level (layout.json levels); outside, from the ground.",
+  "_comment": "What the builder installs in the example house, beyond walls and floors: kitchen cabinets and sink, bathroom fixtures, electrical devices, heating and ventilation. No loose furniture: the app is for building and renovating. Built by tools/house-model/build_house.py; every object is clickable and opens the item (data/items.yaml) it is sold as. A piece names its item, and a part may name its own. Parts are in local metres: at = [u, v] centre on the plan, y = bottom height, size = [width u, depth v, height]. For counting, a part with unit: true is one unit of its item (else one per placement), and an item measured by length sums the widths of its parts with length: true. A piece's front faces +v; a placement turns it by rotate degrees (0 front south, 90 west, 180 north, 270 east) and puts its origin at plan [x, z]; wall devices have their origin on the wall face. A switch placement may name the piece it controls (controls); otherwise it controls the room's lights. A placement marked exterior sits on the outer face of its room's exterior wall. Heights are from the floor of the room's level (layout.json levels); outside, from the ground. A placement with heating shows and counts only for those heating choices (central furnace, baseboards or both); one without it, always.",
   "materials": {
     "walnut": {
       "color": "#6b4a33",
@@ -1843,6 +1843,26 @@
           "bevel": 0.01
         }
       ]
+    },
+    "heat_pump_head": {
+      "item": "heat_pump_indoor_unit",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [0, 0.11],
+          "y": 2.0,
+          "size": [0.9, 0.22, 0.3],
+          "material": "plate",
+          "bevel": 0.03
+        },
+        {
+          "shape": "box",
+          "at": [0, 0.215],
+          "y": 2.03,
+          "size": [0.8, 0.02, 0.04],
+          "material": "black"
+        }
+      ]
     }
   },
   "placements": [
@@ -2333,97 +2353,190 @@
       "room": "utility",
       "piece": "furnace",
       "at": [6.45, 2.5],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "living",
       "piece": "floor_register",
       "at": [4.6, 0.3],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "living",
       "piece": "floor_register",
       "at": [0.2, 1.7],
-      "rotate": 90
+      "rotate": 90,
+      "heating": ["central", "both"]
     },
     {
       "room": "kitchen",
       "piece": "floor_register",
       "at": [7.0, 0.66],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "kitchen",
       "piece": "floor_register",
       "at": [8.6, 3.6],
-      "rotate": 90
+      "rotate": 90,
+      "heating": ["central", "both"]
     },
     {
       "room": "bedroom",
       "piece": "floor_register",
       "at": [2.2, 6.7],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "bathroom",
       "piece": "floor_register",
       "at": [6.6, 6.7],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "hallway",
       "piece": "floor_register",
       "at": [5.8, 6.7],
-      "rotate": 90
+      "rotate": 90,
+      "heating": ["central", "both"]
     },
     {
       "room": "family",
       "piece": "ceiling_register",
       "at": [2.6, 0.4],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "family",
       "piece": "ceiling_register",
       "at": [0.2, 3.5],
-      "rotate": 90
+      "rotate": 90,
+      "heating": ["central", "both"]
     },
     {
       "room": "utility",
       "piece": "trunk_register",
       "at": [5.75, 2.7],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "living",
       "piece": "floor_return_grille",
       "at": [3.0, 4.2],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "bedroom",
       "piece": "floor_return_grille",
       "at": [1.0, 4.85],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "family",
       "piece": "trunk_return_grille",
       "at": [0.75, 3.4],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
     },
     {
       "room": "hallway",
       "piece": "central_thermostat",
       "at": [4.06, 6.0],
-      "rotate": 270
+      "rotate": 270,
+      "heating": ["central", "both"]
     },
     {
       "room": "utility",
       "piece": "condensate_pump",
       "at": [6.9, 2.55],
-      "rotate": 0
+      "rotate": 0,
+      "heating": ["central", "both"]
+    },
+    {
+      "room": "living",
+      "piece": "thermostat",
+      "at": [5.44, 1.2],
+      "rotate": 90,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "living",
+      "piece": "baseboard_heater",
+      "at": [0.06, 2.25],
+      "rotate": 270,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "living",
+      "piece": "baseboard_heater",
+      "at": [4.5, 0.06],
+      "rotate": 0,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "kitchen",
+      "piece": "thermostat",
+      "at": [8.3, 4.44],
+      "rotate": 180,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "kitchen",
+      "piece": "baseboard_heater",
+      "at": [7.25, 4.44],
+      "rotate": 180,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "bedroom",
+      "piece": "thermostat",
+      "at": [3.5, 4.56],
+      "rotate": 0,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "bedroom",
+      "piece": "baseboard_heater",
+      "at": [2.2, 6.94],
+      "rotate": 180,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "family",
+      "piece": "thermostat",
+      "at": [0.06, 2.6],
+      "rotate": 270,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "family",
+      "piece": "baseboard_heater",
+      "at": [0.06, 1.4],
+      "rotate": 270,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "family",
+      "piece": "baseboard_heater",
+      "at": [1.2, 6.94],
+      "rotate": 180,
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "room": "living",
+      "piece": "heat_pump_head",
+      "at": [2.6, 0.06],
+      "rotate": 0,
+      "heating": ["baseboards"]
     }
   ]
 }

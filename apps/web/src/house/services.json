@@ -1,5 +1,5 @@
 {
-  "_comment": "The services of the example house other than plumbing: each electrical circuit from the panel to its devices (placements of fixtures.json, by index), the central heating's ducts (an electric furnace with a heat pump coil in the basement: supply and return plenums, rectangular trunks under the joists, round branches up to floor registers, returns on each floor), the HRV joined to the return trunk, the outdoor heat pump's line set to the coil, the coil's condensate line and pump, and the thermostat's cable, as polylines of [x, y, z] points in metres (plan x east, z south, y up from the ground floor's finished floor). Ground floor circuits leave the top of the panel and run in the attic; basement and outside circuits leave its bottom and run in the floor framing above the basement. Breaker sizes and cable gauges are those of a typical installation, for the materials list; an electrician sizes them for the actual loads. Built in 3D by tools/house-model/build_house.py and counted by apps/web/src/services.ts.",
+  "_comment": "The services of the example house other than plumbing: each electrical circuit from the panel to its devices (placements of fixtures.json, by index), the central heating's ducts (an electric furnace with a heat pump coil in the basement: supply and return plenums, rectangular trunks under the joists, round branches up to floor registers, returns on each floor), the HRV joined to the return trunk, the outdoor heat pump's line set to the coil, the coil's condensate line and pump, and the thermostat's cable, as polylines of [x, y, z] points in metres (plan x east, z south, y up from the ground floor's finished floor). Ground floor circuits leave the top of the panel and run in the attic; basement and outside circuits leave its bottom and run in the floor framing above the basement. Breaker sizes and cable gauges are those of a typical installation, for the materials list; an electrician sizes them for the actual loads. Built in 3D by tools/house-model/build_house.py and counted by apps/web/src/services.ts. A run or fitting with heating belongs only to those heating choices: the furnace, its ducts, the coil and its condensate, the thermostat cable and the HRV joined to the return trunk to the central furnace and both; the baseboards' circuits to baseboards and both; the wall head's line set and the HRV's own ducts and registers to baseboards alone.",
   "systems": {
     "power": {
       "color": "#f0c24b",
@@ -334,6 +334,108 @@
       ]
     },
     {
+      "id": "living_heat",
+      "room": "living",
+      "system": "power",
+      "item": "nmd90_cable_12_2",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 20,
+        "poles": 2
+      },
+      "devices": [96, 98, 97],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [5.49, 2.66, 5.3],
+        [5.49, 2.66, 1.2],
+        [5.49, 1.51, 1.2],
+        [5.49, 2.66, 1.2],
+        [4.5, 2.66, 1.2],
+        [4.5, 2.66, 0.01],
+        [4.5, 0.145, 0.01],
+        [4.5, 2.66, 0.01],
+        [0.01, 2.66, 0.01],
+        [0.01, 2.66, 2.25],
+        [0.01, 0.145, 2.25]
+      ],
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "id": "kitchen_heat",
+      "room": "kitchen",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 15,
+        "poles": 2
+      },
+      "devices": [99, 100],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [8.3, 2.66, 5.3],
+        [8.3, 2.66, 4.49],
+        [8.3, 1.51, 4.49],
+        [8.3, 2.66, 4.49],
+        [7.25, 2.66, 4.49],
+        [7.25, 0.145, 4.49]
+      ],
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "id": "bedroom_heat",
+      "room": "bedroom",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 15,
+        "poles": 2
+      },
+      "devices": [101, 102],
+      "points": [
+        [5.99, 1.6, 5.3],
+        [5.99, 2.66, 5.3],
+        [3.5, 2.66, 5.3],
+        [3.5, 2.66, 4.51],
+        [3.5, 1.51, 4.51],
+        [3.5, 2.66, 4.51],
+        [2.2, 2.66, 4.51],
+        [2.2, 2.66, 6.99],
+        [2.2, 0.145, 6.99]
+      ],
+      "heating": ["baseboards", "both"]
+    },
+    {
+      "id": "family_heat",
+      "room": "family",
+      "system": "power",
+      "item": "nmd90_cable",
+      "breaker": {
+        "item": "circuit_breaker",
+        "amps": 15,
+        "poles": 2
+      },
+      "devices": [103, 104, 105],
+      "points": [
+        [5.99, 1.0, 5.3],
+        [5.99, -0.03, 5.3],
+        [0.01, -0.03, 5.3],
+        [0.01, -0.03, 2.6],
+        [0.01, -0.94, 2.6],
+        [0.01, -0.03, 2.6],
+        [0.01, -0.03, 1.4],
+        [0.01, -2.305, 1.4],
+        [0.01, -0.03, 1.4],
+        [1.2, -0.03, 1.4],
+        [1.2, -0.03, 6.99],
+        [1.2, -2.305, 6.99]
+      ],
+      "heating": ["baseboards", "both"]
+    },
+    {
       "id": "basement_general",
       "room": "family",
       "system": "power",
@@ -438,7 +540,8 @@
         [6.45, -1.25, 2.1],
         [6.45, -1.25, 2.5]
       ],
-      "note": "a furnace of about 10 kW; a bigger one takes a bigger breaker and wire, or a second circuit, from its nameplate"
+      "note": "a furnace of about 10 kW; a bigger one takes a bigger breaker and wire, or a second circuit, from its nameplate",
+      "heating": ["central", "both"]
     },
     {
       "id": "heat_pump",
@@ -495,7 +598,8 @@
         [3.4, -0.7, 1.5],
         [3.4, -0.7, 3.4],
         [3.4, -0.515, 3.4]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "hrv_return",
@@ -509,7 +613,8 @@
         [1.6, -0.62, 1.7],
         [1.6, -0.62, 3.4],
         [1.6, -0.515, 3.4]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "heat_pump_lines",
@@ -525,7 +630,8 @@
         [7.15, -1.0, 1.95],
         [7.15, -1.0, 2.5],
         [6.725, -1.0, 2.5]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "coil_condensate",
@@ -536,7 +642,8 @@
         [6.8, -1.2, 2.55],
         [6.8, -2.25, 2.55]
       ],
-      "note": "from the coil's drain pan down to the condensate pump"
+      "note": "from the coil's drain pan down to the condensate pump",
+      "heating": ["central", "both"]
     },
     {
       "id": "condensate_pump_discharge",
@@ -550,7 +657,8 @@
         [6.3, -0.8, 0.6],
         [6.3, -1.45, 0.6]
       ],
-      "note": "pumped up under the joists and over to the laundry sink"
+      "note": "pumped up under the joists and over to the laundry sink",
+      "heating": ["central", "both"]
     },
     {
       "id": "thermostat_wire",
@@ -566,7 +674,8 @@
         [6.2, -0.25, 2.12],
         [6.2, -1.3, 2.12]
       ],
-      "note": "low-voltage thermostat cable from the hallway thermostat to the furnace's controls"
+      "note": "low-voltage thermostat cable from the hallway thermostat to the furnace's controls",
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_trunk_utility",
@@ -577,7 +686,8 @@
       "points": [
         [6.175, -0.415, 2.5],
         [5.5, -0.415, 2.5]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_trunk_family",
@@ -588,7 +698,8 @@
       "points": [
         [5.5, -0.415, 2.5],
         [0.1, -0.415, 2.5]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "return_trunk_family",
@@ -599,7 +710,8 @@
       "points": [
         [0.55, -0.415, 3.4],
         [5.5, -0.415, 3.4]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "return_trunk_utility",
@@ -611,7 +723,8 @@
         [5.5, -0.415, 3.4],
         [6.45, -0.415, 3.4],
         [6.45, -0.415, 2.925]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_living_north",
@@ -623,7 +736,8 @@
         [4.6, -0.2, 2.5],
         [4.6, -0.2, 0.3],
         [4.6, 0.0, 0.3]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_living_west",
@@ -635,7 +749,8 @@
         [0.2, -0.2, 2.4],
         [0.2, -0.2, 1.7],
         [0.2, 0.0, 1.7]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_kitchen_counter",
@@ -649,7 +764,8 @@
         [7.0, -0.2, 2.0],
         [7.0, -0.2, 0.66],
         [7.0, 0.0, 0.66]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_kitchen_east",
@@ -662,7 +778,8 @@
         [8.6, -0.2, 2.5],
         [8.6, -0.2, 3.6],
         [8.6, 0.0, 3.6]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_bedroom",
@@ -676,7 +793,8 @@
         [2.2, -0.2, 4.75],
         [2.2, -0.2, 6.7],
         [2.2, 0.0, 6.7]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_hallway",
@@ -690,7 +808,8 @@
         [5.8, -0.2, 4.75],
         [5.8, -0.2, 6.7],
         [5.8, 0.0, 6.7]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_bathroom",
@@ -706,7 +825,8 @@
         [6.6, -0.2, 4.75],
         [6.6, -0.2, 6.7],
         [6.6, 0.0, 6.7]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_family_north",
@@ -718,7 +838,8 @@
         [2.6, -0.2, 2.5],
         [2.6, -0.2, 0.4],
         [2.6, -0.33, 0.4]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "supply_family_west",
@@ -730,7 +851,8 @@
         [0.2, -0.2, 2.6],
         [0.2, -0.2, 3.5],
         [0.2, -0.33, 3.5]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "return_living",
@@ -743,7 +865,8 @@
         [3.0, -0.2, 4.2],
         [3.0, -0.2, 3.4],
         [3.0, -0.315, 3.4]
-      ]
+      ],
+      "heating": ["central", "both"]
     },
     {
       "id": "return_bedroom",
@@ -756,7 +879,63 @@
         [1.0, -0.62, 4.85],
         [1.0, -0.62, 3.4],
         [1.0, -0.515, 3.4]
-      ]
+      ],
+      "heating": ["central", "both"]
+    },
+    {
+      "id": "hrv_supply_rooms",
+      "room": "utility",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [7.0, -0.15, 1.6],
+        [7.0, -0.12, 1.6],
+        [7.0, -0.12, 1.2],
+        [3.0, -0.12, 1.2],
+        [3.0, 0.0, 1.2]
+      ],
+      "heating": ["baseboards"]
+    },
+    {
+      "id": "hrv_supply_bedroom",
+      "room": "utility",
+      "system": "supply",
+      "item": "sheet_metal_duct",
+      "points": [
+        [3.5, -0.12, 1.2],
+        [3.5, -0.12, 6.3],
+        [3.5, 0.0, 6.3]
+      ],
+      "heating": ["baseboards"]
+    },
+    {
+      "id": "hrv_return_hallway",
+      "room": "utility",
+      "system": "return",
+      "item": "sheet_metal_duct",
+      "points": [
+        [7.2, -0.15, 1.6],
+        [7.2, -0.12, 1.6],
+        [7.2, -0.12, 2.8],
+        [5.0, -0.12, 2.8],
+        [5.0, -0.12, 5.6],
+        [5.0, 0.0, 5.6]
+      ],
+      "heating": ["baseboards"]
+    },
+    {
+      "id": "heat_pump_lines_head",
+      "room": "living",
+      "system": "refrigerant",
+      "item": "refrigerant_line_set",
+      "points": [
+        [7.05, 0.3, -0.37],
+        [7.05, 0.3, -0.12],
+        [2.6, 0.3, -0.12],
+        [2.6, 2.1, -0.12],
+        [2.6, 2.1, 0.06]
+      ],
+      "heating": ["baseboards"]
     }
   ],
   "fittings": [
@@ -806,67 +985,99 @@
       "room": "family",
       "item": "duct_takeoff",
       "count": 9,
-      "note": "branch and HRV take-offs on the trunks, a damper in each supply branch"
+      "note": "branch and HRV take-offs on the trunks, a damper in each supply branch",
+      "heating": ["central", "both"]
     },
     {
       "room": "utility",
       "item": "duct_takeoff",
       "count": 4,
-      "note": "branch take-offs on the trunk and the plenum"
+      "note": "branch take-offs on the trunk and the plenum",
+      "heating": ["central", "both"]
     },
     {
       "room": "living",
       "item": "register_boot",
       "count": 3,
-      "note": "two supply registers and the return"
+      "note": "two supply registers and the return",
+      "heating": ["central", "both"]
     },
     {
       "room": "kitchen",
       "item": "register_boot",
       "count": 2,
-      "note": "under the window and at the counter's toe kick"
+      "note": "under the window and at the counter's toe kick",
+      "heating": ["central", "both"]
     },
     {
       "room": "bedroom",
       "item": "register_boot",
       "count": 2,
-      "note": "supply under the window and the return"
+      "note": "supply under the window and the return",
+      "heating": ["central", "both"]
     },
     {
       "room": "bathroom",
       "item": "register_boot",
       "count": 1,
-      "note": "supply"
+      "note": "supply",
+      "heating": ["central", "both"]
     },
     {
       "room": "hallway",
       "item": "register_boot",
       "count": 1,
-      "note": "supply by the entry"
+      "note": "supply by the entry",
+      "heating": ["central", "both"]
     },
     {
       "room": "family",
       "item": "register_boot",
       "count": 2,
-      "note": "ceiling supplies"
+      "note": "ceiling supplies",
+      "heating": ["central", "both"]
     },
     {
       "room": "family",
       "item": "duct_hanger",
       "count": 8,
-      "note": "straps under the trunks, about every 1.5 m"
+      "note": "straps under the trunks, about every 1.5 m",
+      "heating": ["central", "both"]
     },
     {
       "room": "utility",
       "item": "duct_hanger",
       "count": 3,
-      "note": "straps under the trunks"
+      "note": "straps under the trunks",
+      "heating": ["central", "both"]
     },
     {
       "room": "utility",
       "item": "duct_mastic",
       "count": 1,
-      "note": "trunk, plenum and branch joints"
+      "note": "trunk, plenum and branch joints",
+      "heating": ["central", "both"]
+    },
+    {
+      "room": "living",
+      "item": "supply_register",
+      "count": 1,
+      "note": "HRV fresh air",
+      "heating": ["baseboards"]
+    },
+    {
+      "room": "bedroom",
+      "item": "supply_register",
+      "count": 1,
+      "note": "HRV fresh air",
+      "heating": ["baseboards"]
+    },
+    {
+      "room": "hallway",
+      "item": "return_grille",
+      "count": 1,
+      "note": "HRV return",
+      "heating": ["baseboards"]
     }
   ]
 }

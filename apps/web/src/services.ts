@@ -13,12 +13,16 @@
  *   smoke alarm on a circuit, counted in the device's own room;
  * - the fittings listed in the data, such as registers, hoods and clamps.
  *
+ * Runs and fittings tagged with a heating list (heating.ts) count only with
+ * those heating choices.
+ *
  * The breaker sizes and cable gauges are those of a typical installation; an
  * electrician sizes them for the actual loads.
  */
 import fixtures from "./house/fixtures.json";
 import services from "./house/services.json";
 import { type RoomId, WALL_HEIGHT, findLevel, findRoom } from "./house/model";
+import { DEFAULT_HEATING, type Heating, fitsHeating } from "./heating";
 
 export type Point = readonly [number, number, number];
 
@@ -45,6 +49,8 @@ export interface ServiceRun {
   section?: readonly [number, number];
   /** for a round duct of another size than its system's */
   radius?: number;
+  /** only with these heating choices (heating.ts); always when absent */
+  heating?: readonly Heating[];
   note?: string;
 }
 
@@ -53,6 +59,14 @@ interface Placement {
   piece: string;
   at: number[];
   rotate: number;
+  heating?: readonly Heating[];
+}
+
+interface Fitting {
+  room: string;
+  item: string;
+  count: number;
+  heating?: readonly Heating[];
 }
 
 interface Part {
@@ -154,13 +168,18 @@ const length = (points: readonly Point[]) =>
     return sum + Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
   }, 0);
 
-export function servicesAmounts(rooms: readonly RoomId[]): Map<string, number> {
+/** What the house's services take in these rooms, with this way of heating. */
+export function servicesAmounts(
+  rooms: readonly RoomId[],
+  heating: Heating = DEFAULT_HEATING,
+): Map<string, number> {
   const amounts = new Map<string, number>();
   const add = (id: string, n: number) => {
     if (n > 0) amounts.set(id, (amounts.get(id) ?? 0) + n);
   };
   const inRooms = (room: string) => rooms.includes(room as RoomId);
   for (const run of SERVICE_RUNS) {
+    if (!fitsHeating(run.heating, heating)) continue;
     if (inRooms(run.room)) {
       add(run.item, Math.round(length(run.points) * 100) / 100);
       if (run.breaker) add(run.breaker.item, 1);
@@ -170,8 +189,9 @@ export function servicesAmounts(rooms: readonly RoomId[]): Map<string, number> {
       if (place && inRooms(place.room) && BOXED.has(place.piece)) add("electrical_box", 1);
     }
   }
-  for (const fitting of services.fittings) {
-    if (inRooms(fitting.room)) add(fitting.item, fitting.count);
+  for (const fitting of services.fittings as Fitting[]) {
+    if (inRooms(fitting.room) && fitsHeating(fitting.heating, heating))
+      add(fitting.item, fitting.count);
   }
   for (const [id, n] of amounts) amounts.set(id, Math.round(n * 100) / 100);
   return amounts;
