@@ -1028,6 +1028,12 @@ items:
     summary: "Never cut or notch the flanges; holes go only where the maker's chart allows."
     use: "An engineered joist shaped like an I, set across the walls or beams to carry a floor over a long span."
     search: "engineered I-joist"
+  - id: roof_truss
+    name: "Roof truss"
+    category: framing
+    summary: "Ordered from a truss maker who designs it for the span, the pitch and the snow load; never cut, notch or drill a chord or a web."
+    use: "A factory-built triangle of 2x4 chords and webs set across the outside walls, 600 mm apart, to carry the roof and the ceiling below."
+    search: "roof truss"
   - id: osb_sheathing
     name: "OSB sheathing panel"
     category: framing
