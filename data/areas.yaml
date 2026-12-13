@@ -1062,6 +1062,7 @@ areas:
         - roofing_nail
         - roof_vent_flashing
         - osb_sheathing
+        - roof_truss
         - plywood_sheathing
         - framing_connector
         - fibreglass_batt
