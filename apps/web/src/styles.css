@@ -1154,6 +1154,34 @@ select:focus-visible {
   border-radius: 3px;
 }
 
+/* the framing view of a new house: colours, sizes and code pages; its links are live */
+.frame-legend {
+  max-width: min(380px, 70vw);
+  max-height: 45vh;
+  overflow-y: auto;
+  pointer-events: auto;
+}
+
+.frame-legend li {
+  align-items: flex-start;
+}
+
+.frame-legend .swatch {
+  margin-top: 0.45em;
+}
+
+.frame-legend p {
+  margin: 0 0 6px;
+}
+
+.frame-legend > p:last-child {
+  margin: 6px 0 0;
+}
+
+.frame-legend-title {
+  font-weight: 600;
+}
+
 /* how the work goes: one folded repair or new build per line */
 .area-procedures .procedure {
   border-bottom: 1px solid var(--border);

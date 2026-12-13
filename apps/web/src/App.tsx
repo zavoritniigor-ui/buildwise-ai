@@ -15,6 +15,7 @@ import { CartButton, CartProvider } from "./ui/CartContext";
 import { ItemSheet, type Selection } from "./ui/ItemSheet";
 import { SurfaceSheet } from "./ui/SurfaceSheet";
 import { SystemsLegend } from "./ui/SystemsLegend";
+import { FrameLegend } from "./ui/FrameLegend";
 import { ModeChooser } from "./ui/ModeChooser";
 import { GuideSheet } from "./ui/GuideSheet";
 import { MODES, MODE_KEY, type Mode, isMode } from "./mode";
@@ -112,6 +113,7 @@ function House() {
               selected={selection?.object ?? null}
               xray={xray && !framing}
               framing={framing}
+              newFrame={built === "new"}
               only={onlyPipes}
               onRoom={selectRoom}
               onSurface={selectSurface}
@@ -131,6 +133,7 @@ function House() {
         </div>
       </Suspense>
       {has3D && (room || floor3D) && xray && !framing && <SystemsLegend only={onlyPipes} />}
+      {has3D && (room || floor3D) && framing && built === "new" && <FrameLegend />}
 
       <header className="topbar">
         <div className="brand">

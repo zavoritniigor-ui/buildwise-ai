@@ -6,6 +6,7 @@ import {
   createContext,
   useContext,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -14,6 +15,8 @@ import {
   Box3,
   Color,
   DoubleSide,
+  type InstancedMesh,
+  Matrix4,
   type Material,
   type Mesh,
   type MeshStandardMaterial,
@@ -26,6 +29,7 @@ import {
 } from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { useI18n } from "../i18n";
+import { type FrameMember, NEW_HOUSE_FRAME, colourOf, memberMatrix, memberSize } from "../newFrame";
 import type { Selection } from "../ui/ItemSheet";
 import houseUrl from "./house.glb?url";
 import {
@@ -60,6 +64,9 @@ export interface HouseSceneProps {
   xray?: boolean;
   /** Take the walls away and see through the floors, to show the framing. */
   framing?: boolean;
+  /** In the framing view, draw the frame of a new house built to today's code
+   * (newFrame.ts) in place of the model's own frame. */
+  newFrame?: boolean;
   /** In the pipe view, show only these systems; null shows them all. */
   only?: readonly PipeSystem[] | null;
   onRoom: (room: RoomId) => void;
@@ -264,6 +271,7 @@ function showLevels(
   xray: boolean,
   framing: boolean,
   only: readonly PipeSystem[] | null,
+  newFrame: boolean,
 ) {
   const shown = levelsShown(view);
   const inFocus = (node: Object3D) => {
@@ -273,10 +281,14 @@ function showLevels(
   };
   const below = BELOW[view];
   for (const { node, level } of tagged) {
-    if (structureNodes.has(node)) node.visible = framing && (shown.has(level) || level === below);
+    // a new house's frame is drawn on its own (NewFrame), trusses in place of the rafters
+    if (structureNodes.has(node))
+      node.visible = framing && !newFrame && (shown.has(level) || level === below);
     else if (!shown.has(level)) node.visible = false;
     else if (pipeNodes.has(node)) node.visible = xray && !framing && inFocus(node);
-    else node.visible = !framing || !/^(fixture|shower)__/.test(node.name) || isRafter(node);
+    else
+      node.visible =
+        !framing || !/^(fixture|shower)__/.test(node.name) || (isRafter(node) && !newFrame);
   }
 }
 
@@ -373,6 +385,7 @@ function Model({
   selected,
   xray,
   framing,
+  newFrame,
   only,
   onRoom,
   onSurface,
@@ -387,6 +400,8 @@ function Model({
   xray: boolean;
   /** take the walls away and see through the floors, to show the framing */
   framing: boolean;
+  /** the framing view draws a new house's frame on its own */
+  newFrame: boolean;
   /** in the pipe view, only these systems; null for all */
   only: readonly PipeSystem[] | null;
   onRoom: (room: RoomId) => void;
@@ -491,8 +506,8 @@ function Model({
   useEffect(() => paint(items, hovered, selected), [items, hovered, selected]);
   useEffect(() => seeThrough(floors, pipes, xray || framing), [floors, pipes, xray, framing]);
   useEffect(
-    () => showLevels(tagged, pipeNodes, structureNodes, view, xray, framing, only),
-    [tagged, pipeNodes, structureNodes, view, xray, framing, only],
+    () => showLevels(tagged, pipeNodes, structureNodes, view, xray, framing, only, newFrame),
+    [tagged, pipeNodes, structureNodes, view, xray, framing, only, newFrame],
   );
   useEffect(() => () => cursor(false), []);
 
@@ -549,6 +564,124 @@ function Model({
         }
       }}
     />
+  );
+}
+
+/** One colour of the new house's frame: a box per member, drawn as one instanced mesh. */
+function FrameGroup({
+  colour,
+  members,
+  onPick,
+}: {
+  colour: string;
+  members: readonly FrameMember[];
+  onPick: (member: FrameMember, point: Vector3) => void;
+}) {
+  const mesh = useRef<InstancedMesh>(null);
+  useLayoutEffect(() => {
+    const m = mesh.current;
+    if (!m) return;
+    const matrix = new Matrix4();
+    members.forEach((member, i) => m.setMatrixAt(i, matrix.fromArray(memberMatrix(member))));
+    m.instanceMatrix.needsUpdate = true;
+    m.computeBoundingSphere();
+  }, [members]);
+  return (
+    <instancedMesh
+      ref={mesh}
+      args={[undefined, undefined, members.length]}
+      castShadow
+      receiveShadow
+      onPointerMove={(e: ThreeEvent<PointerEvent>) => {
+        e.stopPropagation();
+        cursor(true);
+      }}
+      onPointerOut={() => cursor(false)}
+      onClick={(e: ThreeEvent<MouseEvent>) => {
+        const member = e.instanceId === undefined ? undefined : members[e.instanceId];
+        if (!member) return;
+        e.stopPropagation();
+        onPick(member, e.point);
+      }}
+    >
+      <boxGeometry args={[1, 1, 1]} />
+      <meshStandardMaterial color={colour} roughness={0.8} />
+    </instancedMesh>
+  );
+}
+
+/**
+ * The frame of a new house built to today's code (newFrame.ts), drawn on the
+ * spot in the framing view: studs, plates, the framing round openings, the
+ * I-joists and the roof trusses each in their own colour, as the legend shows.
+ * Like the model's own frame, it shows the storeys in view and the floor that
+ * carries them; a click opens the member's material.
+ */
+function NewFrame({
+  view,
+  room,
+  selected,
+  onRoom,
+  onItem,
+}: {
+  view: LevelId;
+  room: RoomId | null;
+  selected: string | null;
+  onRoom: (room: RoomId) => void;
+  onItem: (selection: Selection) => void;
+}) {
+  const groups = useMemo(() => {
+    const shown = levelsShown(view);
+    const below = BELOW[view];
+    const out = new Map<string, FrameMember[]>();
+    for (const m of NEW_HOUSE_FRAME) {
+      const level = m.level as LevelId;
+      if (!shown.has(level) && level !== below) continue;
+      const colour = colourOf(m);
+      out.set(colour, [...(out.get(colour) ?? []), m]);
+    }
+    return out;
+  }, [view]);
+  const bounds = clipRect(room);
+  const pick = (member: FrameMember, point: Vector3) => {
+    if (bounds && !inside(bounds, point)) return;
+    const here = room && member.room === room ? room : null;
+    const target =
+      here ?? ROOMS.find((r) => r.id === member.room && r.level === view)?.id ?? undefined;
+    if (!target) return;
+    if (here)
+      onItem({
+        item: member.item,
+        object: `frame__${NEW_HOUSE_FRAME.indexOf(member)}`,
+        room: here,
+        size: memberSize(member),
+      });
+    else onRoom(target);
+  };
+  const chosen = selected?.startsWith("frame__")
+    ? NEW_HOUSE_FRAME[Number(selected.slice("frame__".length))]
+    : undefined;
+  const chosenMatrix = useMemo(
+    () => chosen && new Matrix4().fromArray(memberMatrix(chosen, 0.01)),
+    [chosen],
+  );
+  return (
+    <group>
+      {[...groups].map(([colour, members]) => (
+        <FrameGroup
+          key={`${colour}-${members.length}`}
+          colour={colour}
+          members={members}
+          onPick={pick}
+        />
+      ))}
+      {chosenMatrix && (
+        <mesh matrix={chosenMatrix} matrixAutoUpdate={false} raycast={() => undefined}>
+          <boxGeometry args={[1, 1, 1]} />
+          <meshStandardMaterial color={ACCENT} roughness={0.6} />
+        </mesh>
+      )}
+    </group>
   );
 }
 
@@ -732,6 +865,7 @@ export default function HouseScene({
   selected,
   xray = false,
   framing = false,
+  newFrame = false,
   only = null,
   onRoom,
   onSurface,
@@ -765,11 +899,21 @@ export default function HouseScene({
               selected={selected}
               xray={xray}
               framing={framing}
+              newFrame={newFrame}
               only={only}
               onRoom={onRoom}
               onSurface={onSurface}
               onItem={onItem}
             />
+            {framing && newFrame && (
+              <NewFrame
+                view={room ? findRoom(room).level : level}
+                room={room}
+                selected={selected}
+                onRoom={onRoom}
+                onItem={onItem}
+              />
+            )}
             {room ? (
               <RoomView room={findRoom(room)} surface={surface} onSurface={onSurface} />
             ) : (
