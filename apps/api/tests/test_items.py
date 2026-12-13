@@ -55,3 +55,8 @@ def test_new_store_materials_say_where_they_go_and_what_for() -> None:
     by_id = {item.id: item for item in load_items(DATA_DIR).items}
     for item_id in ("joist_tape", "brick_tie", "sump_check_valve", "drywall_anchor", "doorbell"):
         assert by_id[item_id].use, item_id
+
+
+def test_every_item_says_where_it_goes_and_what_for() -> None:
+    missing = [item.id for item in load_items(DATA_DIR).items if not item.use]
+    assert missing == []

@@ -21,168 +21,201 @@ items:
     category: cabinetry
     measure: length
     summary: "Base cabinets come in standard widths: plan the run around the sink and the appliances first."
+    use: "Stands on the kitchen floor along the wall and holds the countertop; the sink, cooktop and dishwasher line up with it, and it stores pots and dishes."
     search: "kitchen base cabinet"
   - id: wall_cabinet
     name: "Kitchen wall cabinet"
     category: cabinetry
     measure: length
     summary: "Screw it to the studs, never only into the drywall."
+    use: "Hangs on the kitchen wall above the counter and stores dishes and food within reach."
     search: "kitchen wall cabinet"
   - id: countertop
     name: "Countertop"
     category: cabinetry
     measure: length
     summary: "Order it once the base cabinets are installed and level, with the cut-outs for the sink and the cooktop."
+    use: "Lies on top of the base cabinets and is the work surface of the kitchen; the sink and cooktop sit in cut-outs in it."
     search: "kitchen countertop"
   - id: kitchen_sink
     name: "Kitchen sink"
     category: plumbing
     summary: "Check the smallest cabinet it fits and whether it mounts under or on top of the counter."
+    use: "Sits in a cutout in the kitchen counter over the sink cabinet; you wash dishes and food in it, and it drains through a trap into the wall."
     search: "kitchen sink"
   - id: kitchen_faucet
     name: "Kitchen faucet"
     category: plumbing
     summary: "Match the number of holes in the sink or the counter."
+    use: "Mounts on the sink or counter and connects under it to the hot and cold shut-off valves; it gives you water at the kitchen sink."
     search: "kitchen faucet"
   - id: range_hood
     name: "Range hood"
     category: ventilation
     summary: "A hood ducted to the outside works best; make it at least as wide as the cooktop."
+    use: "Hangs over the stove and pulls out smoke, grease and moisture from cooking, through a duct to the outside."
     search: "range hood"
   - id: cabinet_pull
     name: "Cabinet pull"
     category: hardware
     summary: "When replacing pulls, match the hole spacing, centre to centre."
+    use: "Screws to a cabinet door or drawer front so you can grip it and open it."
     search: "cabinet pull"
   - id: bathroom_vanity
     name: "Bathroom vanity"
     category: cabinetry
     summary: "Check the water and drain positions in the wall against the open back of the cabinet."
+    use: "Stands against the bathroom wall over the water and drain pipes; it holds the vanity top and basin and hides the plumbing."
     search: "bathroom vanity"
   - id: vanity_top
     name: "Vanity top with sink"
     category: plumbing
     summary: "Match the top to the cabinet width and its faucet holes to the faucet."
+    use: "Sits on the bathroom vanity cabinet; its built-in basin is where you wash your hands, and it holds the faucet."
     search: "vanity top"
   - id: bathroom_faucet
     name: "Bathroom faucet"
     category: plumbing
     summary: "Single-hole or widespread: match the holes in the vanity top."
+    use: "Mounts on the vanity top and connects under it to the shut-off valves; it gives you water at the bathroom basin."
     search: "bathroom faucet"
   - id: bathroom_mirror
     name: "Bathroom mirror"
     category: hardware
     summary: "Pick one no wider than the vanity and fix it to studs or rated anchors."
+    use: "Hangs on the wall above the bathroom vanity."
     search: "bathroom mirror"
   - id: toilet
     name: "Toilet"
     category: plumbing
     summary: "Before buying, measure the rough-in: from the finished wall to the centre of the floor drain."
+    use: "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank."
     search: "toilet"
   - id: shower_glass_panel
     name: "Shower glass panel"
     category: plumbing
     summary: "Use tempered safety glass; a fixed panel mounts in a floor channel with a wall bracket."
+    use: "Stands at the open side of the shower and keeps the water in the shower area instead of on the bathroom floor."
     search: "shower glass panel"
   - id: shower_valve
     name: "Shower valve"
     category: plumbing
     summary: "Buy the valve body and its trim from the same brand; a pressure-balancing valve keeps the temperature steady."
+    use: "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head."
     search: "shower valve"
   - id: rain_shower_head
     name: "Rain shower head"
     category: plumbing
     summary: "Check that the arm and the thread match the valve's outlet."
+    use: "Screws onto the shower arm above you and spreads the water into a wide, gentle spray."
     search: "rain shower head"
   - id: linear_drain
     name: "Linear shower drain"
     category: plumbing
     summary: "The drain must belong to the waterproofing system used on the shower floor."
+    use: "Set into a tiled shower floor along one wall; the floor slopes toward it and it carries the shower water to the drain pipe."
     search: "linear shower drain"
   - id: towel_bar
     name: "Towel bar"
     category: hardware
     summary: "Fix it into studs or with anchors rated for pulling loads."
+    use: "Mounts on the bathroom wall near the shower or vanity to hang towels to dry."
     search: "towel bar"
   - id: interior_door
     name: "Prehung interior door"
     category: door
     summary: "Measure the rough opening and the wall thickness, and choose the hand from the side it opens toward."
+    use: "Comes already hung in its frame and fits into a rough opening in an inside wall, between rooms or to a closet."
     search: "prehung interior door"
   - id: entry_door
     name: "Exterior entry door"
     category: door
     summary: "Choose an insulated steel or fibreglass door with weatherstripping; measure the rough opening and choose the hand."
+    use: "Fits in the opening of an outside wall; it lets you in and keeps the cold, wind and rain out."
     search: "exterior door"
   - id: door_lever
     name: "Door lever"
     category: hardware
     summary: "Passage for halls; privacy, with a lock, for bathrooms and bedrooms."
+    use: "Fits through the bored hole in an inside door; you push it down to open the door, and a privacy one locks."
     search: "door lever"
   - id: entry_handleset
     name: "Entry door handleset"
     category: hardware
     summary: "Pair it with a deadbolt and check the door's bore hole and backset."
+    use: "Mounts on the entry door: the handle on the outside and a lever on the inside open the latch."
     search: "entry door handleset"
   - id: window
     name: "Window"
     category: window
     summary: "Order by the rough opening; a bedroom needs a window that opens wide enough to get out through."
+    use: "Fits in a framed opening in an outside wall; it lets light and fresh air in and keeps the weather out."
     search: "window"
   - id: window_sill
     name: "Window sill"
     category: window
     summary: "Buy the board deeper than the wall so it overhangs the trim."
+    use: "The board at the bottom of the window inside the room; it finishes the opening and gives a ledge."
     search: "window stool moulding"
   - id: door_casing
     name: "Door casing"
     category: door
     summary: "Measure both sides of the opening; casing is sold in lengths to cut at 45°."
+    use: "The trim nailed around a door opening on both sides; it covers the gap between the door frame and the wall."
     search: "door casing moulding"
   - id: duplex_receptacle
     name: "Duplex receptacle"
     category: electrical
     summary: "Match the circuit's amperage (15 A or 20 A) and choose tamper-resistant receptacles."
+    use: "Fits in an electrical box in the wall; you plug lamps and appliances into it."
     search: "tamper resistant receptacle"
   - id: gfci_receptacle
     name: "GFCI receptacle"
     category: electrical
     summary: "Near a sink, a ground-fault receptacle protects against shocks, and also protects the receptacles wired after it."
+    use: "Fits in the box nearest a sink, tub or outdoors; it cuts the power in a split second if current leaks to ground."
     search: "gfci receptacle"
   - id: light_switch
     name: "Light switch"
     category: electrical
     summary: "Use a 3-way switch where a light is controlled from two places; a dimmer needs dimmable bulbs."
+    use: "Fits in a box by the door of the room and turns the light on and off."
     search: "light switch"
   - id: thermostat
     name: "Line-voltage thermostat"
     category: heating
     summary: "An electric baseboard needs a line-voltage thermostat rated for the heater's wattage."
+    use: "Mounts on the wall of the room and switches the electric baseboard heater on and off to keep the temperature you set."
     search: "line voltage thermostat"
   - id: baseboard_heater
     name: "Electric baseboard heater"
     category: heating
     summary: "Size it to the room's heat loss, not only its area, and keep it clear of curtains."
+    use: "Screws to the wall low down, usually under a window, and warms the room; a wall thermostat controls it."
     search: "electric baseboard heater"
   - id: electrical_panel
     name: "Electrical panel"
     category: electrical
     summary: "Only a licensed electrician may install or change it; plan spare spaces for future circuits."
+    use: "Mounted on a basement or utility room wall; the power from the meter comes in, and its breakers send it out to each circuit in the house."
     search: "electrical panel"
   - id: ceiling_light
     name: "Ceiling light fixture"
     category: lighting
     summary: "Check the fixture's weight against the electrical box, and choose the colour temperature of the light."
+    use: "Mounts on an electrical box in the ceiling and lights the room."
     search: "ceiling light fixture"
   - id: smoke_co_alarm
     name: "Smoke and CO alarm"
     category: electrical
     summary: "Hard-wired, interconnected alarms sound together; a combined unit also detects carbon monoxide."
+    use: "Mounts on the ceiling or high on the wall on every floor and near bedrooms; it sounds when it senses smoke or carbon monoxide."
     search: "smoke carbon monoxide alarm"
   - id: bathroom_exhaust_fan
     name: "Bathroom exhaust fan"
     category: ventilation
     summary: "In Quebec it must move at least 25 L/s (53 cfm) through its duct, be switched by hand in the room and be no louder than 3.5 sones (HVI); duct it to the outside, never into the attic."
+    use: "Fits in the bathroom ceiling and pulls out the steam and smells through a duct to the outside, so mould does not grow."
     search: "bathroom exhaust fan"
     slot: bathroom-fan
   - id: insulated_flex_duct_3
@@ -190,101 +223,120 @@ items:
     category: ventilation
     measure: length
     summary: "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag."
+    use: "Runs from a small exhaust fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic."
     search: "insulated flexible duct 3 in"
   - id: exhaust_wall_cap_3
     name: "Exhaust wall cap, 3 in"
     category: ventilation
     summary: "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits."
+    use: "Fits on the outside wall at the end of a 3 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in."
     search: "exhaust wall cap 3 in damper"
   - id: insulated_flex_duct_4
     name: "Insulated flexible duct, 4 in"
     category: ventilation
     measure: length
     summary: "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag."
+    use: "Runs from the bathroom fan to its outside wall cap; the insulation stops moist air from condensing in the duct in a cold attic."
     search: "insulated flexible duct 4 in"
   - id: exhaust_wall_cap_4
     name: "Exhaust wall cap, 4 in"
     category: ventilation
     summary: "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits."
+    use: "Fits on the outside wall at the end of a 4 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in."
     search: "exhaust wall cap 4 in damper"
   - id: insulated_flex_duct_6
     name: "Insulated flexible duct, 6 in"
     category: ventilation
     measure: length
     summary: "Through an unheated attic the duct must be insulated to RSI 0.74 (R-4.2) at least; keep it short and stretched, and support it so it cannot sag."
+    use: "Runs from a large fan or range hood to its outside wall cap; the insulation stops moist air from condensing in the duct in cold space."
     search: "insulated flexible duct 6 in"
   - id: exhaust_wall_cap_6
     name: "Exhaust wall cap, 6 in"
     category: ventilation
     summary: "The outlet needs a backdraft damper and must sit at least 100 mm above the ground and 1.8 m from air intakes and vented soffits."
+    use: "Fits on the outside wall at the end of a 6 in exhaust duct; it lets the air out and its flap keeps wind, rain and pests from coming in."
     search: "exhaust wall cap 6 in damper"
   - id: foil_duct_tape
     name: "Foil duct tape"
     category: ventilation
     summary: "Duct joints must be sealed with mastic, metal foil duct tape or the manufacturer's sealant; cloth duct tape does not qualify."
+    use: "Wraps around duct joints and seams so the air goes where it should instead of leaking into the attic or walls."
     search: "foil duct tape"
   - id: duct_clamp
     name: "Duct clamp"
     category: ventilation
     summary: "One at each end holds the flexible duct tight on the fan collar and on the wall cap."
+    use: "Tightens around the end of a flexible duct to hold it on the fan collar or the wall cap so it cannot slip off."
     search: "duct clamp"
   - id: exterior_light
     name: "Exterior entrance light"
     category: lighting
     summary: "Every entrance needs an outdoor light controlled by a wall switch inside; choose a fixture rated for wet locations."
+    use: "Mounts on the outside wall beside the entry door and lights the steps and the door at night."
     search: "exterior wall light"
   - id: baseboard
     name: "Baseboard"
     category: trim
     measure: length
     summary: "Buy a little more than the measured length to allow for the corner cuts."
+    use: "The trim along the bottom of the walls; it covers the gap at the floor and protects the wall from bumps."
     search: "baseboard moulding"
   - id: backsplash_tile
     name: "Backsplash tile"
     category: tile
     summary: "Buy about a tenth more than the wall's area for cuts, and every box from the same lot so the colour matches."
+    use: "Covers the wall between the kitchen counter and the wall cabinets, so splashes wipe off easily."
     search: "backsplash tile"
   - id: tile_adhesive
     name: "Tile adhesive (thin-set mortar)"
     category: tile
     summary: "Use one the tile's maker names for its size and material; large or heavy tiles need a stronger mortar."
+    use: "Spread with a notched trowel on the floor or wall; the tiles are pressed into it and it holds them in place."
     search: "thinset mortar tile"
   - id: tile_grout
     name: "Tile grout"
     category: tile
     summary: "Check on the bag which joint widths it is made for before you choose the spacers."
+    use: "Pressed into the joints between tiles once the adhesive has set; it fills them and locks the tiles together."
     search: "tile grout"
   - id: tile_spacer
     name: "Tile spacers"
     category: tile
     summary: "Pick them for the joint width the tile's maker recommends."
+    use: "Small plastic crosses set between tiles as you lay them, so every joint is the same width."
     search: "tile spacers"
   - id: quarter_round
     name: "Quarter round moulding"
     category: trim
     measure: length
     summary: "It covers the gap a floating floor leaves along the walls; nail it to the baseboard, not to the floor."
+    use: "A small rounded strip nailed along the bottom of the baseboard to hide the gap left at the edge of the floor."
     search: "quarter round moulding"
   - id: floor_transition
     name: "Floor transition strip"
     category: trim
     summary: "Pick the profile by the two floors it joins: flush, reducer or end cap."
+    use: "Sits in a doorway where two floors meet; it covers the joint and smooths any height difference."
     search: "floor transition strip"
   - id: floor_underlayment
     name: "Floor underlayment"
     category: membrane
     summary: "Check that the floor's maker accepts it; some floors come with an underlayment already attached."
+    use: "A thin layer laid on the subfloor under a floating floor; it smooths small bumps and softens footstep noise."
     search: "flooring underlayment"
   - id: self_levelling_compound
     name: "Self-levelling compound"
     category: concrete
     summary: "Prime the subfloor as the bag says, and mix only what you can pour before it starts to set."
+    use: "Poured on an uneven subfloor or slab; it spreads out flat before you lay tile or a floating floor."
     search: "self leveling compound"
   - id: pex_pipe_3_4
     name: "PEX pipe, 3/4 in"
     category: plumbing
     measure: length
     summary: "Red for hot and blue for cold water make the runs easy to trace; support it every 0.8 m when it runs horizontally."
+    use: "The main water line inside the walls and floors, from the meter or the water heater to the branches; it carries hot or cold water."
     search: "PEX pipe 3/4"
     slot: pex-pipe
   - id: pex_pipe_1_2
@@ -292,48 +344,57 @@ items:
     category: plumbing
     measure: length
     summary: "Buy the same PEX type (A, B or C) as the fittings and tools you will use."
+    use: "The branch lines inside the walls that bring hot and cold water from the main line to each sink, shower or toilet."
     search: "PEX pipe 1/2"
     slot: pex-pipe
   - id: pex_elbow_3_4
     name: "PEX elbow, 3/4 in"
     category: plumbing
     summary: "Match the fitting system (crimp, clamp or expansion) to your tool."
+    use: "Joins two pieces of 3/4 in PEX where the water line turns a corner."
     search: "PEX elbow 3/4"
   - id: pex_elbow_1_2
     name: "PEX elbow, 1/2 in"
     category: plumbing
     summary: "Match the fitting system (crimp, clamp or expansion) to your tool."
+    use: "Joins two pieces of 1/2 in PEX where a branch line turns a corner."
     search: "PEX elbow 1/2"
   - id: pex_tee
     name: "PEX tee"
     category: plumbing
     summary: "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee."
+    use: "Splits one water line into two, where a branch leaves the main line toward a fixture."
     search: "PEX tee 3/4 x 1/2"
   - id: pex_crimp_ring
     name: "PEX crimp ring"
     category: plumbing
     summary: "One ring per pipe end in each fitting; buy rings in both sizes, 1/2 in and 3/4 in."
+    use: "A copper ring squeezed with a crimp tool over the pipe and fitting, so the joint holds water under pressure."
     search: "PEX crimp ring"
   - id: pex_expansion_ring
     name: "ProPEX expansion ring"
     category: plumbing
     summary: "PEX-a pipe such as Uponor AquaPEX is joined by expanding the pipe end with a ring over it; one ring per pipe end, in the pipe's size."
+    use: "Slides over the end of PEX-a pipe before it is expanded onto the fitting; as it shrinks back it seals the joint."
     search: "Uponor ProPEX ring"
   - id: pex_pipe_clip
     name: "PEX pipe clip"
     category: plumbing
     summary: "Clips must hold the pipe without pinching or cutting it."
+    use: "Screws to studs and joists to hold the PEX pipe in place so it does not sag, rub or bang."
     search: "PEX pipe clip"
   - id: pex_stub_elbow
     name: "PEX drop-ear elbow"
     category: plumbing
     summary: "Screwed to blocking, it holds the stub-out firmly where the shut-off valve will go."
+    use: "Screws to a block in the wall behind a sink or toilet, where the pipe comes out of the wall to its shut-off valve."
     search: "PEX drop ear elbow"
   - id: abs_pipe_3
     name: "ABS pipe, 3 in"
     category: plumbing
     measure: length
     summary: "A water closet drains through 3 in pipe at least; support horizontal runs every 1.2 m."
+    use: "The main drain pipe under the floor; the toilet and the other drains empty into it on their way to the sewer."
     search: "ABS pipe 3"
     slot: abs-pipe
   - id: abs_pipe_2
@@ -341,6 +402,7 @@ items:
     category: plumbing
     measure: length
     summary: "A shower discharging 9.5 to 20 L/min needs at least a 2 in outlet pipe."
+    use: "Drain pipe for a shower, tub or kitchen sink, from the trap to the main drain."
     search: "ABS pipe 2"
     slot: abs-pipe
   - id: abs_pipe_1_1_2
@@ -348,83 +410,99 @@ items:
     category: plumbing
     measure: length
     summary: "For the lavatory drain and the vent; the code allows 1-1/4 in at least for a lavatory."
+    use: "Small drain pipe from a bathroom basin, and the vent pipe that lets air into the drains so traps keep their water."
     search: "ABS pipe 1 1/2"
     slot: abs-pipe
   - id: abs_elbow_3
     name: "ABS elbow, 3 in"
     category: plumbing
     summary: "Use long-sweep bends where the flow changes from vertical to horizontal."
+    use: "Turns the 3 in drain pipe, for example where the toilet drain goes from down to sideways."
     search: "ABS elbow 3"
   - id: abs_elbow_2
     name: "ABS elbow, 2 in"
     category: plumbing
     summary: "Use long-sweep bends where the flow changes from vertical to horizontal."
+    use: "Turns the 2 in drain pipe where it changes direction under a shower, tub or sink."
     search: "ABS elbow 2"
   - id: abs_elbow_1_1_2
     name: "ABS elbow, 1-1/2 in"
     category: plumbing
     summary: "Use long-sweep bends where the flow changes from vertical to horizontal."
+    use: "Turns the 1-1/2 in drain or vent pipe where it changes direction."
     search: "ABS elbow 1 1/2"
   - id: abs_sanitary_tee
     name: "ABS sanitary tee"
     category: plumbing
     summary: "Match the run and branch sizes, and point the sweep in the direction of flow."
+    use: "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly."
     search: "ABS sanitary tee"
   - id: abs_pipe_hanger
     name: "ABS pipe hanger"
     category: plumbing
     summary: "Hangers must not compress, cut or abrade the pipe; add one at each change of direction."
+    use: "Hangs drain pipe from the floor joists so it keeps its slope and does not sag."
     search: "ABS pipe hanger"
   - id: shutoff_valve
     name: "Shut-off valve"
     category: plumbing
     summary: "Quarter-turn valves let you close each fixture without shutting off the house."
+    use: "Sits where the water pipe comes out of the wall under a sink or behind a toilet; close it to work on that fixture."
     search: "quarter turn shut off valve"
   - id: faucet_supply_line
     name: "Braided supply line"
     category: plumbing
     summary: "Measure from the valve to the fixture inlet and check both thread sizes."
+    use: "The flexible hose from the shut-off valve to the faucet or toilet tank."
     search: "braided faucet supply line"
   - id: p_trap
     name: "P-trap, 1-1/4 in"
     category: plumbing
     summary: "Every fixture needs a trap; a lavatory takes a 1-1/4 in trap."
+    use: "The U-shaped pipe under a sink; the water left in its bend keeps sewer gas out of the room."
     search: "P-trap 1 1/4"
   - id: closet_flange
     name: "Toilet flange, 3 in"
     category: plumbing
     summary: "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall."
+    use: "Fixed to the floor over the toilet drain pipe; the toilet bolts to it and sits on it."
     search: "ABS closet flange 3"
   - id: toilet_wax_ring
     name: "Toilet seal with closet bolts"
     category: plumbing
     summary: "Use a thicker or wax-free seal if the flange sits below the finished floor."
+    use: "Sits between the toilet and the flange and seals the joint so nothing leaks onto the floor; the bolts hold the toilet down."
     search: "toilet wax ring with bolts"
   - id: abs_cement
     name: "ABS cement"
     category: plumbing
     summary: "Use cement made for ABS; never join ABS and PVC with it unless the can says so."
+    use: "Brushed on the pipe end and inside the fitting; it welds black ABS drain pipe and fittings together for good."
     search: "ABS cement"
   - id: roof_vent_flashing
     name: "Roof vent flashing"
     category: plumbing
     summary: "Match the boot to the vent pipe size and the roof slope."
+    use: "Slips over the plumbing vent pipe where it comes through the roof and sits under the shingles to keep rain out."
     search: "plumbing vent flashing"
   - id: riser_clamp
     name: "Riser clamp"
     category: plumbing
     summary: "A vertical stack rests on a clamp at its base, and again at least every 7.5 m."
+    use: "Clamps around a vertical drain pipe and rests on the floor framing, so the pipe's weight does not hang on its joints."
     search: "riser clamp 3 inch"
   - id: electrical_box
     name: "Electrical box"
     category: electrical
     summary: "Size the box for the number of wires and devices it holds; use a box rated for the fixture's weight under a ceiling light."
+    use: "Fixed to a stud or joist; the wires end inside it, and a receptacle, switch or light fixture mounts on it."
     search: "electrical box"
   - id: nmd90_cable
     name: "NMD90 cable 14/2"
     category: electrical
     measure: length
     summary: "14/2 copper NMD90 suits 15 A lighting and receptacle circuits; heavier loads need 12/2 on a 20 A breaker."
+    use: "Runs inside walls and ceilings from the panel to lights and receptacles on 15 A circuits."
     search: "NMD90 14/2"
     slot: nmd90-cable
   - id: nmd90_cable_14_3
@@ -432,1097 +510,1307 @@ items:
     category: electrical
     measure: length
     summary: "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit."
+    use: "Runs between three-way switches, or between smoke alarms so they all sound together."
     search: "NMD90 14/3"
   - id: nmd90_cable_12_2
     name: "NMD90 cable 12/2"
     category: electrical
     measure: length
     summary: "For 20 A circuits such as kitchen counter receptacles and the laundry; it takes a 20 A breaker."
+    use: "Runs from the panel to kitchen counter receptacles, the laundry and other 20 A circuits."
     search: "NMD90 12/2"
   - id: nmd90_cable_10_2
     name: "NMD90 cable 10/2"
     category: electrical
     measure: length
     summary: "For 30 A loads such as a water heater, on a two-pole 30 A breaker; check the appliance's nameplate."
+    use: "Runs from the panel to a single big appliance, such as the water heater."
     search: "NMD90 10/2"
   - id: rigid_foam_board
     name: "Rigid foam insulation board"
     category: insulation
     summary: "Check the R-value printed on the board; indoors, most foam boards must be covered, usually with drywall."
+    use: "Glued or fastened to foundation walls, under slabs or over sheathing to keep heat in."
     search: "rigid foam insulation board"
   - id: mineral_wool_batt
     name: "Mineral wool batt"
     category: insulation
     summary: "Match the batt width to the stud spacing and its thickness to the stud depth, so it fills the cavity without being squeezed."
+    use: "Fits snugly between studs or joists to keep heat in and quiet noise; it also slows fire."
     search: "mineral wool batt insulation"
   - id: spray_foam_kit
     name: "Spray foam kit for rim joists"
     category: insulation
     summary: "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for."
+    use: "Sprayed onto the rim joists around the top of the basement walls, where it seals air leaks and insulates."
     search: "spray foam insulation kit"
   - id: framing_stud
     name: "Framing stud (2x4)"
     category: framing
     summary: "Sight down each stud and keep the straight ones for walls that get drywall."
+    use: "The upright pieces of wood in a wall, nailed between the top and bottom plates; drywall and sheathing fasten to them."
     search: "2x4 stud"
   - id: sill_gasket
     name: "Foam sill gasket"
     category: membrane
     measure: length
     summary: "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint."
+    use: "A foam strip laid on the concrete before the wood sill plate goes down on it."
     search: "sill gasket"
   - id: poly_vapour_barrier
     name: "Polyethylene vapour barrier"
     category: membrane
     summary: "Check whether your insulation needs one: some foam boards already stop vapour, and two barriers can trap moisture between them."
+    use: "Stapled over the studs on the warm side of the insulation, before the drywall; it keeps indoor moisture out of the wall."
     search: "6 mil poly vapour barrier"
   - id: acoustic_sealant
     name: "Acoustic sealant"
     category: membrane
     summary: "Seals the laps of the vapour barrier and the gaps around boxes and pipes; it stays soft, so the joints don't open later."
+    use: "Squeezed into the laps of the vapour barrier and around boxes and pipes to seal them airtight."
     search: "acoustic sealant"
   - id: dimpled_membrane
     name: "Dimpled membrane"
     category: membrane
     summary: "Lets the concrete slab dry under a finished basement floor; lay it dimples down and float the subfloor on top."
+    use: "Laid over the basement slab or against the foundation wall; its dimples leave a gap so moisture can dry and drain."
     search: "dimpled membrane basement floor"
   - id: sump_pump
     name: "Sump pump"
     category: drainage
     summary: "Size it for the height it has to lift the water; a battery backup keeps it running in a power cut."
+    use: "Sits in the sump pit in the basement floor and pumps out the water that the weeping tile collects."
     search: "sump pump"
   - id: backwater_valve
     name: "Backwater valve"
     category: drainage
     summary: "Stops sewer water from backing up into the basement; it goes in the building drain, so check your city's rules before installing it."
+    use: "Fitted in the main drain under the basement floor; it closes if sewer water tries to flow back into the house."
     search: "backwater valve"
   - id: dehumidifier
     name: "Dehumidifier"
     category: ventilation
     summary: "Size it for the basement's area and how damp it is, and drain it to a floor drain if one is close."
+    use: "Stands in the basement and pulls moisture out of the air, which keeps musty smells and mould away."
     search: "dehumidifier"
   - id: loose_fill_insulation
     name: "Loose-fill attic insulation"
     category: insulation
     summary: "Seal the air leaks from the rooms below before blowing it in; the bag says how many bags reach a given R-value."
+    use: "Blown over the attic floor between and over the joists to keep heat in the rooms below."
     search: "blown in attic insulation"
   - id: rafter_vent
     name: "Rafter vent baffle"
     category: insulation
     summary: "Keeps the insulation off the soffit vents, so air can flow from the eaves to the roof vents."
+    use: "Stapled between the rafters at the eaves, above the attic insulation, to keep an air path open from the soffit."
     search: "rafter vent baffle"
   - id: attic_hatch_weatherstrip
     name: "Attic hatch weatherstripping"
     category: membrane
     summary: "An unsealed hatch lets a lot of warm air into the attic; weatherstrip its edge and insulate its top too."
+    use: "Sticks around the edge of the attic hatch so it closes tight and warm air stays in the house."
     search: "attic hatch weatherstrip"
   - id: roof_vent
     name: "Roof vent"
     category: ventilation
     summary: "Vents near the ridge need intake at the soffits; without it, they don't move air through the attic."
+    use: "Sits on the roof near the ridge and lets warm, damp air out of the attic, so the roof deck stays dry and ice dams are less likely."
     search: "roof vent"
   - id: asphalt_shingle
     name: "Asphalt shingles"
     category: roofing
     summary: "Each bundle covers the area printed on its wrapper; nail where and as often as the wrapper shows, or the warranty may not hold."
+    use: "Nailed in overlapping rows over the underlayment; they are the top layer of the roof that sheds rain and snow."
     search: "asphalt shingles"
   - id: roofing_underlayment
     name: "Synthetic roofing underlayment"
     category: roofing
     summary: "Covers the roof deck under the shingles; overlap the rows as the lines printed on the roll show."
+    use: "Rolled over the roof sheathing before the shingles; it is a second barrier if water gets under them."
     search: "synthetic roofing underlayment"
   - id: ice_water_membrane
     name: "Ice and water membrane"
     category: roofing
     summary: "Self-adhering membrane for the eaves, valleys and around chimneys, where ice dams push water back under the shingles."
+    use: "Stuck to the roof deck along the eaves, in valleys and around chimneys and skylights, under the shingles."
     search: "ice and water shield"
   - id: drip_edge
     name: "Drip edge"
     category: roofing
     measure: length
     summary: "At the eaves it goes under the underlayment; along the gable ends it goes over it."
+    use: "A metal strip along the roof edges that leads water off the roof into the gutter instead of behind the fascia."
     search: "drip edge"
   - id: step_flashing
     name: "Step flashing"
     category: roofing
     summary: "One piece goes into each course of shingles where the roof meets a wall, lapped so water runs onto the shingle below."
+    use: "Small bent metal pieces woven into the shingles where a roof meets a wall or chimney, to keep water out of the joint."
     search: "step flashing"
   - id: roofing_nail
     name: "Roofing nails"
     category: roofing
     summary: "Galvanized and long enough to go through the roof deck; the shingle wrapper says how many each shingle needs."
+    use: "Short wide-headed nails that hold the shingles and underlayment to the roof deck."
     search: "roofing nails"
   - id: housewrap
     name: "Housewrap"
     category: membrane
     summary: "Lap it like shingles, upper over lower, so water runs off; it stops air and water but lets vapour out."
+    use: "Wrapped over the outside sheathing before the siding; it stops wind and rain but lets the wall dry."
     search: "house wrap"
   - id: housewrap_tape
     name: "Housewrap tape"
     category: membrane
     measure: length
     summary: "Use the tape the housewrap's maker sells for its seams; ordinary tape lets go."
+    use: "Seals the seams and cuts in the housewrap so it stays one continuous layer."
     search: "house wrap tape"
   - id: exterior_insulation_board
     name: "Exterior insulation board"
     category: insulation
     summary: "Goes over the sheathing, outside the studs, so the framing stays warm; it needs fasteners long enough to reach the studs through the furring."
+    use: "Fastened over the wall sheathing outside, under the siding, to wrap the house in insulation."
     search: "exterior insulation board"
   - id: furring_strip
     name: "Furring strip"
     category: framing
     measure: length
     summary: "Leaves an air gap behind the cladding, so water that gets behind it can drain and the wall can dry."
+    use: "Thin wood strips nailed over the housewrap; the siding fastens to them, leaving an air gap behind it."
     search: "furring strip"
   - id: vinyl_siding
     name: "Vinyl siding"
     category: cladding
     summary: "Nail it loosely in the middle of the slots, so it can move as the temperature changes."
+    use: "Panels hung in rows on the outside walls; they are the outer skin that sheds rain."
     search: "vinyl siding"
   - id: fibre_cement_siding
     name: "Fibre cement siding"
     category: cladding
     summary: "Cutting it makes silica dust: cut outdoors with a blade made for it and wear a dust mask."
+    use: "Heavy boards nailed in rows on the outside walls; a durable outer skin that does not burn or rot."
     search: "fiber cement siding"
   - id: head_flashing
     name: "Window head flashing"
     category: cladding
     summary: "Sheds water over windows and doors; tuck its top under the housewrap above it."
+    use: "A bent metal strip over the top of a window or door outside; it sends water out over the frame."
     search: "window head flashing"
   - id: window_flashing_tape
     name: "Self-adhered window flashing tape"
     category: membrane
     measure: length
     summary: "Lap it like shingles around the rough opening, sill first, so water runs out and never behind it."
+    use: "Stuck around the rough opening before the window goes in, so water that gets past the window runs back out."
     search: "window flashing tape"
   - id: low_expansion_foam
     name: "Low-expansion window and door foam"
     category: insulation
     summary: "Only the low-expansion kind; ordinary foam can bow the frame and jam the sash."
+    use: "Sprayed into the gap between a window or door frame and the wall framing to seal and insulate it."
     search: "window and door foam"
   - id: shims
     name: "Shims"
     category: framing
     summary: "Composite shims don't rot or swell; set them at the frame's fixing points."
+    use: "Thin wedges slipped between a door or window frame and the framing to set it plumb and level."
     search: "shims"
   - id: exterior_sealant
     name: "Exterior sealant"
     category: cladding
     summary: "Pick one made for outdoor use and for both materials it joins."
+    use: "Seals the joints outside around windows, doors, trims and where siding meets other materials."
     search: "exterior sealant"
   - id: pressure_treated_lumber
     name: "Pressure-treated lumber"
     category: framing
     measure: length
     summary: "Use nails, screws and hangers rated for treated wood; ordinary steel corrodes in it."
+    use: "Wood treated against rot, used for decks, posts, sill plates on concrete and anything near the ground."
     search: "pressure treated lumber"
   - id: deck_board
     name: "Deck board"
     category: decking
     measure: length
     summary: "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use."
+    use: "Laid across the deck joists and screwed down; it is the surface you walk on."
     search: "deck board"
   - id: deck_screw
     name: "Deck screws"
     category: hardware
     summary: "Coated or stainless, rated for the treated wood or the composite boards you use."
+    use: "Holds the deck boards down to the joists, and the deck framing together."
     search: "deck screws"
   - id: joist_hanger
     name: "Joist hanger"
     category: hardware
     summary: "Fill every hole with the nails the hanger's maker specifies; deck screws are not a substitute."
+    use: "A metal bracket nailed to a beam or ledger that holds the end of a joist."
     search: "joist hanger"
   - id: guard_railing
     name: "Guard and railing kit"
     category: decking
     measure: length
     summary: "Guards around decks and stairs must meet the building code's height and opening rules; check the kit against them before buying."
+    use: "Mounted around the edges of a deck and along its stairs so nobody falls off."
     search: "deck railing kit"
   - id: concrete_form_tube
     name: "Concrete form tube"
     category: concrete
     summary: "Shapes the pier above its footing; the footing must sit below the frost line, so ask your city how deep that is."
+    use: "A cardboard tube set in a hole and filled with concrete to make a round pier for a deck post."
     search: "concrete form tube"
   - id: concrete_mix
     name: "Concrete mix"
     category: concrete
     summary: "Each bag says how much volume it fills; mix only what you can place before it starts to set."
+    use: "Mixed with water and poured into forms, holes or slabs, where it hardens into concrete."
     search: "concrete mix"
   - id: concrete_repair_mortar
     name: "Concrete repair mortar"
     category: concrete
     summary: "For patching chipped steps and slabs: remove the loose concrete and prepare the surface as the bag says."
+    use: "Troweled into chipped steps, spalled slabs and broken edges to rebuild the concrete."
     search: "concrete repair mortar"
   - id: drywall_regular
     name: "Gypsum board, 1/2 in"
     category: drywall
     summary: "Regular board for dry rooms; walls the code asks to be fire-rated take Type X board instead."
+    use: "Screwed to the studs and joists of walls and ceilings in dry rooms; it makes the smooth surface you paint."
     search: "1/2 in drywall sheet"
   - id: drywall_moisture
     name: "Moisture-resistant gypsum board"
     category: drywall
     summary: "For bathrooms and laundry rooms outside the shower; it is not a tile backer inside the shower."
+    use: "Screwed to the walls and ceilings of bathrooms and laundry rooms, away from direct water, where the air gets damp."
     search: "moisture resistant drywall"
   - id: drywall_type_x
     name: "Fire-rated gypsum board, Type X 5/8 in"
     category: drywall
     summary: "For walls and ceilings that must resist fire, such as between an attached garage and the house."
+    use: "Screwed to the walls and ceiling between an attached garage and the house, and other places that must hold back fire."
     search: "type x drywall 5/8"
   - id: cement_board
     name: "Cement backer board"
     category: drywall
     summary: "The tile backer for showers and floors; it still needs a waterproofing membrane where water reaches it."
+    use: "Screwed to the shower walls or the subfloor as the base that tile sticks to."
     search: "cement backer board"
   - id: drywall_screw
     name: "Drywall screws"
     category: drywall
     summary: "Coarse thread for wood studs, fine thread for steel studs."
+    use: "Drive drywall sheets onto studs and joists, sunk just below the paper so they can be covered."
     search: "drywall screws"
   - id: joint_compound
     name: "Joint compound"
     category: drywall
     summary: "Setting-type powder for the first coat and patches, premixed lightweight for the finish coats."
+    use: "Spread over drywall seams, tape and screw heads in thin coats and sanded smooth, so the wall looks like one surface."
     search: "drywall joint compound"
   - id: drywall_tape
     name: "Drywall joint tape"
     category: drywall
     summary: "Paper tape is strongest in inside corners; fibreglass mesh needs setting-type compound."
+    use: "Bedded in joint compound over the seams between drywall sheets so they do not crack."
     search: "drywall tape"
   - id: corner_bead
     name: "Drywall corner bead"
     category: drywall
     summary: "Protects outside corners; paper-faced bead cracks less than bare metal."
+    use: "Fastened over the outside corners of drywall and covered with compound, so the corners stay straight and resist bumps."
     search: "drywall corner bead"
   - id: resilient_channel
     name: "Resilient channel"
     category: drywall
     summary: "Hangs the ceiling board off the joists to cut sound between floors; no screw may reach the joist through it."
+    use: "Thin metal strips screwed across the ceiling joists; the drywall hangs from them so less sound passes to the floor above."
     search: "resilient channel"
   - id: drywall_primer
     name: "Drywall primer"
     category: paint
     summary: "Seals new board and compound so the paint dries to one even sheen."
+    use: "The first coat rolled on new drywall and compound before the paint."
     search: "drywall primer"
   - id: interior_paint
     name: "Interior wall paint"
     category: paint
     summary: "Eggshell or satin wipes clean in halls and kitchens; flat hides flaws best on ceilings."
+    use: "Rolled and brushed onto walls and ceilings inside the house to give them colour and a cleanable surface."
     search: "interior wall paint"
   - id: trim_paint
     name: "Trim and door paint"
     category: paint
     summary: "Semi-gloss stands up to knocks and washing on doors, casings and baseboards."
+    use: "Brushed onto doors, casings, baseboards and other trim."
     search: "semi gloss trim paint"
   - id: stain_blocking_primer
     name: "Stain-blocking primer"
     category: paint
     summary: "Covers water stains, smoke and knots that bleed through ordinary paint; fix the leak first."
+    use: "Painted over water stains, smoke marks and wood knots before the finish paint, so they do not show through."
     search: "stain blocking primer"
   - id: exterior_paint
     name: "Exterior paint"
     category: paint
     summary: "Paint only within the temperature range on the can, and never on damp wood."
+    use: "Painted on wood siding, trim, doors and other outside surfaces to protect them from sun and rain."
     search: "exterior house paint"
   - id: deck_stain
     name: "Deck and fence stain"
     category: paint
     summary: "New pressure-treated wood must dry before staining; the can says how to check."
+    use: "Brushed or rolled onto deck boards, railings and fences to protect the wood from water and sun."
     search: "deck stain"
   - id: painters_tape
     name: "Painter's tape"
     category: paint
     summary: "Pull it off while the last coat is still slightly soft for a clean line."
+    use: "Stuck along trim, ceilings and windows before painting so the paint stops in a clean line."
     search: "painters tape"
   - id: spackle
     name: "Spackling compound"
     category: paint
     summary: "For nail holes and small dents; larger holes need a drywall patch."
+    use: "Pressed into nail holes and small dents in walls with a putty knife before painting."
     search: "spackling compound"
   - id: wood_filler
     name: "Wood filler"
     category: paint
     summary: "Check whether it takes stain or only paint, and whether it is for outdoor use."
+    use: "Fills nail holes, cracks and gouges in wood trim, doors or decks before sanding and finishing."
     search: "wood filler"
   - id: silicone_sealant
     name: "Kitchen and bath silicone"
     category: sealant
     summary: "Mould-resistant and waterproof, but paint will not stick to it."
+    use: "Seals the joints around tubs, showers, sinks and counters so water cannot get behind them."
     search: "kitchen bath silicone sealant"
   - id: acrylic_caulk
     name: "Paintable acrylic caulk"
     category: sealant
     summary: "For gaps along trim and casings indoors that will be painted."
+    use: "Fills the small gaps where trim meets walls and where casings meet doors, before you paint."
     search: "paintable acrylic caulk"
   - id: construction_adhesive
     name: "Construction adhesive"
     category: sealant
     summary: "Check it is safe on foam board before gluing insulation: solvent-based glue can melt polystyrene."
+    use: "Squeezed from a caulking gun onto joists, studs or concrete to glue subfloor, panels or foam board in place."
     search: "construction adhesive"
   - id: fire_stop_sealant
     name: "Fire-stop sealant"
     category: sealant
     summary: "Seals holes where pipes and cables pass through a fire-rated wall or floor."
+    use: "Packed around pipes and cables where they pass through fire-rated walls or floors, so fire and smoke cannot follow them."
     search: "fire stop sealant"
   - id: weatherstripping
     name: "Door and window weatherstripping"
     category: sealant
     summary: "Match the profile to the groove in the frame, or take a piece of the old one to the store."
+    use: "Fits in the groove or along the edge of door and window frames so they close tight against drafts."
     search: "door weatherstripping"
   - id: door_sweep
     name: "Door sweep"
     category: sealant
     summary: "Closes the gap under an entry door; measure the door's width and thickness."
+    use: "Screws to the bottom of the entry door and closes the gap at the threshold."
     search: "door sweep"
   - id: backer_rod
     name: "Foam backer rod"
     category: sealant
     summary: "Goes into deep or wide joints first so the sealant stays thin and flexible."
+    use: "A soft foam rope pushed into a joint before the sealant, so the sealant has the right depth."
     search: "foam backer rod"
   - id: hardwood_flooring
     name: "Solid hardwood flooring"
     category: flooring
     measure: length
     summary: "Above-grade floors only; let it sit in the room to acclimate before installing."
+    use: "Nailed to the subfloor in rooms above ground; the finished floor you walk on."
     search: "solid hardwood flooring"
   - id: engineered_wood_flooring
     name: "Engineered wood flooring"
     category: flooring
     measure: length
     summary: "More stable than solid wood; some can float over a basement slab on a moisture barrier."
+    use: "Laid over the subfloor, nailed, glued or floating, as the finished wood floor."
     search: "engineered hardwood flooring"
   - id: laminate_flooring
     name: "Laminate flooring"
     category: flooring
     measure: length
     summary: "Floats on its underlay; most types swell if water stands on the seams."
+    use: "Planks clicked together and floated over an underlay on the subfloor; the finished floor."
     search: "laminate flooring"
   - id: vinyl_plank_flooring
     name: "Luxury vinyl plank"
     category: flooring
     measure: length
     summary: "A waterproof core suits basements and bathrooms; a rigid core still needs a flat subfloor."
+    use: "Planks clicked together over the subfloor or slab, as a finished floor that stands up to water."
     search: "luxury vinyl plank flooring"
   - id: carpet
     name: "Carpet and underpad"
     category: flooring
     summary: "In a basement choose a synthetic carpet and keep the slab dry first."
+    use: "Stretched over its pad across the floor of bedrooms and family rooms for a soft, warm surface."
     search: "carpet and underpad"
   - id: porcelain_floor_tile
     name: "Porcelain floor tile"
     category: flooring
     summary: "Check it is rated for floors; large tiles need a flatter floor and more adhesive coverage."
+    use: "Set in adhesive on a floor in kitchens, bathrooms and entries; a hard finished floor that resists water."
     search: "porcelain floor tile"
   - id: ceramic_wall_tile
     name: "Ceramic wall tile"
     category: tile
     summary: "Wall tile is softer than floor tile: never use it on a floor."
+    use: "Set in adhesive on bathroom walls, shower walls or backsplashes."
     search: "ceramic wall tile"
   - id: subfloor_plywood
     name: "Tongue-and-groove subfloor panel"
     category: flooring
     summary: "Its thickness depends on the joist spacing; glue and screw it to stop squeaks."
+    use: "Glued and screwed across the floor joists; it is the solid deck the finished floor goes on."
     search: "tongue and groove plywood subfloor"
   - id: basement_subfloor_panel
     name: "Basement subfloor panels"
     category: flooring
     summary: "Raised panels leave an air gap over the slab; fix any water entry before covering the slab."
+    use: "Laid over the basement slab; the panels leave an air gap so the floor above stays warm and dry."
     search: "basement subfloor panels"
   - id: stair_nosing
     name: "Stair nosing"
     category: flooring
     summary: "Order the nosing made for the exact flooring and its thickness."
+    use: "Fits on the front edge of each step where the flooring meets it, finishing the edge you step over."
     search: "stair nosing"
   - id: flooring_fastener
     name: "Flooring cleats and staples"
     category: flooring
     summary: "Use the size the flooring maker names for your thickness."
+    use: "Driven through the tongue of each hardwood board into the subfloor to hold it down out of sight."
     search: "flooring cleats staples"
   - id: lumber_2x6
     name: "Lumber 2x6"
     category: framing
     measure: length
     summary: "Exterior walls in new Quebec houses are usually 2x6 to hold more insulation."
+    use: "Used for outside wall studs and plates, which leaves room for thicker insulation."
     search: "2x6 lumber"
   - id: floor_joist_lumber
     name: "Joist lumber 2x8 to 2x12"
     category: framing
     measure: length
     summary: "Size and spacing come from the span tables in the code or the deck plans."
+    use: "Set on edge across the foundation or beams; joists carry the floor or deck above."
     search: "2x10 lumber"
   - id: lvl_beam
     name: "Laminated veneer lumber (LVL) beam"
     category: framing
     measure: length
     summary: "Size it from the maker's tables or an engineer, never by eye, when a wall comes out."
+    use: "A strong engineered beam set over an opening, such as where a wall was removed, to carry the load above."
     search: "LVL beam"
   - id: adjustable_steel_post
     name: "Adjustable steel post (teleposte)"
     category: framing
     summary: "Holds up the main beam in the basement on its own footing; screw it snug, not to lift the floor, and fasten it at both ends."
+    use: "Stands on a footing in the basement under the main beam and holds it up."
     search: "adjustable steel post"
   - id: i_joist
     name: "Engineered I-joist"
     category: framing
     measure: length
     summary: "Never cut or notch the flanges; holes go only where the maker's chart allows."
+    use: "An engineered joist shaped like an I, set across the walls or beams to carry a floor over a long span."
     search: "engineered I-joist"
   - id: osb_sheathing
     name: "OSB sheathing panel"
     category: framing
     summary: "Leave the gap printed on the panel between sheets; the stamped face says which side goes out."
+    use: "Nailed over the studs, rafters or joists to stiffen the frame and give a base for siding, roofing or flooring."
     search: "OSB sheathing panel"
   - id: plywood_sheathing
     name: "Plywood sheathing"
     category: framing
     summary: "Pick the grade for the job: sheathing for walls and roofs, sanded faces only where it shows."
+    use: "Nailed over the frame of walls and roofs, or used where a panel must hold up to water better than OSB."
     search: "plywood sheathing"
   - id: steel_stud
     name: "Steel stud and track"
     category: framing
     measure: length
     summary: "Good for basement partitions that must not rot; it takes fine-thread screws."
+    use: "Metal studs and track that frame inside walls, often in basements, in place of wood."
     search: "steel stud"
   - id: framing_nail
     name: "Framing nails"
     category: hardware
     summary: "Galvanized nails for treated or outdoor wood; plain nails rust there."
+    use: "Driven by hand or nail gun to join studs, plates, joists and rafters into the frame of the house."
     search: "framing nails"
   - id: structural_screw
     name: "Structural screws"
     category: hardware
     summary: "Use them only where the maker's table gives a value; they do not replace every nail or bolt."
+    use: "Long screws that join heavy framing, such as a ledger to the house or plies of a beam, where the maker's table allows them."
     search: "structural wood screw"
   - id: framing_connector
     name: "Framing connector"
     category: hardware
     summary: "On treated wood take the maker's corrosion-rated version and its own nails."
+    use: "Metal plates and ties that hold framing joints together, such as a rafter to its wall or a post to its beam."
     search: "rafter tie framing connector"
   - id: concrete_anchor
     name: "Concrete anchors"
     category: hardware
     summary: "Drill the hole size printed on the box and keep the distance from the edge it asks for."
+    use: "Set in holes drilled in concrete to fasten wood, brackets or posts to the foundation or slab."
     search: "concrete anchor screw"
   - id: fibreglass_batt
     name: "Fibreglass batt insulation"
     category: insulation
     summary: "Fill the cavity fully without squashing it; squeezed batts lose their R-value."
+    use: "Fits between studs, joists or rafters to keep heat in the house."
     search: "fiberglass batt insulation"
   - id: polyiso_board
     name: "Foil-faced polyiso board"
     category: insulation
     summary: "The foil stops vapour, so check where the house's vapour barrier must be before using it."
+    use: "Fastened to walls or roofs as insulation; its foil face reflects heat and stops vapour."
     search: "foil faced polyiso board"
   - id: vapour_barrier_tape
     name: "Vapour barrier tape"
     category: membrane
     summary: "Seals laps and tears in the polyethylene; laps also go over a framing member."
+    use: "Sticks over laps, tears and cuts in the plastic vapour barrier so it stays sealed."
     search: "vapour barrier tape"
   - id: vapour_barrier_box
     name: "Airtight electrical box"
     category: electrical
     summary: "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box."
+    use: "Takes the place of a regular electrical box on outside walls and top-floor ceilings; its flange seals to the vapour barrier."
     search: "vapour barrier electrical box"
   - id: pipe_insulation
     name: "Pipe insulation"
     category: insulation
     measure: length
     summary: "Wrap hot water pipes and any pipe that runs through an unheated space."
+    use: "Foam sleeves slipped over water pipes to keep hot water hot and stop pipes in cold spaces from freezing or sweating."
     search: "pipe insulation foam"
   - id: foundation_waterproofing
     name: "Foundation waterproofing coating"
     category: membrane
     summary: "Goes on the outside of the foundation below grade, before backfilling."
+    use: "Brushed or sprayed on the outside of the foundation walls below ground to keep water out of the basement."
     search: "foundation waterproofing coating"
   - id: metal_roofing
     name: "Metal roofing panels"
     category: roofing
     summary: "Check the lowest slope the maker allows and use its own screws, trims and underlay."
+    use: "Long panels screwed over the roof deck and underlay; a durable top layer that sheds snow and rain."
     search: "metal roofing panel"
   - id: flat_roof_membrane
     name: "Flat roof membrane"
     category: roofing
     summary: "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers."
+    use: "Covers a flat or nearly flat roof in one sealed sheet, so water that sits on it cannot get in."
     search: "flat roof membrane"
   - id: ridge_vent
     name: "Ridge vent"
     category: roofing
     measure: length
     summary: "Works only with soffit vents letting air in below; do not mix it with other roof vents nearby."
+    use: "Runs along the peak of the roof under the cap shingles and lets warm, damp attic air out."
     search: "ridge vent"
   - id: valley_flashing
     name: "Valley flashing"
     category: roofing
     measure: length
     summary: "Lay it over ice and water membrane where two roof slopes meet."
+    use: "A metal sheet laid in the valley where two roof slopes meet, which carries the water running down both."
     search: "roof valley flashing"
   - id: roofing_cement
     name: "Roofing cement"
     category: roofing
     summary: "For small repairs around flashings; it does not replace a flashing that is missing."
+    use: "A thick black paste for sealing around flashings, nail heads and small holes in the roof."
     search: "roofing cement"
   - id: gutter
     name: "Eavestrough"
     category: roofing
     measure: length
     summary: "Slope it toward the downspout; guards keep leaves out."
+    use: "Hangs along the eaves and catches rain running off the roof, leading it to the downspouts."
     search: "aluminum eavestrough gutter"
   - id: downspout
     name: "Downspout and extension"
     category: roofing
     measure: length
     summary: "Carry the water well away from the foundation, never into the sewer where the city forbids it."
+    use: "Runs down the wall from the gutter and carries the roof water away from the foundation."
     search: "downspout extension"
   - id: soffit
     name: "Vented soffit"
     category: cladding
     measure: length
     summary: "Keep the vents clear of insulation inside the attic so air can flow."
+    use: "Covers the underside of the roof overhang; its small holes let outside air into the attic."
     search: "vented soffit"
   - id: fascia_cover
     name: "Fascia cover"
     category: cladding
     measure: length
     summary: "Fix rotten wood behind it first; the aluminium only hides it."
+    use: "Bent aluminium that covers the wood board along the roof edge, where the gutter hangs."
     search: "aluminum fascia"
   - id: skylight
     name: "Skylight"
     category: window
     summary: "Use the maker's flashing kit for your roofing type."
+    use: "Fits in an opening in the roof and brings daylight into the room or hallway below."
     search: "skylight"
   - id: engineered_wood_siding
     name: "Engineered wood siding"
     category: cladding
     measure: length
     summary: "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends."
+    use: "Boards or panels nailed on the outside walls that look like wood and form the outer skin."
     search: "engineered wood siding"
   - id: wood_siding
     name: "Wood siding"
     category: cladding
     measure: length
     summary: "Needs a ventilated gap behind it and a finish renewed every few years."
+    use: "Boards nailed on the outside walls, painted or stained, as the outer skin of the house."
     search: "cedar siding"
   - id: siding_trim
     name: "Siding trims and corners"
     category: cladding
     measure: length
     summary: "Buy the trims made for the same siding brand and profile."
+    use: "Finishes the corners, windows, doors and edges of the siding and hides the cut ends."
     search: "siding J channel trim"
   - id: clay_brick
     name: "Clay brick"
     category: masonry
     summary: "Brick veneer needs an air space and weep holes behind it so water can drain out."
+    use: "Laid in mortar as the outer face of the walls, standing a little away from the house's frame."
     search: "clay brick"
   - id: stone_veneer
     name: "Manufactured stone veneer"
     category: masonry
     summary: "Follow the maker's wall layers: barrier, lath and drainage gap behind the stone."
+    use: "Thin stones set in mortar on a prepared wall, inside or out, for the look of stone."
     search: "manufactured stone veneer"
   - id: mortar_mix
     name: "Mortar mix"
     category: masonry
     summary: "Use the type the brick maker names; old soft brick needs a softer mortar when repointing."
+    use: "Mixed with water and spread between bricks, blocks or stones to bond them, or pressed into old joints when repointing."
     search: "mortar mix"
   - id: concrete_block
     name: "Concrete block"
     category: masonry
     summary: "Fill the cores with concrete and rebar where the plans ask for a reinforced wall."
+    use: "Stacked in mortar to build foundation walls, retaining walls or a garage wall."
     search: "concrete block"
   - id: rebar
     name: "Reinforcing bar (rebar)"
     category: concrete
     measure: length
     summary: "Keep it inside the concrete with the cover the plans give, never touching the soil."
+    use: "Steel bars set inside concrete footings, walls and slabs to make them strong and stop cracks from opening."
     search: "rebar"
   - id: hydraulic_cement
     name: "Hydraulic cement"
     category: concrete
     summary: "Plugs an active leak in a foundation; a crack that keeps growing needs a specialist."
+    use: "Pressed into a hole or crack in a foundation wall where water is coming in; it sets in minutes, even wet."
     search: "hydraulic cement"
   - id: crack_injection_kit
     name: "Foundation crack injection kit"
     category: concrete
     summary: "Polyurethane stops leaks; epoxy bonds the crack. Ask a specialist if the crack moves."
+    use: "Injected into a crack in a poured foundation wall from inside the basement to seal it."
     search: "foundation crack injection kit"
   - id: parging_mix
     name: "Parging mix"
     category: concrete
     summary: "Finishes the foundation above grade; it does not waterproof the wall below."
+    use: "Troweled onto the part of the foundation wall that shows above ground for a smooth, finished look."
     search: "parging mix"
   - id: masonry_sealer
     name: "Concrete and masonry sealer"
     category: concrete
     summary: "Breathable sealer only on brick; a film can trap water and break the face in frost."
+    use: "Brushed or sprayed on concrete, brick or pavers to slow water from soaking in."
     search: "concrete masonry sealer"
   - id: wire_mesh
     name: "Welded wire mesh"
     category: concrete
     summary: "Lift it into the middle of the slab as you pour; mesh left on the ground does nothing."
+    use: "A steel grid set in the middle of a concrete slab to hold it together if it cracks."
     search: "welded wire mesh"
   - id: weeping_tile
     name: "Perforated drain pipe (weeping tile)"
     category: drainage
     measure: length
     summary: "Wrap it in filter sock and bed it in clean stone so soil does not clog it."
+    use: "Laid in stone around the bottom of the foundation; it collects ground water and carries it to the sump or the drain."
     search: "perforated drain pipe sock"
   - id: sump_pit_liner
     name: "Sump pit and lid"
     category: drainage
     summary: "An airtight lid keeps moisture and soil gas out of the basement."
+    use: "Set into a hole in the basement floor where the weeping tile empties; the sump pump sits in it."
     search: "sump pit liner basin"
   - id: floor_drain
     name: "Floor drain"
     category: plumbing
     summary: "Its trap must never dry out: pour water in now and then, or fit a trap primer."
+    use: "Set in the basement or utility room floor at its lowest point; water from a leak or a drain hose runs into it."
     search: "floor drain"
   - id: copper_pipe
     name: "Copper water pipe"
     category: plumbing
     measure: length
     summary: "Join it to galvanized steel only through a dielectric fitting."
+    use: "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings."
     search: "copper pipe"
   - id: dielectric_union
     name: "Dielectric union"
     category: plumbing
     summary: "Separates two different metals so the joint does not corrode."
+    use: "Joins copper pipe to steel pipe or a steel tank, such as a water heater, with an insulating piece between them."
     search: "dielectric union"
   - id: pex_manifold
     name: "PEX manifold"
     category: plumbing
     summary: "One line per fixture makes each easy to shut off; label the valves."
+    use: "Mounts on a wall near the water heater; the main line feeds it and one PEX line leaves it for each fixture."
     search: "PEX manifold"
   - id: water_heater
     name: "Electric water heater"
     category: plumbing
     summary: "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve."
+    use: "Stands in the basement or utility room; cold water goes in, it heats and stores it, and hot water goes out to the house."
     search: "electric water heater"
   - id: mixing_valve
     name: "Thermostatic mixing valve"
     category: plumbing
     summary: "Lowers the water temperature that reaches the faucets after a hot tank."
+    use: "Fitted at the water heater's hot outlet; it mixes in cold water so the taps never get water hot enough to scald."
     search: "thermostatic mixing valve"
   - id: expansion_tank
     name: "Thermal expansion tank"
     category: plumbing
     summary: "Needed when a check valve or backflow device closes the water system; size it to the heater."
+    use: "Mounted on the cold pipe near the water heater; it takes up the extra volume as water heats, so pressure does not build up."
     search: "thermal expansion tank"
   - id: frost_free_hose_bib
     name: "Frost-free outdoor faucet"
     category: plumbing
     summary: "Slope it down to the outside so it drains, and take the hose off before frost."
+    use: "Goes through the outside wall where you connect a garden hose; its valve sits inside the warm wall so it does not freeze."
     search: "frost free outdoor faucet"
   - id: washer_outlet_box
     name: "Washing machine outlet box"
     category: plumbing
     summary: "Keeps the valves and drain together in the wall; quarter-turn valves close fast in a leak."
+    use: "Set in the wall behind the washing machine; its hot and cold valves feed the washer and its drain takes the washer's hose."
     search: "washing machine outlet box"
   - id: laundry_sink
     name: "Laundry sink"
     category: plumbing
     summary: "Free-standing tubs are the quickest to install next to the washer drain."
+    use: "Stands next to the washing machine for soaking, rinsing and filling buckets; it drains into the same drain pipe."
     search: "laundry tub sink"
   - id: bathtub
     name: "Bathtub"
     category: plumbing
     summary: "Check the drain side, left or right, against your plumbing before ordering."
+    use: "Set against the bathroom walls on a level floor; it holds bath water and drains through a trap into the drain pipe."
     search: "alcove bathtub"
   - id: shower_base
     name: "Shower base"
     category: plumbing
     summary: "Its drain position must match the drain under the floor."
+    use: "Sits on the floor of a shower stall; it is sloped to its drain, so the water runs away and the floor stays dry."
     search: "shower base"
   - id: grab_bar
     name: "Grab bar"
     category: hardware
     summary: "Screw it into blocking or studs, never only into drywall anchors."
+    use: "Mounts on the wall by the toilet, tub or shower so you can hold on and keep your balance."
     search: "bathroom grab bar"
   - id: air_admittance_valve
     name: "Air admittance valve"
     category: plumbing
     summary: "Only where the plumbing code accepts one, and it must stay reachable."
+    use: "Screws onto a drain's vent pipe under a sink or in a wall; it lets air in when water drains, so the trap does not get sucked dry."
     search: "air admittance valve"
   - id: cleanout_plug
     name: "Cleanout plug"
     category: plumbing
     summary: "Leave every cleanout reachable; do not close it in behind a finished wall."
+    use: "Screws into an opening on the drain pipe; you take it out to push a snake through and clear a blockage."
     search: "ABS cleanout plug"
   - id: circuit_breaker
     name: "Circuit breaker"
     category: electrical
     summary: "Only the breaker types listed on the panel's label fit it; work in the panel is for an electrician."
+    use: "Snaps into the electrical panel; each one feeds one circuit and trips to cut the power if the wire is overloaded."
     search: "circuit breaker"
   - id: afci_breaker
     name: "Arc-fault breaker (AFCI)"
     category: electrical
     summary: "Protects bedroom and living area circuits from arcing in damaged wire."
+    use: "Snaps into the panel in place of a regular breaker for bedroom and living area circuits; it trips when it senses sparking in a wire."
     search: "arc fault breaker AFCI"
   - id: dimmer_switch
     name: "Dimmer switch"
     category: electrical
     summary: "Check it is rated for LED and that the bulbs are marked dimmable."
+    use: "Takes the place of a regular switch and lets you turn the light up or down."
     search: "LED dimmer switch"
   - id: recessed_light
     name: "LED recessed light"
     category: lighting
     summary: "Under an insulated ceiling use an IC-rated, airtight model."
+    use: "Fits in a round hole in the ceiling, so the light sits flush and lights the room from above."
     search: "LED recessed light IC rated"
   - id: under_cabinet_light
     name: "Under-cabinet light"
     category: lighting
     summary: "Plan where its wire or plug comes out before the backsplash goes up."
+    use: "Mounts under the kitchen wall cabinets and lights the counter where you work."
     search: "under cabinet LED light"
   - id: ev_charger
     name: "Level 2 EV charger"
     category: electrical
     summary: "Needs its own circuit installed by an electrician; check the grant before buying."
+    use: "Mounts on the garage or outside wall near where you park and charges an electric car."
     search: "level 2 EV charger"
   - id: weatherproof_box
     name: "Weatherproof box and in-use cover"
     category: electrical
     summary: "An in-use cover stays closed while something is plugged in outside."
+    use: "Mounts on the outside wall and holds an outdoor receptacle, keeping rain and snow out."
     search: "weatherproof outlet box in use cover"
   - id: wire_connector
     name: "Wire connectors"
     category: electrical
     summary: "Pick the size from the package chart by the number and gauge of wires."
+    use: "Twists onto the ends of wires inside an electrical box to join them safely."
     search: "wire connectors"
   - id: pvc_conduit
     name: "PVC electrical conduit"
     category: electrical
     measure: length
     summary: "For wire outdoors or underground; use the fittings and cement made for conduit."
+    use: "A rigid tube that protects wires run outside, along a wall or in the ground."
     search: "PVC electrical conduit"
   - id: surge_protector
     name: "Whole-house surge protector"
     category: electrical
     summary: "Mounts at the panel, so an electrician installs it."
+    use: "Mounts at the electrical panel and protects everything in the house from voltage spikes, such as from lightning."
     search: "whole house surge protector"
   - id: cold_climate_heat_pump
     name: "Cold-climate heat pump"
     category: heating
     summary: "Ask for a model rated for Montreal winters; a licensed refrigeration contractor installs it."
+    use: "The outdoor unit sits beside the house and moves heat in winter and out in summer; it heats and cools the rooms through its indoor units."
     search: "cold climate heat pump"
   - id: heat_pump_stand
     name: "Heat pump stand or wall bracket"
     category: heating
     summary: "Lift the outdoor unit above the snow so it can defrost and drain."
+    use: "Holds the heat pump's outdoor unit on the ground or on the wall, off the snow and away from water dripping from the roof."
     search: "heat pump wall bracket stand"
   - id: heat_pump_indoor_unit
     name: "Heat pump wall head (indoor unit)"
     category: heating
     summary: "It comes matched to its outdoor unit; mount it high on an outside wall with room for the line set and its condensate drain."
+    use: "Hangs high on a wall inside the room and blows warm or cool air; refrigerant lines connect it to the outdoor unit."
     search: "mini split indoor wall unit"
   - id: ac_disconnect
     name: "Outdoor disconnect switch for a heat pump"
     category: electrical
     summary: "Mounted within sight of the outdoor unit so it can be shut off for service; its rating follows the unit's nameplate."
+    use: "Mounts on the outside wall beside the heat pump's outdoor unit; pulling it cuts the unit's power for service."
     search: "AC disconnect switch outdoor"
   - id: line_set_cover
     name: "Line set cover kit"
     category: heating
     summary: "A plastic channel that protects the refrigerant lines and cable on the outside wall from sun and ice."
+    use: "Runs up the outside wall from the outdoor unit to where the lines go through the wall, covering the lines and cable."
     search: "line set cover kit"
   - id: refrigerant_line_set
     name: "Refrigerant line set"
     category: heating
     measure: length
     summary: "Its size and length come from the heat pump's manual; only a licensed technician charges it."
+    use: "The two insulated copper lines that carry refrigerant between the heat pump's outdoor and indoor units."
     search: "mini split line set"
   - id: electric_furnace
     name: "Electric furnace"
     category: heating
     summary: "Often paired with a heat pump coil; check the breaker size it needs at the panel."
+    use: "Stands in the basement or a closet and heats air that its fan pushes through the ducts to every room."
     search: "electric furnace"
   - id: hrv
     name: "Heat recovery ventilator (HRV)"
     category: ventilation
     summary: "Have its airflows balanced after installation, and give it a drain."
+    use: "Hangs in the basement and swaps stale indoor air for fresh outdoor air, warming the incoming air with the heat of the outgoing air."
     search: "heat recovery ventilator HRV"
   - id: furnace_filter
     name: "Furnace and air handler filter"
     category: ventilation
     summary: "Match the exact size printed on the old filter and check it every few months."
+    use: "Slides into the furnace or air handler where the return air enters; it catches dust before the air is heated and sent back."
     search: "furnace filter"
   - id: supply_register
     name: "Supply register"
     category: ventilation
     summary: "Measure the duct opening, not the old register's face."
+    use: "Covers the end of a supply duct in the floor, wall or ceiling; warm or cool air comes into the room through it."
     search: "floor register"
   - id: return_grille
     name: "Return air grille"
     category: ventilation
     summary: "Never block returns with furniture; the system needs the air back."
+    use: "Covers the return duct opening in a wall or floor; room air goes back through it to the furnace or heat pump."
     search: "return air grille"
   - id: sheet_metal_duct
     name: "Sheet metal duct"
     category: ventilation
     measure: length
     summary: "Seal every joint with mastic, and insulate it where it runs through cold space."
+    use: "Runs in the basement ceiling, walls and floors and carries heated or cooled air from the furnace to each room."
     search: "galvanized duct pipe"
   - id: duct_mastic
     name: "Duct mastic"
     category: ventilation
     summary: "Seals duct joints for good; cloth duct tape dries out and lets go."
+    use: "A paste brushed over duct seams and joints that dries into an airtight seal."
     search: "duct mastic sealant"
   - id: dryer_vent
     name: "Dryer vent duct"
     category: ventilation
     measure: length
     summary: "Use rigid or semi-rigid metal, never plastic or foil accordion duct."
+    use: "Runs from the back of the clothes dryer to a wall cap outside and carries the hot, damp air and lint out of the house."
     search: "rigid dryer vent duct"
   - id: condensate_pump
     name: "Condensate pump"
     category: heating
     summary: "Needed where the heat pump or HRV drain cannot flow down to a floor drain."
+    use: "Sits next to the heat pump, air handler or HRV; it collects the water they drip and pumps it to a drain."
     search: "condensate pump"
   - id: patio_door
     name: "Sliding patio door"
     category: door
     summary: "Measure the rough opening and order the same flashing details as a window."
+    use: "Fits in a wide opening in an outside wall and slides open to a deck, patio or yard."
     search: "sliding patio door"
   - id: storm_door
     name: "Storm door"
     category: door
     summary: "Check the hinge side and that the frame is square before ordering."
+    use: "Hangs on the outside of the entry door frame; it adds a layer against wind and cold, and with a screen lets air in."
     search: "storm door"
   - id: garage_door
     name: "Garage door"
     category: door
     summary: "The springs hold great force: leave spring work to a technician."
+    use: "Fills the big opening in the garage wall and rolls up on tracks, lifted by springs and an opener."
     search: "garage door"
   - id: basement_window
     name: "Basement window"
     category: window
     summary: "A bedroom window must stay big enough to escape; check before choosing a smaller one."
+    use: "Fits in an opening in the foundation wall and brings light and fresh air into the basement."
     search: "basement window"
   - id: window_well
     name: "Window well"
     category: drainage
     summary: "Drain its bottom to the weeping tile or gravel, and keep it clear of snow."
+    use: "Set in the ground outside a basement window; it holds back the soil so light reaches the window."
     search: "window well"
   - id: deadbolt
     name: "Deadbolt"
     category: hardware
     summary: "Check the door's thickness and backset; long screws in the strike plate reach the stud."
+    use: "Fits in the entry door above the handle; its bolt goes deep into the frame to lock the door."
     search: "deadbolt lock"
   - id: door_hinge
     name: "Door hinges"
     category: hardware
     summary: "Match the size and corner shape of the old hinge, round or square."
+    use: "Joins the door to its frame so it swings open and shut."
     search: "door hinges"
   - id: closet_door
     name: "Closet door"
     category: door
     summary: "Bifold or sliding: measure the finished opening, not the old door."
+    use: "Closes the opening of a closet, folding or sliding so it takes little room."
     search: "bifold closet door"
   - id: crown_moulding
     name: "Crown moulding"
     category: trim
     measure: length
     summary: "Inside corners are coped, not mitred, for a joint that stays closed."
+    use: "Trim nailed where the walls meet the ceiling; it hides the joint and finishes the room."
     search: "crown moulding"
   - id: window_casing
     name: "Window casing"
     category: trim
     measure: length
     summary: "Match the profile of the door casing for a room that looks finished."
+    use: "The trim nailed around a window inside the room; it covers the gap between the window frame and the wall."
     search: "window casing"
   - id: stair_tread
     name: "Stair tread"
     category: stairs
     summary: "Every step must be the same height: measure all of them before ordering."
+    use: "The flat board of each step that you walk on; it rests on the stringers."
     search: "stair tread"
   - id: stair_stringer
     name: "Stair stringer"
     category: stairs
     summary: "Cut from the measured total rise so every step comes out equal."
+    use: "The notched boards on each side and in the middle of a stair; they hold the treads and risers."
     search: "stair stringer"
   - id: handrail
     name: "Handrail"
     category: stairs
     measure: length
     summary: "Fix its brackets into studs or blocking, at a height you can grip along the whole stair."
+    use: "Runs along the stair wall or the open side so you have something to hold going up and down."
     search: "stair handrail"
   - id: baluster
     name: "Balusters"
     category: stairs
     summary: "Space them so a small child's head cannot pass between them."
+    use: "The upright spindles under the handrail on the open side of a stair or deck; they keep people from falling through."
     search: "stair baluster spindle"
   - id: composite_decking
     name: "Composite deck boards"
     category: decking
     measure: length
     summary: "Use the maker's fasteners and the joist spacing it gives."
+    use: "Boards made of wood fibre and plastic, screwed or clipped to the deck joists as the walking surface."
     search: "composite deck boards"
   - id: ledger_flashing
     name: "Deck ledger flashing"
     category: decking
     measure: length
     summary: "Keeps water from getting behind the ledger board into the house wall."
+    use: "A bent metal or membrane strip over the ledger board where the deck attaches to the house."
     search: "deck ledger flashing"
   - id: post_base
     name: "Post base"
     category: hardware
     summary: "Holds the post off the concrete so its end does not rot."
+    use: "A metal bracket anchored to the concrete footing or slab that holds the bottom of a wood post."
     search: "deck post base"
   - id: fence_panel
     name: "Fence panels and posts"
     category: landscaping
     measure: length
     summary: "Check the city's height limits and where your lot line is before setting posts."
+    use: "Panels fixed between posts set in the ground along the lot line, for privacy and to keep pets and children in."
     search: "wood fence panel"
   - id: interlocking_paver
     name: "Interlocking pavers"
     category: landscaping
     summary: "Most of the work is the compacted stone base under them."
+    use: "Laid on a compacted base of stone and sand to make a driveway, path or patio."
     search: "interlocking paver"
   - id: crushed_stone
     name: "Crushed stone"
     category: landscaping
     summary: "0-3/4 compacts into a base; clean 3/4 stone drains around pipes."
+    use: "Spread and compacted as the base under pavers, slabs and footings, or around drain pipes."
     search: "crushed stone 0-3/4"
   - id: polymeric_sand
     name: "Polymeric sand"
     category: landscaping
     summary: "Sweep it into dry joints, then wet it as the bag says so it sets."
+    use: "Swept into the joints between pavers; once wet, it hardens and keeps weeds and ants out."
     search: "polymeric sand"
   - id: landscape_fabric
     name: "Landscape fabric"
     category: landscaping
     summary: "Separates soil from stone so the base does not sink."
+    use: "Laid on the soil under stone, gravel or pavers; it keeps the soil and stone from mixing."
     search: "landscape fabric"
   - id: retaining_wall_block
     name: "Retaining wall blocks"
     category: landscaping
     summary: "Walls taller than the maker's limit need an engineer and geogrid."
+    use: "Stacked to build a low wall that holds back soil on a slope or around a garden bed."
     search: "retaining wall block"
   - id: landscape_edging
     name: "Landscape edging"
     category: landscaping
     measure: length
     summary: "Holds pavers and beds in place; stake it below frost heave."
+    use: "Set along the edge of pavers, paths and garden beds to hold them in place."
     search: "landscape edging"
   - id: respirator
     name: "Respirator"
     category: safety
     summary: "P100 filters for dust and insulation; add organic-vapour cartridges for solvents and spray foam."
+    use: "Worn over your nose and mouth while sanding, cutting insulation or spraying, to keep dust and fumes out of your lungs."
     search: "half mask respirator P100"
   - id: safety_glasses
     name: "Safety glasses"
     category: safety
     summary: "Wear them for every cut, drill and overhead job."
+    use: "Worn while cutting, drilling or working overhead to keep chips and dust out of your eyes."
     search: "safety glasses"
   - id: lead_test_kit
     name: "Lead paint test kit"
     category: safety
     summary: "Paint in houses built before 1990 may hold lead; test before sanding or scraping."
+    use: "Rubbed on old paint before you sand or scrape it; it changes colour if the paint holds lead."
     search: "lead paint test kit"
   - id: radon_test_kit
     name: "Radon test kit"
     category: safety
     summary: "A long test of at least three months, over the cold season, gives the useful reading."
+    use: "Left in the lowest lived-in room of the house for months, then sent to a lab to measure the radon gas."
     search: "radon test kit"
   - id: fire_extinguisher
     name: "Fire extinguisher"
     category: safety
     summary: "An ABC extinguisher near the kitchen exit, not over the stove."
+    use: "Hangs on the wall near the kitchen exit, ready to put out a small fire."
     search: "ABC fire extinguisher"
   - id: tile_edge_trim
     name: "Tile edge trim"
     category: tile
     measure: length
     summary: "Pick the trim by the tile's thickness, and set it in the mortar as the tile goes down."
+    use: "A metal or plastic strip set at the exposed edge of tile, so the edge is finished and protected."
     search: "tile edge trim profile"
   - id: tile_leveling_clips
     name: "Tile levelling clips"
     category: tile
     summary: "They keep the edges of large tiles flush while the mortar sets; take them out once it has cured."
+    use: "Slipped under the edges of neighbouring tiles as they are laid, then tightened so the tile faces stay even."
     search: "tile leveling system clips"
   - id: grout_sealer
     name: "Grout sealer"
     category: tile
     summary: "Cement grout soaks up water and stains; seal it once it has cured, as the grout's maker says."
+    use: "Brushed onto cured cement grout lines so they shed water and stains."
     search: "grout sealer"
   - id: epoxy_grout
     name: "Epoxy grout"
     category: tile
     summary: "It needs no sealer and resists stains, but it sets fast: mix small batches and clean as you go."
+    use: "Fills the joints between tiles in showers, kitchens and other wet or messy places, where it stays clean and waterproof."
     search: "epoxy grout"
   - id: tall_pantry_cabinet
     name: "Tall pantry cabinet"
     category: cabinetry
     summary: "Check the ceiling height and the swing of its doors before you order."
+    use: "Stands floor to near ceiling at the end of a kitchen run and stores food and supplies."
     search: "pantry cabinet"
   - id: cabinet_filler
     name: "Cabinet filler strip"
     category: cabinetry
     summary: "Fills the gap between a cabinet and a wall that isn't straight; cut it to fit on site."
+    use: "Screws between the end cabinet and the wall to close the gap and let doors and drawers open clear of the wall."
     search: "cabinet filler strip"
   - id: cabinet_hinge
     name: "Cabinet hinge"
     category: hardware
     summary: "Match the hinge to the door's overlay and the cabinet's frame, and buy a soft-close one if you want quiet doors."
+    use: "Joins a cabinet door to the cabinet box so it opens and closes."
     search: "cabinet hinge soft close"
   - id: vanity_light
     name: "Vanity light"
     category: lighting
     summary: "Light from both sides or above the mirror; in a bathroom choose one rated for damp locations."
+    use: "Mounts on the wall above or beside the bathroom mirror and lights your face."
     search: "bathroom vanity light"
   - id: pendant_light
     name: "Pendant light"
     category: lighting
     summary: "Over an island or a table, hang it low enough to light the surface but high enough to see past."
+    use: "Hangs from a ceiling box over a kitchen island or dining table and lights it."
     search: "pendant light"
   - id: closet_light
     name: "Closet light"
     category: lighting
     summary: "Choose a fully enclosed fixture, kept clear of the shelves and whatever is stored on them."
+    use: "Mounts on the ceiling or above the door inside a closet so you can see what is stored."
     search: "closet light enclosed LED"
   - id: window_screen
     name: "Window screen"
     category: window
     summary: "Measure the frame's opening, not the glass, and match the screen's frame to the window's make."
+    use: "Fits in the window frame on the outside of the opening sash; it lets air in and keeps insects out."
     search: "window screen"
   - id: storm_window
     name: "Storm window"
     category: window
     summary: "An interior or exterior storm window over an old single-pane window cuts drafts without replacing it."
+    use: "Fits inside or outside an old window and adds a second layer of glass against drafts and cold."
     search: "storm window"
   - id: door_stop_moulding
     name: "Door stop moulding"
     category: trim
     measure: length
     summary: "The strip the door closes against; set it so the closed door sits evenly along the jamb."
+    use: "A thin strip nailed along the inside of the door jamb; the door rests against it when closed."
     search: "door stop moulding"
   - id: wainscoting_panel
     name: "Wainscoting panel"
     category: trim
     measure: length
     summary: "Find the studs first, and let the panels acclimatize in the room before you put them up."
+    use: "Covers the lower part of a wall, often in a dining room, hallway or bathroom, to protect it and dress it up."
     search: "wainscoting panel"
   - id: stair_riser
     name: "Stair riser"
     category: stairs
     summary: "Every riser on a stair must be the same height: measure each step before cutting."
+    use: "The upright board at the front of each step, between one tread and the next."
     search: "stair riser"
   - id: newel_post
     name: "Newel post"
     category: stairs
     summary: "It anchors the handrail at the bottom and the turns, so it must be bolted solidly to the framing."
+    use: "The heavy post at the bottom of a stair and at its turns; the handrail starts and ends on it."
     search: "newel post"
   - id: pressure_reducing_valve
     name: "Pressure reducing valve"
     category: plumbing
     summary: "Fitted after the main shut-off, it lowers high street pressure; check the house pressure with a gauge first."
+    use: "Fitted on the main water line just inside the house; it lowers the street pressure so pipes, valves and appliances last longer."
     search: "water pressure reducing valve"
   - id: whole_house_water_filter
     name: "Whole-house water filter"
     category: plumbing
     summary: "Put it after the main shut-off with a bypass, and size it for the house's flow, not just one tap."
+    use: "Mounted on the main water line inside the house; it catches sand, rust and sediment before the water reaches the taps."
     search: "whole house water filter"
   - id: cable_staple
     name: "Cable staple"
     category: electrical
     summary: "Use staples sized for the cable, driven so they hold it without crushing its jacket."
+    use: "Hammered into studs and joists to hold electrical cable in place along its run."
     search: "NMD90 cable staple"
   - id: joist_tape
     name: "Deck joist tape"
