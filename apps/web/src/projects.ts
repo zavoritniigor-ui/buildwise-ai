@@ -1,7 +1,8 @@
 /**
  * The person's own bathroom projects: the sizes they typed (an L-shaped room
- * included) and the technology picked for each surface, kept in the browser
- * so that a project is still there next time and can be printed as a PDF.
+ * included), the technology picked for each surface and the labour quoted,
+ * kept in the browser so that a project is still there next time and can be
+ * printed as a PDF.
  */
 import type { CalcSurface, RoomSize } from "./calculator";
 
@@ -10,6 +11,8 @@ export interface BathroomProject {
   name: string;
   size: RoomSize;
   chosen: Partial<Record<CalcSurface, string>>;
+  /** labour the contractor quoted, before tax, $ */
+  labour?: number;
   /** ISO time of the last change */
   updatedAt: string;
 }
@@ -40,13 +43,14 @@ export function isRoomSize(value: unknown): value is RoomSize {
 
 export function isProject(value: unknown): value is BathroomProject {
   if (!isRecord(value)) return false;
-  const { id, name, size, chosen, updatedAt } = value;
+  const { id, name, size, chosen, labour, updatedAt } = value;
   return (
     typeof id === "string" &&
     id !== "" &&
     typeof name === "string" &&
     typeof updatedAt === "string" &&
     isRoomSize(size) &&
+    (labour === undefined || isAmount(labour)) &&
     isRecord(chosen) &&
     Object.entries(chosen).every(([k, v]) => SURFACE_KEYS.includes(k) && typeof v === "string")
   );

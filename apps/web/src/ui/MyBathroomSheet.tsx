@@ -13,6 +13,7 @@ import {
   updateCurrent,
 } from "../projects";
 import { useSavedState } from "../saved";
+import { BudgetSection } from "./BudgetSection";
 import { RoomLists } from "./RoomLists";
 
 type SizeField = Exclude<keyof RoomSize, "notch">;
@@ -21,8 +22,8 @@ const DEFAULT_NOTCH = { length: 0.9, width: 0.8 };
 
 /**
  * The person's own bathroom: their sizes (an L-shaped room included), the
- * technology for each surface and what it all needs, kept as named projects
- * in the browser and printable as a PDF.
+ * technology for each surface, what it all needs and what it costs, kept as
+ * named projects in the browser and printable as a PDF with the budget.
  */
 export function MyBathroomSheet({
   picks,
@@ -180,6 +181,15 @@ export function MyBathroomSheet({
         }
         picks={picks}
         onPick={onPick}
+      />
+
+      <BudgetSection
+        type="bathroom"
+        size={size}
+        chosen={project.chosen}
+        picks={picks}
+        labour={project.labour ?? 0}
+        onLabour={(labour) => setProjects((p) => updateCurrent(p, { labour }))}
       />
 
       <p className="muted small">{t.printDisclaimer}</p>

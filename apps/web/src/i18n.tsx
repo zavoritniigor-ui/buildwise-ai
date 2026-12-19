@@ -358,6 +358,20 @@ const en = {
   notchWidthM: "Cut-out width, m",
   printPdf: "Save as PDF or print",
   printNote: "In the print window, choose “Save as PDF” to keep a file.",
+  budgetTitle: "Budget",
+  budgetNote:
+    "Open each line in the store, type the price it shows, and the budget adds it up. The prices are the cart's: a price typed here is there too.",
+  budgetPricedAt: (date: string) => `price of ${date}`,
+  budgetStale: "may have changed",
+  budgetLabour: "Labour quoted by the contractor, before tax, $",
+  budgetLabourNote:
+    "Type the amount from the contractor's written quote. A contractor registered for the GST and QST adds them on top, as the total here does.",
+  budgetMaterials: "Materials",
+  budgetLabourLine: "Labour",
+  budgetEstimate: "Preliminary cost",
+  budgetUnpriced: (n: number) =>
+    `${n} ${n === 1 ? "line has" : "lines have"} no price yet and ${n === 1 ? "is" : "are"} not counted:`,
+  budgetEmpty: "Type a price for at least one line to see the budget.",
   projectSaved: (date: string) => `Saved in this browser · ${date}`,
   printDisclaimer:
     "Quantities are estimates from typical rates and maker data sheets, and the building-code facts are not yet checked by a person. Check them with your contractor or store before you buy.",
@@ -773,6 +787,19 @@ const uk: Messages = {
   notchWidthM: "Ширина вирізу, м",
   printPdf: "Зберегти PDF або друкувати",
   printNote: "У вікні друку виберіть «Зберегти як PDF», щоб отримати файл.",
+  budgetTitle: "Бюджет",
+  budgetNote:
+    "Відкрийте кожен рядок у магазині, впишіть ціну, яку він показує, і бюджет її додасть. Ціни спільні з кошиком: ціна, вписана тут, є і там.",
+  budgetPricedAt: (date) => `ціна від ${date}`,
+  budgetStale: "може змінитися",
+  budgetLabour: "Робота за кошторисом підрядника, без податків, $",
+  budgetLabourNote:
+    "Впишіть суму з письмового кошторису підрядника. Підрядник, зареєстрований для GST і QST, додає їх зверху, як і підсумок тут.",
+  budgetMaterials: "Матеріали",
+  budgetLabourLine: "Робота",
+  budgetEstimate: "Попередня вартість",
+  budgetUnpriced: (n) => `Без ціни поки ${n}, не враховано:`,
+  budgetEmpty: "Впишіть ціну хоча б для одного рядка, щоб побачити бюджет.",
   projectSaved: (date: string) => `Збережено в цьому браузері · ${date}`,
   printDisclaimer:
     "Кількості є оцінкою за типовими нормами й даними виробників, а факти з будівельних норм ще не перевірені людиною. Звірте їх з майстром або магазином перед покупкою.",
@@ -1190,6 +1217,19 @@ const ru: Messages = {
   notchWidthM: "Ширина выреза, м",
   printPdf: "Сохранить PDF или печать",
   printNote: "В окне печати выберите «Сохранить как PDF», чтобы получить файл.",
+  budgetTitle: "Бюджет",
+  budgetNote:
+    "Откройте каждую строку в магазине, впишите цену, которую он показывает, и бюджет её добавит. Цены общие с корзиной: цена, вписанная здесь, есть и там.",
+  budgetPricedAt: (date) => `цена от ${date}`,
+  budgetStale: "может измениться",
+  budgetLabour: "Работа по смете подрядчика, без налогов, $",
+  budgetLabourNote:
+    "Впишите сумму из письменной сметы подрядчика. Подрядчик, зарегистрированный для GST и QST, добавляет их сверху, как и итог здесь.",
+  budgetMaterials: "Материалы",
+  budgetLabourLine: "Работа",
+  budgetEstimate: "Предварительная стоимость",
+  budgetUnpriced: (n) => `Без цены пока ${n}, не учтено:`,
+  budgetEmpty: "Впишите цену хотя бы для одной строки, чтобы увидеть бюджет.",
   projectSaved: (date: string) => `Сохранено в этом браузере · ${date}`,
   printDisclaimer:
     "Количества являются оценкой по типовым нормам и данным производителей, а факты из строительных норм ещё не проверены человеком. Сверьте их с мастером или магазином перед покупкой.",
@@ -1630,6 +1670,19 @@ const fr: Messages = {
   printPdf: "Enregistrer en PDF ou imprimer",
   printNote:
     "Dans la fenêtre d’impression, choisissez « Enregistrer au format PDF » pour garder un fichier.",
+  budgetTitle: "Budget",
+  budgetNote:
+    "Ouvrez chaque ligne chez le magasin, inscrivez le prix affiché, et le budget l'additionne. Les prix sont ceux du panier : un prix inscrit ici y figure aussi.",
+  budgetPricedAt: (date) => `prix du ${date}`,
+  budgetStale: "peut avoir changé",
+  budgetLabour: "Main-d'œuvre selon la soumission de l'entrepreneur, avant taxes, $",
+  budgetLabourNote:
+    "Inscrivez le montant de la soumission écrite de l'entrepreneur. Un entrepreneur inscrit à la TPS et à la TVQ les ajoute, comme le total ici.",
+  budgetMaterials: "Matériaux",
+  budgetLabourLine: "Main-d'œuvre",
+  budgetEstimate: "Coût préliminaire",
+  budgetUnpriced: (n) => `${n} sans prix pour l'instant, non compté :`,
+  budgetEmpty: "Inscrivez le prix d'au moins une ligne pour voir le budget.",
   projectSaved: (date: string) => `Enregistré dans ce navigateur · ${date}`,
   printDisclaimer:
     "Les quantités sont des estimations tirées de taux typiques et des fiches des fabricants, et les données du code du bâtiment ne sont pas encore vérifiées par une personne. Vérifiez-les avec votre entrepreneur ou le magasin avant d’acheter.",

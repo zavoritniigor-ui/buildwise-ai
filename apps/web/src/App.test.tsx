@@ -334,6 +334,46 @@ test("my bathroom takes an L-shaped size, keeps the project and prints it", () =
   expect(localStorage.getItem("buildwise:projects")).toContain("Upstairs bath");
 });
 
+test("my bathroom adds up a budget from typed prices and the labour quoted", () => {
+  renderApp();
+  fireEvent.click(screen.getByRole("button", { name: "My bathroom" }));
+  const section = screen.getByRole("region", { name: "Budget" });
+  const prices = within(section).getAllByRole("spinbutton", { name: /^Price of / });
+  expect(prices.length).toBeGreaterThan(5);
+  const total = () => within(section).getByRole("region", { name: "Preliminary cost" });
+  expect(within(total()).getByText(MESSAGES.en.budgetEmpty)).toBeTruthy();
+
+  const money = (n: number) =>
+    n.toLocaleString("en", { style: "currency", currency: "CAD", currencyDisplay: "symbol" });
+  fireEvent.change(
+    within(section).getByRole("spinbutton", {
+      name: "Labour quoted by the contractor, before tax, $",
+    }),
+    { target: { value: "1000" } },
+  );
+  // labour alone: 1000 $ plus GST 50 $ and QST 99.75 $
+  expect(within(total()).getByText(money(1149.75))).toBeTruthy();
+  expect(within(total()).getByText(MESSAGES.en.budgetUnpriced(prices.length))).toBeTruthy();
+
+  const [first] = prices;
+  if (!first) throw new Error("no price field");
+  fireEvent.change(first, { target: { value: "10" } });
+  expect(within(total()).getByText(MESSAGES.en.budgetUnpriced(prices.length - 1))).toBeTruthy();
+  expect(within(section).getByText(/^price of /)).toBeTruthy();
+  expect(localStorage.getItem("buildwise:cart-price-dates")).toContain("rona|");
+
+  // the labour stays with the project
+  fireEvent.click(screen.getByRole("button", { name: "My bathroom" }));
+  fireEvent.click(screen.getByRole("button", { name: "My bathroom" }));
+  expect(
+    (
+      screen.getByRole("spinbutton", {
+        name: "Labour quoted by the contractor, before tax, $",
+      }) as HTMLInputElement
+    ).value,
+  ).toBe("1000");
+});
+
 test("the renovation panel lists every part of the house", () => {
   renderApp();
   fireEvent.click(screen.getByRole("button", { name: "What are we renovating?" }));
