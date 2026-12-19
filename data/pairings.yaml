@@ -257,6 +257,61 @@ pairings:
     sources: [unilock-polymeric-sand]
     status: ai_extracted
 
+  - id: acetic-silicone-on-stone-and-metal
+    kind: check
+    items:
+      - acetoxy_silicone
+      - neutral_silicone
+      - silicone_sealant
+    text: "Acetic-cure silicone is not for concrete, porous stone, mirrors or galvanized metal; on those use a neutral-cure silicone, and try it first on a hidden spot of natural stone or masonry."
+    sources: [ge-tub-tile-silicone-1, ge-metal-silicone-2]
+    status: ai_extracted
+  - id: paint-over-caulk-not-silicone
+    kind: check
+    items:
+      - silicone_sealant
+      - neutral_silicone
+      - acetoxy_silicone
+      - acrylic_caulk
+      - exterior_sealant
+    text: "Paint does not stick to silicone. Where a joint will be painted, use a paintable acrylic or elastomeric caulk; in a shower or tub joint, use silicone and leave it unpainted."
+    sources: [ge-kb-silicone-2, dap-alex-plus, dap-dynaflex-230]
+    status: ai_extracted
+  - id: polyurethane-away-from-silicone
+    kind: keep-apart
+    items:
+      - polyurethane_sealant
+      - roof_sealant
+      - silicone_sealant
+      - neutral_silicone
+      - acetoxy_silicone
+      - butyl_sealant
+    text: "Keep polyurethane sealant away from silicone that has not cured, and from silicone, butyl or oil-based caulk in the same joint."
+    sources: [sikaflex-construction-sealant, loctite-pl-roof-flashing]
+    status: ai_extracted
+  - id: foam-is-not-a-firestop
+    kind: check
+    items:
+      - gap_filling_foam
+      - low_expansion_foam
+      - fire_block_foam
+      - fire_stop_sealant
+    text: "Gap and window foam are not fire stops, and fire-block foam is not a firestop for fire-rated walls or floors: through those, use a firestop sealant installed as a listed system."
+    sources:
+      [ge-gaps-cracks-foam, ge-window-door-foam, loctite-fire-block-foam, 3m-fire-barrier-fd150]
+    status: ai_extracted
+  - id: only-aquarium-silicone-in-a-tank
+    kind: keep-apart
+    items:
+      - aquarium_silicone
+      - silicone_sealant
+      - neutral_silicone
+      - acetoxy_silicone
+    text: "Kitchen and bath, neutral and acetic silicones are not for aquariums or constant water; only a silicone labelled aquarium safe goes in a fish tank, within the tank size its sheet allows."
+    sources:
+      [ge-kb-silicone-2, ge-metal-silicone-2, ge-tub-tile-silicone-1, dap-silicone-ultra-aquarium]
+    status: ai_extracted
+
 substitutes:
   - item: drywall_moisture
     instead: cement_board

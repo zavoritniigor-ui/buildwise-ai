@@ -705,6 +705,134 @@ def load_pairings(data_dir: Path) -> PairingFile:
     return PairingFile.model_validate(read_yaml(data_dir / "pairings.yaml"))
 
 
+type Placement = Literal["interior", "exterior", "both"]
+
+type ApplicationField = Literal[
+    "purpose",
+    "rooms",
+    "zones",
+    "placement",
+    "moisture",
+    "substrates",
+    "limits",
+    "apply",
+    "tools",
+    "not_for",
+    "label",
+    "paintable",
+]
+"""The fields of a type of material that a source can back."""
+
+
+class ApplicationReference(_Strict):
+    """A manufacturer's data sheet or standard a type's facts were read from."""
+
+    id: str = Field(pattern=r"^[a-z0-9][a-z0-9-]*$")
+    title: str
+    publisher: str
+    url: HttpUrl
+    version: str
+    pages: int = Field(gt=0)
+    retrieved_on: date
+
+
+class FieldSource(_Strict):
+    reference: str
+    pages: list[int] = Field(min_length=1)
+
+
+class ApplicationType(_Strict):
+    """One type of material within a group, sorted by where and what for it is
+    used rather than by brand. A field without a source is an estimate."""
+
+    id: str = Field(pattern=r"^[a-z][a-z0-9_]*$")
+    name: str
+    purpose: str
+    rooms: list[str] = Field(min_length=1)
+    zones: list[str] = Field(min_length=1)
+    placement: Placement
+    moisture: list[str] = Field(min_length=1)
+    substrates: list[str] = Field(min_length=1)
+    limits: list[str] = []
+    apply: list[str] = []
+    tools: list[str] = []
+    not_for: list[str] = Field(min_length=1)
+    label: list[str] = Field(min_length=1)
+    """Words printed on the package, as sold in Quebec; kept as printed."""
+    paintable: bool | None = None
+    """None: no source says."""
+    items: list[str] = Field(min_length=1)
+    """The items in items.yaml of this type."""
+    sources: dict[ApplicationField, list[FieldSource]] = {}
+    status: VerificationStatus
+
+    @model_validator(mode="after")
+    def _sourced(self) -> Self:
+        if not self.sources:
+            raise ValueError(f"type {self.id!r} has no source for any field")
+        return self
+
+
+class ApplicationGroup(_Strict):
+    id: str = Field(pattern=r"^[a-z][a-z0-9_]*$")
+    name: str
+    types: list[ApplicationType] = Field(min_length=1)
+
+
+class ApplicationVocabulary(_Strict):
+    rooms: dict[str, str] = Field(min_length=1)
+    zones: dict[str, str] = Field(min_length=1)
+    moisture: dict[str, str] = Field(min_length=1)
+    substrates: dict[str, str] = Field(min_length=1)
+    tools: dict[str, str] = Field(min_length=1)
+
+
+class ApplicationFile(_Strict):
+    vocabulary: ApplicationVocabulary
+    references: list[ApplicationReference] = Field(min_length=1)
+    groups: list[ApplicationGroup] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _consistent(self) -> Self:
+        refs = {r.id: r for r in self.references}
+        if len(refs) != len(self.references):
+            raise ValueError("duplicate reference ids")
+        types = [t for g in self.groups for t in g.types]
+        if len({g.id for g in self.groups}) != len(self.groups):
+            raise ValueError("duplicate group ids")
+        if len({t.id for t in types}) != len(types):
+            raise ValueError("duplicate type ids")
+        v = self.vocabulary
+        for t in types:
+            for name, values, known in (
+                ("room", t.rooms, v.rooms),
+                ("zone", t.zones, v.zones),
+                ("moisture", t.moisture, v.moisture),
+                ("substrate", t.substrates, v.substrates),
+                ("tool", t.tools, v.tools),
+            ):
+                unknown = set(values) - known.keys()
+                if unknown:
+                    raise ValueError(f"type {t.id!r}: unknown {name} {sorted(unknown)}")
+            for sources in t.sources.values():
+                for source in sources:
+                    ref = refs.get(source.reference)
+                    if ref is None:
+                        raise ValueError(
+                            f"type {t.id!r} cites unknown reference {source.reference!r}"
+                        )
+                    if max(source.pages) > ref.pages:
+                        raise ValueError(
+                            f"type {t.id!r} cites page {max(source.pages)} of {ref.pages} "
+                            f"in {ref.id!r}"
+                        )
+        return self
+
+
+def load_applications(data_dir: Path) -> ApplicationFile:
+    return ApplicationFile.model_validate(read_yaml(data_dir / "applications.yaml"))
+
+
 type ProcedureKind = Literal["repair", "build"]
 
 

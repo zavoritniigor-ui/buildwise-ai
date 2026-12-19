@@ -1,8 +1,9 @@
 import { useI18n } from "../i18n";
 import type { RoomId } from "../house/model";
-import { findItem } from "../knowledge";
+import { findItem, typesOfItem } from "../knowledge";
 import { StoreLinks } from "../StoreLinks";
 import { ItemPairings } from "./ItemPairings";
+import { TypeCard } from "./ApplicationsSheet";
 import { ItemLine } from "./ItemLine";
 import { AddAllToCart } from "./AddToCart";
 import { lineFromItem } from "../cart";
@@ -67,6 +68,12 @@ export function ItemSheet({ selection, onClose }: { selection: Selection; onClos
           <p className="muted small">{t.kitEstimate}</p>
         </section>
       )}
+      {typesOfItem(item.id).map((type) => (
+        <section key={type.id} className="item-advice" aria-label={t.byUse.typeTitle}>
+          <h2>{t.byUse.typeTitle}</h2>
+          <TypeCard type={type} compact />
+        </section>
+      ))}
       <ItemPairings item={item.id} />
       <section className="purchase" aria-label={t.storesTitle}>
         <h2>{t.storesTitle}</h2>

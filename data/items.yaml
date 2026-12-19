@@ -931,6 +931,60 @@ items:
     summary: "Goes into deep or wide joints first so the sealant stays thin and flexible."
     use: "A soft foam rope pushed into a joint before the sealant, so the sealant has the right depth."
     search: "foam backer rod"
+  - id: neutral_silicone
+    name: "Neutral-cure silicone"
+    category: sealant
+    summary: "Pick neutral cure for metal, natural stone, masonry, mirrors and PVC; it cannot be painted."
+    use: "Seals joints around windows, doors, siding, gutters and vents, and on stone or metal indoors."
+    search: "neutral cure silicone sealant"
+  - id: acetoxy_silicone
+    name: "Acetic-cure silicone"
+    category: sealant
+    summary: "Smells of vinegar while it cures; keep it off natural stone, concrete, mirrors and galvanized metal."
+    use: "Seals joints on glazed tile, glass and sinks, where the surface takes the acid it gives off."
+    search: "100% silicone sealant"
+  - id: high_temp_silicone
+    name: "High-temperature silicone"
+    category: sealant
+    summary: "Check the temperature it is rated for against the heat of the part it seals."
+    use: "Seals oven doors, boiler access doors and hot pipe flanges that ordinary silicone would not stand."
+    search: "high temperature silicone sealant"
+  - id: aquarium_silicone
+    name: "Aquarium-safe silicone"
+    category: sealant
+    summary: "Only one labelled aquarium safe goes in a fish tank; check the largest tank size its sheet allows."
+    use: "Glues and seals the glass of an aquarium."
+    search: "aquarium silicone sealant"
+  - id: roof_sealant
+    name: "Roof and flashing sealant"
+    category: roofing
+    summary: "Check it suits your roofing; some are not for modified bitumen membranes."
+    use: "Seals flashing around chimneys and roof edges, holds down shingle tabs and covers nail heads."
+    search: "roof flashing sealant"
+  - id: hybrid_sealant
+    name: "Hybrid sealant (MS polymer)"
+    category: sealant
+    summary: "Bonds to most building materials and can usually be painted with water-based paint; check the sheet."
+    use: "Seals moving joints around windows and doors, in concrete and on gutters."
+    search: "hybrid polymer sealant"
+  - id: butyl_sealant
+    name: "Butyl rubber sealant"
+    category: sealant
+    summary: "For joints that barely move, like gutter seams and metal laps; it stays tacky for hours."
+    use: "Seals gutter seams, downspouts, flashing laps and roof vents outside."
+    search: "butyl rubber gutter sealant"
+  - id: gap_filling_foam
+    name: "Gap-filling insulating foam"
+    category: insulation
+    summary: "Fills gaps up to about 25 mm; it is not a fire stop and needs covering against sunlight."
+    use: "Sprayed into the gaps around pipes, ducts and wires where they pass through outside walls and floors."
+    search: "gaps and cracks spray foam"
+  - id: fire_block_foam
+    name: "Fire-block foam"
+    category: insulation
+    summary: "Orange foam for fireblocking hidden holes; it is not a firestop for fire-rated walls."
+    use: "Sprayed into the holes for wires and pipes through the top and bottom plates of wood-frame walls."
+    search: "fire block spray foam"
   - id: hardwood_flooring
     name: "Solid hardwood flooring"
     category: flooring

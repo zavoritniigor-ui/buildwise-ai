@@ -1,0 +1,728 @@
+# Every type of material, sorted by where and what for it is used, not by
+# brand. Each group is a store department; each type within it says what it is
+# for, the rooms, zones, moisture and surfaces it suits, its limits, how it is
+# applied, where it must not go and the words to look for on the package.
+#
+# `sources` name, for each field, the references below and their pages; a
+# field without a source is shown as an estimate. Figures (temperatures,
+# times, movement) come only from the manufacturer's sheet cited for `limits`
+# or `apply`. Facts gathered by an AI stay `ai_extracted` until a person checks
+# them against the page. See HANDOFF.md for the plan and the order of groups.
+
+vocabulary:
+  rooms:
+    bathroom: Bathroom
+    kitchen: Kitchen
+    laundry: Laundry room
+    living: Living rooms and bedrooms
+    basement: Basement
+    attic: Attic
+    garage: Garage
+    exterior_walls: Outside walls
+    roof: Roof
+    foundation: Foundation
+    deck: Deck and patio
+  zones:
+    shower: Shower
+    tub: Tub
+    sink: Sink and counter
+    backsplash: Backsplash
+    walls: Walls
+    floor: Floor
+    ceiling: Ceiling
+    trim: Trim and baseboards
+    windows_doors: Windows and doors
+    penetrations: Holes for pipes, cables and ducts
+    roof_flashing: Roof flashing and vents
+    gutters: Gutters and downspouts
+    joints: Joints in concrete and masonry
+    heat: Hot appliances and pipes
+    aquarium: Aquarium
+  moisture:
+    dry: Dry
+    splash: Splashes and rain
+    wet: Wet, as in a shower or tub
+    immersed: Always under water
+    ground: Against the ground
+  substrates:
+    drywall: Drywall and plaster
+    cement_board: Cement board
+    concrete: Concrete
+    masonry: Brick, block and stucco
+    wood: Wood
+    plywood_osb: Plywood and OSB
+    metal: Metal
+    glass: Glass
+    ceramic: Ceramic and porcelain tile
+    natural_stone: Natural stone
+    plastic_pvc: Plastic, PVC and vinyl
+    fibreglass: Fibreglass
+    asphalt: Asphalt roofing
+    painted: Painted surfaces
+  tools:
+    caulking_gun: Caulking gun
+    knife: Utility knife
+    foam_can: Foam can with its straw
+    foam_gun: Foam gun
+    trowel: Trowel
+    notched_trowel: Notched trowel
+    brush: Brush
+    roller: Roller
+    airless_sprayer: Airless sprayer
+    hvlp: HVLP sprayer
+
+references:
+  - id: ge-kb-silicone-2
+    title: GE Advanced Silicone 2 Kitchen & Bath Sealant, Technical Data Sheet
+    publisher: GE Sealants (Henkel)
+    url: https://gesealants.ca/wp-content/uploads/2020/06/TD-GE-Advanced-KB-Silicone-2-2025.08.15-EN.pdf
+    version: Revision August 15, 2025
+    pages: 5
+    retrieved_on: 2026-12-19
+  - id: ge-tub-tile-silicone-1
+    title: GE Tub and Tile Silicone 1 Kitchen and Bath Sealant, Technical Data Sheet
+    publisher: GE Sealants (Henkel)
+    url: https://gesealants.com/wp-content/uploads/2020/06/TD-GE-Tub-Tile-Sil-1-2026.03.20-EN.pdf
+    version: Revision March 20, 2026
+    pages: 5
+    retrieved_on: 2026-12-19
+  - id: ge-metal-silicone-2
+    title: GE Metal Silicone 2 Sealant, Technical Data Sheet
+    publisher: GE Sealants (Henkel)
+    url: https://gesealants.ca/wp-content/uploads/2020/06/TD-GE-Metal-Silicone-2-2024.06.01.pdf
+    version: Revision June 1, 2024
+    pages: 5
+    retrieved_on: 2026-12-19
+  - id: red-devil-rtv-heat
+    title: 100% RTV Silicone Sealant Heat Resistant Industrial Grade, Technical Data Sheet
+    publisher: Red Devil
+    url: https://www.reddevil.com/Portals/0/Documents/TDS/08090I, 08290I_TDS.pdf
+    version: No date on the sheet
+    pages: 1
+    retrieved_on: 2026-12-19
+  - id: dap-silicone-ultra-aquarium
+    title: DAP Silicone Ultra Aquarium Safe & All-Purpose Premium Waterproof Sealant
+    publisher: DAP Canada
+    url: https://canada.dap.com/media/6627/cda_dap-silicone-ultra_aquarium-all-puprose-premium-waterproof-sealant_sp_clear_en.pdf
+    version: Printed December 16, 2019
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: dap-dynaflex-230
+    title: DAP DYNAFLEX 230 scellant élastomère supérieur, fiche technique
+    publisher: DAP Canada
+    url: https://www.dap.ca/media/11015/cda-dynaflex-230-white-colours_tds_final-fr-07262021.pdf
+    version: Révision 01/11/2019
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: loctite-pl-roof-flashing
+    title: LOCTITE PL Roof and Flashing Polyurethane Sealant, Technical Data Sheet
+    publisher: Henkel
+    url: https://datasheets.tdx.henkel.com/LOCTITE-PL-Roof--Flashing-Polyurethane-Sealant-en_US.pdf
+    version: Revision October 30, 2024
+    pages: 5
+    retrieved_on: 2026-12-19
+  - id: dap-alex-plus
+    title: DAP ALEX PLUS All Purpose Acrylic Latex Caulk Plus Silicone, Technical Data Sheet
+    publisher: DAP
+    url: https://www.dap.com/media/23120/alex-plus-acrylic-latex-caulk-white_tds_5-12-25.pdf
+    version: May 12, 2025
+    pages: 5
+    retrieved_on: 2026-12-19
+  - id: sikaflex-construction-sealant
+    title: Sikaflex Construction Sealant, fiche technique du produit
+    publisher: Sika Canada
+    url: https://can.sika.com/content/dam/dms/ca01/1/SikaflexConstrSealant_pds-fr.pdf
+    version: Édition 12.2018/v1
+    pages: 2
+    retrieved_on: 2026-12-19
+  - id: sikaflex-max-hybrid-1
+    title: Sikaflex Max Hybrid 1, Product Data Sheet
+    publisher: Sika Canada
+    url: https://can.sika.com/content/dam/dms/ca01/2/sikaflex-max-hybrid1.pdf
+    version: Version 01.04, June 2026
+    pages: 3
+    retrieved_on: 2026-12-19
+  - id: dap-butyl-flex
+    title: DAP BUTYL-FLEX Rubber Gutter & Flashing Sealant, Technical Data Sheet
+    publisher: DAP
+    url: https://alex.dap.com/media/10004/dap-butyl-flex-gutter-flash_tds_3-3-19.pdf
+    version: March 3, 2019
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: 3m-fire-barrier-fd150
+    title: 3M Fire Barrier Sealant FD 150+, Technical Data Sheet
+    publisher: 3M
+    url: https://multimedia.3m.com/mws/media/201686O/Data-Sheets_3m-fire-barrier-sealant-fd-150-technical-data-sheet.pdf
+    version: January 2026
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: usg-acoustical-sealant
+    title: Sheetrock Brand Acoustical Sealant, product page
+    publisher: USG
+    url: https://www.usg.com/content/usgcom/en/products/walls/drywall/sealants/sheetrock-acoustical-sealant.html
+    version: Web page, no date
+    pages: 1
+    retrieved_on: 2026-12-19
+  - id: ge-window-door-foam
+    title: GE Window & Door Insulating Foam, Technical Data Sheet
+    publisher: GE Sealants (Henkel)
+    url: https://gesealants.com/wp-content/uploads/2021/02/TD-GE-Foam-Window-Door-Insulating-Foam-June-1-2024.pdf
+    version: Revision June 1, 2024
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: ge-gaps-cracks-foam
+    title: GE Gaps & Cracks Insulating Foam, Technical Data Sheet
+    publisher: GE Sealants (Henkel)
+    url: https://gesealants.com/wp-content/uploads/2021/02/TD-GE-Foam-Gaps-Cracks-Insulating-Foam-June-1-2024.pdf
+    version: Revision March 1, 2024
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: loctite-fire-block-foam
+    title: LOCTITE Fire Block Foam, Technical Data Sheet
+    publisher: Henkel
+    url: https://datasheets.tdx.henkel.com/LOCTITE-Fire-Block-Foam-en_US.pdf
+    version: Revision March 19, 2026
+    pages: 7
+    retrieved_on: 2026-12-19
+
+groups:
+  - id: sealants
+    name: Silicones and sealants
+    types:
+      - id: sanitary_silicone
+        name: Kitchen and bath silicone, mould resistant
+        purpose: Seals the joints around showers, tubs, sinks, counters and tile, where water splashes, and resists mould on its surface.
+        rooms: [bathroom, kitchen, laundry]
+        zones: [shower, tub, sink, backsplash]
+        placement: interior
+        moisture: [splash, wet]
+        substrates:
+          [ceramic, glass, metal, plastic_pvc, wood, drywall, natural_stone, fibreglass, painted]
+        limits:
+          - Works from -51 °C to 204 °C once cured; apply between -35 °C and 38 °C.
+          - Takes joint movement of ±35 % (ASTM C719).
+          - Mould stays off only with regular cleaning; soap left on it lets mould grow.
+        apply:
+          - Tool the bead within 5 to 10 minutes; it skins in about 30 minutes and cures in 24 hours.
+          - Keep water off for 30 minutes for a bead up to 4.8 mm at 18 °C and 50 % humidity or more, otherwise for 8 hours.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Places under water or in constant contact with water, such as pools and aquariums.
+          - Joints that will be painted, since paint does not stick to it.
+          - Food contact and structural repairs.
+        label:
+          [
+            "100% silicone",
+            "Kitchen & Bath / Cuisine et salle de bain",
+            "Mould resistant / Résistant aux moisissures",
+          ]
+        paintable: false
+        items: [silicone_sealant]
+        sources:
+          purpose: [{ reference: ge-kb-silicone-2, pages: [1] }]
+          rooms: [{ reference: ge-kb-silicone-2, pages: [1] }]
+          zones: [{ reference: ge-kb-silicone-2, pages: [1] }]
+          moisture: [{ reference: ge-kb-silicone-2, pages: [1, 2] }]
+          substrates: [{ reference: ge-kb-silicone-2, pages: [1] }]
+          limits: [{ reference: ge-kb-silicone-2, pages: [2] }]
+          apply: [{ reference: ge-kb-silicone-2, pages: [2, 4] }]
+          tools: [{ reference: ge-kb-silicone-2, pages: [3, 4] }]
+          not_for: [{ reference: ge-kb-silicone-2, pages: [2] }]
+          label: [{ reference: ge-kb-silicone-2, pages: [1] }]
+          paintable: [{ reference: ge-kb-silicone-2, pages: [1, 2] }]
+        status: ai_extracted
+      - id: neutral_silicone
+        name: Neutral-cure silicone
+        purpose: A silicone that cures without giving off acid, for metal, stone, masonry and PVC around windows, doors, siding, gutters, roofs and vents.
+        rooms: [exterior_walls, roof, kitchen, bathroom]
+        zones: [windows_doors, gutters, roof_flashing, sink]
+        placement: both
+        moisture: [dry, splash]
+        substrates:
+          [
+            metal,
+            wood,
+            plastic_pvc,
+            natural_stone,
+            masonry,
+            cement_board,
+            asphalt,
+            glass,
+            ceramic,
+            drywall,
+            fibreglass,
+            painted,
+          ]
+        limits:
+          - Works from -51 °C to 204 °C once cured; apply between 0 °C and 49 °C.
+          - Takes joint movement of ±35 % (ASTM C719).
+          - Try it first on a hidden spot of natural stone, masonry or cement board.
+        apply:
+          - Tool the bead within 5 to 10 minutes; it skins in about 30 minutes and cures in 24 hours at 23 °C.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Joints that will be painted.
+          - Places under water, aquariums and food contact.
+          - Galvanized metal and mirrors, unless their maker approves.
+        label: ["100% silicone", "Neutral cure / Mûrissement neutre"]
+        paintable: false
+        items: [neutral_silicone]
+        sources:
+          purpose: [{ reference: ge-metal-silicone-2, pages: [1, 2] }]
+          zones: [{ reference: ge-metal-silicone-2, pages: [1] }]
+          substrates: [{ reference: ge-metal-silicone-2, pages: [1] }]
+          limits: [{ reference: ge-metal-silicone-2, pages: [1, 2] }]
+          apply: [{ reference: ge-metal-silicone-2, pages: [2, 4] }]
+          not_for: [{ reference: ge-metal-silicone-2, pages: [1] }]
+          label: [{ reference: ge-metal-silicone-2, pages: [2] }]
+          paintable: [{ reference: ge-metal-silicone-2, pages: [1, 2] }]
+        status: ai_extracted
+      - id: acetoxy_silicone
+        name: Acetic-cure silicone (vinegar smell)
+        purpose: A silicone that gives off acetic acid, with a vinegar smell, while it cures; for sinks, tubs, showers and backsplashes on glazed tile, glass and similar surfaces.
+        rooms: [bathroom, kitchen]
+        zones: [shower, tub, sink, backsplash]
+        placement: interior
+        moisture: [splash, wet]
+        substrates: [ceramic, glass, plastic_pvc, wood, drywall, fibreglass, painted]
+        limits:
+          - Works from -51 °C to 204 °C once cured; apply above 4 °C for a normal cure, never below -34 °C or above 49 °C.
+          - Takes joint movement of ±25 % (ASTM C719).
+          - Try it first on a hidden spot of metal finishes, granite and natural stone.
+        apply:
+          - Tool the bead within 5 to 10 minutes; it cures in 24 hours.
+          - Keep water off for 12 hours for a bead up to 6.3 mm, otherwise for 24 hours.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Concrete, limestone, sandstone and other porous materials.
+          - Galvanized metal, some metal finishes and mirrors.
+          - Places under water, aquariums, under shower door tracks, or as filler.
+        label: ["100% silicone", "Acetoxy / Acétoxy"]
+        paintable: false
+        items: [acetoxy_silicone]
+        sources:
+          purpose: [{ reference: ge-tub-tile-silicone-1, pages: [1, 2, 5] }]
+          rooms: [{ reference: ge-tub-tile-silicone-1, pages: [1] }]
+          zones: [{ reference: ge-tub-tile-silicone-1, pages: [1] }]
+          moisture: [{ reference: ge-tub-tile-silicone-1, pages: [1] }]
+          substrates: [{ reference: ge-tub-tile-silicone-1, pages: [1] }]
+          limits: [{ reference: ge-tub-tile-silicone-1, pages: [1, 2, 3, 4] }]
+          apply: [{ reference: ge-tub-tile-silicone-1, pages: [2, 4] }]
+          not_for: [{ reference: ge-tub-tile-silicone-1, pages: [1] }]
+          paintable: [{ reference: ge-tub-tile-silicone-1, pages: [1, 2] }]
+        status: ai_extracted
+      - id: high_temp_silicone
+        name: High-temperature silicone
+        purpose: Seals oven doors and windows, boilers, fired heaters, access doors and flanged pipe joints that run hot.
+        rooms: [kitchen, basement]
+        zones: [heat]
+        placement: both
+        moisture: [dry]
+        substrates: [glass, fibreglass, metal, ceramic, wood, painted]
+        limits:
+          - Takes up to 260 °C without a break and 316 °C for short periods.
+          - Apply between -12 °C and 38 °C.
+        apply:
+          - It cures in 24 hours; wait 7 days for full strength.
+        tools: [caulking_gun]
+        not_for:
+          - Joints that will be painted; paint first.
+          - Teflon-coated parts, polyethylene, polypropylene and acrylic sheet, which it hardly sticks to.
+          - Chimneys, flues, stovepipes and fireplaces, which this sheet does not list.
+        label: ["High temperature / Haute température", "RTV silicone"]
+        paintable: false
+        items: [high_temp_silicone]
+        sources:
+          purpose: [{ reference: red-devil-rtv-heat, pages: [1] }]
+          zones: [{ reference: red-devil-rtv-heat, pages: [1] }]
+          placement: [{ reference: red-devil-rtv-heat, pages: [1] }]
+          substrates: [{ reference: red-devil-rtv-heat, pages: [1] }]
+          limits: [{ reference: red-devil-rtv-heat, pages: [1] }]
+          apply: [{ reference: red-devil-rtv-heat, pages: [1] }]
+          not_for: [{ reference: red-devil-rtv-heat, pages: [1] }]
+          label: [{ reference: red-devil-rtv-heat, pages: [1] }]
+          paintable: [{ reference: red-devil-rtv-heat, pages: [1] }]
+        status: ai_extracted
+      - id: aquarium_silicone
+        name: Aquarium-safe silicone
+        purpose: A 100 % silicone that does not harm fresh- or saltwater fish once cured, for building and repairing aquariums.
+        rooms: [living]
+        zones: [aquarium]
+        placement: interior
+        moisture: [immersed]
+        substrates: [glass, ceramic, metal, plastic_pvc, wood, fibreglass]
+        limits:
+          - Only for aquariums up to 114 L (30 gal) holding up to 46 cm (18 in) of water.
+          - Wait 48 hours before filling the aquarium.
+          - Safe for incidental food contact once cured and washed (FDA 21 CFR 177.2600).
+        apply:
+          - Tool the bead within 5 minutes; tack-free in 10 to 25 minutes, cured in 24 hours, full strength in 7 days.
+          - It does not cure in a fully closed space.
+        tools: [caulking_gun]
+        not_for:
+          - Larger aquariums than the sheet allows, and structural glazing.
+          - Brass, copper, zinc, iron and galvanized metal, which it can corrode.
+          - Concrete and other cement surfaces, chimneys, stovepipes and fireplaces.
+        label: ["Aquarium safe / Sans danger pour les aquariums", "100% silicone"]
+        paintable: false
+        items: [aquarium_silicone]
+        sources:
+          purpose: [{ reference: dap-silicone-ultra-aquarium, pages: [1] }]
+          zones: [{ reference: dap-silicone-ultra-aquarium, pages: [1, 2] }]
+          moisture: [{ reference: dap-silicone-ultra-aquarium, pages: [1, 2] }]
+          substrates: [{ reference: dap-silicone-ultra-aquarium, pages: [2] }]
+          limits: [{ reference: dap-silicone-ultra-aquarium, pages: [1, 2, 3] }]
+          apply: [{ reference: dap-silicone-ultra-aquarium, pages: [2, 3, 4] }]
+          not_for: [{ reference: dap-silicone-ultra-aquarium, pages: [2] }]
+          label: [{ reference: dap-silicone-ultra-aquarium, pages: [1] }]
+          paintable: [{ reference: dap-silicone-ultra-aquarium, pages: [2, 4] }]
+        status: ai_extracted
+      - id: exterior_elastomeric
+        name: Elastomeric sealant for windows, doors and siding
+        purpose: Seals the joints around windows, doors, trim, siding, pipes and vents, inside and out, stays flexible and takes paint.
+        rooms: [exterior_walls, living, basement]
+        zones: [windows_doors, trim, penetrations]
+        placement: both
+        moisture: [dry, splash]
+        substrates:
+          [wood, metal, plastic_pvc, glass, drywall, masonry, concrete, natural_stone, painted]
+        limits:
+          - Works from -34 °C to 82 °C; apply between 4.4 °C and 37 °C.
+          - Takes joint movement of ±25 % (ASTM C719) and meets ASTM C920, class 25.
+          - Joints up to 50 mm wide and 13 mm deep; put backer rod in deeper ones.
+        apply:
+          - Tack-free in 30 minutes, paint after 2 to 4 hours, water-resistant and cured after 24 hours.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Places under water all the time, or filling surface defects.
+          - Days when rain or frost is expected within 24 hours.
+        label: ["Elastomeric / Élastomère", "ASTM C920", "Interior/Exterior / Intérieur/Extérieur"]
+        paintable: true
+        items: [exterior_sealant]
+        sources:
+          purpose: [{ reference: dap-dynaflex-230, pages: [2] }]
+          zones: [{ reference: dap-dynaflex-230, pages: [2] }]
+          placement: [{ reference: dap-dynaflex-230, pages: [1, 2] }]
+          moisture: [{ reference: dap-dynaflex-230, pages: [2] }]
+          substrates: [{ reference: dap-dynaflex-230, pages: [2] }]
+          limits: [{ reference: dap-dynaflex-230, pages: [1, 2, 3, 4] }]
+          apply: [{ reference: dap-dynaflex-230, pages: [3, 4] }]
+          not_for: [{ reference: dap-dynaflex-230, pages: [2] }]
+          label: [{ reference: dap-dynaflex-230, pages: [1, 2] }]
+          paintable: [{ reference: dap-dynaflex-230, pages: [1, 3, 4] }]
+        status: ai_extracted
+      - id: roof_sealant
+        name: Roof and flashing sealant
+        purpose: Seals roof flashing around chimneys and roof edges, holds down shingle tabs and covers roofing nails.
+        rooms: [roof]
+        zones: [roof_flashing]
+        placement: exterior
+        moisture: [splash]
+        substrates: [asphalt, metal, masonry, concrete, wood, fibreglass]
+        limits:
+          - Works from -40 °C to 82 °C; apply on a dry surface between 4 °C and 32 °C.
+          - Takes joint movement of ±35 % (ASTM C719) and stands up to sun.
+          - Copper, stainless or galvanized steel, paint and plastics usually need a primer.
+        apply:
+          - Skins in about 30 minutes, works after 3 days and cures in about a week; paint it only once cured.
+          - Wipe off uncured sealant with mineral spirits.
+        tools: [caulking_gun, knife]
+        not_for:
+          - SBS or torch-on modified bitumen membranes, polyethylene, polypropylene and flexible vinyl.
+          - Touching silicone, butyl or oil-based caulk, or staying under water.
+          - Pressure-treated wood that has weathered less than 6 months.
+        label: ["Roof & Flashing / Toiture et solins", "Polyurethane / Polyuréthane"]
+        paintable: true
+        items: [roof_sealant]
+        sources:
+          purpose: [{ reference: loctite-pl-roof-flashing, pages: [1] }]
+          zones: [{ reference: loctite-pl-roof-flashing, pages: [1] }]
+          moisture: [{ reference: loctite-pl-roof-flashing, pages: [1] }]
+          substrates: [{ reference: loctite-pl-roof-flashing, pages: [1] }]
+          limits: [{ reference: loctite-pl-roof-flashing, pages: [1, 2, 3] }]
+          apply: [{ reference: loctite-pl-roof-flashing, pages: [2, 4] }]
+          not_for: [{ reference: loctite-pl-roof-flashing, pages: [1] }]
+          label: [{ reference: loctite-pl-roof-flashing, pages: [1, 2] }]
+          paintable: [{ reference: loctite-pl-roof-flashing, pages: [2] }]
+        status: ai_extracted
+      - id: acrylic_caulk
+        name: Paintable acrylic caulk
+        purpose: Fills small gaps along window and door frames, baseboards, trim, corners, pipes and vents before painting, inside or out.
+        rooms: [living, kitchen, bathroom, basement, exterior_walls]
+        zones: [trim, windows_doors, walls, penetrations]
+        placement: both
+        moisture: [dry, splash]
+        substrates:
+          [wood, metal, plastic_pvc, glass, drywall, masonry, concrete, natural_stone, painted]
+        limits:
+          - Works from -29 °C to 82 °C; apply between 4 °C and 38 °C.
+          - Joints up to 13 mm wide and deep; put backer rod in deeper ones.
+          - Sticks poorly to copper and to slick plastics such as polypropylene and polycarbonate.
+        apply:
+          - Tool within 10 minutes; paint with latex or oil paint after 30 minutes; keep water off for 24 hours.
+          - Wipe it off with a damp sponge before it skins; wash tools with warm soapy water.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Places under water all the time.
+          - Expansion joints, butt joints and tuck-pointing.
+          - Days when rain or frost is expected within 24 hours.
+        label: ["Acrylic latex / Latex acrylique", "Paintable / Peut être peint"]
+        paintable: true
+        items: [acrylic_caulk]
+        sources:
+          purpose: [{ reference: dap-alex-plus, pages: [2] }]
+          zones: [{ reference: dap-alex-plus, pages: [2] }]
+          placement: [{ reference: dap-alex-plus, pages: [2] }]
+          substrates: [{ reference: dap-alex-plus, pages: [2] }]
+          limits: [{ reference: dap-alex-plus, pages: [2, 3, 4] }]
+          apply: [{ reference: dap-alex-plus, pages: [3, 4] }]
+          not_for: [{ reference: dap-alex-plus, pages: [2] }]
+          label: [{ reference: dap-alex-plus, pages: [1] }]
+          paintable: [{ reference: dap-alex-plus, pages: [3, 4] }]
+        status: ai_extracted
+      - id: polyurethane_sealant
+        name: Polyurethane sealant
+        purpose: A tough, flexible sealant for joints that move in concrete and masonry, expansion joints, roof details and around window and door frames.
+        rooms: [exterior_walls, foundation, deck, garage]
+        zones: [joints, windows_doors, roof_flashing]
+        placement: exterior
+        moisture: [splash]
+        substrates: [concrete, masonry, wood, metal, glass, natural_stone]
+        limits:
+          - Works from -40 °C to 77 °C; apply on a dry surface between 4 °C and 38 °C.
+          - Takes joint movement of ±25 % and meets ASTM C920, type S, grade NS.
+          - In a joint that will be under water, prime it first and wait 7 days.
+          - White sealant can turn yellow in the sun.
+        apply:
+          - Cures in 7 days; paint it only after an adhesion test.
+          - Clean tools with the maker's urethane cleaner before it cures.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Next to silicone that has not cured.
+          - Damp surfaces, and contact with oil, asphalt or tar.
+          - Joints deeper than 13 mm.
+        label: ["Polyurethane / Polyuréthane", "ASTM C920"]
+        paintable: true
+        items: [polyurethane_sealant]
+        sources:
+          purpose: [{ reference: sikaflex-construction-sealant, pages: [1] }]
+          zones: [{ reference: sikaflex-construction-sealant, pages: [1] }]
+          substrates: [{ reference: sikaflex-construction-sealant, pages: [1] }]
+          limits: [{ reference: sikaflex-construction-sealant, pages: [1, 2] }]
+          apply: [{ reference: sikaflex-construction-sealant, pages: [1, 2] }]
+          not_for: [{ reference: sikaflex-construction-sealant, pages: [1, 2] }]
+          label: [{ reference: sikaflex-construction-sealant, pages: [1] }]
+          paintable: [{ reference: sikaflex-construction-sealant, pages: [1, 2] }]
+        status: ai_extracted
+      - id: hybrid_sealant
+        name: Hybrid (MS polymer) sealant
+        purpose: A hybrid polymer sealant for window and door frames, concrete joints, roofing and gutters that cures without bubbles in damp weather.
+        rooms: [exterior_walls, roof, foundation]
+        zones: [windows_doors, joints, roof_flashing, gutters]
+        placement: both
+        moisture: [splash]
+        substrates: [concrete, metal, glass, wood]
+        limits:
+          - Works from -40 °C to 90 °C; apply between 5 °C and 40 °C.
+          - Joints at least 5 mm wide and deep, about twice as wide as deep.
+        apply:
+          - Skins in 25 to 60 minutes and cures at least 2.5 mm a day; most water-based paints go on it after a test.
+          - Clean tools with paint thinner before it cures.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Food contact.
+          - Wet concrete, and closed spaces where it cannot take moisture from the air to cure.
+        label: ["Hybrid / Hybride", "MS polymer"]
+        paintable: true
+        items: [hybrid_sealant]
+        sources:
+          purpose: [{ reference: sikaflex-max-hybrid-1, pages: [1] }]
+          zones: [{ reference: sikaflex-max-hybrid-1, pages: [1] }]
+          substrates: [{ reference: sikaflex-max-hybrid-1, pages: [1, 3] }]
+          limits: [{ reference: sikaflex-max-hybrid-1, pages: [1, 2] }]
+          apply: [{ reference: sikaflex-max-hybrid-1, pages: [2, 3] }]
+          not_for: [{ reference: sikaflex-max-hybrid-1, pages: [2, 3] }]
+          label: [{ reference: sikaflex-max-hybrid-1, pages: [1] }]
+          paintable: [{ reference: sikaflex-max-hybrid-1, pages: [2] }]
+        status: ai_extracted
+      - id: butyl_sealant
+        name: Butyl rubber sealant
+        purpose: A sticky rubber sealant for gutters, downspouts, lap joints, flashing, roof vents, skylights and metal roofing.
+        rooms: [roof, exterior_walls]
+        zones: [gutters, roof_flashing, penetrations]
+        placement: exterior
+        moisture: [splash]
+        substrates: [wood, plastic_pvc, metal, masonry, concrete, glass, ceramic, fibreglass]
+        limits:
+          - Works from -40 °C to 82 °C; apply at 4 °C or warmer.
+          - Takes only ±7.5 % joint movement (ASTM C1216), for joints that hardly move.
+          - Joints from 3 × 3 mm to 10 × 10 mm.
+        apply:
+          - Tool within an hour; it stands rain at once, is tack-free in 12 hours and dries through in 21 days; paint after 7 days.
+          - Clean tools and uncured sealant with mineral spirits.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Places under water all the time.
+          - Over old caulk, or on damp or dirty surfaces.
+        label: ["Butyl rubber / Caoutchouc butyle", "Gutter & Flashing / Gouttières et solins"]
+        paintable: true
+        items: [butyl_sealant]
+        sources:
+          purpose: [{ reference: dap-butyl-flex, pages: [2] }]
+          zones: [{ reference: dap-butyl-flex, pages: [2] }]
+          placement: [{ reference: dap-butyl-flex, pages: [1] }]
+          moisture: [{ reference: dap-butyl-flex, pages: [3] }]
+          substrates: [{ reference: dap-butyl-flex, pages: [2] }]
+          limits: [{ reference: dap-butyl-flex, pages: [2, 3] }]
+          apply: [{ reference: dap-butyl-flex, pages: [3, 4] }]
+          not_for: [{ reference: dap-butyl-flex, pages: [2] }]
+          label: [{ reference: dap-butyl-flex, pages: [1] }]
+          paintable: [{ reference: dap-butyl-flex, pages: [1, 3] }]
+        status: ai_extracted
+      - id: fire_stop_sealant
+        name: Fire-stop sealant
+        purpose: Closes the gaps around pipes, cables and joints where they pass through fire-rated walls and floors, to hold back fire and smoke.
+        rooms: [basement, garage, living]
+        zones: [penetrations]
+        placement: interior
+        moisture: [dry]
+        substrates: [concrete, masonry, drywall, metal, wood, plastic_pvc]
+        limits:
+          - Counts as fire protection only when installed as a tested, listed system (UL or Intertek) for that wall or floor and that pipe.
+          - Apply between 4 °C and 50 °C, and keep water off for 18 hours.
+        apply:
+          - Tack-free in about 10 minutes, dry to the touch in 30 to 60 minutes, then dries about 3 mm a day.
+          - Clean tools with water at once.
+        tools: [caulking_gun, knife]
+        not_for:
+          - Wet, frosty or always damp surfaces.
+          - Materials that bleed oil, plasticizers or solvent.
+        label: ["Fire Barrier Sealant / Scellant coupe-feu", "Listed system / Système homologué"]
+        paintable: true
+        items: [fire_stop_sealant]
+        sources:
+          purpose: [{ reference: 3m-fire-barrier-fd150, pages: [1] }]
+          zones: [{ reference: 3m-fire-barrier-fd150, pages: [1] }]
+          moisture: [{ reference: 3m-fire-barrier-fd150, pages: [3] }]
+          substrates: [{ reference: 3m-fire-barrier-fd150, pages: [1] }]
+          limits: [{ reference: 3m-fire-barrier-fd150, pages: [1, 2, 3] }]
+          apply: [{ reference: 3m-fire-barrier-fd150, pages: [1, 2] }]
+          not_for: [{ reference: 3m-fire-barrier-fd150, pages: [3] }]
+          paintable: [{ reference: 3m-fire-barrier-fd150, pages: [1] }]
+        status: ai_extracted
+      - id: acoustic_sealant
+        name: Acoustic sealant
+        purpose: A latex sound caulk that seals the edges of sound-rated walls so noise does not slip around them.
+        rooms: [living, basement]
+        zones: [walls, penetrations]
+        placement: interior
+        moisture: [dry]
+        substrates: [drywall, wood, concrete, metal]
+        limits:
+          - Also made for fire-rated walls, smoke barriers, and UL classified joint and through-penetration firestop systems; meets ASTM C834.
+        apply:
+          - Gunned into the gaps at the top and bottom of the drywall and around boxes before the wall is finished.
+        tools: [caulking_gun]
+        not_for:
+          - Showers, tubs and outdoor joints.
+        label: ["Acoustical sealant / Scellant acoustique", "ASTM C834"]
+        items: [acoustic_sealant]
+        sources:
+          purpose: [{ reference: usg-acoustical-sealant, pages: [1] }]
+          limits: [{ reference: usg-acoustical-sealant, pages: [1] }]
+          label: [{ reference: usg-acoustical-sealant, pages: [1] }]
+        status: ai_extracted
+      - id: low_expansion_foam
+        name: Low-expansion window and door foam
+        purpose: Low-pressure, low-expansion foam that seals and insulates around windows and doors, outlets, ducts and pipes.
+        rooms: [living, basement, exterior_walls]
+        zones: [windows_doors, penetrations]
+        placement: both
+        moisture: [dry]
+        substrates: [wood, plastic_pvc, concrete, natural_stone, metal, masonry]
+        limits:
+          - Not a fire stop; never use it where fire-stopping is required.
+          - Cover it against sunlight with paint, stain, sealant, plaster or mortar.
+          - The can and the room must be between 5 °C and 30 °C.
+        apply:
+          - Tack-free in 7 to 10 minutes, trim with a knife after an hour, cured in about 24 hours; paint after 24 hours.
+          - Wipe off wet foam with acetone; cut or scrape off cured foam.
+        tools: [foam_can, knife]
+        not_for:
+          - Polyethylene, Teflon and some other plastics, which it hardly sticks to.
+          - Anywhere near a flame or spark, since the can is extremely flammable.
+        label: ["Window & Door / Portes et fenêtres", "Low expansion / Faible expansion"]
+        paintable: true
+        items: [low_expansion_foam]
+        sources:
+          purpose: [{ reference: ge-window-door-foam, pages: [1, 2] }]
+          zones: [{ reference: ge-window-door-foam, pages: [1] }]
+          substrates: [{ reference: ge-window-door-foam, pages: [1, 2] }]
+          limits: [{ reference: ge-window-door-foam, pages: [1, 2, 3] }]
+          apply: [{ reference: ge-window-door-foam, pages: [2, 3] }]
+          not_for: [{ reference: ge-window-door-foam, pages: [1, 4] }]
+          label: [{ reference: ge-window-door-foam, pages: [1] }]
+          paintable: [{ reference: ge-window-door-foam, pages: [2] }]
+        status: ai_extracted
+      - id: gap_filling_foam
+        name: Gap-filling insulating foam
+        purpose: Expanding foam that fills gaps and voids up to 25 mm around pipes, ducts, outlets, joints and foundations.
+        rooms: [basement, attic, garage, exterior_walls]
+        zones: [penetrations, joints]
+        placement: both
+        moisture: [dry]
+        substrates: [wood, concrete, masonry, metal, plastic_pvc]
+        limits:
+          - Not a fire stop; never use it where fire-stopping is required.
+          - Cover it against sunlight.
+          - The can and the room must be between 5 °C and 30 °C.
+        apply:
+          - Tack-free in 7 to 10 minutes, trim after an hour, cured in about 24 hours; paint after 6 hours.
+          - Wipe off wet foam with acetone; cut off cured foam.
+        tools: [foam_can, knife]
+        not_for:
+          - Polyethylene and Teflon, which it hardly sticks to.
+          - Openings wider than 25 mm.
+        label: ["Gaps & Cracks / Fentes et fissures"]
+        paintable: true
+        items: [gap_filling_foam]
+        sources:
+          purpose: [{ reference: ge-gaps-cracks-foam, pages: [1] }]
+          zones: [{ reference: ge-gaps-cracks-foam, pages: [1] }]
+          limits: [{ reference: ge-gaps-cracks-foam, pages: [1, 2] }]
+          apply: [{ reference: ge-gaps-cracks-foam, pages: [2, 3] }]
+          not_for: [{ reference: ge-gaps-cracks-foam, pages: [1] }]
+          label: [{ reference: ge-gaps-cracks-foam, pages: [1] }]
+          paintable: [{ reference: ge-gaps-cracks-foam, pages: [2] }]
+        status: ai_extracted
+      - id: fire_block_foam
+        name: Fire-block foam
+        purpose: Orange foam that blocks fire and smoke through hidden holes around wires, pipes and ducts in wood-frame houses.
+        rooms: [basement, attic, garage, living]
+        zones: [penetrations]
+        placement: both
+        moisture: [dry]
+        substrates: [wood, concrete, metal, plastic_pvc]
+        limits:
+          - Not a firestop; never in walls or floors with an hourly fire rating.
+          - Tested to the US codes (IRC, IBC); the sheet warns that local codes may restrict foam as a fire block.
+          - Do not cut it, since cutting greatly weakens the fire block.
+          - Keep it off chimneys, heater vents, steam pipes and surfaces above 86 °C.
+        apply:
+          - Apply between -10 °C and 35 °C with the can between 5 °C and 30 °C; tack-free in 8 to 10 minutes, cured in about 24 hours.
+          - Cover exposed foam, since it is combustible.
+        tools: [foam_can]
+        not_for:
+          - Polyethylene, Teflon and silicone-coated surfaces, which it does not stick to.
+          - Fire-rated walls and floors that need a listed firestop.
+        label: ["Fire Block / Coupe-feu", "Orange foam / Mousse orange"]
+        items: [fire_block_foam]
+        sources:
+          purpose: [{ reference: loctite-fire-block-foam, pages: [1] }]
+          zones: [{ reference: loctite-fire-block-foam, pages: [1] }]
+          placement: [{ reference: loctite-fire-block-foam, pages: [1] }]
+          limits: [{ reference: loctite-fire-block-foam, pages: [1] }]
+          apply: [{ reference: loctite-fire-block-foam, pages: [2, 3] }]
+          not_for: [{ reference: loctite-fire-block-foam, pages: [1] }]
+          label: [{ reference: loctite-fire-block-foam, pages: [1, 2] }]
+        status: ai_extracted

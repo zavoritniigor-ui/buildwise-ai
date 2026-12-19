@@ -1469,3 +1469,65 @@ select:focus-visible {
 .framing dd {
   margin: 0;
 }
+
+/* Materials by use: one card per type, with where it may not go. */
+.use-type {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 10px 0;
+}
+
+.use-type h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.use-type p {
+  margin: 0 0 6px;
+  font-size: 0.9rem;
+}
+
+.use-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.use-badge,
+.use-label {
+  display: inline-block;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: 0.78rem;
+  margin: 0 4px 2px 0;
+}
+
+.use-facts {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.use-facts dt {
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.use-facts dd {
+  margin: 0;
+}
+
+.use-facts ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.use-facts .use-not {
+  color: #a1362b;
+}
+
+.use-type .citation {
+  font-size: 0.78rem;
+  margin-left: 0.25rem;
+}

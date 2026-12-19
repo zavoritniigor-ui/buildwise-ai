@@ -1,0 +1,69 @@
+import { describe, expect, it } from "vitest";
+import {
+  KNOWLEDGE,
+  fieldCitations,
+  findItem,
+  roomsOf,
+  typesFor,
+  typesOfItem,
+  zonesOf,
+} from "./knowledge";
+
+const ids = (types: { id: string }[]) => types.map((t) => t.id);
+
+describe("materials by use", () => {
+  it("sorts every sealant into a type that names its items and sources", () => {
+    const group = KNOWLEDGE.applications.groups.find((g) => g.id === "sealants");
+    expect(group?.types.length).toBe(16);
+    for (const type of group?.types ?? []) {
+      for (const item of type.items) expect(findItem(item), `${type.id}: ${item}`).toBeDefined();
+      expect(type.notFor.length, type.id).toBeGreaterThan(0);
+      expect(Object.keys(type.sources).length, type.id).toBeGreaterThan(0);
+    }
+  });
+
+  it("offers only the types made for a shower in a bathroom", () => {
+    const shower = ids(typesFor("sealants", { room: "bathroom", zone: "shower" }));
+    expect(shower).toEqual(expect.arrayContaining(["sanitary_silicone", "acetoxy_silicone"]));
+    expect(shower).not.toContain("acrylic_caulk");
+    expect(shower).not.toContain("fire_stop_sealant");
+    expect(shower).not.toContain("low_expansion_foam");
+  });
+
+  it("finds the fire stop for a pipe through a basement wall, beside the foams", () => {
+    const holes = ids(typesFor("sealants", { room: "basement", zone: "penetrations" }));
+    expect(holes).toEqual(
+      expect.arrayContaining(["fire_stop_sealant", "fire_block_foam", "gap_filling_foam"]),
+    );
+  });
+
+  it("lists only the rooms and spots some type is used in", () => {
+    expect(roomsOf("sealants")).toContain("bathroom");
+    expect(zonesOf("sealants", "roof")).toEqual(
+      expect.arrayContaining(["roof_flashing", "gutters"]),
+    );
+    expect(zonesOf("sealants", "roof")).not.toContain("shower");
+    expect(typesFor("no-such-group")).toEqual([]);
+  });
+
+  it("cites the maker's sheet and page, and leaves a field without a source as an estimate", () => {
+    const sanitary = typesFor("sealants").find((t) => t.id === "sanitary_silicone");
+    if (!sanitary) throw new Error("missing type");
+    const cited = fieldCitations(sanitary, "limits");
+    expect(cited[0]?.publisher).toBe("GE Sealants (Henkel)");
+    expect(cited[0]?.pages).toEqual([2]);
+    expect(cited[0]?.url).toMatch(/#page=2$/);
+    expect(fieldCitations(sanitary, "placement")).toEqual([]);
+  });
+
+  it("shows an item's type on the item", () => {
+    expect(ids(typesOfItem("silicone_sealant"))).toEqual(["sanitary_silicone"]);
+    expect(typesOfItem("toilet")).toEqual([]);
+  });
+
+  it("keeps the figures it cites to the maker's sheet for the aquarium silicone", () => {
+    const aquarium = typesFor("sealants", { zone: "aquarium" });
+    expect(ids(aquarium)).toEqual(["aquarium_silicone"]);
+    expect(aquarium[0]?.limits.join(" ")).toContain("48 hours");
+  });
+});

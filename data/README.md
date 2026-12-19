@@ -22,6 +22,18 @@ items from `items.yaml` its renovation takes. The panel lists them with the
 layers of each build-up and the retailers' own searches for each item, so
 choosing a part of the house brings up what to buy for it.
 
+## Materials by use
+
+`applications.yaml` sorts every type of material by where and what for it is
+used, not by brand: groups (store departments) hold types, and each type says
+what it is for, the rooms, spots, moisture and surfaces it suits, its limits,
+how it goes on, where it must not go and the words to look for on the
+package. Its `items` link it to `items.yaml`. `sources` name, field by field,
+the manufacturer's sheet and its pages; a field without one is shown as an
+estimate. Figures come only from the cited sheet. The app's "Materials by
+use" panel filters the types by room and spot, and each item shows its type.
+The plan and the order of the groups are in `HANDOFF.md`.
+
 ## Code requirements
 
 `requirements.yaml` lists every rule of the building and plumbing codes that

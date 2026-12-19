@@ -1,0 +1,108 @@
+"""Every type of material, by where and what for it is used (data/applications.yaml)."""
+
+from pathlib import Path
+from typing import Any
+
+import pytest
+from pydantic import ValidationError
+
+from buildwise_api.catalog.schema import ApplicationFile, load_applications, load_items
+
+DATA_DIR = Path(__file__).resolve().parents[3] / "data"
+
+VOCABULARY = {
+    "rooms": {"bathroom": "Bathroom"},
+    "zones": {"shower": "Shower"},
+    "moisture": {"wet": "Wet"},
+    "substrates": {"ceramic": "Ceramic"},
+    "tools": {"caulking_gun": "Caulking gun"},
+}
+
+REFERENCE = {
+    "id": "a-sheet",
+    "title": "A data sheet",
+    "publisher": "A maker",
+    "url": "https://example.com/sheet.pdf",
+    "version": "2026",
+    "pages": 2,
+    "retrieved_on": "2026-12-19",
+}
+
+
+def _file(**changes: Any) -> dict[str, Any]:
+    kind: dict[str, Any] = {
+        "id": "a_silicone",
+        "name": "A silicone",
+        "purpose": "Seals.",
+        "rooms": ["bathroom"],
+        "zones": ["shower"],
+        "placement": "interior",
+        "moisture": ["wet"],
+        "substrates": ["ceramic"],
+        "not_for": ["Pools."],
+        "label": ["100% silicone"],
+        "items": ["silicone_sealant"],
+        "sources": {"purpose": [{"reference": "a-sheet", "pages": [1]}]},
+        "status": "ai_extracted",
+    }
+    kind.update(changes)
+    return {
+        "vocabulary": VOCABULARY,
+        "references": [REFERENCE],
+        "groups": [{"id": "sealants", "name": "Sealants", "types": [kind]}],
+    }
+
+
+def test_sealants_are_sorted_into_types_with_known_items_and_sources() -> None:
+    applications = load_applications(DATA_DIR)
+    known = {item.id for item in load_items(DATA_DIR).items}
+    sealants = next(g for g in applications.groups if g.id == "sealants")
+    assert len(sealants.types) == 16
+    for kind in sealants.types:
+        assert set(kind.items) <= known, kind.id
+        assert kind.sources, kind.id
+        assert kind.not_for, kind.id
+
+
+def test_every_sealant_item_has_a_type() -> None:
+    typed = {i for g in load_applications(DATA_DIR).groups for t in g.types for i in t.items}
+    helpers = {"weatherstripping", "door_sweep", "backer_rod", "outlet_gasket"}
+    sealants = {
+        item.id
+        for item in load_items(DATA_DIR).items
+        if item.category == "sealant" and item.id not in helpers
+    }
+    # construction adhesive is filed with the adhesives (step 4 of HANDOFF.md)
+    assert sealants - typed == {"construction_adhesive"}
+
+
+def test_the_bathroom_types_say_where_they_must_not_go() -> None:
+    kinds = {t.id: t for g in load_applications(DATA_DIR).groups for t in g.types}
+    assert "shower" in kinds["sanitary_silicone"].zones
+    assert "shower" not in kinds["acrylic_caulk"].zones
+    assert any("aquarium" in text for text in kinds["sanitary_silicone"].not_for)
+    assert kinds["sanitary_silicone"].paintable is False
+
+
+def test_a_type_needs_a_source() -> None:
+    with pytest.raises(ValidationError, match="no source"):
+        ApplicationFile.model_validate(_file(sources={}))
+
+
+def test_a_value_outside_the_vocabulary_is_rejected() -> None:
+    with pytest.raises(ValidationError, match="unknown zone"):
+        ApplicationFile.model_validate(_file(zones=["pool"]))
+
+
+def test_a_page_past_the_end_of_the_sheet_is_rejected() -> None:
+    with pytest.raises(ValidationError, match="page 3 of 2"):
+        ApplicationFile.model_validate(
+            _file(sources={"limits": [{"reference": "a-sheet", "pages": [3]}]})
+        )
+
+
+def test_an_unknown_reference_is_rejected() -> None:
+    with pytest.raises(ValidationError, match="unknown reference"):
+        ApplicationFile.model_validate(
+            _file(sources={"limits": [{"reference": "elsewhere", "pages": [1]}]})
+        )
