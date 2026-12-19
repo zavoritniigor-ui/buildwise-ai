@@ -183,3 +183,12 @@ def test_boards_floors_and_roofing_keep_their_limits() -> None:
     assert any("showers" in text for text in kinds["moisture_resistant_drywall"].not_for)
     assert any("2:12" in text for text in kinds["laminated_asphalt_shingle"].not_for)
     assert "basement" not in kinds["solid_hardwood_floor"].rooms
+
+
+def test_wood_pipes_and_cables_name_their_ratings() -> None:
+    groups = {g.id: g for g in load_applications(DATA_DIR).groups}
+    kinds = {t.id: t for t in groups["wood_pipes_cables"].types}
+    assert len(kinds) == 7
+    assert any("UC4.1" in text for text in kinds["treated_wood_above_ground"].not_for)
+    assert any("GFCI" in text for text in kinds["bath_exhaust_ducting"].limits)
+    assert any("90 °C" in text for text in kinds["nmd90_cable"].limits)

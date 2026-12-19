@@ -451,6 +451,23 @@ pairings:
     text: "Mould-resistant drywall that will take tile must not go over a vapour barrier."
     sources: [cgc-ultralight-mold-tough]
     status: ai_extracted
+  - id: galvanized-and-stainless-apart
+    kind: check
+    items:
+      - deck_screw
+      - joist_hanger
+      - post_base
+    text: "Keep hot-dip galvanized and stainless steel parts from touching; with ZMAX or hot-dip galvanized hangers, use hot-dip galvanized nails and screws or ones approved for them."
+    sources: [strongtie-treated-wood-faq]
+    status: ai_extracted
+  - id: bath-fan-over-tub-on-gfci
+    kind: check
+    items:
+      - bathroom_exhaust_fan
+      - light_switch
+    text: "A fan over a tub or shower must be on a GFCI-protected circuit, and its switch out of reach of the tub or shower."
+    sources: [broan-688esl-install]
+    status: ai_extracted
 substitutes:
   - item: interior_paint
     instead: bathroom_paint

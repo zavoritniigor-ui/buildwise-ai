@@ -5388,6 +5388,42 @@
       "publisher": "IKO",
       "url": "https://www.iko.com/na/wp-content/uploads/2024/12/4220XXX_IKO_TDS_Cambridge_EN.pdf",
       "retrievedOn": "2026-12-19"
+    },
+    "wpc-specifier-lumber-2024": {
+      "title": "Specifier Guide WPC-04-2024, Lumber and Timber in Building Construction",
+      "publisher": "Wood Preservation Canada",
+      "url": "https://woodpreservation.ca/wp-content/uploads/2024/02/Specifier-Guide-Lumber-and-Timber-in-Building-Construction-2024.pdf",
+      "retrievedOn": "2026-12-19"
+    },
+    "strongtie-treated-wood-faq": {
+      "title": "Pressure-Treated Wood FAQ",
+      "publisher": "Simpson Strong-Tie",
+      "url": "https://www.strongtie.com/products/product-use-information/corrosion-information/pressure-treated-wood-faq",
+      "retrievedOn": "2026-12-19"
+    },
+    "uponor-aquapex-white": {
+      "title": "Uponor AquaPEX White coils, submittal",
+      "publisher": "Uponor North America",
+      "url": "https://www.uponor.com/en-ca/getsubmittalpdf/22723/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Uponor%20AquaPEX%20white%20coils",
+      "retrievedOn": "2026-12-19"
+    },
+    "ppfa-abs-spec": {
+      "title": "ABS Specification Sheet, PPFA-04-24",
+      "publisher": "Plastic Pipe and Fittings Association",
+      "url": "https://cdn.ymaws.com/www.ppfahome.org/resource/resmgr/pdf/PPFA-04-24_absspec_final_pub.pdf",
+      "retrievedOn": "2026-12-19"
+    },
+    "southwire-nmd90-22050": {
+      "title": "NMD90 Copper SIMpull Romex Brand, SPEC 22050 (Canada)",
+      "publisher": "Southwire",
+      "url": "https://cabletechsupport.southwire.com/tile/46/spec/22050/?country=CA",
+      "retrievedOn": "2026-12-19"
+    },
+    "broan-688esl-install": {
+      "title": "Model 688ESL ceiling and wall fan, installation guide",
+      "publisher": "Broan-NuTone",
+      "url": "https://www.broan-nutone.com/getmedia/cf637c9b-46b6-47a9-b082-87068ef4b38b/Installation_Guide_688ESL_En.pdf",
+      "retrievedOn": "2026-12-19"
     }
   },
   "applications": {
@@ -13754,6 +13790,572 @@
             "status": "ai_extracted"
           }
         ]
+      },
+      {
+        "id": "wood_pipes_cables",
+        "name": "Wood, fasteners, pipes, cables and ventilation",
+        "types": [
+          {
+            "id": "treated_wood_above_ground",
+            "name": "Treated wood above the ground",
+            "purpose": "Pressure-treated wood to CSA O80 use category UC3.1 or UC3.2, for outdoor parts above the ground such as deck framing, rails and stairs.",
+            "rooms": [
+              "deck",
+              "exterior_walls"
+            ],
+            "zones": [
+              "floor",
+              "steps",
+              "trim"
+            ],
+            "placement": "exterior",
+            "moisture": [
+              "splash"
+            ],
+            "substrates": [
+              "wood",
+              "concrete"
+            ],
+            "limits": [
+              "UC3.1 is for wood kept from the weather by a coating or cladding and not wet for long; UC3.2 is for wood open to every kind of weather."
+            ],
+            "apply": [
+              "Read the use category on the end tag before you buy, and match it to where the wood goes."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Contact with the ground or fresh water, which takes UC4.1 or UC4.2."
+            ],
+            "label": [
+              "UC3.2",
+              "CSA O80"
+            ],
+            "items": [
+              "pressure_treated_lumber"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "wpc-specifier-lumber-2024",
+                  "pages": [
+                    2
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "wpc-specifier-lumber-2024",
+                  "pages": [
+                    2
+                  ]
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "wpc-specifier-lumber-2024",
+                  "pages": [
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "label": [
+                {
+                  "reference": "wpc-specifier-lumber-2024",
+                  "pages": [
+                    2
+                  ]
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "treated_wood_ground_contact",
+            "name": "Treated wood for ground contact",
+            "purpose": "Pressure-treated wood to CSA O80 use category UC4.1 or UC4.2, for posts and other parts in the ground or in fresh water.",
+            "rooms": [
+              "deck",
+              "foundation"
+            ],
+            "zones": [
+              "posts"
+            ],
+            "placement": "exterior",
+            "moisture": [
+              "ground"
+            ],
+            "substrates": [
+              "concrete"
+            ],
+            "limits": [
+              "UC4.1 is for ground contact or fresh water, and for critical parts above the ground.",
+              "UC4.2 is for a high decay hazard, critical structural parts and parts hard to replace, such as a permanent wood foundation."
+            ],
+            "apply": [],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Wood graded only UC3.1 or UC3.2."
+            ],
+            "label": [
+              "UC4.1",
+              "UC4.2",
+              "CSA O80"
+            ],
+            "items": [
+              "pressure_treated_lumber"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "wpc-specifier-lumber-2024",
+                  "pages": [
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "wpc-specifier-lumber-2024",
+                  "pages": [
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "wpc-specifier-lumber-2024",
+                  "pages": [
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "label": [
+                {
+                  "reference": "wpc-specifier-lumber-2024",
+                  "pages": [
+                    2,
+                    3
+                  ]
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "treated_wood_fasteners",
+            "name": "Fasteners and connectors for treated wood",
+            "purpose": "Hot-dip galvanized (ZMAX or HDG) or stainless steel screws, nails, hangers and post bases that stand up to the copper in treated wood.",
+            "rooms": [
+              "deck",
+              "exterior_walls",
+              "foundation"
+            ],
+            "zones": [
+              "floor",
+              "posts",
+              "steps",
+              "anchors"
+            ],
+            "placement": "both",
+            "moisture": [
+              "dry",
+              "splash",
+              "ground"
+            ],
+            "substrates": [
+              "wood"
+            ],
+            "limits": [
+              "In ground contact or with treated wood of high retention, use stainless steel, copper or silicon bronze.",
+              "With ZMAX or hot-dip galvanized connectors, use hot-dip galvanized fasteners or fasteners approved for them; electro- and mechanically galvanized coatings are not hot-dip.",
+              "Plain G90 connectors only where the treated wood went in dry, under 19% moisture, and stays dry; with MCQ, only for dry use indoors."
+            ],
+            "apply": [],
+            "tools": [],
+            "notFor": [
+              "Hot-dip galvanized and stainless steel parts touching each other."
+            ],
+            "label": [
+              "ZMAX / HDG",
+              "Stainless steel / Acier inoxydable"
+            ],
+            "items": [
+              "deck_screw",
+              "joist_hanger",
+              "post_base",
+              "framing_connector",
+              "carriage_bolt"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "strongtie-treated-wood-faq",
+                  "pages": []
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "strongtie-treated-wood-faq",
+                  "pages": []
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "strongtie-treated-wood-faq",
+                  "pages": []
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "pex_a_pipe",
+            "name": "PEX-a water pipe",
+            "purpose": "PEX-a pipe for hot and cold drinking water, home fire sprinklers, and radiant and hydronic heating.",
+            "rooms": [
+              "bathroom",
+              "kitchen",
+              "laundry",
+              "basement"
+            ],
+            "zones": [
+              "walls",
+              "floor",
+              "sink",
+              "shower",
+              "tub"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "dry"
+            ],
+            "substrates": [
+              "wood"
+            ],
+            "limits": [
+              "Rated 160 psi at 23 °C, 100 psi at 82 °C and 80 psi at 93 °C.",
+              "Certified to CSA B137.5 and NSF/ANSI/CAN 61 for drinking water."
+            ],
+            "apply": [
+              "Join it with ProPEX expansion fittings, for pipe from 3/8 to 3 in."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Sunlight; keep the pipe in its box until it goes in, and covered after."
+            ],
+            "label": [
+              "PEX-a",
+              "CSA B137.5"
+            ],
+            "items": [
+              "pex_pipe_1_2",
+              "pex_pipe_3_4",
+              "pex_expansion_ring",
+              "pex_elbow_1_2",
+              "pex_elbow_3_4",
+              "pex_tee"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "uponor-aquapex-white",
+                  "pages": [
+                    1
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "uponor-aquapex-white",
+                  "pages": [
+                    1
+                  ]
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "uponor-aquapex-white",
+                  "pages": [
+                    1
+                  ]
+                }
+              ],
+              "label": [
+                {
+                  "reference": "uponor-aquapex-white",
+                  "pages": [
+                    1
+                  ]
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "abs_dwv_pipe",
+            "name": "ABS drain, waste and vent pipe",
+            "purpose": "ABS pipe and fittings for drains, waste and vents and for storm drainage, joined by solvent cement.",
+            "rooms": [
+              "bathroom",
+              "kitchen",
+              "laundry",
+              "basement"
+            ],
+            "zones": [
+              "floor",
+              "walls",
+              "sink",
+              "shower",
+              "tub"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "dry"
+            ],
+            "substrates": [
+              "wood",
+              "concrete"
+            ],
+            "limits": [
+              "For continuous drainage up to 60 °C (140 °F).",
+              "Sunlight weakens plastics; long exposure is not advised.",
+              "Where it passes through fire-rated walls, floors and ceilings, the opening must be protected."
+            ],
+            "apply": [
+              "Join pipe and fittings with solvent cement to ASTM D2235, as local rules allow.",
+              "Support horizontal pipe every 1.2 m (4 ft), or as the local code says."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Chemicals the pipe's maker has not listed as safe to drain through it."
+            ],
+            "label": [
+              "ABS DWV",
+              "CSA B181.1"
+            ],
+            "items": [
+              "abs_pipe_3",
+              "abs_pipe_2",
+              "abs_pipe_1_1_2",
+              "abs_sanitary_tee",
+              "abs_cement",
+              "abs_pipe_hanger"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "ppfa-abs-spec",
+                  "pages": [
+                    2
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "ppfa-abs-spec",
+                  "pages": [
+                    2,
+                    3
+                  ]
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "ppfa-abs-spec",
+                  "pages": [
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "ppfa-abs-spec",
+                  "pages": [
+                    2
+                  ]
+                }
+              ],
+              "label": [
+                {
+                  "reference": "ppfa-abs-spec",
+                  "pages": [
+                    2
+                  ]
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "nmd90_cable",
+            "name": "NMD90 house wiring cable",
+            "purpose": "Non-metallic sheathed copper cable for house wiring, exposed in dry places or hidden in dry or damp places.",
+            "rooms": [
+              "living",
+              "kitchen",
+              "bathroom",
+              "laundry",
+              "basement",
+              "attic",
+              "garage"
+            ],
+            "zones": [
+              "walls",
+              "ceiling"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "dry"
+            ],
+            "substrates": [
+              "wood"
+            ],
+            "limits": [
+              "300 V at most; the conductors are rated 90 °C.",
+              "Install it no colder than -25 °C for two-conductor cable and -10 °C for three-conductor cable, after 24 hours stored above 0 °C."
+            ],
+            "apply": [
+              "Jacket colours: yellow is 12 AWG, orange 10 AWG, blue 14 AWG for arc-fault circuits, red two hot conductors for 240 V without a neutral."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Wet places, outdoors and underground."
+            ],
+            "label": [
+              "NMD90",
+              "CSA C22.2 No. 48"
+            ],
+            "items": [
+              "nmd90_cable",
+              "nmd90_cable_14_3",
+              "nmd90_cable_12_2",
+              "nmd90_cable_10_2",
+              "nmd90_cable_6_2",
+              "cable_staple"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "southwire-nmd90-22050",
+                  "pages": []
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "southwire-nmd90-22050",
+                  "pages": []
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "southwire-nmd90-22050",
+                  "pages": []
+                }
+              ],
+              "label": [
+                {
+                  "reference": "southwire-nmd90-22050",
+                  "pages": []
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "bath_exhaust_ducting",
+            "name": "Bathroom exhaust fan and its duct",
+            "purpose": "A ceiling or wall fan for general ventilation that must be ducted outdoors through a roof or wall cap with a damper.",
+            "rooms": [
+              "bathroom",
+              "laundry"
+            ],
+            "zones": [
+              "ceiling",
+              "shower",
+              "tub"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "splash",
+              "wet"
+            ],
+            "substrates": [
+              "drywall",
+              "wood"
+            ],
+            "limits": [
+              "Over a tub or shower only on a GFCI-protected circuit, and never with a switch in reach of the tub or shower.",
+              "Mount it at least 1.52 m (5 ft) above the floor."
+            ],
+            "apply": [
+              "Keep the duct as short and straight as you can; stretch flexible duct straight for 60 cm (2 ft) at the fan and at the cap.",
+              "The fan's outlet is 3 in; a 4 in duct needs a transition.",
+              "Insulating the duct cuts heat loss and helps stop mould."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Ending the duct anywhere but outdoors.",
+              "Hazardous or explosive fumes."
+            ],
+            "label": [
+              "Exhaust fan / Ventilateur d'extraction",
+              "CFM"
+            ],
+            "items": [
+              "bathroom_exhaust_fan",
+              "insulated_flex_duct_3",
+              "insulated_flex_duct_4",
+              "exhaust_wall_cap_3",
+              "exhaust_wall_cap_4",
+              "foil_duct_tape",
+              "duct_clamp"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "broan-688esl-install",
+                  "pages": []
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "broan-688esl-install",
+                  "pages": []
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "broan-688esl-install",
+                  "pages": []
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "broan-688esl-install",
+                  "pages": []
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          }
+        ]
       }
     ]
   },
@@ -14366,6 +14968,33 @@
       "text": "Mould-resistant drywall that will take tile must not go over a vapour barrier.",
       "sources": [
         "cgc-ultralight-mold-tough"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "galvanized-and-stainless-apart",
+      "kind": "check",
+      "items": [
+        "deck_screw",
+        "joist_hanger",
+        "post_base"
+      ],
+      "text": "Keep hot-dip galvanized and stainless steel parts from touching; with ZMAX or hot-dip galvanized hangers, use hot-dip galvanized nails and screws or ones approved for them.",
+      "sources": [
+        "strongtie-treated-wood-faq"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "bath-fan-over-tub-on-gfci",
+      "kind": "check",
+      "items": [
+        "bathroom_exhaust_fan",
+        "light_switch"
+      ],
+      "text": "A fan over a tub or shower must be on a GFCI-protected circuit, and its switch out of reach of the tub or shower.",
+      "sources": [
+        "broan-688esl-install"
       ],
       "status": "ai_extracted"
     }
@@ -27656,6 +28285,7 @@
       "2x8 or 2x10 joists, 400 mm apart": "Лаги 2x8 або 2x10 через 400 мм",
       "2x8, 38 x 184 mm": "2x8, 38 x 184 мм",
       "3 in (75 mm) waste pipe": "Каналізаційна труба 75 мм (3 дюйми)",
+      "300 V at most; the conductors are rated 90 °C.": "Щонайбільше 300 В; провідники розраховані на 90 °C.",
       "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 мм (2x6), не далі ніж через 600 мм під дахом і одним поверхом, висотою між опорами не більше 3,0 м",
       "4 nails per shingle; 6 on steep slopes and where the wind is high.": "4 цвяхи на гонтину; 6 на крутих схилах і там, де сильний вітер.",
       "A 100 % silicone that does not harm fresh- or saltwater fish once cured, for building and repairing aquariums.": "Силікон 100 %, який після висихання не шкодить прісноводним і морським рибам; для склеювання й ремонту акваріумів.",
@@ -27674,6 +28304,7 @@
       "A bent metal strip over the top of a window or door outside; it sends water out over the frame.": "Гнута металева планка над вікном чи дверима зовні; відводить воду поверх рами.",
       "A bright white, non-sag polymer mortar for glass tile, glass and marble mosaic and light translucent stone, so the colour shows true.": "Яскраво-білий розчин з полімером, що не сповзає, для скляної плитки, скляної й мармурової мозаїки та світлого просвітного каменю, щоб колір лишався чистим.",
       "A cardboard tube set in a hole and filled with concrete to make a round pier for a deck post.": "Картонна труба, яку ставлять у яму й заливають бетоном, щоб зробити круглу опору під стовп тераси.",
+      "A ceiling or wall fan for general ventilation that must be ducted outdoors through a roof or wall cap with a damper.": "Стельовий чи настінний вентилятор для загальної вентиляції, який треба вивести повітропроводом назовні через дахову чи стінову решітку з клапаном.",
       "A cement coat that smooths and levels block or poured concrete walls, above and below grade.": "Цементне покриття, що вирівнює й згладжує стіни з блоків чи монолітного бетону над і під землею.",
       "A cement grout that does not shrink, for setting anchor bolts, dowels and handrails, grouting machinery and column base plates, and filling sleeves.": "Цементний розчин без усадки для закріплення анкерних болтів, штирів і поручнів, підливання під машини й опорні плити колон і заповнення гільз.",
       "A cement mortar with polymer for setting ceramic, porcelain, quarry tile, pavers, slate and most marble and granite on floors and walls, inside and out.": "Цементний розчин з полімером для укладання кераміки, керамограніту, клінкеру, бруківки, сланцю й більшості мармуру й граніту на підлоги й стіни, всередині й зовні.",
@@ -27692,6 +28323,7 @@
       "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Повітровід сушильної машини має бути металевим, якомога коротшим і прямішим, не більше ніж із чотирма колінами, якщо виробник не вказує інакше. Перевіряйте зовнішній вихід на пух, сніг і лід.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Повітропровід у неопалюваному просторі утеплений щонайменше до RSI 0,74.",
       "A factory-built triangle of 2x4 chords and webs set across the outside walls, 600 mm apart, to carry the roof and the ceiling below.": "Заводський трикутник із поясів і розкосів 2x4, що ставиться поперек зовнішніх стін через 600 мм і несе дах та стелю під ним.",
+      "A fan over a tub or shower must be on a GFCI-protected circuit, and its switch out of reach of the tub or shower.": "Вентилятор над ванною чи душем має бути на колі із захистом від витоку (GFCI), а його вимикач поза досяжністю з ванни чи душу.",
       "A fast-setting polymer grout with fine aggregate for joints from 1.5 to 19 mm, inside and out, including pools and fountains.": "Швидкотвердіюча полімерна затирка з дрібним наповнювачем для швів від 1,5 до 19 мм, всередині й зовні, зокрема в басейнах і фонтанах.",
       "A fast-setting, high-strength concrete for fence and deck posts, footings, walks, slabs, steps and repairs 5 cm thick or more, also in cool weather.": "Швидкотвердіючий високоміцний бетон для стовпів паркану й тераси, підошв, доріжок, плит, сходів і ремонту завтовшки від 5 см, також у прохолодну погоду.",
       "A fast-setting, non-shrinking cement mortar for quick repairs to concrete and masonry walks, steps, curbs, driveways and floors, and for anchoring posts.": "Швидкотвердіючий безусадковий цементний розчин для швидкого ремонту бетонних і кам'яних доріжок, сходів, бордюрів, під'їздів і підлог, а також для закріплення стовпів.",
@@ -27811,10 +28443,12 @@
       "A wired or video doorbell needs a transformer of the voltage it asks for; check the old one before buying.": "Дротовому чи відеодзвінку потрібен трансформатор із потрібною йому напругою; перевірте старий перед покупкою.",
       "ABS cement": "Клей для ABS",
       "ABS drain pipe": "Каналізаційна труба ABS",
+      "ABS drain, waste and vent pipe": "Труба ABS для каналізації, стоків і вентиляції",
       "ABS elbow, 1-1/2 in": "Коліно ABS, 1½ дюйма",
       "ABS elbow, 2 in": "Коліно ABS, 2 дюйми",
       "ABS elbow, 3 in": "Коліно ABS, 3 дюйми",
       "ABS or PVC": "ABS або ПВХ",
+      "ABS pipe and fittings for drains, waste and vents and for storm drainage, joined by solvent cement.": "Труби й фітинги ABS для каналізації, стоків, вентиляції та зливової каналізації, що з'єднуються клеєм-розчинником.",
       "ABS pipe hanger": "Підвіс для труби ABS",
       "ABS pipe, 1-1/2 in": "Труба ABS, 1½ дюйма",
       "ABS pipe, 2 in": "Труба ABS, 2 дюйми",
@@ -27951,6 +28585,7 @@
       "Basement window": "Вікно підвалу",
       "Bathroom": "Ванна кімната",
       "Bathroom exhaust fan": "Витяжний вентилятор для ванної",
+      "Bathroom exhaust fan and its duct": "Витяжний вентилятор для ванної та його повітропровід",
       "Bathroom faucet": "Змішувач для умивальника",
       "Bathroom mirror": "Дзеркало для ванної",
       "Bathroom paint": "Фарба для ванної",
@@ -28098,6 +28733,7 @@
       "Ceramic and porcelain tile": "Керамічна плитка й керамограніт",
       "Ceramic tile": "Керамічна плитка",
       "Ceramic wall tile": "Керамічна плитка для стін",
+      "Certified to CSA B137.5 and NSF/ANSI/CAN 61 for drinking water.": "Сертифікована за CSA B137.5 і NSF/ANSI/CAN 61 для питної води.",
       "Chair rail": "Настінний молдинг",
       "Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating.": "Chauffez vert більше не платить за переведення опалення з мазуту чи пропану: допомога закінчилася 31 березня 2026 року, і заявки, отримані після цієї дати, не приймаються. Тепловий насос і далі може отримати LogisVert, а в Монреалі RénoPlex платить за заміну опалення на мазуті чи газі центральним електричним.",
       "Check how long it takes to set and whether it is poured dry into the hole and then watered.": "Перевірте час тужавлення і чи його засипають у яму сухим, а потім поливають водою.",
@@ -28132,6 +28768,7 @@
       "Check whether your insulation needs one: some foam boards already stop vapour, and two barriers can trap moisture between them.": "Перевір, чи вона потрібна для твого утеплювача: деякі пінопластові плити вже затримують пару, а між двома бар'єрами може зібратися волога.",
       "Check with each adhesive's and sealant's maker that it suits the board.": "Перевірте з виробником кожного клею й герметика, що вони підходять до плити.",
       "Checks that the panel has a free space and enough capacity for the new load.": "Перевіряє, чи є в щитку вільне місце й достатній запас потужності для нового навантаження.",
+      "Chemicals the pipe's maker has not listed as safe to drain through it.": "Хімікати, які виробник труби не вказав як безпечні для зливу через неї.",
       "Chimney cap": "Ковпак для димаря",
       "Chimneys, flues, stovepipes and fireplaces, which this sheet does not list.": "Димарів, димоходів, труб печей і камінів: цей паспорт їх не називає.",
       "Chipboard, particleboard and hardboard.": "ДСП, стружкових плит і ДВП.",
@@ -28210,6 +28847,7 @@
       "Connect new braided supply lines, hand-tight plus a quarter turn.": "Під'єднайте нові шланги в обплетенні: затягніть рукою й ще на чверть оберту.",
       "Constant moisture or water.": "Постійної вологи чи води.",
       "Construction adhesive": "Монтажний клей",
+      "Contact with the ground or fresh water, which takes UC4.1 or UC4.2.": "Контакт із ґрунтом чи прісною водою, для якого потрібні UC4.1 або UC4.2.",
       "Copper water pipe": "Мідна водопровідна труба",
       "Copper, stainless or galvanized steel, paint and plastics usually need a primer.": "Мідь, нержавіюча чи оцинкована сталь, фарба й пластик зазвичай потребують ґрунту.",
       "Corners": "Кути",
@@ -28356,6 +28994,7 @@
       "Embed 15 cm (6 in) fibreglass mesh at changes of plane and over gaps of 3 mm (1/8 in) or more.": "Вклейте сітку зі скловолокна 15 см (6 дюймів) на зламах площин і на щілинах від 3 мм (1/8 дюйма).",
       "Embed paper tape in it; a layer thinner than 3 mm, or on a porous surface, may not set or bond.": "Вклеюйте в неї паперову стрічку; шар тонший за 3 мм чи на пористій поверхні може не схопитися й не зчепитися.",
       "Encaustic cement tile": "Цементна плитка енкаустика",
+      "Ending the duct anywhere but outdoors.": "Виведення повітропроводу будь-куди, крім надвір.",
       "Engineered I-joist": "Двотаврова клеєна балка",
       "Engineered hardwood floor": "Інженерна паркетна дошка",
       "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Розраховані за TPIC 2019, з в'язями за кресленнями ферм, поздовжні в'язі закріплені щонайменше кожні 6,10 м",
@@ -28403,6 +29042,7 @@
       "Fastened over the outside corners of drywall and covered with compound, so the corners stay straight and resist bumps.": "Кріпиться на зовнішні кути гіпсокартону й шпаклюється, щоб кути були рівні й не бились.",
       "Fastened over the wall sheathing outside, under the siding, to wrap the house in insulation.": "Кріпиться зовні поверх обшивки стін, під сайдинг, щоб обгорнути будинок утепленням.",
       "Fastened to walls or roofs as insulation; its foil face reflects heat and stops vapour.": "Кріпиться до стін чи даху як утеплення; фольгований бік відбиває тепло й зупиняє пару.",
+      "Fasteners and connectors for treated wood": "Кріплення й з'єднувачі для просоченої деревини",
       "Fasteners and connectors in pressure-treated wood must be hot-dip galvanized or stainless steel; electro-galvanized and mechanically galvanized coatings don't count as hot-dip.": "Кріплення й з'єднувальні деталі в деревині, обробленій під тиском, мають бути гарячеоцинковані або з нержавіючої сталі; гальванічне й механічне цинкування не вважаються гарячим.",
       "Fence panels and posts": "Секції й стовпи паркану",
       "Fence post": "Стовп для паркану",
@@ -28548,6 +29188,7 @@
       "For a fence post, fill the hole with the mix and about 2.3 L of water per 30 kg bag at the same time; premix it for deck supports and anything else.": "Для стовпа паркану засипайте суміш і лийте приблизно 2,3 л води на мішок 30 кг одночасно; для опор тераси й усього іншого замішуйте заздалегідь.",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Для стін ванної поза душовою: вологостійкий і стійкий до плісняви гіпсокартон, зі стрічкою на швах, шпаклюванням і фарбою для ванних.",
       "For bathrooms and laundry rooms outside the shower; it is not a tile backer inside the shower.": "Для ванних і пралень поза душем; усередині душу це не основа під плитку.",
+      "For continuous drainage up to 60 °C (140 °F).": "Для тривалого зливу до 60 °C (140 °F).",
       "For cracks up to about 25 mm and thin layers; deeper holes need a cement patch.": "Для тріщин приблизно до 25 мм і тонких шарів; для глибших отворів потрібна цементна ремонтна суміш.",
       "For embedding paper tape and the first coats only; finish the joints with an all-purpose or finishing compound.": "Лише для вклеювання паперової стрічки й перших шарів; фінішуйте шви універсальною чи фінішною шпаклівкою.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Для підлог, де вертикальне підключення незручне, наприклад дерев'яна підлога, у якій не можна перенести отвір.",
@@ -28695,6 +29336,7 @@
       "Hardwood.": "Тверді породи деревини.",
       "Has the basement had water or damp in the last few years?": "Чи була в підвалі вода або вогкість за останні роки?",
       "Have its airflows balanced after installation, and give it a drain.": "Після монтажу треба збалансувати повітряні потоки й підвести дренаж.",
+      "Hazardous or explosive fumes.": "Небезпечні або вибухові випари.",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Відлив над вікном під вітрозахисною мембраною, герметик біля лиштви, внутрішнє обрамлення",
       "Hearing protection": "Захист слуху",
       "Heat pump indoor coil": "Внутрішній теплообмінник теплового насоса",
@@ -28724,6 +29366,8 @@
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальне підключення до труби збоку від трапа",
       "Horizontal pipes are supported often enough for their material.": "Горизонтальні труби мають опори досить часто для свого матеріалу.",
       "Hot appliances and pipes": "Гарячі прилади й труби",
+      "Hot-dip galvanized (ZMAX or HDG) or stainless steel screws, nails, hangers and post bases that stand up to the copper in treated wood.": "Гарячеоцинковані (ZMAX чи HDG) або нержавіючі шурупи, цвяхи, опори балок і основи стовпів, що витримують мідь у просоченій деревині.",
+      "Hot-dip galvanized and stainless steel parts touching each other.": "Гарячеоцинковані й нержавіючі деталі, що торкаються одна одної.",
       "Housewrap": "Вітрозахисна мембрана",
       "Housewrap is an air and wind barrier on the outside of the wall; the vapour barrier is a separate sheet on the warm side of the insulation.": "Вітрозахисна мембрана є повітро- й вітрозахисним бар'єром зовні стіни; пароізоляція окремою плівкою йде з теплого боку утеплювача.",
       "Housewrap seam tape": "Стрічка для швів вітрозахисної мембрани",
@@ -28765,6 +29409,7 @@
       "In a joint that will be under water, prime it first and wait 7 days.": "У шві, що буде під водою, спершу нанесіть ґрунт і зачекайте 7 днів.",
       "In a shower, squeegee after each use to keep soap scum down.": "У душі зганяйте воду скребком після кожного користування, щоб було менше мильного нальоту.",
       "In a shower, squeegee after each use.": "У душі зганяйте воду скребком після кожного користування.",
+      "In ground contact or with treated wood of high retention, use stainless steel, copper or silicon bronze.": "У контакті з ґрунтом або з деревиною з високим вмістом консерванту беріть нержавіючу сталь, мідь чи кремнієву бронзу.",
       "In open wall or ceiling cavities; both are batts made to fill them.": "У відкритих порожнинах стін чи стелі: обидва види матів зроблені, щоб їх заповнювати.",
       "In-use outlet cover": "Кришка для вуличної розетки",
       "Indoors, foam board must be covered with a fire-resistant layer, usually 13 mm drywall fastened to the framing.": "Усередині пінні плити треба закрити вогнестійким шаром, зазвичай гіпсокартоном 13 мм, прикріпленим до каркаса.",
@@ -28774,6 +29419,7 @@
       "Injected into a crack in a poured foundation wall from inside the basement to seal it.": "Впорскується в тріщину в монолітній фундаментній стіні зсередини підвалу, щоб її закрити.",
       "Inside corners are coped, not mitred, for a joint that stays closed.": "Внутрішні кути підрізають по профілю, а не під 45°, тоді стик лишається щільним.",
       "Install a wall-mounted heat pump": "Встановити настінний тепловий насос",
+      "Install it no colder than -25 °C for two-conductor cable and -10 °C for three-conductor cable, after 24 hours stored above 0 °C.": "Прокладайте не холодніше -25 °C для двожильного кабелю і -10 °C для трижильного, після 24 годин зберігання вище 0 °C.",
       "Install it when the air, the deck and the membrane are at 5 °C or warmer.": "Монтуйте, коли повітря, настил і мембрана мають 5 °C або тепліше.",
       "Install kitchen cabinets": "Встановити кухонні шафи",
       "Install the siding as its maker says, leaving the expansion gaps.": "Монтуйте обшивку так, як каже виробник, лишаючи температурні зазори.",
@@ -28788,6 +29434,7 @@
       "Insulated flexible duct, 4 in": "Утеплений гнучкий повітровід, 4 дюйми",
       "Insulated flexible duct, 6 in": "Утеплений гнучкий повітровід, 6 дюймів",
       "Insulating and sheathing the wall": "Утеплення й обшивку стіни",
+      "Insulating the duct cuts heat loss and helps stop mould.": "Утеплення повітропроводу зменшує втрати тепла й допомагає запобігти пліснявці.",
       "Insulation batts between the studs; the energy rules set how much": "Ізоляційні мати між стійками; скільки потрібно, визначають енергетичні правила",
       "Insulation between the studs with a vapour barrier on the warm side, sheathing and housewrap outside, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Ізоляція між стійками з пароізоляцією з теплого боку, зовні обшивка й вітрозахисна мембрана, вертикальні рейки, що залишають дренований повітряний зазор, потім облицювання, з фартухами над кожним вікном і дверима.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "З вбудованою гідроізоляцією KERDI; для пандусів до душових без порога.",
@@ -28828,7 +29475,10 @@
       "Its size and length come from the heat pump's manual; only a licensed technician charges it.": "Діаметр і довжина — з інструкції теплового насоса; заправляє її лише ліцензований технік.",
       "Its thickness depends on the joist spacing; glue and screw it to stop squeaks.": "Товщина залежить від кроку лаг; клей і шурупи прибирають рипіння.",
       "Its trap must never dry out: pour water in now and then, or fit a trap primer.": "Його сифон ніколи не має пересихати: час від часу доливайте воду або поставте пристрій підживлення сифона.",
+      "Jacket colours: yellow is 12 AWG, orange 10 AWG, blue 14 AWG for arc-fault circuits, red two hot conductors for 240 V without a neutral.": "Кольори оболонки: жовтий 12 AWG, помаранчевий 10 AWG, синій 14 AWG для кіл із захистом від дугових замикань, червоний два фазні провідники для 240 В без нуля.",
       "Join it to galvanized steel only through a dielectric fitting.": "З'єднуйте її з оцинкованою сталлю лише через діелектричний перехідник.",
+      "Join it with ProPEX expansion fittings, for pipe from 3/8 to 3 in.": "З'єднуйте розширювальними фітингами ProPEX, для труб від 3/8 до 3 дюймів.",
+      "Join pipe and fittings with solvent cement to ASTM D2235, as local rules allow.": "З'єднуйте труби й фітинги клеєм-розчинником за ASTM D2235, як дозволяють місцеві правила.",
       "Join the parts within 15 minutes; it cures in 2 to 7 days.": "З'єднайте частини протягом 15 хвилин; твердне за 2–7 днів.",
       "Joins a cabinet door to the cabinet box so it opens and closes.": "З'єднує дверцята з корпусом шафи, щоб вони відчинялися й зачинялися.",
       "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly.": "Вводить злив приладу у вертикальну каналізаційну трубу з вигином, щоб вода плавно йшла вниз.",
@@ -28865,6 +29515,7 @@
       "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Тримайте PEX подалі від сонця. Надворі його кладуть лише в землю або під захистом, а там, куди падає денне світло, як у неоздобленому підвалі, потрібен чохол чи ізоляція, схвалені виробником PEX.",
       "Keep about 45% relative humidity; 25 to 80% for a glued or nailed floor, 30 to 60% for a floated one.": "Тримайте близько 45% відносної вологості; 25–80% для приклеєної чи прибитої підлоги, 30–60% для плаваючої.",
       "Keep floors free of heavy traffic for 72 hours. No sealer is needed.": "Не навантажуйте підлогу важким рухом 72 години. Просочення не потрібне.",
+      "Keep hot-dip galvanized and stainless steel parts from touching; with ZMAX or hot-dip galvanized hangers, use hot-dip galvanized nails and screws or ones approved for them.": "Не допускайте контакту гарячеоцинкованих і нержавіючих деталей; з опорами ZMAX чи гарячеоцинкованими беріть гарячеоцинковані цвяхи й шурупи або схвалені для них.",
       "Keep it 51 mm from devices that give off heat.": "Тримайте її за 51 мм від приладів, що виділяють тепло.",
       "Keep it a hand's width away from the siding and the foundation so it doesn't hold moisture against the house.": "Тримайте її на долоню від сайдингу й фундаменту, щоб вона не тримала вологу біля будинку.",
       "Keep it below 52 °C and away from repeated or constant moisture before, during and after it goes up.": "Тримайте його нижче 52 °C і подалі від повторної чи постійної вологи до, під час і після монтажу.",
@@ -28881,6 +29532,7 @@
       "Keep the building at 13 °C or warmer while you work, and the pail between 13 °C and 35 °C, away from frost and sun.": "Під час роботи тримайте в будинку 13 °C і тепліше, а відро від 13 °C до 35 °C, без морозу й сонця.",
       "Keep the building at 13 °C or warmer while you work; keep the pail at 13 °C to 35 °C for 24 hours before use.": "Під час роботи тримайте в будинку 13 °C і тепліше; відро тримайте при 13…35 °C 24 години перед роботою.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Тримайте відступ від землі й дахів, який вимагає виробник, і ґрунтуйте зрізи.",
+      "Keep the duct as short and straight as you can; stretch flexible duct straight for 60 cm (2 ft) at the fan and at the cap.": "Робіть повітропровід якомога коротшим і прямішим; гнучкий повітропровід розтягніть прямо на 60 см (2 фути) біля вентилятора й біля решітки.",
       "Keep the house near 45% relative humidity at all times, and at 22 °C for a week before you lay it.": "Тримайте в будинку близько 45% відносної вологості завжди, а 22 °C тиждень перед укладанням.",
       "Keep the insulation clear of chimneys and of any light not rated for contact.": "Тримайте утеплювач подалі від димарів і від світильників, не розрахованих на контакт з ним.",
       "Keep the mix and the base between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Суміш і основа мають бути від 5 °C до 30 °C від 24 годин до і до 48 годин після.",
@@ -29136,6 +29788,7 @@
       "Mould-resistant drywall": "Вологостійкий гіпсокартон проти плісняви",
       "Mould-resistant drywall that will take tile must not go over a vapour barrier.": "Вологостійкий гіпсокартон під плитку не можна ставити поверх пароізоляції.",
       "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Стійкий до плісняви гіпсокартон підходить для ванних кімнат, але не для облицювання навколо ванни. Плитку навколо ванни чи в душі кладуть на цементну плиту або основу під плитку для мокрих зон.",
+      "Mount it at least 1.52 m (5 ft) above the floor.": "Монтуйте щонайменше на 1,52 м (5 футів) над підлогою.",
       "Mounted around the edges of a deck and along its stairs so nobody falls off.": "Кріпиться по краях тераси й уздовж її сходів, щоб ніхто не впав.",
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Кріпиться вгорі дверей і сам м'яко їх зачиняє, не даючи грюкати.",
       "Mounted beside the entry door, it rings a chime inside, and a video one also shows who is there on your phone.": "Кріпиться біля вхідних дверей і дзвонить усередині, а відеодзвінок ще й показує на телефоні, хто прийшов.",
@@ -29174,6 +29827,7 @@
       "NMD90 cable 14/2": "Кабель NMD90 14/2",
       "NMD90 cable 14/3": "Кабель NMD90 14/3",
       "NMD90 cable 6/2": "Кабель NMD90 6/2",
+      "NMD90 house wiring cable": "Кабель NMD90 для домашньої проводки",
       "Nail it loosely in the middle of the slots, so it can move as the temperature changes.": "Прибивай вільно, посередині прорізів, щоб він міг рухатися, коли змінюється температура.",
       "Nail it with cleats or staples using a hardwood floor nailer, over at least 16 mm (5/8 in) plywood or 18 mm (23/32 in) OSB on joists 400 mm apart.": "Прибивайте шпильками чи скобами паркетним нейлером на фанеру щонайменше 16 мм (5/8 дюйма) або OSB 18 мм (23/32 дюйма) на балках через 400 мм.",
       "Nailed in overlapping rows over the underlayment; they are the top layer of the roof that sheds rain and snow.": "Прибивається рядами з нахлестом поверх підкладки; це верхній шар даху, що скидає дощ і сніг.",
@@ -29211,6 +29865,7 @@
       "Non-bearing partition wall": "Ненесуча перегородка",
       "Non-combustible to CAN/ULC-S114.": "Негорюча за CAN/ULC-S114.",
       "Non-combustible: flame spread 0 and smoke developed 0.": "Негорюча: поширення полум'я 0 і димоутворення 0.",
+      "Non-metallic sheathed copper cable for house wiring, exposed in dry places or hidden in dry or damp places.": "Неметалевий кабель у оболонці з мідними жилами для домашньої проводки, відкрито в сухих місцях або приховано в сухих чи вологих.",
       "Non-shrink anchoring grout": "Безусадковий анкерний розчин",
       "Non-shrink grout": "Безусадковий розчин",
       "Not a fire stop; never use it where fire-stopping is required.": "Це не протипожежний засіб; не використовуйте там, де потрібен протипожежний бар'єр.",
@@ -29298,6 +29953,7 @@
       "Outside, or where it can get wet, seal it with a waterproof coating before it is exposed.": "Зовні чи там, де може намокнути, покрийте водостійким покриттям, перш ніж вона опиниться під водою.",
       "Outside, pick a deep bubble cover that stays weatherproof with a cord plugged in.": "Надворі беріть глибоку кришку-ковпак, що лишається вологозахищеною з увімкненим шнуром.",
       "Outside, use shellac primer only on knots and sap streaks, then prime the whole wall with a water- or oil-based primer before the paint.": "Надворі шелаковий ґрунт наносять лише на сучки й смоляні смуги, а всю стіну ґрунтують водним або олійним ґрунтом перед фарбою.",
+      "Over a tub or shower only on a GFCI-protected circuit, and never with a switch in reach of the tub or shower.": "Над ванною чи душем лише на колі із захистом GFCI, і ніколи з вимикачем у досяжності з ванни чи душу.",
       "Over an existing floating or glued-down floor.": "Поверх наявної плаваючої або приклеєної підлоги.",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Над островом чи столом вішайте його досить низько, щоб освітлювати поверхню, і досить високо, щоб не заважав бачити.",
       "Over concrete, lay 0.15 mm (6 mil) poly before a cork underlay, then float the laminate on it.": "На бетоні спершу постеліть плівку 0,15 мм (6 міл), тоді коркову підкладку, а на неї плаваючий ламінат.",
@@ -29321,7 +29977,9 @@
       "PEX pipe, 1/2 in": "Труба PEX, 1/2 дюйма",
       "PEX pipe, 3/4 in": "Труба PEX, 3/4 дюйма",
       "PEX tee": "Трійник PEX",
+      "PEX-a pipe for hot and cold drinking water, home fire sprinklers, and radiant and hydronic heating.": "Труба PEX-a для гарячої й холодної питної води, домашніх спринклерів та водяного й теплого підлогового опалення.",
       "PEX-a pipe such as Uponor AquaPEX is joined by expanding the pipe end with a ring over it; one ring per pipe end, in the pipe's size.": "Труби PEX-a, як-от Uponor AquaPEX, з’єднують, розширюючи кінець труби разом із надягнутим кільцем; одне кільце на кожен кінець труби, у розмір труби.",
+      "PEX-a water pipe": "Труба PEX-a для води",
       "PVC electrical conduit": "Електротехнічна труба ПВХ",
       "Pack new grout into the joints and wipe off the haze before it hardens.": "Щільно заповніть шви новою затиркою й зітріть наліт, поки він не затвердів.",
       "Pack the new mortar in thin layers, using a mix no harder than the old one.": "Заповнюйте шви новим розчином тонкими шарами, беручи суміш не твердішу за стару.",
@@ -29395,6 +30053,7 @@
       "Places under water.": "Місць під водою.",
       "Places where it would stay wet, such as against the ground outside.": "Місця, де вона залишатиметься мокрою, як-от біля ґрунту надворі.",
       "Places with very strong vibration.": "Місць із дуже сильною вібрацією.",
+      "Plain G90 connectors only where the treated wood went in dry, under 19% moisture, and stays dry; with MCQ, only for dry use indoors.": "Звичайні з'єднувачі G90 лише там, де просочена деревина була суха при монтажі, з вологістю менше 19%, і залишається сухою; з MCQ лише для сухого використання всередині.",
       "Plan its height around the furniture and any wainscoting below it.": "Плануйте висоту з урахуванням меблів і панелей під ним.",
       "Plan the drain route sloping to the stack, with a vent close enough to the trap.": "Сплануйте трасу зливу з ухилом до стояка й вентиляцію досить близько до сифона.",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Сплануйте вихід проводу чи вилки ще до облицювання фартуха.",
@@ -29475,6 +30134,8 @@
       "Pressure-treated joists, 400 mm apart, in joist hangers": "Балки з просоченої деревини через 400 мм, у кріпленнях для балок",
       "Pressure-treated lumber": "Пиломатеріал, просочений під тиском",
       "Pressure-treated wood that has weathered less than 6 months.": "Деревини, обробленої під тиском, яка вивітрювалася менше 6 місяців.",
+      "Pressure-treated wood to CSA O80 use category UC3.1 or UC3.2, for outdoor parts above the ground such as deck framing, rails and stairs.": "Деревина, просочена під тиском за категорією CSA O80 UC3.1 або UC3.2, для зовнішніх частин над ґрунтом, як-от каркас настилу, поручні й сходи.",
+      "Pressure-treated wood to CSA O80 use category UC4.1 or UC4.2, for posts and other parts in the ground or in fresh water.": "Деревина, просочена під тиском за категорією CSA O80 UC4.1 або UC4.2, для стовпів та інших частин у ґрунті чи прісній воді.",
       "Pretreat with a pre-stain wood conditioner for an even colour.": "Попередньо обробіть кондиціонером для деревини, щоб колір ліг рівно.",
       "Prime the floor with the maker's primer first; plywood must be at least two layers of exterior plywood, 32 mm in all.": "Спершу заґрунтуйте підлогу ґрунтом виробника; фанера має бути щонайменше у два шари зовнішньої фанери, разом 32 мм.",
       "Prime the patch before painting so it doesn't show through.": "Заґрунтуйте латку перед фарбуванням, щоб вона не проступала.",
@@ -29516,11 +30177,13 @@
       "Rake out the loose grout to an even depth without chipping the tile edges.": "Вичистіть розхитану затирку на рівну глибину, не сколюючи краї плитки.",
       "Rake out the loose mortar to an even depth, without widening the joints.": "Вичистіть розхитаний розчин на рівну глибину, не розширюючи шви.",
       "Range hood": "Витяжка",
+      "Rated 160 psi at 23 °C, 100 psi at 82 °C and 80 psi at 93 °C.": "Розрахована на 160 psi при 23 °C, 100 psi при 82 °C і 80 psi при 93 °C.",
       "Re-side an outside wall": "Замінити обшивку зовнішньої стіни",
       "Re-tempered mix, which loses strength.": "Повторно розведеного розчину, який втрачає міцність.",
       "Reaches 10 MPa in 1 day and 27.5 MPa at 28 days (ASTM C387).": "Набирає 10 МПа за 1 день і 27,5 МПа за 28 днів (ASTM C387).",
       "Reaches 27.5 MPa at 28 days (ASTM C387); place it 5 cm thick or more.": "Набирає 27,5 МПа за 28 днів (ASTM C387); кладіть шаром від 5 см.",
       "Reaches 35 MPa in 7 days and 42 MPa at 28 days (ASTM C387); the air in it resists frost and salt scaling.": "Набирає 35 МПа за 7 днів і 42 МПа за 28 днів (ASTM C387); повітря в ній захищає від морозу й лущення від солі.",
+      "Read the use category on the end tag before you buy, and match it to where the wood goes.": "Перед купівлею прочитайте категорію використання на торцевій бирці й зіставте з місцем, куди піде деревина.",
       "Ready-mixed taping compound": "Готова стрічкова шпаклівка",
       "Ready-to-use concrete patch": "Готова ремонтна паста для бетону",
       "Ready-to-use grout": "Готова затирка",
@@ -29958,7 +30621,10 @@
       "Sump pit and lid": "Приямок для дренажного насоса з кришкою",
       "Sump pump": "Дренажний насос",
       "Sump pump check valve": "Зворотний клапан дренажного насоса",
+      "Sunlight weakens plastics; long exposure is not advised.": "Сонце послаблює пластик; тривале перебування на сонці не радять.",
+      "Sunlight; keep the pipe in its box until it goes in, and covered after.": "Сонце; тримайте трубу в коробці до монтажу й закритою після.",
       "Supply register": "Решітка подачі повітря",
+      "Support horizontal pipe every 1.2 m (4 ft), or as the local code says.": "Підтримуйте горизонтальну трубу кожні 1,2 м (4 фути) або як вимагають місцеві норми.",
       "Surfaces must be between 18 °C and 35 °C; outdoors, the colour can shift over time.": "Поверхні мають бути від 18 °C до 35 °C; надворі колір з часом може змінитися.",
       "Surfaces that are damp or likely to become damp.": "Поверхонь, які вологі чи можуть зволожитися.",
       "Surfaces that expand and contract, and brick tuck-pointing.": "Поверхонь, що розширюються й стискаються, і розшивки цегли.",
@@ -30013,6 +30679,7 @@
       "The duct's length depends on its route to the outside; the room's list counts it.": "Довжина повітроводу залежить від його шляху назовні; її рахує список кімнати.",
       "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit.": "Додаткова червона жила потрібна для прохідних вимикачів або для з'єднання димових сповіщувачів на лінії 15 А.",
       "The fan has a manual switch in the room it serves.": "Вентилятор має ручний вимикач у кімнаті, яку обслуговує.",
+      "The fan's outlet is 3 in; a 4 in duct needs a transition.": "Вихід вентилятора 3 дюйми; для повітропроводу 4 дюйми потрібен перехідник.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "Федеральні грант і позика Canada Greener Homes закриті: 31 грудня 2025 року був останнім днем подати документи на грант, а нові позики більше не схвалюють. Уже схвалені позики залишаються в силі. Федеральна сторінка вказувала для Квебеку програму Oil to Heat Pump Affordability з кінцевим строком 31 липня 2026 року.",
       "The fibres replace wire mesh only in non-critical work.": "Фібра замінює сітку лише в невідповідальних роботах.",
       "The first coat rolled on new drywall and compound before the paint.": "Перший шар, який наносять валиком на новий гіпсокартон і шпаклівку перед фарбою.",
@@ -30159,6 +30826,8 @@
       "Touching silicone, butyl or oil-based caulk, or staying under water.": "Контакту із силіконом, бутилом чи олійним герметиком і перебування під водою.",
       "Towel bar": "Тримач для рушника",
       "Transition strip at the doorway": "Поріг-перехід біля дверей",
+      "Treated wood above the ground": "Просочена деревина над ґрунтом",
+      "Treated wood for ground contact": "Просочена деревина для контакту з ґрунтом",
       "Trim and baseboards": "Лиштви й плінтуси",
       "Trim and door paint": "Фарба для дверей і лиштви",
       "Trim nailed where the walls meet the ceiling; it hides the joint and finishes the room.": "Карниз, який прибивають там, де стіни сходяться зі стелею; ховає стик і завершує кімнату.",
@@ -30184,6 +30853,9 @@
       "Two-part epoxy wood filler": "Двокомпонентна епоксидна шпаклівка для дерева",
       "Type N under CSA A179-14, for walls that carry little load or none; never where type S is specified.": "Тип N за CSA A179-14, для стін, що несуть мале навантаження чи жодного; ніколи там, де вказано тип S.",
       "Type S under CSA A179-14; never where type N is specified.": "Тип S за CSA A179-14; ніколи там, де вказано тип N.",
+      "UC3.1 is for wood kept from the weather by a coating or cladding and not wet for long; UC3.2 is for wood open to every kind of weather.": "UC3.1 для деревини, захищеної від погоди фарбою чи обшивкою і не мокрої довго; UC3.2 для деревини, відкритої будь-якій погоді.",
+      "UC4.1 is for ground contact or fresh water, and for critical parts above the ground.": "UC4.1 для контакту з ґрунтом чи прісною водою, а також для критичних частин над ґрунтом.",
+      "UC4.2 is for a high decay hazard, critical structural parts and parts hard to replace, such as a permanent wood foundation.": "UC4.2 для високого ризику гниття, критичних несучих частин і частин, які важко замінити, як-от дерев'яний фундамент.",
       "USB receptacle": "Розетка з USB",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Розподільна й гідроізоляційна мембрана, рулони шириною 1 м укладені встик",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Розділювальна й гідроізоляційна мембрана; стики підлоги зі стінами закривають KERDI-BAND",
@@ -30305,6 +30977,7 @@
       "Weatherproof box and in-use cover": "Вологозахищена коробка з кришкою",
       "Welded wire mesh": "Зварна арматурна сітка",
       "Wet concrete, and closed spaces where it cannot take moisture from the air to cure.": "Вологого бетону й закритих просторів, де він не може взяти вологу з повітря для твердіння.",
+      "Wet places, outdoors and underground.": "Мокрі місця, надворі й під землею.",
       "Wet surfaces, water pushing from behind, and slabs on ground with humidity over 85%.": "Мокрі поверхні, вода, що тисне ззаду, і плити на ґрунті з вологістю понад 85%.",
       "Wet tile saw with a diamond blade": "Мокрий плиткоріз з алмазним диском",
       "Wet, as in a shower or tub": "Мокра зона, як у душі чи ванні",
@@ -30316,6 +30989,7 @@
       "When replacing pulls, match the hole spacing, centre to centre.": "Замінюючи ручки, звірте відстань між отворами (від центру до центру).",
       "When the roof is flatter than 2:12, where shingles must not go.": "Коли дах положистіший за 2:12, де черепицю класти не можна.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Де відгалуження 1/2 дюйма відходить від лінії 3/4 дюйма, потрібен перехідний трійник.",
+      "Where it passes through fire-rated walls, floors and ceilings, the opening must be protected.": "Де вона проходить крізь вогнестійкі стіни, підлоги й стелі, отвір має бути захищений.",
       "Where it will take tile, it must not go over a vapour barrier.": "Де на нього лягатиме плитка, його не можна ставити поверх пароізоляції.",
       "Where the material is used": "Де застосовується матеріал",
       "Where the tile also goes on the floor or outside; glazed wall tile is rated for walls only, and outdoors only where it never freezes.": "Де плитка йде й на підлогу або надвір; глазурована настінна плитка призначена тільки для стін, а надворі тільки там, де ніколи не мерзне.",
@@ -30358,6 +31032,7 @@
       "Wire connectors": "З'єднувачі для проводів",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Електропроводка підпадає під розділ V (Електрика), чинний з 26 березня 2026 року; у розрахунку навантаження тепер ураховують зарядку електромобіля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "З піддонами T, TS чи TT навколо корпусу трапа й труби потрібна компенсаційна плита KERDI-SHOWER-CB 89 мм (с. 2).",
+      "With ZMAX or hot-dip galvanized connectors, use hot-dip galvanized fasteners or fasteners approved for them; electro- and mechanically galvanized coatings are not hot-dip.": "З'єднувачі ZMAX чи гарячеоцинковані кріпіть гарячеоцинкованими кріпленнями або схваленими для них; гальванічне й механічне цинкування не є гарячим.",
       "With polystyrene foam, keep it below 32 °C while it cures so the foam does not pit.": "З полістирольною піною тримайте нижче 32 °C, поки твердне, щоб піна не роз'їдалася.",
       "Wood": "Деревина",
       "Wood I-joists or floor trusses sized by their maker's design for the load and for vibration": "Дерев'яні двотаврові балки або ферми перекриття, підібрані за розрахунком виробника на навантаження і вібрацію",
@@ -30367,6 +31042,7 @@
       "Wood filler": "Шпаклівка для дерева",
       "Wood filler for paint or stain": "Шпаклівка для дерева під фарбу чи морилку",
       "Wood floor": "Дерев'яна підлога",
+      "Wood graded only UC3.1 or UC3.2.": "Деревина лише категорії UC3.1 або UC3.2.",
       "Wood joists, about 2x8 in and often full-size lumber, 400 mm apart": "Дерев'яні лаги, приблизно 2x8 дюйми, часто з повнорозмірного лісу, через 400 мм",
       "Wood or aluminium siding, or brick": "Дерев'яний чи алюмінієвий сайдинг або цегла",
       "Wood or metal studs": "Дерев'яні чи металеві стійки",
@@ -30376,6 +31052,7 @@
       "Wood studs, about 2x4 in and often full-size lumber; the space between is often empty or holds sawdust or shavings": "Дерев'яні стійки, приблизно 2x4 дюйми, часто з повнорозмірного лісу; проміжки часто порожні або засипані тирсою чи стружкою",
       "Wood that will stay wet without a waterproof coating over the filler.": "Деревини, яка буде мокрою без водостійкого покриття поверх шпаклівки.",
       "Wood treated against rot, used for decks, posts, sill plates on concrete and anything near the ground.": "Деревина з просоченням від гниття для терас, стовпів, обв'язок на бетоні та всього біля землі.",
+      "Wood, fasteners, pipes, cables and ventilation": "Дерево, кріплення, труби, кабелі й вентиляція",
       "Work below 5 °C.": "Робіт нижче 5 °C.",
       "Work gloves": "Робочі рукавиці",
       "Work on a mild, dry day so the shingles aren't brittle.": "Працюйте в м'який сухий день, щоб черепиця не була крихкою.",
@@ -30440,6 +31117,7 @@
       "2x8 or 2x10 joists, 400 mm apart": "Лаги 2x8 или 2x10 через 400 мм",
       "2x8, 38 x 184 mm": "2x8, 38 x 184 мм",
       "3 in (75 mm) waste pipe": "Канализационная труба 75 мм (3 дюйма)",
+      "300 V at most; the conductors are rated 90 °C.": "Не более 300 В; проводники рассчитаны на 90 °C.",
       "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 мм (2x6), не реже чем через 600 мм под крышей и одним этажом, высотой между опорами не более 3,0 м",
       "4 nails per shingle; 6 on steep slopes and where the wind is high.": "4 гвоздя на гонт; 6 на крутых скатах и там, где сильный ветер.",
       "A 100 % silicone that does not harm fresh- or saltwater fish once cured, for building and repairing aquariums.": "Силикон 100 %, который после отверждения не вредит пресноводным и морским рыбам; для склейки и ремонта аквариумов.",
@@ -30458,6 +31136,7 @@
       "A bent metal strip over the top of a window or door outside; it sends water out over the frame.": "Гнутая металлическая планка над окном или дверью снаружи; отводит воду поверх рамы.",
       "A bright white, non-sag polymer mortar for glass tile, glass and marble mosaic and light translucent stone, so the colour shows true.": "Ярко-белый несползающий раствор с полимером для стеклянной плитки, стеклянной и мраморной мозаики и светлого просвечивающего камня, чтобы цвет оставался чистым.",
       "A cardboard tube set in a hole and filled with concrete to make a round pier for a deck post.": "Картонная труба, которую ставят в яму и заливают бетоном, чтобы сделать круглую опору под столб террасы.",
+      "A ceiling or wall fan for general ventilation that must be ducted outdoors through a roof or wall cap with a damper.": "Потолочный или настенный вентилятор для общей вентиляции, который нужно вывести воздуховодом наружу через кровельную или стеновую решётку с клапаном.",
       "A cement coat that smooths and levels block or poured concrete walls, above and below grade.": "Цементное покрытие, которое выравнивает и сглаживает стены из блоков или монолитного бетона выше и ниже уровня земли.",
       "A cement grout that does not shrink, for setting anchor bolts, dowels and handrails, grouting machinery and column base plates, and filling sleeves.": "Цементный раствор без усадки для закрепления анкерных болтов, штырей и перил, подливки под машины и опорные плиты колонн и заполнения гильз.",
       "A cement mortar with polymer for setting ceramic, porcelain, quarry tile, pavers, slate and most marble and granite on floors and walls, inside and out.": "Цементный раствор с полимером для укладки керамики, керамогранита, клинкера, брусчатки, сланца и большинства мрамора и гранита на полы и стены, внутри и снаружи.",
@@ -30476,6 +31155,7 @@
       "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Воздуховод сушильной машины должен быть металлическим, как можно короче и прямее, не более чем с четырьмя коленами, если производитель не указывает иное. Проверяйте наружный выход на пух, снег и лёд.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Воздуховод в неотапливаемом пространстве утеплён не менее чем до RSI 0,74.",
       "A factory-built triangle of 2x4 chords and webs set across the outside walls, 600 mm apart, to carry the roof and the ceiling below.": "Заводской треугольник из поясов и раскосов 2x4, который ставится поперёк наружных стен через 600 мм и несёт крышу и потолок под ней.",
+      "A fan over a tub or shower must be on a GFCI-protected circuit, and its switch out of reach of the tub or shower.": "Вентилятор над ванной или душем должен быть на цепи с защитой от утечки (GFCI), а его выключатель вне досягаемости из ванны или душа.",
       "A fast-setting polymer grout with fine aggregate for joints from 1.5 to 19 mm, inside and out, including pools and fountains.": "Быстротвердеющая полимерная затирка с мелким наполнителем для швов от 1,5 до 19 мм, внутри и снаружи, в том числе в бассейнах и фонтанах.",
       "A fast-setting, high-strength concrete for fence and deck posts, footings, walks, slabs, steps and repairs 5 cm thick or more, also in cool weather.": "Быстротвердеющий высокопрочный бетон для столбов забора и террасы, подошв, дорожек, плит, ступеней и ремонта толщиной от 5 см, также в прохладную погоду.",
       "A fast-setting, non-shrinking cement mortar for quick repairs to concrete and masonry walks, steps, curbs, driveways and floors, and for anchoring posts.": "Быстротвердеющий безусадочный цементный раствор для быстрого ремонта бетонных и каменных дорожек, ступеней, бордюров, подъездов и полов, а также для закрепления столбов.",
@@ -30595,10 +31275,12 @@
       "A wired or video doorbell needs a transformer of the voltage it asks for; check the old one before buying.": "Проводному или видеозвонку нужен трансформатор с нужным ему напряжением; проверьте старый перед покупкой.",
       "ABS cement": "Клей для ABS",
       "ABS drain pipe": "Канализационная труба ABS",
+      "ABS drain, waste and vent pipe": "Труба ABS для канализации, стоков и вентиляции",
       "ABS elbow, 1-1/2 in": "Колено ABS, 1½ дюйма",
       "ABS elbow, 2 in": "Колено ABS, 2 дюйма",
       "ABS elbow, 3 in": "Колено ABS, 3 дюйма",
       "ABS or PVC": "ABS или ПВХ",
+      "ABS pipe and fittings for drains, waste and vents and for storm drainage, joined by solvent cement.": "Трубы и фитинги ABS для канализации, стоков, вентиляции и ливнёвки, соединяемые клеем-растворителем.",
       "ABS pipe hanger": "Подвес для трубы ABS",
       "ABS pipe, 1-1/2 in": "Труба ABS, 1½ дюйма",
       "ABS pipe, 2 in": "Труба ABS, 2 дюйма",
@@ -30735,6 +31417,7 @@
       "Basement window": "Окно подвала",
       "Bathroom": "Ванная комната",
       "Bathroom exhaust fan": "Вытяжной вентилятор для ванной",
+      "Bathroom exhaust fan and its duct": "Вытяжной вентилятор для ванной и его воздуховод",
       "Bathroom faucet": "Смеситель для раковины",
       "Bathroom mirror": "Зеркало для ванной",
       "Bathroom paint": "Краска для ванной",
@@ -30882,6 +31565,7 @@
       "Ceramic and porcelain tile": "Керамическая плитка и керамогранит",
       "Ceramic tile": "Керамическая плитка",
       "Ceramic wall tile": "Керамическая плитка для стен",
+      "Certified to CSA B137.5 and NSF/ANSI/CAN 61 for drinking water.": "Сертифицирована по CSA B137.5 и NSF/ANSI/CAN 61 для питьевой воды.",
       "Chair rail": "Настенный молдинг",
       "Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating.": "Chauffez vert больше не платит за перевод отопления с мазута или пропана: помощь закончилась 31 марта 2026 года, и заявки, полученные после этой даты, не принимаются. Тепловой насос по-прежнему может получить LogisVert, а в Монреале RénoPlex платит за замену отопления на мазуте или газе центральным электрическим.",
       "Check how long it takes to set and whether it is poured dry into the hole and then watered.": "Проверьте время схватывания и засыпают ли его в яму сухим, а потом поливают водой.",
@@ -30916,6 +31600,7 @@
       "Check whether your insulation needs one: some foam boards already stop vapour, and two barriers can trap moisture between them.": "Проверь, нужна ли она для твоего утеплителя: некоторые пенопластовые плиты уже задерживают пар, а между двумя барьерами может скопиться влага.",
       "Check with each adhesive's and sealant's maker that it suits the board.": "Проверьте у производителя каждого клея и герметика, что они подходят к плите.",
       "Checks that the panel has a free space and enough capacity for the new load.": "Проверяет, есть ли в щитке свободное место и достаточный запас мощности для новой нагрузки.",
+      "Chemicals the pipe's maker has not listed as safe to drain through it.": "Химикаты, которые производитель трубы не указал как безопасные для слива через неё.",
       "Chimney cap": "Колпак для дымохода",
       "Chimneys, flues, stovepipes and fireplaces, which this sheet does not list.": "Дымоходов, дымовых труб, труб печей и каминов: этот паспорт их не называет.",
       "Chipboard, particleboard and hardboard.": "ДСП, стружечных плит и ДВП.",
@@ -30994,6 +31679,7 @@
       "Connect new braided supply lines, hand-tight plus a quarter turn.": "Подсоедините новые шланги в оплётке: затяните рукой и ещё на четверть оборота.",
       "Constant moisture or water.": "Постоянной влаги или воды.",
       "Construction adhesive": "Монтажный клей",
+      "Contact with the ground or fresh water, which takes UC4.1 or UC4.2.": "Контакт с грунтом или пресной водой, для которого нужны UC4.1 или UC4.2.",
       "Copper water pipe": "Медная водопроводная труба",
       "Copper, stainless or galvanized steel, paint and plastics usually need a primer.": "Медь, нержавеющая или оцинкованная сталь, краска и пластик обычно требуют грунта.",
       "Corners": "Углы",
@@ -31140,6 +31826,7 @@
       "Embed 15 cm (6 in) fibreglass mesh at changes of plane and over gaps of 3 mm (1/8 in) or more.": "Вклейте сетку из стекловолокна 15 см (6 дюймов) на изломах плоскостей и на щелях от 3 мм (1/8 дюйма).",
       "Embed paper tape in it; a layer thinner than 3 mm, or on a porous surface, may not set or bond.": "Вклеивайте в неё бумажную ленту; слой тоньше 3 мм или на пористой поверхности может не схватиться и не сцепиться.",
       "Encaustic cement tile": "Цементная плитка энкаустика",
+      "Ending the duct anywhere but outdoors.": "Вывод воздуховода куда-либо, кроме улицы.",
       "Engineered I-joist": "Двутавровая клеёная балка",
       "Engineered hardwood floor": "Инженерная паркетная доска",
       "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Рассчитаны по TPIC 2019, со связями по чертежам ферм, продольные связи закреплены не реже чем каждые 6,10 м",
@@ -31187,6 +31874,7 @@
       "Fastened over the outside corners of drywall and covered with compound, so the corners stay straight and resist bumps.": "Крепится на наружные углы гипсокартона и шпаклюется, чтобы углы были ровными и не бились.",
       "Fastened over the wall sheathing outside, under the siding, to wrap the house in insulation.": "Крепится снаружи поверх обшивки стен, под сайдинг, чтобы обернуть дом утеплением.",
       "Fastened to walls or roofs as insulation; its foil face reflects heat and stops vapour.": "Крепится к стенам или крыше как утепление; фольгированная сторона отражает тепло и останавливает пар.",
+      "Fasteners and connectors for treated wood": "Крепёж и соединители для пропитанной древесины",
       "Fasteners and connectors in pressure-treated wood must be hot-dip galvanized or stainless steel; electro-galvanized and mechanically galvanized coatings don't count as hot-dip.": "Крепёж и соединители в древесине, обработанной под давлением, должны быть горячеоцинкованными или из нержавеющей стали; гальваническое и механическое цинкование не считаются горячим.",
       "Fence panels and posts": "Секции и столбы забора",
       "Fence post": "Столб для забора",
@@ -31332,6 +32020,7 @@
       "For a fence post, fill the hole with the mix and about 2.3 L of water per 30 kg bag at the same time; premix it for deck supports and anything else.": "Для столба забора засыпайте смесь и лейте примерно 2,3 л воды на мешок 30 кг одновременно; для опор террасы и всего остального замешивайте заранее.",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Для стен ванной вне душевой: влагостойкий и устойчивый к плесени гипсокартон, с лентой на швах, шпаклёвкой и краской для ванных.",
       "For bathrooms and laundry rooms outside the shower; it is not a tile backer inside the shower.": "Для ванных и прачечных вне душа; внутри душа это не основа под плитку.",
+      "For continuous drainage up to 60 °C (140 °F).": "Для длительного слива до 60 °C (140 °F).",
       "For cracks up to about 25 mm and thin layers; deeper holes need a cement patch.": "Для трещин примерно до 25 мм и тонких слоёв; для более глубоких отверстий нужна цементная ремонтная смесь.",
       "For embedding paper tape and the first coats only; finish the joints with an all-purpose or finishing compound.": "Только для вклеивания бумажной ленты и первых слоёв; финишируйте швы универсальной или финишной шпаклёвкой.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Для полов, где вертикальное подключение неудобно, например деревянный пол, в котором нельзя перенести отверстие.",
@@ -31479,6 +32168,7 @@
       "Hardwood.": "Твёрдые породы древесины.",
       "Has the basement had water or damp in the last few years?": "Была ли в подвале вода или сырость за последние годы?",
       "Have its airflows balanced after installation, and give it a drain.": "После монтажа нужно сбалансировать воздушные потоки и подвести дренаж.",
+      "Hazardous or explosive fumes.": "Опасные или взрывоопасные пары.",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Отлив над окном под ветрозащитной мембраной, герметик у наличника, внутреннее обрамление",
       "Hearing protection": "Защита слуха",
       "Heat pump indoor coil": "Внутренний теплообменник теплового насоса",
@@ -31508,6 +32198,8 @@
       "Horizontal connection to a waste pipe beside the drain": "Горизонтальное подключение к трубе сбоку от трапа",
       "Horizontal pipes are supported often enough for their material.": "Горизонтальные трубы имеют опоры достаточно часто для своего материала.",
       "Hot appliances and pipes": "Горячие приборы и трубы",
+      "Hot-dip galvanized (ZMAX or HDG) or stainless steel screws, nails, hangers and post bases that stand up to the copper in treated wood.": "Горячеоцинкованные (ZMAX или HDG) или нержавеющие шурупы, гвозди, опоры балок и основания столбов, выдерживающие медь в пропитанной древесине.",
+      "Hot-dip galvanized and stainless steel parts touching each other.": "Горячеоцинкованные и нержавеющие детали, касающиеся друг друга.",
       "Housewrap": "Ветрозащитная мембрана",
       "Housewrap is an air and wind barrier on the outside of the wall; the vapour barrier is a separate sheet on the warm side of the insulation.": "Ветрозащитная мембрана служит воздухо- и ветрозащитным барьером снаружи стены; пароизоляция отдельной плёнкой идёт с тёплой стороны утеплителя.",
       "Housewrap seam tape": "Лента для швов ветрозащитной мембраны",
@@ -31549,6 +32241,7 @@
       "In a joint that will be under water, prime it first and wait 7 days.": "В шве, который будет под водой, сначала нанесите грунт и подождите 7 дней.",
       "In a shower, squeegee after each use to keep soap scum down.": "В душе сгоняйте воду скребком после каждого использования, чтобы было меньше мыльного налёта.",
       "In a shower, squeegee after each use.": "В душе сгоняйте воду скребком после каждого использования.",
+      "In ground contact or with treated wood of high retention, use stainless steel, copper or silicon bronze.": "В контакте с грунтом или с древесиной с высоким содержанием антисептика берите нержавеющую сталь, медь или кремниевую бронзу.",
       "In open wall or ceiling cavities; both are batts made to fill them.": "В открытых полостях стен или потолка: оба вида матов сделаны, чтобы их заполнять.",
       "In-use outlet cover": "Крышка для уличной розетки",
       "Indoors, foam board must be covered with a fire-resistant layer, usually 13 mm drywall fastened to the framing.": "Внутри пенные плиты нужно закрыть огнестойким слоем, обычно гипсокартоном 13 мм, прикреплённым к каркасу.",
@@ -31558,6 +32251,7 @@
       "Injected into a crack in a poured foundation wall from inside the basement to seal it.": "Впрыскивается в трещину в монолитной фундаментной стене изнутри подвала, чтобы её закрыть.",
       "Inside corners are coped, not mitred, for a joint that stays closed.": "Внутренние углы подрезают по профилю, а не под 45°, тогда стык остаётся плотным.",
       "Install a wall-mounted heat pump": "Установить настенный тепловой насос",
+      "Install it no colder than -25 °C for two-conductor cable and -10 °C for three-conductor cable, after 24 hours stored above 0 °C.": "Прокладывайте не холоднее -25 °C для двухжильного кабеля и -10 °C для трёхжильного, после 24 часов хранения выше 0 °C.",
       "Install it when the air, the deck and the membrane are at 5 °C or warmer.": "Монтируйте, когда воздух, настил и мембрана имеют 5 °C или теплее.",
       "Install kitchen cabinets": "Установить кухонные шкафы",
       "Install the siding as its maker says, leaving the expansion gaps.": "Монтируйте обшивку так, как говорит производитель, оставляя температурные зазоры.",
@@ -31572,6 +32266,7 @@
       "Insulated flexible duct, 4 in": "Утеплённый гибкий воздуховод, 4 дюйма",
       "Insulated flexible duct, 6 in": "Утеплённый гибкий воздуховод, 6 дюймов",
       "Insulating and sheathing the wall": "Утепление и обшивку стены",
+      "Insulating the duct cuts heat loss and helps stop mould.": "Утепление воздуховода снижает потери тепла и помогает предотвратить плесень.",
       "Insulation batts between the studs; the energy rules set how much": "Изоляционные маты между стойками; сколько нужно, определяют энергетические правила",
       "Insulation between the studs with a vapour barrier on the warm side, sheathing and housewrap outside, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Изоляция между стойками с пароизоляцией с тёплой стороны, снаружи обшивка и ветрозащитная мембрана, вертикальные рейки, оставляющие дренированный воздушный зазор, затем облицовка, с фартуками над каждым окном и дверью.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "Со встроенной гидроизоляцией KERDI; для пандусов к душевым без порога.",
@@ -31612,7 +32307,10 @@
       "Its size and length come from the heat pump's manual; only a licensed technician charges it.": "Диаметр и длина берутся из инструкции теплового насоса; заправляет её только лицензированный техник.",
       "Its thickness depends on the joist spacing; glue and screw it to stop squeaks.": "Толщина зависит от шага лаг; клей и саморезы убирают скрип.",
       "Its trap must never dry out: pour water in now and then, or fit a trap primer.": "Его сифон никогда не должен пересыхать: время от времени доливайте воду или поставьте устройство подпитки сифона.",
+      "Jacket colours: yellow is 12 AWG, orange 10 AWG, blue 14 AWG for arc-fault circuits, red two hot conductors for 240 V without a neutral.": "Цвета оболочки: жёлтый 12 AWG, оранжевый 10 AWG, синий 14 AWG для цепей с защитой от дуговых замыканий, красный два фазных проводника для 240 В без нуля.",
       "Join it to galvanized steel only through a dielectric fitting.": "Соединяйте её с оцинкованной сталью только через диэлектрический переходник.",
+      "Join it with ProPEX expansion fittings, for pipe from 3/8 to 3 in.": "Соединяйте расширительными фитингами ProPEX, для труб от 3/8 до 3 дюймов.",
+      "Join pipe and fittings with solvent cement to ASTM D2235, as local rules allow.": "Соединяйте трубы и фитинги клеем-растворителем по ASTM D2235, как позволяют местные правила.",
       "Join the parts within 15 minutes; it cures in 2 to 7 days.": "Соедините части в течение 15 минут; твердеет за 2–7 дней.",
       "Joins a cabinet door to the cabinet box so it opens and closes.": "Соединяет дверцу с корпусом шкафа, чтобы она открывалась и закрывалась.",
       "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly.": "Вводит слив прибора в вертикальную канализационную трубу с изгибом, чтобы вода плавно шла вниз.",
@@ -31649,6 +32347,7 @@
       "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Держите PEX подальше от солнца. Снаружи его кладут только в землю или под защитой, а там, куда падает дневной свет, как в неотделанном подвале, нужен чехол или изоляция, одобренные производителем PEX.",
       "Keep about 45% relative humidity; 25 to 80% for a glued or nailed floor, 30 to 60% for a floated one.": "Держите около 45% относительной влажности; 25–80% для приклеенного или прибитого пола, 30–60% для плавающего.",
       "Keep floors free of heavy traffic for 72 hours. No sealer is needed.": "Не нагружайте пол тяжёлым движением 72 часа. Пропитка не нужна.",
+      "Keep hot-dip galvanized and stainless steel parts from touching; with ZMAX or hot-dip galvanized hangers, use hot-dip galvanized nails and screws or ones approved for them.": "Не допускайте контакта горячеоцинкованных и нержавеющих деталей; с опорами ZMAX или горячеоцинкованными берите горячеоцинкованные гвозди и шурупы или одобренные для них.",
       "Keep it 51 mm from devices that give off heat.": "Держите её в 51 мм от приборов, выделяющих тепло.",
       "Keep it a hand's width away from the siding and the foundation so it doesn't hold moisture against the house.": "Держите её на ладонь от сайдинга и фундамента, чтобы она не держала влагу у дома.",
       "Keep it below 52 °C and away from repeated or constant moisture before, during and after it goes up.": "Держите его ниже 52 °C и подальше от повторной или постоянной влаги до, во время и после монтажа.",
@@ -31665,6 +32364,7 @@
       "Keep the building at 13 °C or warmer while you work, and the pail between 13 °C and 35 °C, away from frost and sun.": "Во время работы держите в доме 13 °C и теплее, а ведро от 13 °C до 35 °C, без мороза и солнца.",
       "Keep the building at 13 °C or warmer while you work; keep the pail at 13 °C to 35 °C for 24 hours before use.": "Во время работы держите в доме 13 °C и теплее; ведро держите при 13…35 °C 24 часа перед работой.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Соблюдайте отступ от земли и крыш, который требует производитель, и грунтуйте срезы.",
+      "Keep the duct as short and straight as you can; stretch flexible duct straight for 60 cm (2 ft) at the fan and at the cap.": "Делайте воздуховод как можно короче и прямее; гибкий воздуховод растяните прямо на 60 см (2 фута) у вентилятора и у решётки.",
       "Keep the house near 45% relative humidity at all times, and at 22 °C for a week before you lay it.": "Держите в доме около 45% относительной влажности всегда, а 22 °C неделю перед укладкой.",
       "Keep the insulation clear of chimneys and of any light not rated for contact.": "Держите утеплитель подальше от дымоходов и от светильников, не рассчитанных на контакт с ним.",
       "Keep the mix and the base between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Смесь и основание должны быть от 5 °C до 30 °C с 24 часов до и до 48 часов после.",
@@ -31920,6 +32620,7 @@
       "Mould-resistant drywall": "Влагостойкий гипсокартон против плесени",
       "Mould-resistant drywall that will take tile must not go over a vapour barrier.": "Влагостойкий гипсокартон под плитку нельзя ставить поверх пароизоляции.",
       "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Устойчивый к плесени гипсокартон подходит для ванных комнат, но не для облицовки вокруг ванны. Плитку вокруг ванны или в душе кладут на цементную плиту или основу под плитку для мокрых зон.",
+      "Mount it at least 1.52 m (5 ft) above the floor.": "Монтируйте не ниже 1,52 м (5 футов) от пола.",
       "Mounted around the edges of a deck and along its stairs so nobody falls off.": "Крепится по краям террасы и вдоль её лестницы, чтобы никто не упал.",
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Крепится вверху двери и сам мягко её закрывает, не давая хлопать.",
       "Mounted beside the entry door, it rings a chime inside, and a video one also shows who is there on your phone.": "Крепится у входной двери и звонит внутри, а видеозвонок ещё и показывает на телефоне, кто пришёл.",
@@ -31958,6 +32659,7 @@
       "NMD90 cable 14/2": "Кабель NMD90 14/2",
       "NMD90 cable 14/3": "Кабель NMD90 14/3",
       "NMD90 cable 6/2": "Кабель NMD90 6/2",
+      "NMD90 house wiring cable": "Кабель NMD90 для домашней проводки",
       "Nail it loosely in the middle of the slots, so it can move as the temperature changes.": "Прибивай свободно, посередине прорезей, чтобы он мог двигаться при изменении температуры.",
       "Nail it with cleats or staples using a hardwood floor nailer, over at least 16 mm (5/8 in) plywood or 18 mm (23/32 in) OSB on joists 400 mm apart.": "Прибивайте шпильками или скобами паркетным нейлером на фанеру не менее 16 мм (5/8 дюйма) или OSB 18 мм (23/32 дюйма) на балках через 400 мм.",
       "Nailed in overlapping rows over the underlayment; they are the top layer of the roof that sheds rain and snow.": "Прибивается рядами внахлёст поверх подкладки; это верхний слой крыши, который сбрасывает дождь и снег.",
@@ -31995,6 +32697,7 @@
       "Non-bearing partition wall": "Ненесущая перегородка",
       "Non-combustible to CAN/ULC-S114.": "Негорючая по CAN/ULC-S114.",
       "Non-combustible: flame spread 0 and smoke developed 0.": "Негорючая: распространение пламени 0 и дымообразование 0.",
+      "Non-metallic sheathed copper cable for house wiring, exposed in dry places or hidden in dry or damp places.": "Неметаллический кабель в оболочке с медными жилами для домашней проводки, открыто в сухих местах или скрыто в сухих или влажных.",
       "Non-shrink anchoring grout": "Безусадочный анкерный раствор",
       "Non-shrink grout": "Безусадочный раствор",
       "Not a fire stop; never use it where fire-stopping is required.": "Это не противопожарное средство; не используйте там, где нужен противопожарный барьер.",
@@ -32082,6 +32785,7 @@
       "Outside, or where it can get wet, seal it with a waterproof coating before it is exposed.": "Снаружи или там, где может намокнуть, покройте водостойким покрытием, прежде чем она окажется под водой.",
       "Outside, pick a deep bubble cover that stays weatherproof with a cord plugged in.": "Снаружи берите глубокую крышку-колпак, которая остаётся влагозащищённой с включённым шнуром.",
       "Outside, use shellac primer only on knots and sap streaks, then prime the whole wall with a water- or oil-based primer before the paint.": "Снаружи шеллачный грунт наносят только на сучки и смоляные полосы, а всю стену грунтуют водным или масляным грунтом перед краской.",
+      "Over a tub or shower only on a GFCI-protected circuit, and never with a switch in reach of the tub or shower.": "Над ванной или душем только на цепи с защитой GFCI, и никогда с выключателем в досягаемости из ванны или душа.",
       "Over an existing floating or glued-down floor.": "Поверх существующего плавающего или приклеенного пола.",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Над островом или столом вешайте его достаточно низко, чтобы освещать поверхность, и достаточно высоко, чтобы не мешал обзору.",
       "Over concrete, lay 0.15 mm (6 mil) poly before a cork underlay, then float the laminate on it.": "На бетоне сначала постелите плёнку 0,15 мм (6 мил), затем пробковую подложку, а на неё плавающий ламинат.",
@@ -32105,7 +32809,9 @@
       "PEX pipe, 1/2 in": "Труба PEX, 1/2 дюйма",
       "PEX pipe, 3/4 in": "Труба PEX, 3/4 дюйма",
       "PEX tee": "Тройник PEX",
+      "PEX-a pipe for hot and cold drinking water, home fire sprinklers, and radiant and hydronic heating.": "Труба PEX-a для горячей и холодной питьевой воды, домашних спринклеров и водяного и тёплого пола.",
       "PEX-a pipe such as Uponor AquaPEX is joined by expanding the pipe end with a ring over it; one ring per pipe end, in the pipe's size.": "Трубы PEX-a, например Uponor AquaPEX, соединяют, расширяя конец трубы вместе с надетым кольцом; одно кольцо на каждый конец трубы, в размер трубы.",
+      "PEX-a water pipe": "Труба PEX-a для воды",
       "PVC electrical conduit": "Электротехническая труба ПВХ",
       "Pack new grout into the joints and wipe off the haze before it hardens.": "Плотно заполните швы новой затиркой и сотрите налёт, пока он не затвердел.",
       "Pack the new mortar in thin layers, using a mix no harder than the old one.": "Заполняйте швы новым раствором тонкими слоями, беря смесь не твёрже старой.",
@@ -32179,6 +32885,7 @@
       "Places under water.": "Мест под водой.",
       "Places where it would stay wet, such as against the ground outside.": "Места, где она будет оставаться мокрой, например у грунта снаружи.",
       "Places with very strong vibration.": "Мест с очень сильной вибрацией.",
+      "Plain G90 connectors only where the treated wood went in dry, under 19% moisture, and stays dry; with MCQ, only for dry use indoors.": "Обычные соединители G90 только там, где пропитанная древесина была сухой при монтаже, с влажностью менее 19%, и остаётся сухой; с MCQ только для сухого использования внутри.",
       "Plan its height around the furniture and any wainscoting below it.": "Планируйте высоту с учётом мебели и панелей под ним.",
       "Plan the drain route sloping to the stack, with a vent close enough to the trap.": "Спланируйте трассу слива с уклоном к стояку и вентиляцию достаточно близко к сифону.",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Спланируйте выход провода или вилки ещё до облицовки фартука.",
@@ -32259,6 +32966,8 @@
       "Pressure-treated joists, 400 mm apart, in joist hangers": "Балки из пропитанной древесины через 400 мм, в креплениях для балок",
       "Pressure-treated lumber": "Пиломатериал, пропитанный под давлением",
       "Pressure-treated wood that has weathered less than 6 months.": "Древесины, обработанной под давлением, которая выветривалась меньше 6 месяцев.",
+      "Pressure-treated wood to CSA O80 use category UC3.1 or UC3.2, for outdoor parts above the ground such as deck framing, rails and stairs.": "Древесина, пропитанная под давлением по категории CSA O80 UC3.1 или UC3.2, для наружных частей над грунтом, например каркаса настила, перил и лестниц.",
+      "Pressure-treated wood to CSA O80 use category UC4.1 or UC4.2, for posts and other parts in the ground or in fresh water.": "Древесина, пропитанная под давлением по категории CSA O80 UC4.1 или UC4.2, для столбов и других частей в грунте или пресной воде.",
       "Pretreat with a pre-stain wood conditioner for an even colour.": "Предварительно обработайте кондиционером для древесины, чтобы цвет лёг ровно.",
       "Prime the floor with the maker's primer first; plywood must be at least two layers of exterior plywood, 32 mm in all.": "Сначала загрунтуйте пол грунтом производителя; фанера должна быть минимум в два слоя наружной фанеры, вместе 32 мм.",
       "Prime the patch before painting so it doesn't show through.": "Загрунтуйте заплатку перед покраской, чтобы она не проступала.",
@@ -32300,11 +33009,13 @@
       "Rake out the loose grout to an even depth without chipping the tile edges.": "Вычистите расшатанную затирку на ровную глубину, не скалывая края плитки.",
       "Rake out the loose mortar to an even depth, without widening the joints.": "Вычистите расшатанный раствор на ровную глубину, не расширяя швы.",
       "Range hood": "Вытяжка",
+      "Rated 160 psi at 23 °C, 100 psi at 82 °C and 80 psi at 93 °C.": "Рассчитана на 160 psi при 23 °C, 100 psi при 82 °C и 80 psi при 93 °C.",
       "Re-side an outside wall": "Заменить обшивку наружной стены",
       "Re-tempered mix, which loses strength.": "Повторно разведённого раствора, который теряет прочность.",
       "Reaches 10 MPa in 1 day and 27.5 MPa at 28 days (ASTM C387).": "Набирает 10 МПа за 1 день и 27,5 МПа за 28 дней (ASTM C387).",
       "Reaches 27.5 MPa at 28 days (ASTM C387); place it 5 cm thick or more.": "Набирает 27,5 МПа за 28 дней (ASTM C387); укладывайте слоем от 5 см.",
       "Reaches 35 MPa in 7 days and 42 MPa at 28 days (ASTM C387); the air in it resists frost and salt scaling.": "Набирает 35 МПа за 7 дней и 42 МПа за 28 дней (ASTM C387); воздух в ней защищает от мороза и шелушения от соли.",
+      "Read the use category on the end tag before you buy, and match it to where the wood goes.": "Перед покупкой прочитайте категорию использования на торцевой бирке и сопоставьте с местом, куда пойдёт древесина.",
       "Ready-mixed taping compound": "Готовая ленточная шпаклёвка",
       "Ready-to-use concrete patch": "Готовая ремонтная паста для бетона",
       "Ready-to-use grout": "Готовая затирка",
@@ -32742,7 +33453,10 @@
       "Sump pit and lid": "Приямок для дренажного насоса с крышкой",
       "Sump pump": "Дренажный насос",
       "Sump pump check valve": "Обратный клапан дренажного насоса",
+      "Sunlight weakens plastics; long exposure is not advised.": "Солнце ослабляет пластик; долгое пребывание на солнце не советуют.",
+      "Sunlight; keep the pipe in its box until it goes in, and covered after.": "Солнце; держите трубу в коробке до монтажа и закрытой после.",
       "Supply register": "Решётка подачи воздуха",
+      "Support horizontal pipe every 1.2 m (4 ft), or as the local code says.": "Поддерживайте горизонтальную трубу каждые 1,2 м (4 фута) или как требуют местные нормы.",
       "Surfaces must be between 18 °C and 35 °C; outdoors, the colour can shift over time.": "Поверхности должны быть от 18 °C до 35 °C; снаружи цвет со временем может измениться.",
       "Surfaces that are damp or likely to become damp.": "Поверхностей, которые влажные или могут увлажниться.",
       "Surfaces that expand and contract, and brick tuck-pointing.": "Поверхностей, которые расширяются и сжимаются, и расшивки кирпича.",
@@ -32797,6 +33511,7 @@
       "The duct's length depends on its route to the outside; the room's list counts it.": "Длина воздуховода зависит от его пути наружу; её считает список комнаты.",
       "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit.": "Дополнительная красная жила нужна для проходных выключателей или для связи дымовых извещателей на линии 15 А.",
       "The fan has a manual switch in the room it serves.": "У вентилятора есть ручной выключатель в комнате, которую он обслуживает.",
+      "The fan's outlet is 3 in; a 4 in duct needs a transition.": "Выход вентилятора 3 дюйма; для воздуховода 4 дюйма нужен переходник.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "Федеральные грант и заём Canada Greener Homes закрыты: 31 декабря 2025 года был последним днём подать документы на грант, а новые займы больше не одобряют. Уже одобренные займы остаются в силе. Федеральная страница указывала для Квебека программу Oil to Heat Pump Affordability с крайним сроком 31 июля 2026 года.",
       "The fibres replace wire mesh only in non-critical work.": "Фибра заменяет сетку только в неответственных работах.",
       "The first coat rolled on new drywall and compound before the paint.": "Первый слой, который наносят валиком на новый гипсокартон и шпаклёвку перед краской.",
@@ -32943,6 +33658,8 @@
       "Touching silicone, butyl or oil-based caulk, or staying under water.": "Контакта с силиконом, бутилом или масляным герметиком и нахождения под водой.",
       "Towel bar": "Держатель для полотенца",
       "Transition strip at the doorway": "Порог-переход у двери",
+      "Treated wood above the ground": "Пропитанная древесина над грунтом",
+      "Treated wood for ground contact": "Пропитанная древесина для контакта с грунтом",
       "Trim and baseboards": "Наличники и плинтусы",
       "Trim and door paint": "Краска для дверей и наличников",
       "Trim nailed where the walls meet the ceiling; it hides the joint and finishes the room.": "Карниз, который прибивают там, где стены сходятся с потолком; прячет стык и завершает комнату.",
@@ -32968,6 +33685,9 @@
       "Two-part epoxy wood filler": "Двухкомпонентная эпоксидная шпаклёвка для дерева",
       "Type N under CSA A179-14, for walls that carry little load or none; never where type S is specified.": "Тип N по CSA A179-14, для стен с малой нагрузкой или без неё; никогда там, где указан тип S.",
       "Type S under CSA A179-14; never where type N is specified.": "Тип S по CSA A179-14; никогда там, где указан тип N.",
+      "UC3.1 is for wood kept from the weather by a coating or cladding and not wet for long; UC3.2 is for wood open to every kind of weather.": "UC3.1 для древесины, защищённой от погоды краской или обшивкой и не мокнущей долго; UC3.2 для древесины, открытой любой погоде.",
+      "UC4.1 is for ground contact or fresh water, and for critical parts above the ground.": "UC4.1 для контакта с грунтом или пресной водой, а также для критичных частей над грунтом.",
+      "UC4.2 is for a high decay hazard, critical structural parts and parts hard to replace, such as a permanent wood foundation.": "UC4.2 для высокого риска гниения, критичных несущих частей и частей, которые трудно заменить, например деревянный фундамент.",
       "USB receptacle": "Розетка с USB",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Разделительная и гидроизоляционная мембрана, рулоны шириной 1 м уложены встык",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Разделительная и гидроизоляционная мембрана; стыки пола со стенами закрывают KERDI-BAND",
@@ -33089,6 +33809,7 @@
       "Weatherproof box and in-use cover": "Влагозащищённая коробка с крышкой",
       "Welded wire mesh": "Сварная арматурная сетка",
       "Wet concrete, and closed spaces where it cannot take moisture from the air to cure.": "Влажного бетона и закрытых пространств, где он не может взять влагу из воздуха для отверждения.",
+      "Wet places, outdoors and underground.": "Мокрые места, улица и под землёй.",
       "Wet surfaces, water pushing from behind, and slabs on ground with humidity over 85%.": "Мокрые поверхности, вода, давящая сзади, и плиты на грунте с влажностью выше 85%.",
       "Wet tile saw with a diamond blade": "Мокрый плиткорез с алмазным диском",
       "Wet, as in a shower or tub": "Мокрая зона, как в душе или ванне",
@@ -33100,6 +33821,7 @@
       "When replacing pulls, match the hole spacing, centre to centre.": "Заменяя ручки, сверьте расстояние между отверстиями (от центра до центра).",
       "When the roof is flatter than 2:12, where shingles must not go.": "Когда крыша более пологая, чем 2:12, где черепицу класть нельзя.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Где ответвление 1/2 дюйма отходит от линии 3/4 дюйма, нужен переходной тройник.",
+      "Where it passes through fire-rated walls, floors and ceilings, the opening must be protected.": "Где она проходит сквозь огнестойкие стены, полы и потолки, отверстие должно быть защищено.",
       "Where it will take tile, it must not go over a vapour barrier.": "Где на него ляжет плитка, его нельзя ставить поверх пароизоляции.",
       "Where the material is used": "Где применяется материал",
       "Where the tile also goes on the floor or outside; glazed wall tile is rated for walls only, and outdoors only where it never freezes.": "Где плитка идёт и на пол или наружу; глазурованная настенная плитка предназначена только для стен, а снаружи только там, где никогда не мёрзнет.",
@@ -33142,6 +33864,7 @@
       "Wire connectors": "Соединители для проводов",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Электропроводка подпадает под главу V (Электричество), действующую с 26 марта 2026 года; в расчёте нагрузки теперь учитывают зарядку электромобиля.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "С поддонами T, TS или TT вокруг корпуса трапа и трубы нужна компенсационная плита KERDI-SHOWER-CB 89 мм (с. 2).",
+      "With ZMAX or hot-dip galvanized connectors, use hot-dip galvanized fasteners or fasteners approved for them; electro- and mechanically galvanized coatings are not hot-dip.": "Соединители ZMAX или горячеоцинкованные крепите горячеоцинкованным крепежом или одобренным для них; гальваническое и механическое цинкование не является горячим.",
       "With polystyrene foam, keep it below 32 °C while it cures so the foam does not pit.": "С полистирольной пеной держите ниже 32 °C, пока твердеет, чтобы пена не разъедалась.",
       "Wood": "Древесина",
       "Wood I-joists or floor trusses sized by their maker's design for the load and for vibration": "Деревянные двутавровые балки или фермы перекрытия, подобранные по расчёту производителя на нагрузку и вибрацию",
@@ -33151,6 +33874,7 @@
       "Wood filler": "Шпаклёвка для дерева",
       "Wood filler for paint or stain": "Шпаклёвка для дерева под краску или морилку",
       "Wood floor": "Деревянный пол",
+      "Wood graded only UC3.1 or UC3.2.": "Древесина только категории UC3.1 или UC3.2.",
       "Wood joists, about 2x8 in and often full-size lumber, 400 mm apart": "Деревянные лаги, примерно 2x8 дюйма, часто из полноразмерного леса, через 400 мм",
       "Wood or aluminium siding, or brick": "Деревянный или алюминиевый сайдинг либо кирпич",
       "Wood or metal studs": "Деревянные или металлические стойки",
@@ -33160,6 +33884,7 @@
       "Wood studs, about 2x4 in and often full-size lumber; the space between is often empty or holds sawdust or shavings": "Деревянные стойки, примерно 2x4 дюйма, часто из полноразмерного леса; промежутки часто пустые или засыпаны опилками или стружкой",
       "Wood that will stay wet without a waterproof coating over the filler.": "Древесины, которая будет мокрой без водостойкого покрытия поверх шпаклёвки.",
       "Wood treated against rot, used for decks, posts, sill plates on concrete and anything near the ground.": "Древесина с пропиткой от гниения для террас, столбов, обвязок на бетоне и всего у земли.",
+      "Wood, fasteners, pipes, cables and ventilation": "Дерево, крепёж, трубы, кабели и вентиляция",
       "Work below 5 °C.": "Работ ниже 5 °C.",
       "Work gloves": "Рабочие перчатки",
       "Work on a mild, dry day so the shingles aren't brittle.": "Работайте в мягкий сухой день, чтобы черепица не была хрупкой.",
@@ -33224,6 +33949,7 @@
       "2x8 or 2x10 joists, 400 mm apart": "Solives 2x8 ou 2x10 à 400 mm",
       "2x8, 38 x 184 mm": "2x8, 38 x 184 mm",
       "3 in (75 mm) waste pipe": "Tuyau d'évacuation de 75 mm (3 po)",
+      "300 V at most; the conductors are rated 90 °C.": "300 V au plus; les conducteurs sont cotés 90 °C.",
       "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 mm (2x6), espacés d'au plus 600 mm sous un toit et un étage, d'une hauteur d'au plus 3,0 m entre appuis",
       "4 nails per shingle; 6 on steep slopes and where the wind is high.": "4 clous par bardeau; 6 sur les pentes raides et là où le vent est fort.",
       "A 100 % silicone that does not harm fresh- or saltwater fish once cured, for building and repairing aquariums.": "Silicone 100 % sans danger pour les poissons d'eau douce et d'eau salée une fois mûri, pour monter et réparer les aquariums.",
@@ -33242,6 +33968,7 @@
       "A bent metal strip over the top of a window or door outside; it sends water out over the frame.": "Une bande de métal pliée au-dessus d'une fenêtre ou d'une porte; elle envoie l'eau par-dessus le cadre.",
       "A bright white, non-sag polymer mortar for glass tile, glass and marble mosaic and light translucent stone, so the colour shows true.": "Mortier blanc éclatant aux polymères, sans affaissement, pour les carreaux de verre, les mosaïques de verre et de marbre et la pierre claire translucide, pour que la couleur reste vraie.",
       "A cardboard tube set in a hole and filled with concrete to make a round pier for a deck post.": "Un tube de carton placé dans un trou et rempli de béton pour faire un pilier rond sous un poteau de terrasse.",
+      "A ceiling or wall fan for general ventilation that must be ducted outdoors through a roof or wall cap with a damper.": "Un ventilateur de plafond ou mural pour la ventilation générale, qui doit être raccordé dehors par un chapeau de toit ou mural avec clapet.",
       "A cement coat that smooths and levels block or poured concrete walls, above and below grade.": "Enduit de ciment qui lisse et nivelle les murs de blocs ou de béton coulé, au-dessus et au-dessous du sol.",
       "A cement grout that does not shrink, for setting anchor bolts, dowels and handrails, grouting machinery and column base plates, and filling sleeves.": "Coulis de ciment sans retrait pour sceller boulons d'ancrage, goujons et rampes, couler sous les machines et les plaques d'assise de colonnes, et remplir les manchons.",
       "A cement mortar with polymer for setting ceramic, porcelain, quarry tile, pavers, slate and most marble and granite on floors and walls, inside and out.": "Mortier de ciment aux polymères pour poser céramique, porcelaine, carreaux de carrière, pavés, ardoise et la plupart des marbres et granits sur planchers et murs, à l'intérieur et à l'extérieur.",
@@ -33260,6 +33987,7 @@
       "A dryer vent must be metal, as short and straight as it can be, with no more than four elbows unless the dryer's maker says otherwise. Check the outside hood for lint, snow and ice.": "Le conduit d'une sécheuse doit être en métal, le plus court et le plus droit possible, avec quatre coudes au plus sauf indication du fabricant. Vérifiez la sortie extérieure pour la charpie, la neige et la glace.",
       "A duct through unheated space is insulated to at least RSI 0.74.": "Un conduit dans un espace non chauffé est isolé à au moins RSI 0,74.",
       "A factory-built triangle of 2x4 chords and webs set across the outside walls, 600 mm apart, to carry the roof and the ceiling below.": "Triangle fabriqué en usine, en membrures et diagonales de 2x4, posé d'un mur extérieur à l'autre tous les 600 mm pour porter le toit et le plafond en dessous.",
+      "A fan over a tub or shower must be on a GFCI-protected circuit, and its switch out of reach of the tub or shower.": "Un ventilateur au-dessus d'une baignoire ou d'une douche doit être sur un circuit protégé par DDFT, et son interrupteur hors de portée de la baignoire ou de la douche.",
       "A fast-setting polymer grout with fine aggregate for joints from 1.5 to 19 mm, inside and out, including pools and fountains.": "Coulis aux polymères à prise rapide et à granulat fin pour joints de 1,5 à 19 mm, à l'intérieur et à l'extérieur, piscines et fontaines comprises.",
       "A fast-setting, high-strength concrete for fence and deck posts, footings, walks, slabs, steps and repairs 5 cm thick or more, also in cool weather.": "Béton à prise rapide et haute résistance pour les poteaux de clôture et de terrasse, les semelles, allées, dalles, marches et réparations de 5 cm ou plus, même par temps frais.",
       "A fast-setting, non-shrinking cement mortar for quick repairs to concrete and masonry walks, steps, curbs, driveways and floors, and for anchoring posts.": "Mortier de ciment à prise rapide et sans retrait pour les réparations rapides des allées, marches, bordures, entrées et planchers de béton et de maçonnerie, et pour ancrer des poteaux.",
@@ -33379,10 +34107,12 @@
       "A wired or video doorbell needs a transformer of the voltage it asks for; check the old one before buying.": "Une sonnette filaire ou vidéo demande un transformateur de la tension voulue; vérifiez l'ancien avant d'acheter.",
       "ABS cement": "Colle ABS",
       "ABS drain pipe": "Tuyau d’évacuation ABS",
+      "ABS drain, waste and vent pipe": "Tuyau ABS d'évacuation, de drainage et de ventilation",
       "ABS elbow, 1-1/2 in": "Coude ABS, 1-1/2 po",
       "ABS elbow, 2 in": "Coude ABS, 2 po",
       "ABS elbow, 3 in": "Coude ABS, 3 po",
       "ABS or PVC": "ABS ou PVC",
+      "ABS pipe and fittings for drains, waste and vents and for storm drainage, joined by solvent cement.": "Tuyaux et raccords ABS pour l'évacuation, le drainage, la ventilation et le drainage pluvial, assemblés au ciment à solvant.",
       "ABS pipe hanger": "Support pour tuyau ABS",
       "ABS pipe, 1-1/2 in": "Tuyau ABS, 1-1/2 po",
       "ABS pipe, 2 in": "Tuyau ABS, 2 po",
@@ -33519,6 +34249,7 @@
       "Basement window": "Fenêtre de sous-sol",
       "Bathroom": "Salle de bain",
       "Bathroom exhaust fan": "Ventilateur de salle de bain",
+      "Bathroom exhaust fan and its duct": "Ventilateur de salle de bain et son conduit",
       "Bathroom faucet": "Robinet de lavabo",
       "Bathroom mirror": "Miroir de salle de bain",
       "Bathroom paint": "Peinture pour salle de bain",
@@ -33666,6 +34397,7 @@
       "Ceramic and porcelain tile": "Carreaux de céramique et de porcelaine",
       "Ceramic tile": "Carreau de céramique",
       "Ceramic wall tile": "Carreau de céramique mural",
+      "Certified to CSA B137.5 and NSF/ANSI/CAN 61 for drinking water.": "Certifié CSA B137.5 et NSF/ANSI/CAN 61 pour l'eau potable.",
       "Chair rail": "Cimaise",
       "Chauffez vert no longer pays to convert oil or propane heating: the aid ended on March 31, 2026, and no application received after that date is accepted. A heat pump can still get LogisVert, and in Montreal RénoPlex pays for replacing oil or gas heating with central electric heating.": "Chauffez vert ne paie plus la conversion d'un chauffage au mazout ou au propane : l'aide a pris fin le 31 mars 2026, et aucune demande reçue après cette date n'est acceptée. Une thermopompe peut encore obtenir LogisVert, et à Montréal, RénoPlex paie le remplacement d'un chauffage au mazout ou au gaz par un chauffage central électrique.",
       "Check how long it takes to set and whether it is poured dry into the hole and then watered.": "Vérifiez le temps de prise et s'il se verse sec dans le trou avant d'être arrosé.",
@@ -33700,6 +34432,7 @@
       "Check whether your insulation needs one: some foam boards already stop vapour, and two barriers can trap moisture between them.": "Vérifiez si votre isolant en demande un : certains panneaux de mousse arrêtent déjà la vapeur, et deux pare-vapeur peuvent emprisonner l'humidité entre eux.",
       "Check with each adhesive's and sealant's maker that it suits the board.": "Vérifiez auprès du fabricant de chaque adhésif et scellant qu'il convient au panneau.",
       "Checks that the panel has a free space and enough capacity for the new load.": "Vérifie que le panneau a un espace libre et assez de capacité pour la nouvelle charge.",
+      "Chemicals the pipe's maker has not listed as safe to drain through it.": "Les produits chimiques que le fabricant du tuyau n'a pas listés comme sûrs à évacuer.",
       "Chimney cap": "Chapeau de cheminée",
       "Chimneys, flues, stovepipes and fireplaces, which this sheet does not list.": "Les cheminées, conduits de fumée, tuyaux de poêle et foyers, que cette fiche ne mentionne pas.",
       "Chipboard, particleboard and hardboard.": "L'aggloméré, les panneaux de particules et le panneau dur.",
@@ -33778,6 +34511,7 @@
       "Connect new braided supply lines, hand-tight plus a quarter turn.": "Raccordez des conduites tressées neuves, serrées à la main plus un quart de tour.",
       "Constant moisture or water.": "L'humidité ou l'eau constante.",
       "Construction adhesive": "Adhésif de construction",
+      "Contact with the ground or fresh water, which takes UC4.1 or UC4.2.": "Le contact avec le sol ou l'eau douce, qui demande UC4.1 ou UC4.2.",
       "Copper water pipe": "Tuyau de cuivre",
       "Copper, stainless or galvanized steel, paint and plastics usually need a primer.": "Le cuivre, l'acier inoxydable ou galvanisé, la peinture et les plastiques demandent en général un apprêt.",
       "Corners": "Coins",
@@ -33924,6 +34658,7 @@
       "Embed 15 cm (6 in) fibreglass mesh at changes of plane and over gaps of 3 mm (1/8 in) or more.": "Noyez un treillis de fibre de verre de 15 cm (6 po) aux changements de plan et sur les écarts de 3 mm (1/8 po) ou plus.",
       "Embed paper tape in it; a layer thinner than 3 mm, or on a porous surface, may not set or bond.": "Noyez-y le ruban de papier; une couche de moins de 3 mm ou sur une surface poreuse risque de ne pas prendre ni adhérer.",
       "Encaustic cement tile": "Carreau de ciment encaustique",
+      "Ending the duct anywhere but outdoors.": "Terminer le conduit ailleurs qu'à l'extérieur.",
       "Engineered I-joist": "Poutrelle en I",
       "Engineered hardwood floor": "Plancher de bois d'ingénierie",
       "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Calculées selon TPIC 2019, contreventées selon leurs dessins, entretoises latérales ancrées au moins tous les 6,10 m",
@@ -33971,6 +34706,7 @@
       "Fastened over the outside corners of drywall and covered with compound, so the corners stay straight and resist bumps.": "Se fixe sur les coins extérieurs du gypse et se recouvre de composé pour des coins droits et solides.",
       "Fastened over the wall sheathing outside, under the siding, to wrap the house in insulation.": "Se fixe à l'extérieur sur le revêtement des murs, sous le parement, pour envelopper la maison d'isolant.",
       "Fastened to walls or roofs as insulation; its foil face reflects heat and stops vapour.": "Se fixe aux murs ou toits comme isolant; sa face d'aluminium réfléchit la chaleur et arrête la vapeur.",
+      "Fasteners and connectors for treated wood": "Fixations et connecteurs pour bois traité",
       "Fasteners and connectors in pressure-treated wood must be hot-dip galvanized or stainless steel; electro-galvanized and mechanically galvanized coatings don't count as hot-dip.": "Les fixations et connecteurs dans le bois traité doivent être galvanisés à chaud ou en acier inoxydable; l'électrozingage et la galvanisation mécanique ne valent pas la galvanisation à chaud.",
       "Fence panels and posts": "Panneaux et poteaux de clôture",
       "Fence post": "Poteau de clôture",
@@ -34116,6 +34852,7 @@
       "For a fence post, fill the hole with the mix and about 2.3 L of water per 30 kg bag at the same time; premix it for deck supports and anything else.": "Pour un poteau de clôture, remplissez le trou de mélange et d'environ 2,3 L d'eau par sac de 30 kg en même temps; prémélangez pour les supports de terrasse et le reste.",
       "For bathroom walls outside the shower, moisture- and mould-resistant gypsum board, taped, finished and painted with bathroom paint.": "Pour les murs de salle de bain hors de la douche : panneaux de gypse résistants à l'humidité et à la moisissure, tirés à joints et peints avec une peinture pour salle de bain.",
       "For bathrooms and laundry rooms outside the shower; it is not a tile backer inside the shower.": "Pour salles de bain et buanderies hors de la douche; ce n'est pas un support de carrelage dans la douche.",
+      "For continuous drainage up to 60 °C (140 °F).": "Pour l'évacuation continue jusqu'à 60 °C (140 °F).",
       "For cracks up to about 25 mm and thin layers; deeper holes need a cement patch.": "Pour les fissures jusqu'à 25 mm environ et les couches minces; les trous plus profonds demandent une réparation au ciment.",
       "For embedding paper tape and the first coats only; finish the joints with an all-purpose or finishing compound.": "Pour noyer le ruban de papier et les premières couches seulement; finissez les joints avec un composé tout usage ou de finition.",
       "For floors where a vertical connection is impractical, e.g. a wood floor where the hole cannot be moved.": "Pour les planchers où un raccord vertical est peu pratique, p. ex. un plancher de bois où l'on ne peut pas déplacer l'ouverture.",
@@ -34263,6 +35000,7 @@
       "Hardwood.": "Les bois durs.",
       "Has the basement had water or damp in the last few years?": "Le sous-sol a-t-il eu de l'eau ou de l'humidité ces dernières années?",
       "Have its airflows balanced after installation, and give it a drain.": "Faites équilibrer les débits après l'installation et prévoyez un drain.",
+      "Hazardous or explosive fumes.": "Les vapeurs dangereuses ou explosives.",
       "Head flashing under the housewrap, sealant at the trim, interior casing": "Solin de tête sous la membrane pare-air, scellant aux moulures, chambranle intérieur",
       "Hearing protection": "Protection auditive",
       "Heat pump indoor coil": "Serpentin intérieur de thermopompe",
@@ -34292,6 +35030,8 @@
       "Horizontal connection to a waste pipe beside the drain": "Raccord horizontal à un tuyau situé à côté du drain",
       "Horizontal pipes are supported often enough for their material.": "Les tuyaux horizontaux sont supportés assez souvent pour leur matériau.",
       "Hot appliances and pipes": "Appareils et tuyaux chauds",
+      "Hot-dip galvanized (ZMAX or HDG) or stainless steel screws, nails, hangers and post bases that stand up to the copper in treated wood.": "Vis, clous, étriers et bases de poteaux galvanisés à chaud (ZMAX ou HDG) ou en acier inoxydable, qui résistent au cuivre du bois traité.",
+      "Hot-dip galvanized and stainless steel parts touching each other.": "Les pièces galvanisées à chaud et en acier inoxydable qui se touchent.",
       "Housewrap": "Membrane pare-air",
       "Housewrap is an air and wind barrier on the outside of the wall; the vapour barrier is a separate sheet on the warm side of the insulation.": "La membrane pare-air est un pare-air et pare-vent à l'extérieur du mur; le pare-vapeur est une feuille distincte du côté chaud de l'isolant.",
       "Housewrap seam tape": "Ruban pour les joints du pare-air",
@@ -34333,6 +35073,7 @@
       "In a joint that will be under water, prime it first and wait 7 days.": "Dans un joint qui sera sous l'eau, appliquez d'abord un apprêt et attendez 7 jours.",
       "In a shower, squeegee after each use to keep soap scum down.": "Dans la douche, passez la raclette après chaque usage pour limiter les dépôts de savon.",
       "In a shower, squeegee after each use.": "Dans la douche, passez la raclette après chaque usage.",
+      "In ground contact or with treated wood of high retention, use stainless steel, copper or silicon bronze.": "En contact avec le sol ou avec un bois traité à forte rétention, utilisez l'acier inoxydable, le cuivre ou le bronze au silicium.",
       "In open wall or ceiling cavities; both are batts made to fill them.": "Dans les cavités ouvertes des murs ou plafonds; les deux nattes sont faites pour les remplir.",
       "In-use outlet cover": "Couvercle de prise en usage",
       "Indoors, foam board must be covered with a fire-resistant layer, usually 13 mm drywall fastened to the framing.": "À l'intérieur, les panneaux de mousse doivent être couverts d'une couche résistante au feu, habituellement du gypse de 13 mm fixé à la charpente.",
@@ -34342,6 +35083,7 @@
       "Injected into a crack in a poured foundation wall from inside the basement to seal it.": "S'injecte dans une fissure d'un mur de fondation coulé, depuis le sous-sol, pour la sceller.",
       "Inside corners are coped, not mitred, for a joint that stays closed.": "Les coins intérieurs se chantournent plutôt que de se couper à onglet, pour un joint qui reste fermé.",
       "Install a wall-mounted heat pump": "Installer une thermopompe murale",
+      "Install it no colder than -25 °C for two-conductor cable and -10 °C for three-conductor cable, after 24 hours stored above 0 °C.": "Installez-le à au moins -25 °C pour un câble à deux conducteurs et -10 °C pour trois conducteurs, après 24 heures entreposé au-dessus de 0 °C.",
       "Install it when the air, the deck and the membrane are at 5 °C or warmer.": "Posez-la quand l'air, le support et la membrane sont à 5 °C ou plus.",
       "Install kitchen cabinets": "Installer des armoires de cuisine",
       "Install the siding as its maker says, leaving the expansion gaps.": "Posez le revêtement comme le dit le fabricant, en laissant les jeux de dilatation.",
@@ -34356,6 +35098,7 @@
       "Insulated flexible duct, 4 in": "Conduit flexible isolé, 4 po",
       "Insulated flexible duct, 6 in": "Conduit flexible isolé, 6 po",
       "Insulating and sheathing the wall": "L'isolation et le revêtement intermédiaire du mur",
+      "Insulating the duct cuts heat loss and helps stop mould.": "Isoler le conduit réduit les pertes de chaleur et aide à prévenir la moisissure.",
       "Insulation batts between the studs; the energy rules set how much": "Isolant en matelas entre les montants; les règles d'efficacité énergétique fixent la quantité",
       "Insulation between the studs with a vapour barrier on the warm side, sheathing and housewrap outside, vertical furring strips that leave a drained air gap, then the siding, with flashing over every window and door.": "Isolant entre les montants avec un pare-vapeur du côté chaud, revêtement intermédiaire et pare-air à l'extérieur, fourrures verticales qui laissent une lame d'air drainée, puis le revêtement extérieur, avec un solin au-dessus de chaque fenêtre et porte.",
       "Integrated KERDI waterproofing; used to build access ramps for curbless showers.": "Imperméabilisation KERDI intégrée; sert à construire des rampes d'accès aux douches sans seuil.",
@@ -34396,7 +35139,10 @@
       "Its size and length come from the heat pump's manual; only a licensed technician charges it.": "Son diamètre et sa longueur viennent du manuel; seul un technicien licencié fait la charge.",
       "Its thickness depends on the joist spacing; glue and screw it to stop squeaks.": "Son épaisseur dépend de l'espacement des solives; collez-le et vissez-le pour éviter les craquements.",
       "Its trap must never dry out: pour water in now and then, or fit a trap primer.": "Son siphon ne doit jamais sécher: versez-y de l'eau de temps en temps ou posez un amorceur.",
+      "Jacket colours: yellow is 12 AWG, orange 10 AWG, blue 14 AWG for arc-fault circuits, red two hot conductors for 240 V without a neutral.": "Couleurs de gaine: jaune 12 AWG, orange 10 AWG, bleu 14 AWG pour circuits avec protection contre les arcs, rouge deux conducteurs sous tension pour 240 V sans neutre.",
       "Join it to galvanized steel only through a dielectric fitting.": "Raccordez-le à l'acier galvanisé seulement par un raccord diélectrique.",
+      "Join it with ProPEX expansion fittings, for pipe from 3/8 to 3 in.": "Assemblez-le avec des raccords à expansion ProPEX, pour tuyaux de 3/8 à 3 po.",
+      "Join pipe and fittings with solvent cement to ASTM D2235, as local rules allow.": "Assemblez tuyaux et raccords au ciment à solvant conforme à ASTM D2235, selon les règles locales.",
       "Join the parts within 15 minutes; it cures in 2 to 7 days.": "Assemblez les pièces dans les 15 minutes; il mûrit en 2 à 7 jours.",
       "Joins a cabinet door to the cabinet box so it opens and closes.": "Relie la porte d'armoire au caisson pour qu'elle s'ouvre et se ferme.",
       "Joins a fixture's drain into a vertical drain pipe, curving so the water flows downward smoothly.": "Raccorde le drain d'un appareil à un tuyau vertical, avec une courbe pour que l'eau descende en douceur.",
@@ -34433,6 +35179,7 @@
       "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Gardez le PEX à l'abri du soleil. Dehors, il va seulement enterré ou protégé, et là où la lumière du jour l'atteint, comme dans un sous-sol non fini, il faut une gaine ou un isolant approuvé par le fabricant.",
       "Keep about 45% relative humidity; 25 to 80% for a glued or nailed floor, 30 to 60% for a floated one.": "Gardez environ 45 % d'humidité relative; 25 à 80 % pour un plancher collé ou cloué, 30 à 60 % pour un plancher flottant.",
       "Keep floors free of heavy traffic for 72 hours. No sealer is needed.": "Évitez la circulation lourde sur les planchers pendant 72 heures. Aucun scellant n'est nécessaire.",
+      "Keep hot-dip galvanized and stainless steel parts from touching; with ZMAX or hot-dip galvanized hangers, use hot-dip galvanized nails and screws or ones approved for them.": "Empêchez les pièces galvanisées à chaud et en inox de se toucher; avec des étriers ZMAX ou galvanisés à chaud, utilisez des clous et vis galvanisés à chaud ou approuvés pour eux.",
       "Keep it 51 mm from devices that give off heat.": "Gardez-le à 51 mm des appareils qui dégagent de la chaleur.",
       "Keep it a hand's width away from the siding and the foundation so it doesn't hold moisture against the house.": "Gardez-le à une main du revêtement et des fondations pour qu'il ne retienne pas l'humidité contre la maison.",
       "Keep it below 52 °C and away from repeated or constant moisture before, during and after it goes up.": "Gardez-le sous 52 °C et loin de l'humidité répétée ou constante avant, pendant et après la pose.",
@@ -34449,6 +35196,7 @@
       "Keep the building at 13 °C or warmer while you work, and the pail between 13 °C and 35 °C, away from frost and sun.": "Gardez le bâtiment à 13 °C ou plus pendant les travaux, et le seau entre 13 °C et 35 °C, à l'abri du gel et du soleil.",
       "Keep the building at 13 °C or warmer while you work; keep the pail at 13 °C to 35 °C for 24 hours before use.": "Gardez le bâtiment à 13 °C ou plus pendant les travaux; gardez le seau entre 13 °C et 35 °C pendant 24 heures avant l'usage.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Gardez le dégagement du sol et des toits exigé par le fabricant et apprêtez les coupes.",
+      "Keep the duct as short and straight as you can; stretch flexible duct straight for 60 cm (2 ft) at the fan and at the cap.": "Gardez le conduit le plus court et droit possible; tendez le conduit flexible bien droit sur 60 cm (2 pi) au ventilateur et au chapeau.",
       "Keep the house near 45% relative humidity at all times, and at 22 °C for a week before you lay it.": "Gardez la maison près de 45 % d'humidité relative en tout temps, et à 22 °C pendant une semaine avant la pose.",
       "Keep the insulation clear of chimneys and of any light not rated for contact.": "Gardez l'isolant à l'écart des cheminées et de tout luminaire non homologué pour le contact.",
       "Keep the mix and the base between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Le mélange et la base doivent rester entre 5 °C et 30 °C de 24 heures avant à 48 heures après.",
@@ -34704,6 +35452,7 @@
       "Mould-resistant drywall": "Gypse résistant à la moisissure",
       "Mould-resistant drywall that will take tile must not go over a vapour barrier.": "Le gypse résistant à la moisissure qui recevra de la céramique ne doit pas être posé par-dessus un pare-vapeur.",
       "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Le gypse résistant à la moisissure convient aux salles de bain, mais pas au pourtour de baignoire. Le carrelage autour d'une baignoire ou dans une douche va sur un panneau de ciment ou un support fait pour les zones mouillées.",
+      "Mount it at least 1.52 m (5 ft) above the floor.": "Installez-le à au moins 1,52 m (5 pi) du plancher.",
       "Mounted around the edges of a deck and along its stairs so nobody falls off.": "Se fixe autour de la terrasse et le long de ses marches pour que personne ne tombe.",
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Fixé en haut de la porte, il la referme doucement et l'empêche de claquer.",
       "Mounted beside the entry door, it rings a chime inside, and a video one also shows who is there on your phone.": "Fixée près de la porte d'entrée, elle fait sonner un carillon, et la version vidéo montre qui est là sur le téléphone.",
@@ -34742,6 +35491,7 @@
       "NMD90 cable 14/2": "Câble NMD90 14/2",
       "NMD90 cable 14/3": "Câble NMD90 14/3",
       "NMD90 cable 6/2": "Câble NMD90 6/2",
+      "NMD90 house wiring cable": "Câble NMD90 pour le câblage résidentiel",
       "Nail it loosely in the middle of the slots, so it can move as the temperature changes.": "Clouez sans serrer, au milieu des fentes, pour qu'il puisse bouger avec les changements de température.",
       "Nail it with cleats or staples using a hardwood floor nailer, over at least 16 mm (5/8 in) plywood or 18 mm (23/32 in) OSB on joists 400 mm apart.": "Clouez-le avec des clous ou agrafes à l'aide d'une cloueuse à plancher, sur un contreplaqué d'au moins 16 mm (5/8 po) ou un OSB de 18 mm (23/32 po) sur solives à 400 mm.",
       "Nailed in overlapping rows over the underlayment; they are the top layer of the roof that sheds rain and snow.": "Se cloue en rangs qui se chevauchent sur la membrane; c'est la couche du dessus qui évacue pluie et neige.",
@@ -34779,6 +35529,7 @@
       "Non-bearing partition wall": "Cloison non porteuse",
       "Non-combustible to CAN/ULC-S114.": "Incombustible selon CAN/ULC-S114.",
       "Non-combustible: flame spread 0 and smoke developed 0.": "Incombustible: propagation de la flamme 0 et dégagement de fumée 0.",
+      "Non-metallic sheathed copper cable for house wiring, exposed in dry places or hidden in dry or damp places.": "Câble à gaine non métallique et conducteurs de cuivre pour le câblage de la maison, apparent dans les endroits secs ou dissimulé dans les endroits secs ou humides.",
       "Non-shrink anchoring grout": "Coulis d'ancrage sans retrait",
       "Non-shrink grout": "Coulis sans retrait",
       "Not a fire stop; never use it where fire-stopping is required.": "Ce n'est pas un coupe-feu; ne l'utilisez jamais là où un coupe-feu est exigé.",
@@ -34866,6 +35617,7 @@
       "Outside, or where it can get wet, seal it with a waterproof coating before it is exposed.": "À l'extérieur, ou là où elle peut être mouillée, scellez-la avec un revêtement imperméable avant qu'elle y soit exposée.",
       "Outside, pick a deep bubble cover that stays weatherproof with a cord plugged in.": "À l'extérieur, prenez un couvercle bombé qui reste étanche avec un cordon branché.",
       "Outside, use shellac primer only on knots and sap streaks, then prime the whole wall with a water- or oil-based primer before the paint.": "Dehors, n'utilisez l'apprêt à la gomme-laque que sur les nœuds et coulées de sève, puis apprêtez tout le mur avec un apprêt à l'eau ou à l'huile avant la peinture.",
+      "Over a tub or shower only on a GFCI-protected circuit, and never with a switch in reach of the tub or shower.": "Au-dessus d'une baignoire ou d'une douche seulement sur un circuit protégé par DDFT, et jamais avec un interrupteur à portée de la baignoire ou de la douche.",
       "Over an existing floating or glued-down floor.": "Par-dessus un plancher flottant ou collé existant.",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Au-dessus d'un îlot ou d'une table, suspendez-le assez bas pour éclairer la surface, mais assez haut pour voir par-dessus.",
       "Over concrete, lay 0.15 mm (6 mil) poly before a cork underlay, then float the laminate on it.": "Sur béton, posez d'abord un polyéthylène de 0,15 mm (6 mils), puis la sous-couche de liège, et le stratifié flottant par-dessus.",
@@ -34889,7 +35641,9 @@
       "PEX pipe, 1/2 in": "Tuyau PEX, 1/2 po",
       "PEX pipe, 3/4 in": "Tuyau PEX, 3/4 po",
       "PEX tee": "Té PEX",
+      "PEX-a pipe for hot and cold drinking water, home fire sprinklers, and radiant and hydronic heating.": "Tuyau PEX-a pour l'eau potable chaude et froide, les gicleurs résidentiels et le chauffage radiant et hydronique.",
       "PEX-a pipe such as Uponor AquaPEX is joined by expanding the pipe end with a ring over it; one ring per pipe end, in the pipe's size.": "Le tuyau PEX-a, comme Uponor AquaPEX, se raccorde en dilatant l’extrémité du tuyau avec une bague par-dessus ; une bague par extrémité de tuyau, à la taille du tuyau.",
+      "PEX-a water pipe": "Tuyau d'eau PEX-a",
       "PVC electrical conduit": "Conduit électrique en PVC",
       "Pack new grout into the joints and wipe off the haze before it hardens.": "Remplissez les joints de coulis neuf et essuyez le voile avant qu'il durcisse.",
       "Pack the new mortar in thin layers, using a mix no harder than the old one.": "Remplissez de mortier neuf en couches minces, avec un mélange pas plus dur que l'ancien.",
@@ -34963,6 +35717,7 @@
       "Places under water.": "Les endroits sous l'eau.",
       "Places where it would stay wet, such as against the ground outside.": "Les endroits où il resterait mouillé, comme contre le sol à l'extérieur.",
       "Places with very strong vibration.": "Les endroits à très forte vibration.",
+      "Plain G90 connectors only where the treated wood went in dry, under 19% moisture, and stays dry; with MCQ, only for dry use indoors.": "Connecteurs G90 ordinaires seulement là où le bois traité a été posé sec, sous 19 % d'humidité, et reste sec; avec le MCQ, seulement pour un usage sec à l'intérieur.",
       "Plan its height around the furniture and any wainscoting below it.": "Prévoyez sa hauteur selon les meubles et le lambris en dessous.",
       "Plan the drain route sloping to the stack, with a vent close enough to the trap.": "Planifiez le trajet du drain en pente vers la colonne, avec un évent assez près du siphon.",
       "Plan where its wire or plug comes out before the backsplash goes up.": "Prévoyez la sortie du fil ou de la fiche avant de poser le dosseret.",
@@ -35043,6 +35798,8 @@
       "Pressure-treated joists, 400 mm apart, in joist hangers": "Solives en bois traité aux 400 mm, dans des étriers à solive",
       "Pressure-treated lumber": "Bois traité sous pression",
       "Pressure-treated wood that has weathered less than 6 months.": "Le bois traité sous pression exposé aux intempéries depuis moins de 6 mois.",
+      "Pressure-treated wood to CSA O80 use category UC3.1 or UC3.2, for outdoor parts above the ground such as deck framing, rails and stairs.": "Bois traité sous pression selon la catégorie d'emploi CSA O80 UC3.1 ou UC3.2, pour les pièces extérieures hors sol comme la charpente de terrasse, les garde-corps et les escaliers.",
+      "Pressure-treated wood to CSA O80 use category UC4.1 or UC4.2, for posts and other parts in the ground or in fresh water.": "Bois traité sous pression selon la catégorie d'emploi CSA O80 UC4.1 ou UC4.2, pour les poteaux et autres pièces dans le sol ou l'eau douce.",
       "Pretreat with a pre-stain wood conditioner for an even colour.": "Traitez d'abord avec un conditionneur à bois pour une couleur uniforme.",
       "Prime the floor with the maker's primer first; plywood must be at least two layers of exterior plywood, 32 mm in all.": "Appliquez d'abord l'apprêt du fabricant; le contreplaqué doit faire au moins deux couches de contreplaqué extérieur, 32 mm en tout.",
       "Prime the patch before painting so it doesn't show through.": "Appliquez un apprêt sur la réparation avant de peindre pour qu'elle ne paraisse pas.",
@@ -35084,11 +35841,13 @@
       "Rake out the loose grout to an even depth without chipping the tile edges.": "Retirez le coulis qui se détache sur une profondeur égale, sans écailler les bords des carreaux.",
       "Rake out the loose mortar to an even depth, without widening the joints.": "Retirez le mortier qui se détache sur une profondeur égale, sans élargir les joints.",
       "Range hood": "Hotte de cuisinière",
+      "Rated 160 psi at 23 °C, 100 psi at 82 °C and 80 psi at 93 °C.": "Coté 160 psi à 23 °C, 100 psi à 82 °C et 80 psi à 93 °C.",
       "Re-side an outside wall": "Refaire le revêtement d'un mur extérieur",
       "Re-tempered mix, which loses strength.": "Le mélange regâché, qui perd sa résistance.",
       "Reaches 10 MPa in 1 day and 27.5 MPa at 28 days (ASTM C387).": "Atteint 10 MPa en 1 jour et 27,5 MPa à 28 jours (ASTM C387).",
       "Reaches 27.5 MPa at 28 days (ASTM C387); place it 5 cm thick or more.": "Atteint 27,5 MPa à 28 jours (ASTM C387); posez-le sur 5 cm ou plus.",
       "Reaches 35 MPa in 7 days and 42 MPa at 28 days (ASTM C387); the air in it resists frost and salt scaling.": "Atteint 35 MPa en 7 jours et 42 MPa à 28 jours (ASTM C387); l'air entraîné résiste au gel et à l'écaillage par le sel.",
+      "Read the use category on the end tag before you buy, and match it to where the wood goes.": "Lisez la catégorie d'emploi sur l'étiquette au bout de la pièce avant d'acheter, et faites-la correspondre à l'endroit où ira le bois.",
       "Ready-mixed taping compound": "Composé à joints pour bandes prémélangé",
       "Ready-to-use concrete patch": "Réparation de béton prête à l'emploi",
       "Ready-to-use grout": "Coulis prémélangé",
@@ -35526,7 +36285,10 @@
       "Sump pit and lid": "Puisard et couvercle",
       "Sump pump": "Pompe de puisard",
       "Sump pump check valve": "Clapet antiretour de pompe de puisard",
+      "Sunlight weakens plastics; long exposure is not advised.": "Le soleil affaiblit les plastiques; une exposition prolongée est déconseillée.",
+      "Sunlight; keep the pipe in its box until it goes in, and covered after.": "Le soleil; gardez le tuyau dans sa boîte jusqu'à la pose, et couvert ensuite.",
       "Supply register": "Grille de soufflage",
+      "Support horizontal pipe every 1.2 m (4 ft), or as the local code says.": "Supportez le tuyau horizontal tous les 1,2 m (4 pi), ou selon le code local.",
       "Surfaces must be between 18 °C and 35 °C; outdoors, the colour can shift over time.": "Les surfaces doivent être entre 18 °C et 35 °C; à l'extérieur, la couleur peut changer avec le temps.",
       "Surfaces that are damp or likely to become damp.": "Les surfaces humides ou qui risquent de le devenir.",
       "Surfaces that expand and contract, and brick tuck-pointing.": "Les surfaces qui se dilatent et se contractent, et le rejointoiement de la brique.",
@@ -35581,6 +36343,7 @@
       "The duct's length depends on its route to the outside; the room's list counts it.": "La longueur du conduit dépend de son trajet vers l'extérieur; la liste de la pièce la compte.",
       "The extra red conductor carries three-way switching or interconnects smoke alarms on a 15 A circuit.": "Le conducteur rouge supplémentaire sert aux interrupteurs trois voies ou à relier les avertisseurs de fumée sur un circuit de 15 A.",
       "The fan has a manual switch in the room it serves.": "Le ventilateur a un interrupteur manuel dans la pièce qu'il dessert.",
+      "The fan's outlet is 3 in; a 4 in duct needs a transition.": "La sortie du ventilateur est de 3 po; un conduit de 4 po demande une transition.",
       "The federal Canada Greener Homes Grant and Loan are closed: December 31, 2025 was the last day to send grant documents, and no new loan can be approved. Loans already approved still stand. The federal page listed its Oil to Heat Pump Affordability Program for Quebec with a deadline of July 31, 2026.": "La Subvention et le Prêt canadiens pour des maisons plus vertes sont fermés : le 31 décembre 2025 était le dernier jour pour envoyer les documents de la subvention, et aucun nouveau prêt ne peut être approuvé. Les prêts déjà approuvés sont maintenus. La page fédérale indiquait pour le Québec le programme Oil to Heat Pump Affordability avec une date limite du 31 juillet 2026.",
       "The fibres replace wire mesh only in non-critical work.": "Les fibres ne remplacent le treillis que dans les travaux non critiques.",
       "The first coat rolled on new drywall and compound before the paint.": "La première couche au rouleau sur le gypse neuf et le composé, avant la peinture.",
@@ -35727,6 +36490,8 @@
       "Touching silicone, butyl or oil-based caulk, or staying under water.": "Le contact avec le silicone, le butyle ou le calfeutrant à l'huile, ou un séjour sous l'eau.",
       "Towel bar": "Porte-serviettes",
       "Transition strip at the doorway": "Seuil de transition à la porte",
+      "Treated wood above the ground": "Bois traité hors sol",
+      "Treated wood for ground contact": "Bois traité pour contact avec le sol",
       "Trim and baseboards": "Moulures et plinthes",
       "Trim and door paint": "Peinture pour boiseries et portes",
       "Trim nailed where the walls meet the ceiling; it hides the joint and finishes the room.": "Moulure clouée à la jonction des murs et du plafond; elle cache le joint et finit la pièce.",
@@ -35752,6 +36517,9 @@
       "Two-part epoxy wood filler": "Pâte époxyde à deux composants pour le bois",
       "Type N under CSA A179-14, for walls that carry little load or none; never where type S is specified.": "Type N selon CSA A179-14, pour les murs peu ou pas porteurs; jamais là où le type S est exigé.",
       "Type S under CSA A179-14; never where type N is specified.": "Type S selon CSA A179-14; jamais là où le type N est exigé.",
+      "UC3.1 is for wood kept from the weather by a coating or cladding and not wet for long; UC3.2 is for wood open to every kind of weather.": "UC3.1 est pour le bois protégé des intempéries par un revêtement ou un parement et pas mouillé longtemps; UC3.2 pour le bois exposé à toutes les intempéries.",
+      "UC4.1 is for ground contact or fresh water, and for critical parts above the ground.": "UC4.1 est pour le contact avec le sol ou l'eau douce, et pour les pièces critiques hors sol.",
+      "UC4.2 is for a high decay hazard, critical structural parts and parts hard to replace, such as a permanent wood foundation.": "UC4.2 est pour un risque de pourriture élevé, les pièces structurales critiques et celles difficiles à remplacer, comme une fondation en bois traité.",
       "USB receptacle": "Prise USB",
       "Uncoupling and waterproofing membrane, 1 m wide rolls laid edge to edge": "Membrane de désolidarisation et d'étanchéité, rouleaux de 1 m de large posés bord à bord",
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Membrane de désolidarisation et d'imperméabilisation; jonctions plancher/mur scellées avec KERDI-BAND",
@@ -35873,6 +36641,7 @@
       "Weatherproof box and in-use cover": "Boîte étanche et couvercle d'utilisation",
       "Welded wire mesh": "Treillis métallique soudé",
       "Wet concrete, and closed spaces where it cannot take moisture from the air to cure.": "Le béton mouillé et les espaces fermés où il ne peut pas prendre l'humidité de l'air pour mûrir.",
+      "Wet places, outdoors and underground.": "Les endroits mouillés, l'extérieur et sous terre.",
       "Wet surfaces, water pushing from behind, and slabs on ground with humidity over 85%.": "Les surfaces mouillées, l'eau qui pousse de l'arrière, et les dalles sur sol à plus de 85 % d'humidité.",
       "Wet tile saw with a diamond blade": "Scie à eau à lame diamantée",
       "Wet, as in a shower or tub": "Mouillé, comme dans une douche ou une baignoire",
@@ -35884,6 +36653,7 @@
       "When replacing pulls, match the hole spacing, centre to centre.": "Pour remplacer une poignée, respectez l'entraxe des trous.",
       "When the roof is flatter than 2:12, where shingles must not go.": "Quand le toit est moins pentu que 2:12, où les bardeaux ne doivent pas aller.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Là où une dérivation de 1/2 po quitte une ligne de 3/4 po, prenez un té de réduction.",
+      "Where it passes through fire-rated walls, floors and ceilings, the opening must be protected.": "Là où il traverse des murs, planchers et plafonds résistant au feu, l'ouverture doit être protégée.",
       "Where it will take tile, it must not go over a vapour barrier.": "Là où il recevra de la céramique, il ne doit pas être posé par-dessus un pare-vapeur.",
       "Where the material is used": "Où le matériau est utilisé",
       "Where the tile also goes on the floor or outside; glazed wall tile is rated for walls only, and outdoors only where it never freezes.": "Là où la tuile va aussi au plancher ou dehors; le carreau mural émaillé est classé pour les murs seulement, et dehors seulement là où il ne gèle jamais.",
@@ -35926,6 +36696,7 @@
       "Wire connectors": "Connecteurs de fils",
       "Wiring follows Chapter V (Electricity), in force since March 26, 2026; load calculations now count electric-vehicle charging.": "Le câblage suit le chapitre V (Électricité), en vigueur depuis le 26 mars 2026; le calcul de charge compte désormais la recharge des véhicules électriques.",
       "With T, TS or TT trays the 89 mm KERDI-SHOWER-CB compensation board is needed around the drain body and pipe (page 2).": "Avec les receveurs T, TS ou TT, le panneau de compensation KERDI-SHOWER-CB de 89 mm est requis autour du corps du drain et du tuyau (p. 2).",
+      "With ZMAX or hot-dip galvanized connectors, use hot-dip galvanized fasteners or fasteners approved for them; electro- and mechanically galvanized coatings are not hot-dip.": "Avec des connecteurs ZMAX ou galvanisés à chaud, utilisez des fixations galvanisées à chaud ou approuvées pour eux; l'électrozingage et la galvanisation mécanique ne sont pas une galvanisation à chaud.",
       "With polystyrene foam, keep it below 32 °C while it cures so the foam does not pit.": "Avec la mousse de polystyrène, gardez-le sous 32 °C pendant le mûrissement pour ne pas piquer la mousse.",
       "Wood": "Bois",
       "Wood I-joists or floor trusses sized by their maker's design for the load and for vibration": "Poutrelles en I ou fermes de plancher dimensionnées par le calcul du fabricant pour la charge et les vibrations",
@@ -35935,6 +36706,7 @@
       "Wood filler": "Pâte de bois",
       "Wood filler for paint or stain": "Pâte à bois à peindre ou à teindre",
       "Wood floor": "Plancher de bois",
+      "Wood graded only UC3.1 or UC3.2.": "Le bois classé seulement UC3.1 ou UC3.2.",
       "Wood joists, about 2x8 in and often full-size lumber, 400 mm apart": "Solives de bois, environ 2x8 po, souvent en bois de pleine dimension, à 400 mm",
       "Wood or aluminium siding, or brick": "Parement de bois ou d'aluminium, ou brique",
       "Wood or metal studs": "Montants de bois ou de métal",
@@ -35944,6 +36716,7 @@
       "Wood studs, about 2x4 in and often full-size lumber; the space between is often empty or holds sawdust or shavings": "Montants de bois, environ 2x4 po, souvent en bois de pleine dimension; les cavités sont souvent vides ou contiennent du bran de scie ou des copeaux",
       "Wood that will stay wet without a waterproof coating over the filler.": "Le bois qui restera mouillé sans revêtement imperméable sur la pâte.",
       "Wood treated against rot, used for decks, posts, sill plates on concrete and anything near the ground.": "Bois traité contre la pourriture, pour terrasses, poteaux, lisses sur béton et tout ce qui touche le sol.",
+      "Wood, fasteners, pipes, cables and ventilation": "Bois, fixations, tuyaux, câbles et ventilation",
       "Work below 5 °C.": "Les travaux sous 5 °C.",
       "Work gloves": "Gants de travail",
       "Work on a mild, dry day so the shingles aren't brittle.": "Travaillez par temps doux et sec pour que les bardeaux ne soient pas cassants.",
