@@ -434,6 +434,23 @@ pairings:
     text: "Housewrap is an air and wind barrier on the outside of the wall; the vapour barrier is a separate sheet on the warm side of the insulation."
     sources: [nrcan-keeping-heat-3]
     status: ai_extracted
+  - id: poly-under-cork-on-concrete
+    kind: check
+    items:
+      - laminate_flooring
+      - floor_underlayment
+      - poly_vapour_barrier
+    text: "Over concrete, lay 0.15 mm (6 mil) poly before a cork underlay, then float the laminate on it."
+    sources: [torlys-laminate-wr]
+    status: ai_extracted
+  - id: no-vapour-barrier-behind-tiled-board
+    kind: keep-apart
+    items:
+      - drywall_moisture
+      - poly_vapour_barrier
+    text: "Mould-resistant drywall that will take tile must not go over a vapour barrier."
+    sources: [cgc-ultralight-mold-tough]
+    status: ai_extracted
 substitutes:
   - item: interior_paint
     instead: bathroom_paint

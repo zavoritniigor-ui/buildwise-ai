@@ -161,3 +161,10 @@ describe("membranes and insulation by use", () => {
     expect(ids(typesFor("membranes", { zone: "roof_deck" }))).toEqual(["ice_water_underlayment"]);
   });
 });
+
+describe("boards, floors and roofing by use", () => {
+  it("offers floors for a basement but not solid hardwood", () => {
+    const basement = ids(typesFor("boards_floors_roofing", { room: "basement", zone: "floor" }));
+    expect(basement).toEqual(["engineered_hardwood_floor", "water_resistant_laminate"]);
+  });
+});

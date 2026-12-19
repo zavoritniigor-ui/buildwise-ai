@@ -82,6 +82,7 @@ vocabulary:
     grout_float: Grout float and sponge
     wet_saw: Wet tile saw with a diamond blade
     rag: Clean cloth
+    drywall_screw_gun: Drill or screw gun
 
 references:
   - id: ge-kb-silicone-2
@@ -556,6 +557,43 @@ references:
     publisher: Owens Corning Canada
     url: https://www.owenscorning.com/dms/501118CA
     version: Current edition 2025-11-01
+    retrieved_on: 2026-12-19
+  - id: cgc-ultralight-mold-tough
+    title: Sheetrock Brand UltraLight Panels Mold Tough, data sheet (Canada)
+    publisher: CGC Inc.
+    url: https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/sheetrock-brand-ultralight-panels-mold-tough-data-sheet-en-can.pdf
+    version: EWB2660-CAN-ENG rev. 5-20
+    retrieved_on: 2026-12-19
+  - id: cgc-durock-next-gen-quarter
+    title: CGC Durock Cement Board Next Gen Underlayment 6.4 mm, data sheet
+    publisher: CGC Inc.
+    url: https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/durock-next-gen-cement-board-data-sheet-one-quarter-inch-en-can.pdf
+    version: MK_DRKUND_DATA_CB25OE 8-14
+    retrieved_on: 2026-12-19
+  - id: mirage-classic-install
+    title: Installation Guide, Solid Prefinished Hardwood Floors (Classic)
+    publisher: Mirage
+    url: https://www.miragefloors.com/static/vb/5934/installation-classicen.pdf
+    version: 2502_E2.0
+    retrieved_on: 2026-12-19
+  - id: mirage-trubalance-install
+    title: Installation Guide, TruBalance Prefinished Hardwood Floors
+    publisher: Mirage
+    url: https://www.miragefloors.com/static/vb/5938/installation-trubalanceen.pdf
+    version: 2502_E3.0
+    retrieved_on: 2026-12-19
+  - id: torlys-laminate-wr
+    title: Installation Instructions, TORLYS and Quick-Step Water-Resistant Laminate
+    publisher: TORLYS
+    url: https://residential.torlys.com/wp-content/uploads/Installation-Instructions_TORLYS-and-QS_Water-Resistant_Laminate_EN_18Dec2020FIN.pdf
+    version: Rev. 18 Dec 2020
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: iko-cambridge-tds
+    title: IKO Cambridge Residential Roofing, technical data sheet
+    publisher: IKO
+    url: https://www.iko.com/na/wp-content/uploads/2024/12/4220XXX_IKO_TDS_Cambridge_EN.pdf
+    version: 11/2023
     retrieved_on: 2026-12-19
 
 groups:
@@ -2828,4 +2866,175 @@ groups:
           limits: [{ reference: nrcan-keeping-heat-3 }]
           apply: [{ reference: nrcan-keeping-heat-3 }]
           not_for: [{ reference: nrcan-keeping-heat-3 }]
+        status: ai_extracted
+  - id: boards_floors_roofing
+    name: Boards, floors and roofing
+    types:
+      - id: moisture_resistant_drywall
+        name: Mould-resistant drywall
+        purpose: A 12.7 mm (1/2 in) gypsum board with a moisture-resistant core and mould-resistant papers, for walls and ceilings where moisture and mould resistance are wanted, and as a tile base in dry spots.
+        rooms: [bathroom, laundry, kitchen, basement]
+        zones: [walls, ceiling, backsplash]
+        placement: interior
+        moisture: [dry, splash]
+        substrates: [wood, metal]
+        limits:
+          - Ceiling framing at most 406 mm (16 in) apart when the board runs along it, 610 mm (24 in) when across; walls 610 mm.
+          - Keep it below 52 °C and away from repeated or constant moisture before, during and after it goes up.
+          - Where it will take tile, it must not go over a vapour barrier.
+        apply:
+          - Boards are 1219 mm (4 ft) wide and 8 to 12 ft long; install them as GA-216 and ASTM C840 say.
+          - Under a water-based ceiling texture, run it across framing at most 406 mm apart.
+        tools: [knife, drywall_screw_gun]
+        not_for:
+          - A tile base in tubs and showers.
+          - Rooms with constant high humidity, such as an indoor pool.
+        label: ["Mould resistant / Résistant à la moisissure", "ASTM C1396"]
+        items: [drywall_moisture]
+        sources:
+          purpose: [{ reference: cgc-ultralight-mold-tough }]
+          limits: [{ reference: cgc-ultralight-mold-tough }]
+          apply: [{ reference: cgc-ultralight-mold-tough }]
+          not_for: [{ reference: cgc-ultralight-mold-tough }]
+          label: [{ reference: cgc-ultralight-mold-tough }]
+        status: ai_extracted
+      - id: cement_board_underlayment
+        name: Cement board underlayment for tile floors
+        purpose: A 6.4 mm (1/4 in) cement board made as a base for ceramic tile on floors and countertops inside the house; water-durable and mould-resistant.
+        rooms: [bathroom, kitchen, laundry]
+        zones: [floor, sink]
+        placement: interior
+        moisture: [dry, splash]
+        substrates: [plywood_osb]
+        limits:
+          - Over exterior-grade plywood or OSB at least 15.9 mm (5/8 in) thick, on framing at most 610 mm apart, with deflection no more than L/360.
+          - The sheet calls it water-durable, not waterproof.
+        apply:
+          - Set it in latex-fortified mortar with a 6 mm square-notch trowel, its joints staggered from the subfloor's, leaving 3 mm at ends and edges.
+          - Fix it with 32 mm tile backer screws or 38 mm galvanized roofing nails, 203 mm apart both ways and 10 to 16 mm from the edges.
+          - Tape the joints with tile backer tape and level them.
+        tools: [notched_trowel, knife]
+        not_for:
+          - Walls and ceilings, which take the 12.7 or 15.9 mm board.
+          - Outdoor work.
+        label: ["Cement board / Panneau de ciment", "Underlayment / Sous-couche"]
+        items: [cement_board]
+        sources:
+          purpose: [{ reference: cgc-durock-next-gen-quarter }]
+          placement: [{ reference: cgc-durock-next-gen-quarter }]
+          zones: [{ reference: cgc-durock-next-gen-quarter }]
+          substrates: [{ reference: cgc-durock-next-gen-quarter }]
+          limits: [{ reference: cgc-durock-next-gen-quarter }]
+          apply: [{ reference: cgc-durock-next-gen-quarter }]
+          not_for: [{ reference: cgc-durock-next-gen-quarter }]
+        status: ai_extracted
+      - id: solid_hardwood_floor
+        name: Solid hardwood floor
+        purpose: Solid prefinished hardwood boards nailed on a wood subfloor, on or above grade.
+        rooms: [living, kitchen]
+        zones: [floor]
+        placement: interior
+        moisture: [dry]
+        substrates: [plywood_osb]
+        limits:
+          - On grade or above only.
+          - Keep the house near 45% relative humidity at all times, and at 22 °C for a week before you lay it.
+        apply:
+          - Nail it with cleats or staples using a hardwood floor nailer, over at least 16 mm (5/8 in) plywood or 18 mm (23/32 in) OSB on joists 400 mm apart.
+          - The subfloor must be flat within 5 mm over 3 m, and its moisture under 12% and within 4% of the boards.
+          - Leave 6 mm at the end of each row and 12 mm along the last wall.
+        tools: [knife]
+        not_for:
+          - Floors with radiant heat.
+        label: ["Solid hardwood / Bois franc massif", "Prefinished / Préverni"]
+        items: [hardwood_flooring, flooring_fastener]
+        sources:
+          purpose: [{ reference: mirage-classic-install }]
+          substrates: [{ reference: mirage-classic-install }]
+          limits: [{ reference: mirage-classic-install }]
+          apply: [{ reference: mirage-classic-install }]
+          not_for: [{ reference: mirage-classic-install }]
+        status: ai_extracted
+      - id: engineered_hardwood_floor
+        name: Engineered hardwood floor
+        purpose: Prefinished hardwood made for every storey, nailed or stapled on plywood or OSB, glued on wood or concrete, or floated on an underlayment.
+        rooms: [living, kitchen, basement]
+        zones: [floor]
+        placement: interior
+        moisture: [dry]
+        substrates: [plywood_osb, concrete]
+        limits:
+          - Below grade only where the foundation and the slab are fully leakproof.
+          - Most species can go over radiant heat; hickory cannot.
+          - Keep about 45% relative humidity; 25 to 80% for a glued or nailed floor, 30 to 60% for a floated one.
+        apply:
+          - Concrete must be at least 30 days old, 3000 psi, and give off no more than 3 lbs of moisture per 1,000 sq ft in 24 hours.
+          - Flat within 5 mm over 3 m for a glued or nailed floor, within 2 mm over 2 m for a floated one.
+          - Leave 6 mm at the walls when glued or nailed, and 13 mm around everything when floated.
+        tools: [knife]
+        not_for:
+          - Hickory over radiant heat.
+        label: ["Engineered / Ingénierie", "Prefinished / Préverni"]
+        items: [engineered_wood_flooring, floor_underlayment]
+        sources:
+          purpose: [{ reference: mirage-trubalance-install }]
+          substrates: [{ reference: mirage-trubalance-install }]
+          limits: [{ reference: mirage-trubalance-install }]
+          apply: [{ reference: mirage-trubalance-install }]
+          not_for: [{ reference: mirage-trubalance-install }]
+        status: ai_extracted
+      - id: water_resistant_laminate
+        name: Water-resistant laminate floor
+        purpose: A floating laminate floor made for every room of a home, bathrooms included.
+        rooms: [bathroom, kitchen, living, basement]
+        zones: [floor]
+        placement: interior
+        moisture: [dry, splash]
+        substrates: [concrete, plywood_osb]
+        limits:
+          - Concrete at no more than 80% relative humidity and plywood at 12% or less; flat within 4.8 mm over 3 m.
+          - Keep the room at 16 to 21 °C and 40 to 60% humidity.
+          - Up to 15 x 15 m (50 x 50 ft) with no transition at doorways.
+        apply:
+          - Float it on the maker's underlay, taped at the seams; with cork underlay over concrete, lay 0.15 mm (6 mil) poly first.
+          - Leave 13 mm on every side; in a bathroom, sealing that gap with flexible silicone is a must.
+          - Never wet-mop it; clean it with a damp cloth.
+        tools: [knife]
+        not_for:
+          - Saunas, floods and water left standing on it or trapped under it.
+        label: ["Water-resistant laminate / Stratifié résistant à l'eau", "Click / Clic"]
+        items: [laminate_flooring, floor_underlayment]
+        sources:
+          purpose: [{ reference: torlys-laminate-wr, pages: [1] }]
+          rooms: [{ reference: torlys-laminate-wr, pages: [1] }]
+          substrates: [{ reference: torlys-laminate-wr, pages: [1, 2] }]
+          limits: [{ reference: torlys-laminate-wr, pages: [1] }]
+          apply: [{ reference: torlys-laminate-wr, pages: [1, 2, 4] }]
+          not_for: [{ reference: torlys-laminate-wr, pages: [1] }]
+        status: ai_extracted
+      - id: laminated_asphalt_shingle
+        name: Laminated asphalt shingle
+        purpose: A two-piece laminated asphalt shingle on a fibreglass mat for sloped roofs.
+        rooms: [roof]
+        zones: [roof_deck]
+        placement: exterior
+        moisture: [splash]
+        substrates: [plywood_osb]
+        limits:
+          - Never on a slope under 2:12; from 2:12 to under 4:12, the maker's low-slope underlayment rules apply.
+          - Wind tested to ASTM D3161 Class F and ASTM D7158 Class H.
+        apply:
+          - Lay it with a 149 mm (5 7/8 in) exposure; one bundle covers 3.1 m² (33.3 sq ft), three bundles 9.29 m² (100 sq ft).
+          - 4 nails per shingle; 6 on steep slopes and where the wind is high.
+        tools: [knife]
+        not_for:
+          - Roofs flatter than 2:12.
+        label: ["Laminated / Laminé", "CSA A123.5"]
+        items: [asphalt_shingle, roofing_nail]
+        sources:
+          purpose: [{ reference: iko-cambridge-tds }]
+          limits: [{ reference: iko-cambridge-tds }]
+          apply: [{ reference: iko-cambridge-tds }]
+          not_for: [{ reference: iko-cambridge-tds }]
+          label: [{ reference: iko-cambridge-tds }]
         status: ai_extracted
