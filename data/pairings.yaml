@@ -312,6 +312,26 @@ pairings:
       [ge-kb-silicone-2, ge-metal-silicone-2, ge-tub-tile-silicone-1, dap-silicone-ultra-aquarium]
     status: ai_extracted
 
+  - id: gypsum-fillers-stay-dry
+    kind: check
+    items:
+      - joint_compound
+      - taping_compound
+      - setting_compound
+      - spackle
+    text: "Joint compounds and spackling are for dry surfaces: setting compound must not go on surfaces that are damp or may become damp, and spackling outside or where it can get wet needs a waterproof primer and coating over it."
+    sources: [cgc-setting-type-compounds, dap-drydex-spackling]
+    status: ai_extracted
+  - id: mesh-tape-in-setting-compound
+    kind: works-with
+    items:
+      - drywall_tape
+      - setting_compound
+      - joint_compound
+      - taping_compound
+    text: "Fibreglass mesh tape must be embedded in a setting-type compound; ready-mixed all-purpose and taping compounds are for paper tape."
+    sources: [cgc-all-purpose-compound, cgc-lite-weight-taping]
+    status: ai_extracted
 substitutes:
   - item: drywall_moisture
     instead: cement_board
@@ -347,4 +367,14 @@ substitutes:
     instead: pex_pipe_1_2
     when: Indoors, out of sunlight and away from heat; join it to the old copper as the copper-to-PEX rule says.
     sources: [ppi-pex-installation]
+    status: ai_extracted
+  - item: spackle
+    instead: concrete_patch
+    when: For larger patches on bare concrete, which spackling is not made for.
+    sources: [dap-drydex-spackling]
+    status: ai_extracted
+  - item: wood_filler
+    instead: epoxy_wood_filler
+    when: Where the wood has rotted, once the soft wood is cut out.
+    sources: [dap-plastic-wood-epoxy]
     status: ai_extracted

@@ -106,3 +106,23 @@ def test_an_unknown_reference_is_rejected() -> None:
         ApplicationFile.model_validate(
             _file(sources={"limits": [{"reference": "elsewhere", "pages": [1]}]})
         )
+
+
+def test_fillers_keep_gypsum_out_of_the_wet_and_say_when_they_set() -> None:
+    kinds = {t.id: t for g in load_applications(DATA_DIR).groups for t in g.types}
+    fillers = next(g for g in load_applications(DATA_DIR).groups if g.id == "fillers")
+    assert len(fillers.types) == 9
+    assert "wet" not in kinds["setting_compound"].moisture
+    assert any("85 to 130" in text for text in kinds["setting_compound"].limits)
+    assert any("mesh tape" in text for text in kinds["all_purpose_compound"].not_for)
+
+
+def test_a_sheet_without_page_numbers_is_cited_whole() -> None:
+    unnumbered = {**REFERENCE, "pages": None}
+    data = _file(sources={"purpose": [{"reference": "a-sheet"}]})
+    data["references"] = [unnumbered]
+    ApplicationFile.model_validate(data)
+    data = _file(sources={"purpose": [{"reference": "a-sheet", "pages": [1]}]})
+    data["references"] = [unnumbered]
+    with pytest.raises(ValidationError, match="unnumbered"):
+        ApplicationFile.model_validate(data)

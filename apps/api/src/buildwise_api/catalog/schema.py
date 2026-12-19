@@ -732,13 +732,15 @@ class ApplicationReference(_Strict):
     publisher: str
     url: HttpUrl
     version: str
-    pages: int = Field(gt=0)
+    pages: int | None = Field(default=None, gt=0)
+    """None: the sheet as read online had no page numbers."""
     retrieved_on: date
 
 
 class FieldSource(_Strict):
     reference: str
-    pages: list[int] = Field(min_length=1)
+    pages: list[int] = []
+    """Empty: the whole sheet, which has no page numbers."""
 
 
 class ApplicationType(_Strict):
@@ -821,7 +823,9 @@ class ApplicationFile(_Strict):
                         raise ValueError(
                             f"type {t.id!r} cites unknown reference {source.reference!r}"
                         )
-                    if max(source.pages) > ref.pages:
+                    if source.pages and ref.pages is None:
+                        raise ValueError(f"type {t.id!r} cites pages of unnumbered {ref.id!r}")
+                    if source.pages and ref.pages and max(source.pages) > ref.pages:
                         raise ValueError(
                             f"type {t.id!r} cites page {max(source.pages)} of {ref.pages} "
                             f"in {ref.id!r}"

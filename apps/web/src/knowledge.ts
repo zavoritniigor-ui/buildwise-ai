@@ -390,7 +390,8 @@ export type ApplicationField =
   | "label"
   | "paintable";
 
-/** A manufacturer's sheet and the pages a field was read from. */
+/** A manufacturer's sheet and the pages a field was read from; no pages: the
+ * whole sheet, which has no page numbers. */
 export interface FieldSource {
   reference: string;
   pages: number[];
@@ -482,7 +483,7 @@ export function fieldCitations(
     return {
       publisher: reference.publisher,
       pages: source.pages,
-      url: `${reference.url}#page=${source.pages[0]}`,
+      url: source.pages[0] ? `${reference.url}#page=${source.pages[0]}` : reference.url,
     };
   });
 }

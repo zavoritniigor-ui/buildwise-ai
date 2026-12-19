@@ -38,6 +38,7 @@ vocabulary:
     joints: Joints in concrete and masonry
     heat: Hot appliances and pipes
     aquarium: Aquarium
+    steps: Steps, walks and driveways
   moisture:
     dry: Dry
     splash: Splashes and rain
@@ -70,6 +71,10 @@ vocabulary:
     roller: Roller
     airless_sprayer: Airless sprayer
     hvlp: HVLP sprayer
+    putty_knife: Putty knife
+    taping_knife: Taping knife
+    sandpaper: Sandpaper or sanding sponge
+    mixing_paddle: Bucket and mixing paddle
 
 references:
   - id: ge-kb-silicone-2
@@ -183,6 +188,65 @@ references:
     url: https://datasheets.tdx.henkel.com/LOCTITE-Fire-Block-Foam-en_US.pdf
     version: Revision March 19, 2026
     pages: 7
+    retrieved_on: 2026-12-19
+
+  - id: dap-drydex-spackling
+    title: DAP DRYDEX Spackling, product data sheet
+    publisher: DAP
+    url: https://alex.dap.com/media/10764/drydex-spackling-tds-final-1.pdf
+    version: August 2018
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: cgc-all-purpose-compound
+    title: CGC Sheetrock Brand All Purpose Drywall Compound, submittal sheet J2173-CAN-ENG
+    publisher: CGC
+    url: https://www.usg.com/api/download-center/v1/assets/f2f33ba8-cd16-5a70-841d-396ab8134a69?download=true&country=ca
+    version: Rev. 4-26
+    retrieved_on: 2026-12-19
+  - id: cgc-lite-weight-taping
+    title: CGC Sheetrock Brand Lite-Weight Taping Drywall Compound, submittal sheet J2176-CAN-ENG
+    publisher: CGC
+    url: https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/cgc-lite-weight-taping-compound-data-sheet-en-can-J2176.pdf
+    version: Rev. 10-23
+    retrieved_on: 2026-12-19
+  - id: cgc-setting-type-compounds
+    title: CGC Sheetrock Brand Setting-Type Drywall Compounds, submittal sheet J5049-CAN-ENG
+    publisher: CGC
+    url: https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/sheetrock-setting-type-joint-compound-data-sheet-en-can-patch-and-repair.pdf
+    version: Rev. 10-23
+    retrieved_on: 2026-12-19
+  - id: dap-plastic-wood-x
+    title: DAP PLASTIC WOOD-X All Purpose Wood Filler with DryDex, product data sheet
+    publisher: DAP
+    url: https://es.dap.com/media/18828/plastic-wood-x-filler-tds_1-24-25-1-1-24-2025-reviewed.pdf
+    version: August 2018, reviewed January 24, 2025
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: dap-plastic-wood-epoxy
+    title: DAP PLASTIC WOOD Epoxy Filler, product data sheet
+    publisher: DAP
+    url: https://images.dap.com/Plastic%20Wood%20Epoxy%20Filler%208.6%20FL%20OZ%20TDS%20Final.pdf
+    version: August 2018
+    pages: 3
+    retrieved_on: 2026-12-19
+  - id: dap-stucco-patch-dry
+    title: DAP All-Purpose Stucco Patch (Dry Mix), product data sheet
+    publisher: DAP
+    url: https://www.dap.com/media/3820/all-purpose-stucco-patch-dry-tds_5-9-19.pdf
+    version: August 2018
+    pages: 3
+    retrieved_on: 2026-12-19
+  - id: sakrete-premixed-concrete-patch
+    title: SAKRETE Pre-Mixed Concrete Patch, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/content/dam/dms/ca01/a/Sakrete%20Pre-Mixed%20Concrete%20Patch_pds-en.pdf
+    version: REV.0003, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-fast-patch
+    title: SAKRETE FAST-PATCH, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/o/Sakrete%20fast-patch_pds-en.pdf
+    version: REV.0007, July 18, 2019
     retrieved_on: 2026-12-19
 
 groups:
@@ -725,4 +789,281 @@ groups:
           apply: [{ reference: loctite-fire-block-foam, pages: [2, 3] }]
           not_for: [{ reference: loctite-fire-block-foam, pages: [1] }]
           label: [{ reference: loctite-fire-block-foam, pages: [1, 2] }]
+        status: ai_extracted
+
+  - id: fillers
+    name: Fillers and patching compounds
+    types:
+      - id: spackling
+        name: Lightweight spackling
+        purpose: A ready-to-use paste that fills nail holes, cracks, dents and other defects before painting; it goes on pink and turns white when it is dry.
+        rooms: [living, kitchen, bathroom, basement, exterior_walls]
+        zones: [walls, ceiling, trim]
+        placement: both
+        moisture: [dry]
+        substrates: [drywall, wood, natural_stone, masonry]
+        limits:
+          - Fill deeper than 3 mm in thin layers, letting each one dry.
+          - Outside, or where it can get wet, cover it with a waterproof primer and a waterproof coating before it is exposed.
+          - Apply at 10 °C or warmer.
+        apply:
+          - Dry in about 1 to 5 hours, then sand, wet-sanding to cut the dust, and paint.
+          - Wipe off wet paste with water; scrape or sand off dry paste.
+        tools: [putty_knife, sandpaper]
+        not_for:
+          - Skim coats.
+          - Surfaces that expand and contract, and brick tuck-pointing.
+          - Large patches on bare concrete, which take a cement-based patch.
+        label: ["Spackling / Pâte à reboucher", "Pink to white / Rose à blanc"]
+        paintable: true
+        items: [spackle]
+        sources:
+          purpose: [{ reference: dap-drydex-spackling, pages: [1] }]
+          placement: [{ reference: dap-drydex-spackling, pages: [1] }]
+          moisture: [{ reference: dap-drydex-spackling, pages: [2] }]
+          substrates: [{ reference: dap-drydex-spackling, pages: [1] }]
+          limits: [{ reference: dap-drydex-spackling, pages: [2, 3] }]
+          apply: [{ reference: dap-drydex-spackling, pages: [2, 3] }]
+          not_for: [{ reference: dap-drydex-spackling, pages: [2] }]
+          label: [{ reference: dap-drydex-spackling, pages: [1] }]
+          paintable: [{ reference: dap-drydex-spackling, pages: [1] }]
+        status: ai_extracted
+      - id: all_purpose_compound
+        name: All-purpose ready-mixed joint compound
+        purpose: A ready-mixed drywall compound for embedding paper tape, filling and finishing joints, covering fasteners and corner bead, skim coats, simple textures and crack repairs in drywall and plaster.
+        rooms: [living, kitchen, bathroom, basement]
+        zones: [walls, ceiling]
+        placement: interior
+        moisture: [dry]
+        substrates: [drywall]
+        limits:
+          - Keep the building at 13 °C or warmer while you work, and the pail between 13 °C and 35 °C, away from frost and sun.
+          - Thin it only with clean water, 250 mL at a time; too much water makes it shrink and lose its bond.
+          - Meets ASTM C475.
+        apply:
+          - Let each coat dry fully before sanding or the next coat.
+        tools: [taping_knife, sandpaper]
+        not_for:
+          - Fibreglass mesh tape, which must be embedded in a setting-type compound.
+          - Under an epoxy coating, unless the epoxy maker approves.
+        label: ["All Purpose / Tout usage", "Ready-mixed / Prémélangé"]
+        items: [joint_compound]
+        sources:
+          purpose: [{ reference: cgc-all-purpose-compound }]
+          substrates: [{ reference: cgc-all-purpose-compound }]
+          limits: [{ reference: cgc-all-purpose-compound }]
+          apply: [{ reference: cgc-all-purpose-compound }]
+          not_for: [{ reference: cgc-all-purpose-compound }]
+          label: [{ reference: cgc-all-purpose-compound }]
+        status: ai_extracted
+      - id: taping_compound
+        name: Ready-mixed taping compound
+        purpose: A ready-mixed compound for the first coats only, embedding paper tape and covering corner bead, trim and fasteners; it also does skim coats and crack patching.
+        rooms: [living, kitchen, bathroom, basement]
+        zones: [walls, ceiling]
+        placement: interior
+        moisture: [dry]
+        substrates: [drywall]
+        limits:
+          - Keep the building at 13 °C or warmer while you work; keep the pail at 13 °C to 35 °C for 24 hours before use.
+          - Meets ASTM C475.
+        apply:
+          - Thin it with clean water, 250 mL at a time; a 17 L pail embeds about 391 m of tape.
+          - Let it dry between coats.
+        tools: [taping_knife, sandpaper]
+        not_for:
+          - Filling and finishing coats over joints.
+          - Fibreglass mesh tape, which must be embedded in a setting-type compound.
+        label: ["Taping / Pour bandes", "Lite-Weight"]
+        items: [taping_compound]
+        sources:
+          purpose: [{ reference: cgc-lite-weight-taping }]
+          substrates: [{ reference: cgc-lite-weight-taping }]
+          limits: [{ reference: cgc-lite-weight-taping }]
+          apply: [{ reference: cgc-lite-weight-taping }]
+          not_for: [{ reference: cgc-lite-weight-taping }]
+          label: [{ reference: cgc-lite-weight-taping }]
+        status: ai_extracted
+      - id: setting_compound
+        name: Setting-type joint compound (powder)
+        purpose: A powder mixed with water that hardens by a chemical set, for deep fills, pre-filling, laminating, tape joints and above-grade concrete ceilings; the number on the bag is about how many minutes it takes.
+        rooms: [living, kitchen, bathroom, basement, garage]
+        zones: [walls, ceiling]
+        placement: both
+        moisture: [dry]
+        substrates: [drywall, concrete]
+        limits:
+          - "Sets in 8 to 12 minutes (5), 20 to 30 (20), 30 to 80 (45) or 85 to 130 (90)."
+          - Never below 7 °C; cold mixing water slows the set and hot water speeds it.
+          - Let new concrete age at least 60 days before you put it on.
+          - Outside, only for the joints of exterior gypsum ceiling board. Meets ASTM C475.
+        apply:
+          - Mix about 6 to 6.5 L of water into an 11 kg bag for a minute; never remix it once it starts to set, and never add another product.
+          - Embed paper tape in it; a layer thinner than 3 mm, or on a porous surface, may not set or bond.
+        tools: [mixing_paddle, taping_knife, sandpaper]
+        not_for:
+          - Surfaces that are damp or likely to become damp.
+          - Thin skim coats.
+        label: ["Setting-type / À prise", "5, 20, 45, 90"]
+        items: [setting_compound]
+        sources:
+          purpose: [{ reference: cgc-setting-type-compounds }]
+          placement: [{ reference: cgc-setting-type-compounds }]
+          moisture: [{ reference: cgc-setting-type-compounds }]
+          substrates: [{ reference: cgc-setting-type-compounds }]
+          limits: [{ reference: cgc-setting-type-compounds }]
+          apply: [{ reference: cgc-setting-type-compounds }]
+          tools: [{ reference: cgc-setting-type-compounds }]
+          not_for: [{ reference: cgc-setting-type-compounds }]
+          label: [{ reference: cgc-setting-type-compounds }]
+        status: ai_extracted
+      - id: wood_filler
+        name: Wood filler for paint or stain
+        purpose: A latex paste that fills nail holes, gouges, cracks and scratches in furniture, trim, cabinets, paneling, plywood, windows and doors; it takes paint and stain.
+        rooms: [living, kitchen, bathroom, basement, exterior_walls, deck]
+        zones: [trim, windows_doors, floor]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [wood, plywood_osb, painted]
+        limits:
+          - Outside, or where it can get wet, seal it with a waterproof coating before it is exposed.
+          - Apply when the wood, the filler and the air are between 4 °C and 38 °C; keep it from freezing.
+          - Try the stain on a scrap of wood first.
+        apply:
+          - Sand after about 2 to 6 hours for fills up to 3 mm, and after about 36 hours for 6 mm and deeper; build deep holes in thin layers.
+          - Latex paint goes on right after sanding, oil paint after 12 hours. Wipe off the excess with a damp cloth before it dries.
+        tools: [putty_knife, sandpaper]
+        not_for:
+          - Wood that will stay wet without a waterproof coating over the filler.
+          - Rotted wood, which needs an epoxy filler.
+        label: ["Wood filler / Pâte à bois", "Stainable & paintable / Teignable et peinturable"]
+        paintable: true
+        items: [wood_filler]
+        sources:
+          purpose: [{ reference: dap-plastic-wood-x, pages: [1, 2] }]
+          placement: [{ reference: dap-plastic-wood-x, pages: [1, 2] }]
+          substrates: [{ reference: dap-plastic-wood-x, pages: [1, 2] }]
+          limits: [{ reference: dap-plastic-wood-x, pages: [1, 2, 3] }]
+          apply: [{ reference: dap-plastic-wood-x, pages: [1, 2, 3] }]
+          label: [{ reference: dap-plastic-wood-x, pages: [1] }]
+          paintable: [{ reference: dap-plastic-wood-x, pages: [1, 2] }]
+        status: ai_extracted
+      - id: epoxy_wood_filler
+        name: Two-part epoxy wood filler
+        purpose: A two-part epoxy that rebuilds rotted wood and fills cracks and splits, inside and out; it does not sag on walls or overhead.
+        rooms: [exterior_walls, deck, living]
+        zones: [windows_doors, trim, floor]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [wood]
+        limits:
+          - Works from -34 °C to 54 °C once cured; apply between 4 °C and 43 °C.
+          - The paint over it must suit epoxy; check the paint maker's guide.
+        apply:
+          - Mix parts A and B 1 to 1 until the colour is even; you have about 20 minutes to work it, tack-free in 3 hours, cured in about 24 hours, then sand and paint.
+          - Wipe tools with mineral spirits, alcohol or acetone before it hardens.
+        tools: [putty_knife, sandpaper]
+        not_for:
+          - Dirty or unsound wood; the surface must be clean, sound and roughened.
+        label: ["Epoxy / Époxyde", "Part A + Part B"]
+        paintable: true
+        items: [epoxy_wood_filler]
+        sources:
+          purpose: [{ reference: dap-plastic-wood-epoxy, pages: [1, 2] }]
+          placement: [{ reference: dap-plastic-wood-epoxy, pages: [1] }]
+          substrates: [{ reference: dap-plastic-wood-epoxy, pages: [1] }]
+          limits: [{ reference: dap-plastic-wood-epoxy, pages: [2, 3] }]
+          apply: [{ reference: dap-plastic-wood-epoxy, pages: [2, 3] }]
+          not_for: [{ reference: dap-plastic-wood-epoxy, pages: [2] }]
+          label: [{ reference: dap-plastic-wood-epoxy, pages: [1, 2] }]
+          paintable: [{ reference: dap-plastic-wood-epoxy, pages: [1, 2] }]
+        status: ai_extracted
+      - id: stucco_patch
+        name: Stucco patch (dry mix)
+        purpose: A powder mixed with water that repairs large holes, cracks, dents and surface defects in stucco, inside or out.
+        rooms: [exterior_walls, foundation, living]
+        zones: [walls]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [masonry]
+        limits:
+          - Fill deeper than 6 mm in two or more layers, letting each one dry; a bag covers about 1 m² at 6 mm.
+        apply:
+          - Mix 4 parts powder to 1 part water by volume, wait 15 minutes and stir again; use it within 1 to 2 hours.
+          - It sets in 2 to 4 hours and cures in 3 days; paint as the paint maker says. Rinse tools with water at once.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Greasy or oily surfaces.
+          - Keeping mixed material for later.
+        label: ["Stucco patch / Réparation de stuc"]
+        paintable: true
+        items: [stucco_patch]
+        sources:
+          purpose: [{ reference: dap-stucco-patch-dry, pages: [1] }]
+          placement: [{ reference: dap-stucco-patch-dry, pages: [1] }]
+          limits: [{ reference: dap-stucco-patch-dry, pages: [1, 2] }]
+          apply: [{ reference: dap-stucco-patch-dry, pages: [1, 2] }]
+          not_for: [{ reference: dap-stucco-patch-dry, pages: [1, 2] }]
+          label: [{ reference: dap-stucco-patch-dry, pages: [1] }]
+          paintable: [{ reference: dap-stucco-patch-dry, pages: [1, 2] }]
+        status: ai_extracted
+      - id: concrete_patch_premixed
+        name: Ready-to-use concrete patch
+        purpose: A premixed patch that fills and seals cracks and surfaces in concrete and masonry walls, reattaches small broken pieces and repoints brick joints, on floors and walls, inside or out.
+        rooms: [foundation, garage, basement, deck, exterior_walls]
+        zones: [joints, floor, walls, steps]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [concrete, masonry]
+        limits:
+          - Cracks up to 25 mm wide, and up to 3 mm thick in one pass; build to 6 mm in 3 mm layers a day apart.
+          - Apply in dry, warm weather, not when it will drop below 10 °C or rain within 48 hours.
+        apply:
+          - Skins in 20 to 40 minutes and hardens in 4 to 6 hours; a deep crack can take 5 to 7 days to cure. Keep traffic off while it cures.
+          - Paint after at least 48 hours with a breathable exterior masonry acrylic paint. Wash tools while it is wet.
+        tools: [putty_knife, caulking_gun, trowel]
+        not_for:
+          - Cracks wider than 25 mm, or layers thicker than 3 mm in one pass.
+          - Days when rain or cold below 10 °C is expected within 48 hours.
+        label: ["Concrete patch / Réparation de béton", "Ready to use / Prêt à l'emploi"]
+        paintable: true
+        items: [concrete_patch]
+        sources:
+          purpose: [{ reference: sakrete-premixed-concrete-patch }]
+          placement: [{ reference: sakrete-premixed-concrete-patch }]
+          substrates: [{ reference: sakrete-premixed-concrete-patch }]
+          limits: [{ reference: sakrete-premixed-concrete-patch }]
+          apply: [{ reference: sakrete-premixed-concrete-patch }]
+          not_for: [{ reference: sakrete-premixed-concrete-patch }]
+          paintable: [{ reference: sakrete-premixed-concrete-patch }]
+        status: ai_extracted
+      - id: fast_concrete_patch
+        name: Fast-setting cement patch
+        purpose: A fast-setting, non-shrinking cement mortar for quick repairs to concrete and masonry walks, steps, curbs, driveways and floors, and for anchoring posts.
+        rooms: [foundation, garage, basement, deck]
+        zones: [steps, floor, joints]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [concrete, masonry]
+        limits:
+          - Up to 5 cm deep as it comes; for deeper repairs add 0.5 kg of fine gravel (12.5 mm or less) per 1 kg.
+          - The mix and the concrete must stay between 5 °C and 30 °C from 24 hours before to 48 hours after.
+        apply:
+          - Mix about 120 mL of water per 1 kg to a putty, for no more than a minute; it sets in about 20 minutes and takes cars after 2 hours.
+          - Keep it damp or covered for at least 30 minutes, or 24 hours in heat or sun; paint only after about 28 days.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Soupy mixes, since extra water weakens it.
+          - Concrete that is not sound and clean.
+        label: ["Fast-Patch / Réparation rapide"]
+        paintable: true
+        items: [fast_setting_patch]
+        sources:
+          purpose: [{ reference: sakrete-fast-patch }]
+          substrates: [{ reference: sakrete-fast-patch }]
+          limits: [{ reference: sakrete-fast-patch }]
+          apply: [{ reference: sakrete-fast-patch }]
+          not_for: [{ reference: sakrete-fast-patch }]
+          label: [{ reference: sakrete-fast-patch }]
+          paintable: [{ reference: sakrete-fast-patch }]
         status: ai_extracted
