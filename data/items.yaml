@@ -889,6 +889,42 @@ items:
     summary: "Check whether it takes stain or only paint, and whether it is for outdoor use."
     use: "Fills nail holes, cracks and gouges in wood trim, doors or decks before sanding and finishing."
     search: "wood filler"
+  - id: taping_compound
+    name: "Taping compound"
+    category: drywall
+    summary: "For embedding paper tape and the first coats only; finish the joints with an all-purpose or finishing compound."
+    use: "Spread over the drywall joints to bed the paper tape and cover corner bead before the finishing coats."
+    search: "taping joint compound"
+  - id: setting_compound
+    name: "Setting-type joint compound"
+    category: drywall
+    summary: "The number on the bag is about its setting time in minutes; mix only what you can use before it sets."
+    use: "Mixed from powder to fill deep gaps, bed mesh tape and patch holes in drywall, hardening even in thick layers."
+    search: "setting type joint compound"
+  - id: epoxy_wood_filler
+    name: "Epoxy wood filler"
+    category: paint
+    summary: "Two parts mixed 1 to 1; you have about 20 minutes to work it."
+    use: "Rebuilds rotted sills, trim and door bottoms after the soft wood is cut out."
+    search: "epoxy wood filler"
+  - id: stucco_patch
+    name: "Stucco patch"
+    category: masonry
+    summary: "Build deep holes in layers and paint it to match the wall."
+    use: "Fills holes and cracks in stucco walls inside or outside."
+    search: "stucco patch"
+  - id: concrete_patch
+    name: "Ready-to-use concrete patch"
+    category: concrete
+    summary: "For cracks up to about 25 mm and thin layers; deeper holes need a cement patch."
+    use: "Squeezed or troweled into cracks in concrete floors, walls and steps to seal them."
+    search: "concrete patch"
+  - id: fast_setting_patch
+    name: "Fast-setting cement patch"
+    category: concrete
+    summary: "Sets in minutes: mix small batches, and keep it damp while it cures."
+    use: "Mixed with water to rebuild broken step edges, holes in walks and floors, and to anchor posts."
+    search: "fast setting concrete patch"
   - id: silicone_sealant
     name: "Kitchen and bath silicone"
     category: sealant

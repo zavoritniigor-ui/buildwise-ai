@@ -22,7 +22,7 @@ function FieldSource({ type, field }: { type: ApplicationType; field: Applicatio
     <>
       {citations.map((c) => (
         <a key={c.url} className="citation" href={c.url} target="_blank" rel="noopener noreferrer">
-          {c.publisher}, {c.pages.map((p) => t.page(p)).join(", ")}
+          {[c.publisher, ...c.pages.map((p) => t.page(p))].join(", ")}
         </a>
       ))}
     </>

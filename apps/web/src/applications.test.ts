@@ -67,3 +67,21 @@ describe("materials by use", () => {
     expect(aquarium[0]?.limits.join(" ")).toContain("48 hours");
   });
 });
+
+describe("fillers by use", () => {
+  it("keeps every filler out of the shower and offers drywall compounds for walls", () => {
+    expect(typesFor("fillers", { room: "bathroom", zone: "shower" })).toEqual([]);
+    const walls = ids(typesFor("fillers", { room: "basement", zone: "walls" }));
+    expect(walls).toEqual(
+      expect.arrayContaining(["spackling", "all_purpose_compound", "setting_compound"]),
+    );
+  });
+
+  it("cites a sheet without page numbers as a whole", () => {
+    const setting = typesFor("fillers").find((t) => t.id === "setting_compound");
+    if (!setting) throw new Error("missing type");
+    const [cited] = fieldCitations(setting, "limits");
+    expect(cited?.pages).toEqual([]);
+    expect(cited?.url).not.toMatch(/#page=/);
+  });
+});
