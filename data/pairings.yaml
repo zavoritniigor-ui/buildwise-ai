@@ -339,6 +339,26 @@ pairings:
     text: "Use type S mortar for foundation, retaining and load-bearing walls and below grade, and type N above grade for walls that carry little load or none; never one where the other is specified."
     sources: [sakrete-mortar-type-s, sakrete-mortar-type-n]
     status: ai_extracted
+  - id: solvent-glue-off-foam
+    kind: check
+    items:
+      - subfloor_adhesive
+      - drywall_adhesive
+      - foam_board_adhesive
+      - construction_adhesive
+      - rigid_foam_board
+    text: "Subfloor and drywall adhesives are not for polystyrene foam board; glue foam with a foam board adhesive, or a polyurethane adhesive whose sheet lists foam."
+    sources: [lepage-pl-400, lepage-pl-200, lepage-pl-300, lepage-pl-premium]
+    status: ai_extracted
+  - id: grout-by-joint-width
+    kind: check
+    items:
+      - tile_grout
+      - ready_mixed_grout
+      - epoxy_grout
+    text: "Pick the grout by the joint width: unsanded for 1.5 to 3 mm, sanded for 3 to 16 mm, and check the range on the bag of any other grout."
+    sources: [mapei-keracolor-s, mapei-keracolor-u]
+    status: ai_extracted
 substitutes:
   - item: drywall_moisture
     instead: cement_board
@@ -394,4 +414,19 @@ substitutes:
     instead: high_strength_concrete
     when: For outdoor steps, walks and slabs that take frost and de-icing salt, where an air-entrained mix resists scaling.
     sources: [sakrete-psi-6000]
+    status: ai_extracted
+  - item: tile_grout
+    instead: epoxy_grout
+    when: On countertops and wherever the grout must stand up to stains and chemicals.
+    sources: [custom-ceg-lite, mapei-ultracolor-plus-fa]
+    status: ai_extracted
+  - item: tile_adhesive
+    instead: large_tile_mortar
+    when: For large-format or heavy tile and stone.
+    sources: [mapei-ultraflex-lft]
+    status: ai_extracted
+  - item: tile_adhesive
+    instead: glass_tile_mortar
+    when: For glass tile, glass and marble mosaic and light translucent stone.
+    sources: [mapei-adesilex-p10]
     status: ai_extracted

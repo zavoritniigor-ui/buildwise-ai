@@ -62,6 +62,7 @@ vocabulary:
     fibreglass: Fibreglass
     asphalt: Asphalt roofing
     painted: Painted surfaces
+    foam_board: Foam insulation board
   tools:
     caulking_gun: Caulking gun
     knife: Utility knife
@@ -77,6 +78,7 @@ vocabulary:
     taping_knife: Taping knife
     sandpaper: Sandpaper or sanding sponge
     mixing_paddle: Bucket and mixing paddle
+    grout_float: Grout float and sponge
 
 references:
   - id: ge-kb-silicone-2
@@ -311,6 +313,89 @@ references:
     url: https://can.sika.com/dam/dms/ca01/3/SikaLevel125_pds.pdf
     version: Edition 12.2018/v1
     pages: 4
+    retrieved_on: 2026-12-19
+
+  - id: lepage-pl-premium
+    title: LePage PL Premium Construction Adhesive, Technical Data Sheet
+    publisher: Henkel (LePage)
+    url: https://datasheets.tdx.henkel.com/LEPAGE-PL-Premium-en_CA.pdf
+    version: Revised June 24, 2024
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: lepage-pl-200
+    title: LePage PL 200 Drywall & Paneling Construction Adhesive, Technical Data Sheet
+    publisher: Henkel (LePage)
+    url: https://datasheets.tdx.henkel.com/LEPAGE-PL-200-295-ml-en_CA.pdf
+    version: Revised March 1, 2024
+    pages: 3
+    retrieved_on: 2026-12-19
+  - id: lepage-pl-300
+    title: LePage PL 300 Foamboard Construction Adhesive, Technical Data Sheet
+    publisher: Henkel (LePage)
+    url: https://datasheets.tdx.henkel.com/LEPAGE-PL300-295-ml-en_CA.pdf
+    version: Revised January 19, 2024
+    pages: 3
+    retrieved_on: 2026-12-19
+  - id: lepage-pl-400
+    title: LePage PL 400 Subfloor & Deck Construction Adhesive, Technical Data Sheet
+    publisher: Henkel (LePage)
+    url: https://datasheets.tdx.henkel.com/LEPAGE-PL-400-en_CA.pdf
+    version: Revised March 15, 2026
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: mapei-ultraflex-2
+    title: MAPEI Ultraflex 2, Technical Data Sheet (Canada)
+    publisher: MAPEI
+    url: https://cdnmedia.mapei.com/docs/librariesprovider65/products-documents/1_3002823_ultraflex-2_en-ca_f2e2a1b6d4074ed6bce2021f67a86632.pdf
+    version: Edition May 13, 2026
+    pages: 7
+    retrieved_on: 2026-12-19
+  - id: mapei-ultraflex-lft
+    title: MAPEI Ultraflex LFT, Technical Data Sheet (Canada)
+    publisher: MAPEI
+    url: https://cdnmedia.mapei.com/docs/librariesprovider65/products-documents/1_3002824_ultraflex-lft_en-ca_2e585d1821254269bb937bf3ed3dd0f8.pdf
+    version: Edition September 16, 2026
+    pages: 7
+    retrieved_on: 2026-12-19
+  - id: mapei-adesilex-p10
+    title: MAPEI Adesilex P10 Mosaic & Glass Tile, Technical Data Sheet (Canada)
+    publisher: MAPEI
+    url: https://cdnmedia.mapei.com/docs/librariesprovider65/products-documents/1_3000110_adesilex-p10-mosaic-glass-tile_en-ca_605dca8b4ac94ccf91a7d67f96c23d2a.pdf
+    version: Edition August 18, 2025
+    pages: 8
+    retrieved_on: 2026-12-19
+  - id: mapei-keracolor-s
+    title: MAPEI Keracolor S, Technical Data Sheet (Canada)
+    publisher: MAPEI
+    url: https://cdnmedia.mapei.com/docs/librariesprovider65/products-documents/1_3000009_keracolor-s_en-ca_bc72638ec10240b29031a0ebe4d98cad.pdf
+    version: Edition October 9, 2024
+    pages: 9
+    retrieved_on: 2026-12-19
+  - id: mapei-keracolor-u
+    title: MAPEI Keracolor U, Technical Data Sheet (Canada)
+    publisher: MAPEI
+    url: https://cdnmedia.mapei.com/docs/librariesprovider65/products-documents/1_3002813_keracolor-u_en-ca_d9aba2fd17ff4b34a67e10bf6e0bed6b.pdf
+    version: Edition October 9, 2024
+    pages: 8
+    retrieved_on: 2026-12-19
+  - id: mapei-ultracolor-plus-fa
+    title: MAPEI Ultracolor Plus FA, Technical Data Sheet (Canada)
+    publisher: MAPEI
+    url: https://cdnmedia.mapei.com/docs/librariesprovider65/products-documents/1_3000144_ultracolor-plus-fa_en-ca_91dfe5ed951e4e9ebd6a79ecb51414be.pdf
+    version: Edition September 16, 2026
+    pages: 10
+    retrieved_on: 2026-12-19
+  - id: custom-ceg-lite
+    title: CEG-Lite 100% Solids Commercial Epoxy Grout, TDS-101
+    publisher: Custom Building Products
+    url: https://www.custombuildingproducts.com/product-pdf?id=2036
+    version: Published December 4, 2026
+    retrieved_on: 2026-12-19
+  - id: custom-fusion-pro
+    title: Fusion Pro Single Component Grout, TDS-242
+    publisher: Custom Building Products
+    url: https://www.custombuildingproducts.com/product-pdf?id=2043
+    version: Published November 6, 2026
     retrieved_on: 2026-12-19
 
 groups:
@@ -1441,4 +1526,391 @@ groups:
           apply: [{ reference: sika-level-125, pages: [1, 2, 3] }]
           not_for: [{ reference: sika-level-125, pages: [1, 2, 3] }]
           label: [{ reference: sika-level-125, pages: [1, 3] }]
+        status: ai_extracted
+
+  - id: adhesives
+    name: Adhesives, tile mortars and grouts
+    types:
+      - id: construction_adhesive
+        name: Polyurethane construction adhesive
+        purpose: A strong moisture-curing adhesive for bonding wood, plywood, OSB, concrete, stone, brick, metal, drywall, fibre cement, PVC trim and foam insulation, and for subfloors, inside and out.
+        rooms: [living, basement, garage, exterior_walls, deck, kitchen]
+        zones: [floor, walls, trim, steps]
+        placement: both
+        moisture: [dry, splash]
+        substrates:
+          [
+            wood,
+            plywood_osb,
+            concrete,
+            natural_stone,
+            masonry,
+            metal,
+            drywall,
+            plastic_pvc,
+            foam_board,
+            cement_board,
+          ]
+        limits:
+          - Works from -40 °C to 71 °C; apply between 5 °C and 35 °C, or down to -7 °C if the tube stays above 7 °C.
+          - With polystyrene foam, keep it below 32 °C while it cures so the foam does not pit.
+          - Bonds wet and frozen lumber; meets ASTM D3498 and APA AFG-01.
+        apply:
+          - You have 15 to 20 minutes to join the parts and 30 to 45 minutes to adjust them; clamp 24 hours, full cure in 24 to 48 hours.
+          - Wipe off uncured adhesive with mineral spirits; scrape off cured adhesive.
+        tools: [caulking_gun]
+        not_for:
+          - Under water, marine work, and polystyrene tub surrounds.
+          - Polyethylene, polypropylene, Teflon, flexible vinyl, bitumen-coated surfaces, composite decking and Ipe.
+          - Limestone, travertine and sandstone; fireplace openings and fire pits; pressure-treated wood weathered less than 6 months.
+        label: ["Polyurethane / Polyuréthane", "Construction adhesive / Adhésif de construction"]
+        paintable: true
+        items: [construction_adhesive]
+        sources:
+          purpose: [{ reference: lepage-pl-premium, pages: [1, 3] }]
+          placement: [{ reference: lepage-pl-premium, pages: [1] }]
+          substrates: [{ reference: lepage-pl-premium, pages: [1] }]
+          limits: [{ reference: lepage-pl-premium, pages: [2, 3] }]
+          apply: [{ reference: lepage-pl-premium, pages: [2, 3] }]
+          not_for: [{ reference: lepage-pl-premium, pages: [1] }]
+          label: [{ reference: lepage-pl-premium, pages: [1] }]
+          paintable: [{ reference: lepage-pl-premium, pages: [1] }]
+        status: ai_extracted
+      - id: drywall_adhesive
+        name: Drywall and paneling adhesive
+        purpose: A construction adhesive for gluing drywall to wood or metal studs, drywall to drywall, and wood paneling, with fewer screws.
+        rooms: [living, basement, kitchen, bathroom]
+        zones: [walls]
+        placement: both
+        moisture: [dry]
+        substrates: [drywall, wood, plywood_osb, metal]
+        limits:
+          - Keep the room at 13 °C or warmer; the sheet gives -7 °C to 38 °C for applying and curing.
+          - Overhead, only with permanent screws or nails as well; tape and finish the joints only after it has cured.
+          - Not above 60 °C.
+        apply:
+          - You have 15 minutes to join the parts and 30 minutes to adjust them; it cures in 2 to 7 days.
+          - Wipe off uncured adhesive with mineral spirits.
+        tools: [caulking_gun]
+        not_for:
+          - Cement board, polystyrene foam board, polystyrene or ABS panels and tub surrounds, and vinyl-covered drywall.
+          - Two non-porous surfaces, polyethylene, polypropylene, Teflon and nylon.
+          - Places under water.
+        label: ["Drywall & Paneling / Gypse et panneaux"]
+        items: [drywall_adhesive]
+        sources:
+          purpose: [{ reference: lepage-pl-200, pages: [1, 2, 3] }]
+          placement: [{ reference: lepage-pl-200, pages: [1] }]
+          substrates: [{ reference: lepage-pl-200, pages: [1] }]
+          limits: [{ reference: lepage-pl-200, pages: [1, 2, 3] }]
+          apply: [{ reference: lepage-pl-200, pages: [2, 3] }]
+          not_for: [{ reference: lepage-pl-200, pages: [1] }]
+          label: [{ reference: lepage-pl-200, pages: [1] }]
+        status: ai_extracted
+      - id: foam_board_adhesive
+        name: Foam board adhesive
+        purpose: A water-based latex adhesive that bonds foam insulation boards to wood, concrete, unglazed brick and drywall, and drywall over foam, inside or out.
+        rooms: [basement, foundation, exterior_walls, attic]
+        zones: [walls]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [foam_board, wood, concrete, masonry, drywall]
+        limits:
+          - One of the two surfaces must be porous.
+          - Apply between 5 °C and 38 °C; works from -18 °C to 77 °C once cured.
+          - Overhead, only with permanent fasteners as well.
+        apply:
+          - You have about 20 minutes to join the parts; it cures in about 7 days, longer in cold or damp air.
+          - Wipe off uncured adhesive with warm water.
+        tools: [caulking_gun]
+        not_for:
+          - Foil- or film-faced foam, polyethylene vapour barrier, glazed tile and slick plastics.
+          - Damp surfaces, or outdoors when rain is expected within 24 hours.
+          - Places under water, cold storage and food contact.
+        label: ["Foamboard / Panneaux isolants"]
+        items: [foam_board_adhesive]
+        sources:
+          purpose: [{ reference: lepage-pl-300, pages: [1, 3] }]
+          placement: [{ reference: lepage-pl-300, pages: [1] }]
+          substrates: [{ reference: lepage-pl-300, pages: [1] }]
+          limits: [{ reference: lepage-pl-300, pages: [1, 2] }]
+          apply: [{ reference: lepage-pl-300, pages: [2, 3] }]
+          not_for: [{ reference: lepage-pl-300, pages: [1] }]
+          label: [{ reference: lepage-pl-300, pages: [1] }]
+        status: ai_extracted
+      - id: subfloor_adhesive
+        name: Subfloor and deck adhesive
+        purpose: A solvent-based adhesive for gluing plywood or OSB subfloor and decking to wood joists, which also bonds wet or frozen lumber.
+        rooms: [living, kitchen, bathroom, basement, deck]
+        zones: [floor, steps]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [wood, plywood_osb, concrete, masonry, metal, ceramic]
+        limits:
+          - Apply between -18 °C and 38 °C after 24 hours at room temperature; works from -29 °C to 49 °C.
+          - Indoors, vent to the outside while it is applied and cures. Meets APA AFG-01 and ASTM D3498.
+          - Test it first on treated lumber.
+        apply:
+          - Join the parts within 15 minutes; it cures in 2 to 7 days.
+          - Wipe off uncured adhesive with mineral spirits or paint thinner.
+        tools: [caulking_gun]
+        not_for:
+          - Vinyl plank and other composite flooring, composite decking and Ipe.
+          - Unlined polystyrene foam, mirrors, tub and shower surrounds, and flexible sheet goods.
+          - Constant moisture or water.
+        label: ["Subfloor & Deck / Sous-plancher et terrasse", "APA AFG-01"]
+        items: [subfloor_adhesive]
+        sources:
+          purpose: [{ reference: lepage-pl-400, pages: [1, 2] }]
+          placement: [{ reference: lepage-pl-400, pages: [1] }]
+          substrates: [{ reference: lepage-pl-400, pages: [1] }]
+          limits: [{ reference: lepage-pl-400, pages: [1, 2] }]
+          apply: [{ reference: lepage-pl-400, pages: [2, 3] }]
+          not_for: [{ reference: lepage-pl-400, pages: [1] }]
+          label: [{ reference: lepage-pl-400, pages: [1, 2] }]
+        status: ai_extracted
+      - id: modified_thinset
+        name: Polymer-modified thin-set mortar
+        purpose: A cement mortar with polymer for setting ceramic, porcelain, quarry tile, pavers, slate and most marble and granite on floors and walls, inside and out.
+        rooms: [bathroom, kitchen, laundry, basement, living, deck]
+        zones: [floor, walls, shower, backsplash, steps]
+        placement: both
+        moisture: [dry, splash, wet]
+        substrates: [concrete, masonry, cement_board, drywall, plywood_osb, ceramic]
+        limits:
+          - ISO 13007 C2EP1; exceeds ANSI A118.4E and A118.11.
+          - Apply between 4 °C and 35 °C; protect it from frost and rain for 7 days.
+          - Drywall and plaster only in dry rooms, primed; plywood only of the grades the sheet names.
+        apply:
+          - Mix with clean water (about 4.7 to 5.7 L per 22.7 kg bag); you have about 30 minutes open time and 2 hours to use the mix.
+          - Grout after 16 to 24 hours; light traffic after 24 hours, heavy after 7 days.
+        tools: [mixing_paddle, notched_trowel]
+        not_for:
+          - Pools, spas and other tiles under water.
+          - Green marble, some limestone and granite, agglomerate and resin-backed tile.
+          - Hardwood, OSB and metal, and severe freeze-thaw without its latex additive.
+        label: ["Polymer-modified / Modifié aux polymères", "ANSI A118.4", "ISO 13007 C2"]
+        items: [tile_adhesive]
+        sources:
+          purpose: [{ reference: mapei-ultraflex-2, pages: [1, 2] }]
+          placement: [{ reference: mapei-ultraflex-2, pages: [1, 2] }]
+          substrates: [{ reference: mapei-ultraflex-2, pages: [2] }]
+          limits: [{ reference: mapei-ultraflex-2, pages: [1, 2, 4] }]
+          apply: [{ reference: mapei-ultraflex-2, pages: [3, 4, 5] }]
+          not_for: [{ reference: mapei-ultraflex-2, pages: [2] }]
+          label: [{ reference: mapei-ultraflex-2, pages: [1] }]
+        status: ai_extracted
+      - id: large_tile_mortar
+        name: Large and heavy tile mortar
+        purpose: A non-sag polymer mortar for large-format and heavy tile and stone on floors and walls, inside and out, dry or wet, in beds from 2.5 to 12 mm.
+        rooms: [bathroom, kitchen, basement, living, deck]
+        zones: [floor, walls, shower]
+        placement: both
+        moisture: [dry, splash, wet, immersed]
+        substrates: [concrete, masonry, cement_board, foam_board, drywall, plywood_osb, ceramic]
+        limits:
+          - ISO 13007 C2TES1P1; exceeds ANSI A118.4HET, A118.11 and A118.15HET.
+          - It does not level an uneven floor; the floor must already be flat.
+          - Under water only with ceramic or porcelain, after 28 days of curing; apply between 4 °C and 35 °C.
+        apply:
+          - About 30 to 35 minutes open time; grout walls after 8 to 16 hours and floors after 24 hours.
+          - Light traffic after 24 to 48 hours, heavy after 7 days; protect from rain 3 days and from frost 21 days.
+        tools: [mixing_paddle, notched_trowel]
+        not_for:
+          - Agglomerate, cultured marble, resin-backed tile, green marble and clear or translucent glass.
+          - Hardwood, OSB and metal.
+        label: ["Large & heavy tile / Carreaux grands et lourds", "ANSI A118.15"]
+        items: [large_tile_mortar]
+        sources:
+          purpose: [{ reference: mapei-ultraflex-lft, pages: [1, 2] }]
+          placement: [{ reference: mapei-ultraflex-lft, pages: [2] }]
+          moisture: [{ reference: mapei-ultraflex-lft, pages: [2, 3] }]
+          substrates: [{ reference: mapei-ultraflex-lft, pages: [2, 3] }]
+          limits: [{ reference: mapei-ultraflex-lft, pages: [2, 3, 4] }]
+          apply: [{ reference: mapei-ultraflex-lft, pages: [4, 5] }]
+          not_for: [{ reference: mapei-ultraflex-lft, pages: [2, 3] }]
+          label: [{ reference: mapei-ultraflex-lft, pages: [1, 2] }]
+        status: ai_extracted
+      - id: glass_tile_mortar
+        name: White mortar for glass and mosaic tile
+        purpose: A bright white, non-sag polymer mortar for glass tile, glass and marble mosaic and light translucent stone, so the colour shows true.
+        rooms: [bathroom, kitchen, living]
+        zones: [walls, backsplash, shower, floor]
+        placement: both
+        moisture: [dry, splash, wet, immersed]
+        substrates: [concrete, masonry, cement_board, drywall, ceramic]
+        limits:
+          - ISO 13007 C2TE with water, C2TES1P1 with its latex additive; ANSI A118.4.
+          - Under water, in severe frost and on plywood only when mixed with its latex additive.
+          - Apply between 4 °C and 35 °C; glass tile needs 21 days after grouting before it goes under water.
+        apply:
+          - Mix with a low-speed drill, let it stand 5 minutes and remix; about 20 to 30 minutes open time.
+          - Grout after 24 to 48 hours, longer for glass; heavy traffic after 7 days.
+        tools: [mixing_paddle, notched_trowel]
+        not_for:
+          - Glass tile with a decorative coating on its back.
+          - Moisture-sensitive stone, resin-backed tile, hardwood, OSB and metal.
+        label: ["Glass & mosaic / Verre et mosaïque", "Bright white / Blanc éclatant"]
+        items: [glass_tile_mortar]
+        sources:
+          purpose: [{ reference: mapei-adesilex-p10, pages: [1] }]
+          placement: [{ reference: mapei-adesilex-p10, pages: [1, 2] }]
+          moisture: [{ reference: mapei-adesilex-p10, pages: [2] }]
+          substrates: [{ reference: mapei-adesilex-p10, pages: [3] }]
+          limits: [{ reference: mapei-adesilex-p10, pages: [2, 3, 5] }]
+          apply: [{ reference: mapei-adesilex-p10, pages: [3, 4, 6] }]
+          not_for: [{ reference: mapei-adesilex-p10, pages: [2, 3] }]
+          label: [{ reference: mapei-adesilex-p10, pages: [1] }]
+        status: ai_extracted
+      - id: sanded_grout
+        name: Sanded cement grout
+        purpose: A polymer-modified sanded grout for tile joints from 3 to 16 mm on floors and walls, inside and out, dry or wet.
+        rooms: [bathroom, kitchen, laundry, basement, living, deck]
+        zones: [floor, walls, shower, backsplash, steps]
+        placement: both
+        moisture: [dry, splash, wet, immersed]
+        substrates: [ceramic, natural_stone, glass]
+        limits:
+          - ISO 13007 CG2WA; meets ANSI A118.6.
+          - Apply between 10 °C and 38 °C; under water only after it has cured 21 days.
+          - Sand and pigment can stain or dull some glazed tile, marble and granite; try it on a spare tile first.
+        apply:
+          - Mix with cool water only, about 1.9 L per 11.3 kg; use it within about an hour.
+          - Keep showers dry 24 to 48 hours (steam showers 14 days) and floors free of heavy traffic 72 hours. No sealer is needed.
+        tools: [mixing_paddle, grout_float]
+        not_for:
+          - Joints narrower than 3 mm.
+          - Places that need chemical, impact or stain resistance, such as heavy industrial floors.
+        label: ["Sanded / Avec sable", "ANSI A118.6"]
+        items: [tile_grout]
+        sources:
+          purpose: [{ reference: mapei-keracolor-s, pages: [1] }]
+          placement: [{ reference: mapei-keracolor-s, pages: [1] }]
+          moisture: [{ reference: mapei-keracolor-s, pages: [1] }]
+          substrates: [{ reference: mapei-keracolor-s, pages: [1] }]
+          limits: [{ reference: mapei-keracolor-s, pages: [1, 2, 3] }]
+          apply: [{ reference: mapei-keracolor-s, pages: [3, 4, 5] }]
+          not_for: [{ reference: mapei-keracolor-s, pages: [1, 2] }]
+          label: [{ reference: mapei-keracolor-s, pages: [1] }]
+        status: ai_extracted
+      - id: unsanded_grout
+        name: Unsanded cement grout
+        purpose: A polymer-modified grout without sand for narrow tile joints from 1.5 to 3 mm, on floors and walls, inside and out, dry or wet.
+        rooms: [bathroom, kitchen, living]
+        zones: [walls, backsplash, shower, floor]
+        placement: both
+        moisture: [dry, splash, wet, immersed]
+        substrates: [ceramic, glass, natural_stone]
+        limits:
+          - ISO 13007 CG2WA; meets ANSI A118.6.
+          - Apply between 10 °C and 38 °C; under water only after it has cured 21 days.
+          - Pigment can stain, scratch or dull marble and granite; try it on a spare tile first.
+        apply:
+          - Keep floors free of heavy traffic for 72 hours. No sealer is needed.
+        tools: [mixing_paddle, grout_float]
+        not_for:
+          - Joints wider than 3 mm.
+          - Places that need chemical, impact or stain resistance.
+        label: ["Unsanded / Sans sable", "ANSI A118.6"]
+        items: [tile_grout]
+        sources:
+          purpose: [{ reference: mapei-keracolor-u, pages: [1] }]
+          placement: [{ reference: mapei-keracolor-u, pages: [1] }]
+          moisture: [{ reference: mapei-keracolor-u, pages: [1] }]
+          substrates: [{ reference: mapei-keracolor-u, pages: [1] }]
+          limits: [{ reference: mapei-keracolor-u, pages: [1, 2, 3] }]
+          apply: [{ reference: mapei-keracolor-u, pages: [4] }]
+          not_for: [{ reference: mapei-keracolor-u, pages: [2] }]
+          label: [{ reference: mapei-keracolor-u, pages: [1] }]
+        status: ai_extracted
+      - id: fast_setting_grout
+        name: Fast-setting high-performance grout
+        purpose: A fast-setting polymer grout with fine aggregate for joints from 1.5 to 19 mm, inside and out, including pools and fountains.
+        rooms: [bathroom, kitchen, laundry, basement, living, deck]
+        zones: [floor, walls, shower, backsplash, steps]
+        placement: both
+        moisture: [dry, splash, wet, immersed]
+        substrates: [ceramic, glass, natural_stone]
+        limits:
+          - ISO 13007 CG2WAF; meets ANSI A118.6 and A118.7.
+          - Apply between 10 °C and 35 °C; under water after 3 days of curing.
+        apply:
+          - Foot traffic after about 3 to 4 hours. No sealer is normally needed.
+        tools: [mixing_paddle, grout_float]
+        not_for:
+          - Places that need high chemical, impact or stain resistance, which take an epoxy grout.
+        label: ["Rapid-setting / Prise rapide", "ANSI A118.7"]
+        items: [tile_grout]
+        sources:
+          purpose: [{ reference: mapei-ultracolor-plus-fa, pages: [1, 2] }]
+          placement: [{ reference: mapei-ultracolor-plus-fa, pages: [2] }]
+          moisture: [{ reference: mapei-ultracolor-plus-fa, pages: [2] }]
+          substrates: [{ reference: mapei-ultracolor-plus-fa, pages: [2] }]
+          limits: [{ reference: mapei-ultracolor-plus-fa, pages: [2, 4, 6] }]
+          apply: [{ reference: mapei-ultracolor-plus-fa, pages: [2, 5] }]
+          not_for: [{ reference: mapei-ultracolor-plus-fa, pages: [2] }]
+          label: [{ reference: mapei-ultracolor-plus-fa, pages: [1, 2] }]
+        status: ai_extracted
+      - id: epoxy_grout
+        name: Epoxy grout
+        purpose: A two-part, 100 % solids epoxy grout, also usable as a setting mortar, for joints from 1.6 to 13 mm on countertops, backsplashes, tubs, showers and pools that stay wet; it needs no sealer.
+        rooms: [bathroom, kitchen, laundry, basement]
+        zones: [sink, backsplash, shower, tub, floor, walls]
+        placement: both
+        moisture: [dry, splash, wet, immersed]
+        substrates: [ceramic, glass, natural_stone]
+        limits:
+          - Exceeds ANSI A118.3; ISO 13007 R2 and RG.
+          - Surfaces must be between 18 °C and 35 °C; outdoors, the colour can shift over time.
+          - Wait 14 days before a pool goes back under water; clean only with water for the first 7 days.
+        apply:
+          - Mix both parts; it stays workable about 60 minutes at 24 °C; finish grouting and cleaning within 80 minutes.
+          - Light traffic after about 7 hours. Clean it off with warm water and a sponge while fresh.
+        tools: [grout_float]
+        not_for:
+          - Movement joints, which take a sealant.
+          - Long heat above 121 °C, or where strong solvents are used.
+          - Porous, textured or soft tile and stone untested; its silica filler can scratch some tile.
+        label: ["100% solids epoxy / Époxyde 100 % solides", "ANSI A118.3"]
+        items: [epoxy_grout]
+        sources:
+          purpose: [{ reference: custom-ceg-lite }]
+          placement: [{ reference: custom-ceg-lite }]
+          moisture: [{ reference: custom-ceg-lite }]
+          zones: [{ reference: custom-ceg-lite }]
+          limits: [{ reference: custom-ceg-lite }]
+          apply: [{ reference: custom-ceg-lite }]
+          not_for: [{ reference: custom-ceg-lite }]
+          label: [{ reference: custom-ceg-lite }]
+        status: ai_extracted
+      - id: ready_mixed_grout
+        name: Ready-to-use single-component grout
+        purpose: A premixed polymer grout with sand that needs no mixing or sealing, for joints from 1.6 to 13 mm on floors, walls, counters, tub surrounds and showers, inside and out.
+        rooms: [bathroom, kitchen, laundry, living, basement]
+        zones: [shower, tub, sink, backsplash, floor, walls]
+        placement: both
+        moisture: [dry, splash, wet]
+        substrates: [ceramic, glass, natural_stone]
+        limits:
+          - Apply when the air and the tile are between 10 °C and 32 °C.
+          - Wait 7 days before a shower is used; outdoors, keep it from rain for 7 days.
+          - Very porous tile or natural stone may need sealing before grouting, and only with a water-based sealer.
+        apply:
+          - Spread a small area for 1 to 4 minutes, then clean at once with a lightly damp sponge; light traffic after 24 hours.
+        tools: [grout_float]
+        not_for:
+          - Pools, spas, fountains and steam rooms.
+          - Movement joints and changes of plane, which take a sealant.
+          - Heavy chemicals, high heat or pressure washing, and joints wider than 13 mm.
+        label: ["Single Component / Monocomposant", "Ready to use / Prêt à l'emploi"]
+        items: [ready_mixed_grout]
+        sources:
+          purpose: [{ reference: custom-fusion-pro }]
+          placement: [{ reference: custom-fusion-pro }]
+          zones: [{ reference: custom-fusion-pro }]
+          moisture: [{ reference: custom-fusion-pro }]
+          limits: [{ reference: custom-fusion-pro }]
+          apply: [{ reference: custom-fusion-pro }]
+          not_for: [{ reference: custom-fusion-pro }]
+          label: [{ reference: custom-fusion-pro }]
         status: ai_extracted

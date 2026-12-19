@@ -72,8 +72,7 @@ def test_every_sealant_item_has_a_type() -> None:
         for item in load_items(DATA_DIR).items
         if item.category == "sealant" and item.id not in helpers
     }
-    # construction adhesive is filed with the adhesives (step 4 of HANDOFF.md)
-    assert sealants - typed == {"construction_adhesive"}
+    assert sealants - typed == set()
 
 
 def test_the_bathroom_types_say_where_they_must_not_go() -> None:
@@ -136,3 +135,12 @@ def test_concrete_mixes_keep_type_s_and_type_n_apart() -> None:
     assert "ground" not in kinds["mortar_type_n"].moisture
     assert kinds["self_levelling_underlayment"].placement == "interior"
     assert "immersed" in kinds["hydraulic_cement"].moisture
+
+
+def test_adhesives_say_which_grout_fits_which_joint() -> None:
+    groups = {g.id: g for g in load_applications(DATA_DIR).groups}
+    kinds = {t.id: t for t in groups["adhesives"].types}
+    assert len(kinds) == 12
+    assert "shower" in kinds["epoxy_grout"].zones
+    assert any("3 mm" in text for text in kinds["unsanded_grout"].not_for)
+    assert any("foam" in text for text in kinds["subfloor_adhesive"].not_for)
