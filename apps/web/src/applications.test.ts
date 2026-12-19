@@ -126,7 +126,8 @@ describe("bathroom tile by use", () => {
   });
 
   it("cites the glass tile guide by page", () => {
-    const glass = typesOfItem("glass_tile")[0];
-    expect(fieldCitations(glass, "apply")[0].pages).toEqual([1, 2, 3]);
+    const [glass] = typesOfItem("glass_tile");
+    if (!glass) throw new Error("missing type");
+    expect(fieldCitations(glass, "apply")[0]?.pages).toEqual([1, 2, 3]);
   });
 });
