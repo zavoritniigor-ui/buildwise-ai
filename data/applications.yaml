@@ -79,6 +79,7 @@ vocabulary:
     sandpaper: Sandpaper or sanding sponge
     mixing_paddle: Bucket and mixing paddle
     grout_float: Grout float and sponge
+    wet_saw: Wet tile saw with a diamond blade
 
 references:
   - id: ge-kb-silicone-2
@@ -396,6 +397,50 @@ references:
     publisher: Custom Building Products
     url: https://www.custombuildingproducts.com/product-pdf?id=2043
     version: Published November 6, 2026
+    retrieved_on: 2026-12-19
+  - id: ansi-porcelain-a137
+    title: Porcelain and ceramic tile, the ANSI A137.1 and ASTM definition
+    publisher: American National Standards Institute (ANSI blog)
+    url: https://blog.ansi.org/ansi/porcelain-ceramic-tile-ansi-a137-1-astm-definition/
+    version: Last modified May 29, 2025
+    retrieved_on: 2026-12-19
+  - id: daltile-dcof
+    title: DCOF AcuTest, what DCOF means for floor tile
+    publisher: Daltile
+    url: https://daltile.com/DCOF
+    version: No date on the page (copyright 2025)
+    retrieved_on: 2026-12-19
+  - id: daltile-empire
+    title: Empire Glazed Ceramic Wall Tile, fact sheet
+    publisher: Daltile
+    url: https://digitalassets.daltile.com/content/dam/Daltile/website/resources/products/fact-sheets/stare/DAL_STARE_Empire_FS.pdf
+    version: 6/22
+    retrieved_on: 2026-12-19
+  - id: nsi-stone-care
+    title: Learn About Cleaning Products for Natural Stone
+    publisher: Natural Stone Institute
+    url: https://www.naturalstoneinstitute.org/consumers/care/
+    version: No date on the page
+    retrieved_on: 2026-12-19
+  - id: zia-cement-guide
+    title: Cement Installation Guide
+    publisher: Zia Tile
+    url: https://www.ziatile.com/pages/cement-installation-guide
+    version: No date on the page
+    retrieved_on: 2026-12-19
+  - id: lbt-glass-guide
+    title: Standard Glass Installation Guidelines
+    publisher: Lunada Bay Tile
+    url: https://cdn.shopify.com/s/files/1/0411/3930/6649/files/LBT_Standard_Glass_Installation_Guidelines_11-2023.pdf
+    version: 11-23
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: torlys-everwood-vista
+    title: EverWood Vista Installation Instructions
+    publisher: TORLYS
+    url: https://torlys.com/wp-content/uploads/2025/09/InstallationInstructions_Vinyl_EverWoodVista_EN.pdf
+    version: No date on the sheet
+    pages: 5
     retrieved_on: 2026-12-19
 
 groups:
@@ -1913,4 +1958,195 @@ groups:
           apply: [{ reference: custom-fusion-pro }]
           not_for: [{ reference: custom-fusion-pro }]
           label: [{ reference: custom-fusion-pro }]
+        status: ai_extracted
+  - id: tile
+    name: Tile and hard floors for the bathroom
+    types:
+      - id: porcelain_tile
+        name: Porcelain tile
+        purpose: A dense ceramic tile that soaks up 0.5% of its weight in water or less, tested by ASTM C373; the PTCA mark guarantees it is porcelain.
+        rooms: [bathroom, kitchen, laundry, living, basement]
+        zones: [floor, walls, shower, tub, backsplash]
+        placement: both
+        moisture: [dry, splash, wet]
+        substrates: [concrete, cement_board, plywood_osb]
+        limits:
+          - On a level floor that is walked on wet, the tile's wet DCOF must be 0.42 or more; outside and on pool decks 0.60 or more; on ramps 0.65 or more.
+          - No floor tile is slip-proof; the DCOF figure does not tell whether a slip will happen.
+        apply:
+          - Set it in a mortar its maker names for its size, and grout the joint width the maker gives.
+        tools: [notched_trowel, grout_float, wet_saw]
+        not_for:
+          - A wet floor with a tile whose wet DCOF is below 0.42, or no DCOF on the box.
+        label: ["Porcelain / Porcelaine", "PTCA", "DCOF"]
+        items: [porcelain_floor_tile]
+        sources:
+          purpose: [{ reference: ansi-porcelain-a137 }]
+          label: [{ reference: ansi-porcelain-a137 }]
+          limits: [{ reference: daltile-dcof }]
+          not_for: [{ reference: daltile-dcof }]
+        status: ai_extracted
+      - id: glazed_wall_tile
+        name: Glazed ceramic wall tile
+        purpose: A glazed ceramic tile made for walls and backsplashes; it soaks up more than 0.5% of its weight in water, so it is softer and more porous than porcelain.
+        rooms: [bathroom, kitchen, laundry]
+        zones: [walls, backsplash, shower, tub]
+        placement: interior
+        moisture: [dry, splash, wet]
+        substrates: [cement_board, drywall]
+        limits:
+          - Outside only where it never freezes, so in Quebec keep it inside.
+          - Large tiles over 15 inches (38 cm) need special care when set.
+        apply:
+          - The maker of this series recommends 1/8 inch (3 mm) joints.
+        tools: [notched_trowel, grout_float]
+        not_for:
+          - Floors and countertops; the sheet rates it for walls only.
+          - Outside walls in a climate with frost.
+        label: ["Wall tile / Carreau mural", "Glazed ceramic / Céramique émaillée"]
+        items: [ceramic_wall_tile, backsplash_tile]
+        sources:
+          purpose: [{ reference: daltile-empire }]
+          placement: [{ reference: daltile-empire }]
+          limits: [{ reference: daltile-empire }]
+          apply: [{ reference: daltile-empire }]
+          not_for: [{ reference: daltile-empire }]
+        status: ai_extracted
+      - id: calcareous_stone
+        name: Marble, limestone and travertine
+        purpose: Calcareous natural stone, made mainly of calcium carbonate, for floors, walls, vanities and shower walls.
+        rooms: [bathroom, kitchen, living]
+        zones: [floor, walls, shower, sink, backsplash]
+        placement: interior
+        moisture: [dry, splash, wet]
+        substrates: [concrete, cement_board]
+        limits:
+          - Acids etch it, so lemon, vinegar and acidic cleaners dull the surface.
+          - Sealers are impregnators that repel stains; they make stone stain-resistant, not stain-proof.
+        apply:
+          - Clean with a neutral cleaner, stone soap or mild dish soap and warm water; no scouring powder.
+          - In a shower, squeegee after each use to keep soap scum down.
+        tools: [notched_trowel, grout_float, wet_saw]
+        not_for:
+          - Acidic cleaners, rust removers and toilet bowl cleaners.
+        label: ["Natural stone / Pierre naturelle", "Marble / Marbre"]
+        items: [natural_stone_tile, stone_sealer]
+        sources:
+          purpose: [{ reference: nsi-stone-care }]
+          limits: [{ reference: nsi-stone-care }]
+          apply: [{ reference: nsi-stone-care }]
+          not_for: [{ reference: nsi-stone-care }]
+        status: ai_extracted
+      - id: siliceous_stone
+        name: Granite, slate and quartzite
+        purpose: Siliceous natural stone, made mainly of silicates, for floors, walls, vanities and counters; it stands up to most kitchen acids.
+        rooms: [bathroom, kitchen, living, basement]
+        zones: [floor, walls, shower, sink, backsplash]
+        placement: both
+        moisture: [dry, splash, wet]
+        substrates: [concrete, cement_board]
+        limits:
+          - Acidic cleaners are still not recommended, and rust removers with hydrofluoric acid attack it.
+          - Sealing makes it stain-resistant, not stain-proof.
+        apply:
+          - Clean with a neutral cleaner, stone soap or mild dish soap and warm water.
+          - In a shower, squeegee after each use.
+        tools: [notched_trowel, grout_float, wet_saw]
+        not_for:
+          - Rust removers and toilet bowl cleaners, which hold hydrofluoric acid.
+        label: ["Natural stone / Pierre naturelle", "Granite / Granit", "Slate / Ardoise"]
+        items: [natural_stone_tile, stone_sealer]
+        sources:
+          purpose: [{ reference: nsi-stone-care }]
+          limits: [{ reference: nsi-stone-care }]
+          apply: [{ reference: nsi-stone-care }]
+          not_for: [{ reference: nsi-stone-care }]
+        status: ai_extracted
+      - id: glass_tile
+        name: Glass tile and glass mosaic
+        purpose: Glass tile and mosaics for floors, walls and showers inside the house.
+        rooms: [bathroom, kitchen]
+        zones: [walls, backsplash, shower, tub, floor]
+        placement: interior
+        moisture: [dry, splash, wet]
+        substrates: [concrete, cement_board, drywall]
+        limits:
+          - Gypsum board in dry areas only; behind cement board in a wet area, a waterproof membrane is needed.
+          - Concrete must cure 28 days and a mortar bed 7 days before tiling.
+        apply:
+          - Set it in a highly modified mortar approved for glass, with a 3/16 x 1/4 inch V-notch trowel, and back-butter for full coverage.
+          - Cut only wet, with a diamond blade for glass, or by score and snap; never dry-cut with a power tool, because of the silica dust.
+          - Wipe all grout off the face before it cures.
+        tools: [notched_trowel, grout_float, wet_saw]
+        not_for:
+          - Plywood, particle board and painted surfaces.
+          - Pools, fountains and outside walls, which this guide does not cover.
+          - Mortars that are not modified or only lightly modified.
+        label: ["Glass tile / Carreau de verre", "Mosaic / Mosaïque"]
+        items: [glass_tile, glass_tile_mortar]
+        sources:
+          purpose: [{ reference: lbt-glass-guide, pages: [1] }]
+          placement: [{ reference: lbt-glass-guide, pages: [1] }]
+          zones: [{ reference: lbt-glass-guide, pages: [1] }]
+          substrates: [{ reference: lbt-glass-guide, pages: [1] }]
+          limits: [{ reference: lbt-glass-guide, pages: [1] }]
+          apply: [{ reference: lbt-glass-guide, pages: [1, 2, 3] }]
+          tools: [{ reference: lbt-glass-guide, pages: [1, 2] }]
+          not_for: [{ reference: lbt-glass-guide, pages: [1] }]
+        status: ai_extracted
+      - id: cement_tile
+        name: Encaustic cement tile
+        purpose: Patterned tile of coloured cement, for floors on a cured slab and for walls on cement board, or on drywall in dry areas such as a backsplash.
+        rooms: [bathroom, kitchen, living]
+        zones: [floor, walls, backsplash]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [concrete, cement_board, drywall]
+        limits:
+          - It must be sealed on site before grouting; fine surface lines (crazing) and a patina are normal with time.
+          - The slab must have cured, usually at least 30 days.
+        apply:
+          - Set it in a medium-bed thin-set mortar, with the back of each tile wetted with a sponge.
+          - Once the mortar has cured 48 hours, seal in thin coats; grout only after the sealer has cured.
+          - Clean only with pH-neutral cleaners.
+        tools: [notched_trowel, grout_float]
+        not_for:
+          - Painted surfaces.
+          - Acidic cleaners, which stain it.
+          - A rubber mallet, which can crack it.
+        label: ["Cement tile / Carreau de ciment", "Encaustic"]
+        items: [cement_tile, stone_sealer]
+        sources:
+          purpose: [{ reference: zia-cement-guide }]
+          substrates: [{ reference: zia-cement-guide }]
+          limits: [{ reference: zia-cement-guide }]
+          apply: [{ reference: zia-cement-guide }]
+          not_for: [{ reference: zia-cement-guide }]
+        status: ai_extracted
+      - id: rigid_vinyl_plank
+        name: Waterproof vinyl plank floor
+        purpose: A vinyl plank floor that floats or is glued down, made for every room of a home, bathrooms included.
+        rooms: [bathroom, kitchen, laundry, living, basement]
+        zones: [floor]
+        placement: interior
+        moisture: [dry, splash]
+        substrates: [concrete, plywood_osb]
+        limits:
+          - The floor must be flat within 4.8 mm over 3 m, and dry, below 3% moisture in concrete and 10% in plywood.
+          - Keep the room between 16 °C and 21 °C; let the planks reach room temperature first.
+          - Leave a 3.2 mm gap at every wall; in a bathroom, fill it with silicone.
+        apply:
+          - Clean with a damp cloth; a dust mop or vacuum for dry dirt.
+        tools: [knife]
+        not_for:
+          - Shower floors and spots where water stands; the instructions do not cover them.
+          - Over an existing floating or glued-down floor.
+        label: ["Luxury vinyl / Vinyle de luxe", "Waterproof / Imperméable"]
+        items: [vinyl_plank_flooring]
+        sources:
+          purpose: [{ reference: torlys-everwood-vista, pages: [1] }]
+          rooms: [{ reference: torlys-everwood-vista, pages: [1] }]
+          substrates: [{ reference: torlys-everwood-vista, pages: [2] }]
+          limits: [{ reference: torlys-everwood-vista, pages: [1, 2] }]
+          apply: [{ reference: torlys-everwood-vista, pages: [1] }]
         status: ai_extracted

@@ -117,3 +117,16 @@ describe("adhesives and grouts by use", () => {
     ]);
   });
 });
+
+describe("bathroom tile by use", () => {
+  it("offers tile for a shower floor but no vinyl plank", () => {
+    const shower = ids(typesFor("tile", { room: "bathroom", zone: "shower" }));
+    expect(shower).toEqual(expect.arrayContaining(["porcelain_tile", "glass_tile"]));
+    expect(shower).not.toContain("rigid_vinyl_plank");
+  });
+
+  it("cites the glass tile guide by page", () => {
+    const glass = typesOfItem("glass_tile")[0];
+    expect(fieldCitations(glass, "apply")[0].pages).toEqual([1, 2, 3]);
+  });
+});

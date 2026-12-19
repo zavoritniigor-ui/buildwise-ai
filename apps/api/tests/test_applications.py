@@ -144,3 +144,14 @@ def test_adhesives_say_which_grout_fits_which_joint() -> None:
     assert "shower" in kinds["epoxy_grout"].zones
     assert any("3 mm" in text for text in kinds["unsanded_grout"].not_for)
     assert any("foam" in text for text in kinds["subfloor_adhesive"].not_for)
+
+
+def test_tile_types_keep_wall_tile_off_floors() -> None:
+    groups = {g.id: g for g in load_applications(DATA_DIR).groups}
+    kinds = {t.id: t for t in groups["tile"].types}
+    assert len(kinds) == 7
+    assert "floor" not in kinds["glazed_wall_tile"].zones
+    assert any("Floors" in text for text in kinds["glazed_wall_tile"].not_for)
+    assert "shower" not in kinds["rigid_vinyl_plank"].zones
+    assert any("0.42" in text for text in kinds["porcelain_tile"].limits)
+    assert kinds["glass_tile"].placement == "interior"
