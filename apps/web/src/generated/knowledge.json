@@ -5352,6 +5352,42 @@
       "publisher": "Owens Corning Canada",
       "url": "https://www.owenscorning.com/dms/501118CA",
       "retrievedOn": "2026-12-19"
+    },
+    "cgc-ultralight-mold-tough": {
+      "title": "Sheetrock Brand UltraLight Panels Mold Tough, data sheet (Canada)",
+      "publisher": "CGC Inc.",
+      "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/sheetrock-brand-ultralight-panels-mold-tough-data-sheet-en-can.pdf",
+      "retrievedOn": "2026-12-19"
+    },
+    "cgc-durock-next-gen-quarter": {
+      "title": "CGC Durock Cement Board Next Gen Underlayment 6.4 mm, data sheet",
+      "publisher": "CGC Inc.",
+      "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/durock-next-gen-cement-board-data-sheet-one-quarter-inch-en-can.pdf",
+      "retrievedOn": "2026-12-19"
+    },
+    "mirage-classic-install": {
+      "title": "Installation Guide, Solid Prefinished Hardwood Floors (Classic)",
+      "publisher": "Mirage",
+      "url": "https://www.miragefloors.com/static/vb/5934/installation-classicen.pdf",
+      "retrievedOn": "2026-12-19"
+    },
+    "mirage-trubalance-install": {
+      "title": "Installation Guide, TruBalance Prefinished Hardwood Floors",
+      "publisher": "Mirage",
+      "url": "https://www.miragefloors.com/static/vb/5938/installation-trubalanceen.pdf",
+      "retrievedOn": "2026-12-19"
+    },
+    "torlys-laminate-wr": {
+      "title": "Installation Instructions, TORLYS and Quick-Step Water-Resistant Laminate",
+      "publisher": "TORLYS",
+      "url": "https://residential.torlys.com/wp-content/uploads/Installation-Instructions_TORLYS-and-QS_Water-Resistant_Laminate_EN_18Dec2020FIN.pdf",
+      "retrievedOn": "2026-12-19"
+    },
+    "iko-cambridge-tds": {
+      "title": "IKO Cambridge Residential Roofing, technical data sheet",
+      "publisher": "IKO",
+      "url": "https://www.iko.com/na/wp-content/uploads/2024/12/4220XXX_IKO_TDS_Cambridge_EN.pdf",
+      "retrievedOn": "2026-12-19"
     }
   },
   "applications": {
@@ -5431,7 +5467,8 @@
         "mixing_paddle": "Bucket and mixing paddle",
         "grout_float": "Grout float and sponge",
         "wet_saw": "Wet tile saw with a diamond blade",
-        "rag": "Clean cloth"
+        "rag": "Clean cloth",
+        "drywall_screw_gun": "Drill or screw gun"
       }
     },
     "groups": [
@@ -13211,6 +13248,512 @@
             "status": "ai_extracted"
           }
         ]
+      },
+      {
+        "id": "boards_floors_roofing",
+        "name": "Boards, floors and roofing",
+        "types": [
+          {
+            "id": "moisture_resistant_drywall",
+            "name": "Mould-resistant drywall",
+            "purpose": "A 12.7 mm (1/2 in) gypsum board with a moisture-resistant core and mould-resistant papers, for walls and ceilings where moisture and mould resistance are wanted, and as a tile base in dry spots.",
+            "rooms": [
+              "bathroom",
+              "laundry",
+              "kitchen",
+              "basement"
+            ],
+            "zones": [
+              "walls",
+              "ceiling",
+              "backsplash"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "dry",
+              "splash"
+            ],
+            "substrates": [
+              "wood",
+              "metal"
+            ],
+            "limits": [
+              "Ceiling framing at most 406 mm (16 in) apart when the board runs along it, 610 mm (24 in) when across; walls 610 mm.",
+              "Keep it below 52 °C and away from repeated or constant moisture before, during and after it goes up.",
+              "Where it will take tile, it must not go over a vapour barrier."
+            ],
+            "apply": [
+              "Boards are 1219 mm (4 ft) wide and 8 to 12 ft long; install them as GA-216 and ASTM C840 say.",
+              "Under a water-based ceiling texture, run it across framing at most 406 mm apart."
+            ],
+            "tools": [
+              "knife",
+              "drywall_screw_gun"
+            ],
+            "notFor": [
+              "A tile base in tubs and showers.",
+              "Rooms with constant high humidity, such as an indoor pool."
+            ],
+            "label": [
+              "Mould resistant / Résistant à la moisissure",
+              "ASTM C1396"
+            ],
+            "items": [
+              "drywall_moisture"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "cgc-ultralight-mold-tough",
+                  "pages": []
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "cgc-ultralight-mold-tough",
+                  "pages": []
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "cgc-ultralight-mold-tough",
+                  "pages": []
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "cgc-ultralight-mold-tough",
+                  "pages": []
+                }
+              ],
+              "label": [
+                {
+                  "reference": "cgc-ultralight-mold-tough",
+                  "pages": []
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "cement_board_underlayment",
+            "name": "Cement board underlayment for tile floors",
+            "purpose": "A 6.4 mm (1/4 in) cement board made as a base for ceramic tile on floors and countertops inside the house; water-durable and mould-resistant.",
+            "rooms": [
+              "bathroom",
+              "kitchen",
+              "laundry"
+            ],
+            "zones": [
+              "floor",
+              "sink"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "dry",
+              "splash"
+            ],
+            "substrates": [
+              "plywood_osb"
+            ],
+            "limits": [
+              "Over exterior-grade plywood or OSB at least 15.9 mm (5/8 in) thick, on framing at most 610 mm apart, with deflection no more than L/360.",
+              "The sheet calls it water-durable, not waterproof."
+            ],
+            "apply": [
+              "Set it in latex-fortified mortar with a 6 mm square-notch trowel, its joints staggered from the subfloor's, leaving 3 mm at ends and edges.",
+              "Fix it with 32 mm tile backer screws or 38 mm galvanized roofing nails, 203 mm apart both ways and 10 to 16 mm from the edges.",
+              "Tape the joints with tile backer tape and level them."
+            ],
+            "tools": [
+              "notched_trowel",
+              "knife"
+            ],
+            "notFor": [
+              "Walls and ceilings, which take the 12.7 or 15.9 mm board.",
+              "Outdoor work."
+            ],
+            "label": [
+              "Cement board / Panneau de ciment",
+              "Underlayment / Sous-couche"
+            ],
+            "items": [
+              "cement_board"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "cgc-durock-next-gen-quarter",
+                  "pages": []
+                }
+              ],
+              "placement": [
+                {
+                  "reference": "cgc-durock-next-gen-quarter",
+                  "pages": []
+                }
+              ],
+              "zones": [
+                {
+                  "reference": "cgc-durock-next-gen-quarter",
+                  "pages": []
+                }
+              ],
+              "substrates": [
+                {
+                  "reference": "cgc-durock-next-gen-quarter",
+                  "pages": []
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "cgc-durock-next-gen-quarter",
+                  "pages": []
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "cgc-durock-next-gen-quarter",
+                  "pages": []
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "cgc-durock-next-gen-quarter",
+                  "pages": []
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "solid_hardwood_floor",
+            "name": "Solid hardwood floor",
+            "purpose": "Solid prefinished hardwood boards nailed on a wood subfloor, on or above grade.",
+            "rooms": [
+              "living",
+              "kitchen"
+            ],
+            "zones": [
+              "floor"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "dry"
+            ],
+            "substrates": [
+              "plywood_osb"
+            ],
+            "limits": [
+              "On grade or above only.",
+              "Keep the house near 45% relative humidity at all times, and at 22 °C for a week before you lay it."
+            ],
+            "apply": [
+              "Nail it with cleats or staples using a hardwood floor nailer, over at least 16 mm (5/8 in) plywood or 18 mm (23/32 in) OSB on joists 400 mm apart.",
+              "The subfloor must be flat within 5 mm over 3 m, and its moisture under 12% and within 4% of the boards.",
+              "Leave 6 mm at the end of each row and 12 mm along the last wall."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Floors with radiant heat."
+            ],
+            "label": [
+              "Solid hardwood / Bois franc massif",
+              "Prefinished / Préverni"
+            ],
+            "items": [
+              "hardwood_flooring",
+              "flooring_fastener"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "mirage-classic-install",
+                  "pages": []
+                }
+              ],
+              "substrates": [
+                {
+                  "reference": "mirage-classic-install",
+                  "pages": []
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "mirage-classic-install",
+                  "pages": []
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "mirage-classic-install",
+                  "pages": []
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "mirage-classic-install",
+                  "pages": []
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "engineered_hardwood_floor",
+            "name": "Engineered hardwood floor",
+            "purpose": "Prefinished hardwood made for every storey, nailed or stapled on plywood or OSB, glued on wood or concrete, or floated on an underlayment.",
+            "rooms": [
+              "living",
+              "kitchen",
+              "basement"
+            ],
+            "zones": [
+              "floor"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "dry"
+            ],
+            "substrates": [
+              "plywood_osb",
+              "concrete"
+            ],
+            "limits": [
+              "Below grade only where the foundation and the slab are fully leakproof.",
+              "Most species can go over radiant heat; hickory cannot.",
+              "Keep about 45% relative humidity; 25 to 80% for a glued or nailed floor, 30 to 60% for a floated one."
+            ],
+            "apply": [
+              "Concrete must be at least 30 days old, 3000 psi, and give off no more than 3 lbs of moisture per 1,000 sq ft in 24 hours.",
+              "Flat within 5 mm over 3 m for a glued or nailed floor, within 2 mm over 2 m for a floated one.",
+              "Leave 6 mm at the walls when glued or nailed, and 13 mm around everything when floated."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Hickory over radiant heat."
+            ],
+            "label": [
+              "Engineered / Ingénierie",
+              "Prefinished / Préverni"
+            ],
+            "items": [
+              "engineered_wood_flooring",
+              "floor_underlayment"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "mirage-trubalance-install",
+                  "pages": []
+                }
+              ],
+              "substrates": [
+                {
+                  "reference": "mirage-trubalance-install",
+                  "pages": []
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "mirage-trubalance-install",
+                  "pages": []
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "mirage-trubalance-install",
+                  "pages": []
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "mirage-trubalance-install",
+                  "pages": []
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "water_resistant_laminate",
+            "name": "Water-resistant laminate floor",
+            "purpose": "A floating laminate floor made for every room of a home, bathrooms included.",
+            "rooms": [
+              "bathroom",
+              "kitchen",
+              "living",
+              "basement"
+            ],
+            "zones": [
+              "floor"
+            ],
+            "placement": "interior",
+            "moisture": [
+              "dry",
+              "splash"
+            ],
+            "substrates": [
+              "concrete",
+              "plywood_osb"
+            ],
+            "limits": [
+              "Concrete at no more than 80% relative humidity and plywood at 12% or less; flat within 4.8 mm over 3 m.",
+              "Keep the room at 16 to 21 °C and 40 to 60% humidity.",
+              "Up to 15 x 15 m (50 x 50 ft) with no transition at doorways."
+            ],
+            "apply": [
+              "Float it on the maker's underlay, taped at the seams; with cork underlay over concrete, lay 0.15 mm (6 mil) poly first.",
+              "Leave 13 mm on every side; in a bathroom, sealing that gap with flexible silicone is a must.",
+              "Never wet-mop it; clean it with a damp cloth."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Saunas, floods and water left standing on it or trapped under it."
+            ],
+            "label": [
+              "Water-resistant laminate / Stratifié résistant à l'eau",
+              "Click / Clic"
+            ],
+            "items": [
+              "laminate_flooring",
+              "floor_underlayment"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "torlys-laminate-wr",
+                  "pages": [
+                    1
+                  ]
+                }
+              ],
+              "rooms": [
+                {
+                  "reference": "torlys-laminate-wr",
+                  "pages": [
+                    1
+                  ]
+                }
+              ],
+              "substrates": [
+                {
+                  "reference": "torlys-laminate-wr",
+                  "pages": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "torlys-laminate-wr",
+                  "pages": [
+                    1
+                  ]
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "torlys-laminate-wr",
+                  "pages": [
+                    1,
+                    2,
+                    4
+                  ]
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "torlys-laminate-wr",
+                  "pages": [
+                    1
+                  ]
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          },
+          {
+            "id": "laminated_asphalt_shingle",
+            "name": "Laminated asphalt shingle",
+            "purpose": "A two-piece laminated asphalt shingle on a fibreglass mat for sloped roofs.",
+            "rooms": [
+              "roof"
+            ],
+            "zones": [
+              "roof_deck"
+            ],
+            "placement": "exterior",
+            "moisture": [
+              "splash"
+            ],
+            "substrates": [
+              "plywood_osb"
+            ],
+            "limits": [
+              "Never on a slope under 2:12; from 2:12 to under 4:12, the maker's low-slope underlayment rules apply.",
+              "Wind tested to ASTM D3161 Class F and ASTM D7158 Class H."
+            ],
+            "apply": [
+              "Lay it with a 149 mm (5 7/8 in) exposure; one bundle covers 3.1 m² (33.3 sq ft), three bundles 9.29 m² (100 sq ft).",
+              "4 nails per shingle; 6 on steep slopes and where the wind is high."
+            ],
+            "tools": [
+              "knife"
+            ],
+            "notFor": [
+              "Roofs flatter than 2:12."
+            ],
+            "label": [
+              "Laminated / Laminé",
+              "CSA A123.5"
+            ],
+            "items": [
+              "asphalt_shingle",
+              "roofing_nail"
+            ],
+            "sources": {
+              "purpose": [
+                {
+                  "reference": "iko-cambridge-tds",
+                  "pages": []
+                }
+              ],
+              "limits": [
+                {
+                  "reference": "iko-cambridge-tds",
+                  "pages": []
+                }
+              ],
+              "apply": [
+                {
+                  "reference": "iko-cambridge-tds",
+                  "pages": []
+                }
+              ],
+              "not_for": [
+                {
+                  "reference": "iko-cambridge-tds",
+                  "pages": []
+                }
+              ],
+              "label": [
+                {
+                  "reference": "iko-cambridge-tds",
+                  "pages": []
+                }
+              ]
+            },
+            "status": "ai_extracted"
+          }
+        ]
       }
     ]
   },
@@ -13796,6 +14339,33 @@
       "text": "Housewrap is an air and wind barrier on the outside of the wall; the vapour barrier is a separate sheet on the warm side of the insulation.",
       "sources": [
         "nrcan-keeping-heat-3"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "poly-under-cork-on-concrete",
+      "kind": "check",
+      "items": [
+        "laminate_flooring",
+        "floor_underlayment",
+        "poly_vapour_barrier"
+      ],
+      "text": "Over concrete, lay 0.15 mm (6 mil) poly before a cork underlay, then float the laminate on it.",
+      "sources": [
+        "torlys-laminate-wr"
+      ],
+      "status": "ai_extracted"
+    },
+    {
+      "id": "no-vapour-barrier-behind-tiled-board",
+      "kind": "keep-apart",
+      "items": [
+        "drywall_moisture",
+        "poly_vapour_barrier"
+      ],
+      "text": "Mould-resistant drywall that will take tile must not go over a vapour barrier.",
+      "sources": [
+        "cgc-ultralight-mold-tough"
       ],
       "status": "ai_extracted"
     }
@@ -27087,9 +27657,12 @@
       "2x8, 38 x 184 mm": "2x8, 38 x 184 мм",
       "3 in (75 mm) waste pipe": "Каналізаційна труба 75 мм (3 дюйми)",
       "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 мм (2x6), не далі ніж через 600 мм під дахом і одним поверхом, висотою між опорами не більше 3,0 м",
+      "4 nails per shingle; 6 on steep slopes and where the wind is high.": "4 цвяхи на гонтину; 6 на крутих схилах і там, де сильний вітер.",
       "A 100 % silicone that does not harm fresh- or saltwater fish once cured, for building and repairing aquariums.": "Силікон 100 %, який після висихання не шкодить прісноводним і морським рибам; для склеювання й ремонту акваріумів.",
       "A 100% acrylic exterior latex for wood, fibre cement, hardboard, vinyl and aluminium siding, shakes, unglazed brick, concrete, stucco, block and primed metal.": "Зовнішня 100% акрилова латексна фарба для дерева, фіброцементу, ДВП, вінілового й алюмінієвого сайдингу, гонту, неглазурованої цегли, бетону, штукатурки, блоків і загрунтованого металу.",
       "A 100% acrylic semi-solid stain for decks, siding, fences, shakes and outdoor furniture of softwood such as cedar and pine, new pressure-treated wood included; the grain still shows.": "100% акрилова напівкроюча морилка для настилів, сайдингу, парканів, гонту й садових меблів із хвойних порід, як-от кедр і сосна, також нової просоченої деревини; текстура лишається видимою.",
+      "A 12.7 mm (1/2 in) gypsum board with a moisture-resistant core and mould-resistant papers, for walls and ceilings where moisture and mould resistance are wanted, and as a tile base in dry spots.": "Гіпсокартон 12,7 мм (1/2 дюйма) з вологостійким осердям і стійким до плісняви папером, для стін і стель, де потрібна стійкість до вологи й плісняви, і як основа під плитку в сухих місцях.",
+      "A 6.4 mm (1/4 in) cement board made as a base for ceramic tile on floors and countertops inside the house; water-durable and mould-resistant.": "Цементна плита 6,4 мм (1/4 дюйма), зроблена як основа під керамічну плитку на підлогах і стільницях усередині будинку; стійка до води й плісняви.",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, разом зі швами, клеять розчином Schluter або немодифікованим клеєм для плитки, що підходить до основи. Перед купівлею перевірте, який розчин називає виробник мембрани.",
       "A bagged mix of cement, sand and stone for new footings, walks, slabs, steps and patios, overlays and repairs 5 cm thick or more, and for setting posts.": "Суха суміш цементу, піску й щебеню для нових фундаментів-підошв, доріжок, плит, сходів і патіо, накладок і ремонту завтовшки від 5 см, а також для встановлення стовпів.",
       "A basement window": "Вікно підвалу",
@@ -27127,6 +27700,7 @@
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Оздоблена стіна фундаменту: жорсткий пінопласт на бетоні, каркас 2x4 з мінеральною ватою, потім пофарбований гіпсокартон. Кількість деталей каркаса — оцінка для стін висотою до 2,4 м. Перш ніж закривати стіну, перевір, чи вимагають норми поліетиленову пароізоляцію з вибраним пінопластом.",
       "A finned coil in a box on top of the furnace; refrigerant from the outdoor unit warms or cools the air the furnace's fan blows through it.": "Ребристий теплообмінник у коробі на печі; холодоагент від зовнішнього блока гріє або охолоджує повітря, яке крізь нього жене вентилятор печі.",
       "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Плаваюча підлога над бетонною плитою: профільована мембрана дає плиті просихати, шпунтовані панелі розподіляють навантаження, а вінілові дошки завершують покриття.",
+      "A floating laminate floor made for every room of a home, bathrooms included.": "Плаваюча ламінатна підлога для всіх кімнат дому, ванну теж.",
       "A foam strip laid on the concrete before the wood sill plate goes down on it.": "Поролонова стрічка, яку кладуть на бетон перед тим, як на нього ляже дерев'яна обв'язка.",
       "A galvanized steel angle set over a window or door opening in a brick wall carries the brick above the opening.": "Оцинкований сталевий кутик над вікном чи дверима в цегляній стіні тримає цеглу над отвором.",
       "A garage door": "Гаражні ворота",
@@ -27200,6 +27774,7 @@
       "A thin layer of glass-fibre batts or loose fill between the ceiling joists.": "Тонкий шар склотканинних матів або засипки між стельовими балками.",
       "A thin polyethylene sheet with fleece on both sides, bonded under tile as waterproofing and a vapour retarder in showers, tub surrounds and home steam showers, on walls and floors.": "Тонка поліетиленова плівка з флізеліном з обох боків, яку приклеюють під плитку як гідроізоляцію й пароізоляцію в душах, біля ванн і в домашніх парових душах, на стінах і підлогах.",
       "A thin strip nailed along the inside of the door jamb; the door rests against it when closed.": "Тонка планка, прибита по внутрішньому боці коробки; зачинені двері впираються в неї.",
+      "A tile base in tubs and showers.": "Основа під плитку у ваннах і душах.",
       "A tiled bathroom floor over a wood subfloor, on cement board underlayment painted with a liquid waterproofing membrane.": "Плиткова підлога ванної на дерев'яній основі, на цементній плиті, покритій рідкою гідроізоляцією.",
       "A tiled floor over a wood subfloor on an uncoupling membrane made waterproof by taping its seams and the floor-wall joints.": "Плитка на дерев'яній основі по розподільній мембрані, яка стає гідроізоляцією, коли її шви та стики підлоги зі стінами проклеєно стрічкою.",
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Стіна душу чи мокрої зони з цементної плити, вкрита приклеєною листовою гідроізоляційною мембраною, під плитку.",
@@ -27216,6 +27791,7 @@
       "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for.": "Двокомпонентний набір герметизує й утеплює обв'язку за один раз; провітрюй приміщення й одягни захист, якого вимагає інструкція набору.",
       "A two-part water-based epoxy coating for sound concrete garage floors.": "Двокомпонентне епоксидне покриття на водній основі для міцних бетонних підлог гаража.",
       "A two-part, 100 % solids epoxy grout, also usable as a setting mortar, for joints from 1.6 to 13 mm on countertops, backsplashes, tubs, showers and pools that stay wet; it needs no sealer.": "Двокомпонентна епоксидна затирка зі 100 % сухого залишку, яку можна використати й як клей, для швів від 1,6 до 13 мм на стільницях, фартухах, біля ванн, у душових і басейнах, що постійно мокрі; просочення не потребує.",
+      "A two-piece laminated asphalt shingle on a fibreglass mat for sloped roofs.": "Двошарова ламінована бітумна черепиця на склополотні для скатних дахів.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Вертикальний стояк спирається на хомут біля основи і далі щонайменше через кожні 7,5 м.",
       "A vinyl plank floor that floats or is glued down, made for every room of a home, bathrooms included.": "Вінілова підлога з дощок, яку кладуть плаваючим способом або на клей, для всіх кімнат дому, ванну теж.",
       "A walkway or patio": "Доріжку чи майданчик",
@@ -27389,6 +27965,7 @@
       "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Перш ніж наймати підрядника, введіть номер його ліцензії в реєстр власників ліцензій RBQ: він показує, чи ліцензія чинна, її категорії й підкатегорії та хто надає підрядникові гарантійну заставу. Найнявши підрядника з ліцензією, ви маєте доступ до фінансової гарантії в разі спору.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Перш ніж копати, навіть вручну під опори тераси, стовпи чи посадки, замовте в Info-Excavation розмітку підземних мереж; запит безкоштовний. Мережі можуть лежати близько до поверхні. Копайте лише в межах розміченої ділянки й не ближче 1,5 м від електроопори чи її розтяжки.",
       "Below 5 °C, or to set a fence post by pouring the mix and the water into the hole together.": "Нижче 5 °C або щоб встановити стовп, засипаючи суміш і заливаючи воду в яму одночасно.",
+      "Below grade only where the foundation and the slab are fully leakproof.": "Нижче рівня ґрунту лише там, де фундамент і плита повністю герметичні.",
       "Below grade.": "Під землею.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
@@ -27397,12 +27974,14 @@
       "Blown cellulose or glass-fibre loose fill": "Задута целюлоза або засипка зі скловолокна",
       "Blown over the attic floor between and over the joists to keep heat in the rooms below.": "Видувається на підлогу горища між балками й поверх них, щоб тримати тепло в кімнатах нижче.",
       "Board sheathing, planks often laid on the diagonal": "Дощата обшивка, дошки часто по діагоналі",
+      "Boards are 1219 mm (4 ft) wide and 8 to 12 ft long; install them as GA-216 and ASTM C840 say.": "Листи 1219 мм (4 фути) завширшки й 8–12 футів завдовжки; монтуйте за GA-216 і ASTM C840.",
       "Boards made of wood fibre and plastic, screwed or clipped to the deck joists as the walking surface.": "Дошки з деревного волокна й пластику, прикручені чи закріплені кліпсами до лаг як поверхня для ходіння.",
       "Boards nailed on the outside walls, painted or stained, as the outer skin of the house.": "Дошки, прибиті на зовнішні стіни, пофарбовані чи просочені, як зовнішня обшивка будинку.",
       "Boards or panels nailed on the outside walls that look like wood and form the outer skin.": "Дошки чи панелі, прибиті на зовнішні стіни, виглядають як дерево і є зовнішньою обшивкою.",
       "Boards that line the rough opening and carry the hinges and the latch strike of a door.": "Дошки, що обрамлюють отвір і тримають петлі та відповідну планку замка дверей.",
       "Boards, about 19 mm, often on the diagonal": "Дошки, близько 19 мм, часто по діагоналі",
       "Boards, about 19 mm, sometimes with gaps": "Дошки, близько 19 мм, іноді з проміжками",
+      "Boards, floors and roofing": "Плити, підлоги й покрівля",
       "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank.": "Кріпиться болтами до фланця в підлозі ванної і зливає в каналізаційну трубу під підлогою; бачок наповнюється шлангом від крана в стіні.",
       "Bond it with the maker's mortar or an unmodified thin-set; no premixed mastic.": "Клейте на розчин виробника або немодифікований тонкошаровий; без готової мастики.",
       "Bond it with the thin-set its maker names, never premixed mastic; overlap the seams 5 cm.": "Клейте на тонкошаровий розчин, який називає виробник, ніколи на готову мастику; шви з напуском 5 см.",
@@ -27494,6 +28073,7 @@
       "Cedar and redwood without a primer first, because they bleed.": "Кедр і секвоя без попереднього ґрунту, бо вони проступають.",
       "Ceiling": "Стеля",
       "Ceiling fan": "Стельовий вентилятор",
+      "Ceiling framing at most 406 mm (16 in) apart when the board runs along it, 610 mm (24 in) when across; walls 610 mm.": "Каркас стелі щонайбільше через 406 мм (16 дюймів), коли лист іде вздовж, і 610 мм (24 дюйми), коли впоперек; стіни 610 мм.",
       "Ceiling joists": "Балки стелі",
       "Ceiling joists or strapping": "Балки перекриття чи обрешітка",
       "Ceiling joists, about 2x6 in": "Стельові балки, приблизно 2x6 дюйми",
@@ -27506,6 +28086,7 @@
       "Cement board floor with liquid waterproofing": "Підлога на цементній плиті з рідкою гідроізоляцією",
       "Cement board screws, 200 mm apart on floors": "Шурупи для цементної плити, крок 200 мм на підлозі",
       "Cement board screws, 200 mm apart on walls": "Шурупи для цементної плити, крок 200 мм на стінах",
+      "Cement board underlayment for tile floors": "Цементна плита-підкладка під плиткову підлогу",
       "Cement board underlayment, 8 mm": "Цементна плита-підкладка, 8 мм",
       "Cement board wall with MAPEI Mapeguard WP 200 sheet membrane": "Стіна з цементної плити з листовою мембраною MAPEI Mapeguard WP 200",
       "Cement board wall with liquid waterproofing": "Стіна з цементної плити з рідкою гідроізоляцією",
@@ -27609,10 +28190,12 @@
       "Concrete anchors": "Анкери для бетону",
       "Concrete and masonry sealer": "Просочення для бетону й цегли",
       "Concrete and other cement surfaces, chimneys, stovepipes and fireplaces.": "Бетону й інших цементних поверхонь, димарів, труб печей і камінів.",
+      "Concrete at no more than 80% relative humidity and plywood at 12% or less; flat within 4.8 mm over 3 m.": "Бетон з відносною вологістю не більше 80%, а фанера 12% або менше; рівність у межах 4,8 мм на 3 м.",
       "Concrete block": "Бетонний блок",
       "Concrete form tube": "Опалубочна труба для бетонної опори",
       "Concrete foundation wall": "Бетонна стіна фундаменту",
       "Concrete mix": "Суха бетонна суміш",
+      "Concrete must be at least 30 days old, 3000 psi, and give off no more than 3 lbs of moisture per 1,000 sq ft in 24 hours.": "Бетону має бути щонайменше 30 днів, міцність 3000 psi, і він має виділяти не більше 3 фунтів вологи на 1000 кв. футів за 24 години.",
       "Concrete must cure 28 days and a mortar bed 7 days before tiling.": "Бетон має витримати 28 днів, а розчинна стяжка 7 днів перед укладанням плитки.",
       "Concrete piers poured in form tubes, below the frost line": "Бетонні опори, залиті в опалубкові труби, нижче глибини промерзання",
       "Concrete repair mortar": "Ремонтний розчин для бетону",
@@ -27721,6 +28304,7 @@
       "Drains of NPS 3 or less fall at least 1 in 50.": "Каналізаційні труби NPS 3 і менше мають ухил щонайменше 1 до 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Каналізація, вентиляційні стояки, водопостачання і прилади підпадають під розділ III (Сантехніка) Будівельного кодексу Квебеку.",
       "Drawer slide": "Напрямні для шухляд",
+      "Drill or screw gun": "Дриль або шуруповерт",
       "Drill the hole size printed on the box and keep the distance from the edge it asks for.": "Свердліть отвір розміру, указаного на коробці, і тримайте відстань від краю, яку там вимагають.",
       "Drip edge": "Карнизна планка",
       "Drip edge along the eaves, under the membrane": "Капельник уздовж карнизів, під мембраною",
@@ -27773,6 +28357,7 @@
       "Embed paper tape in it; a layer thinner than 3 mm, or on a porous surface, may not set or bond.": "Вклеюйте в неї паперову стрічку; шар тонший за 3 мм чи на пористій поверхні може не схопитися й не зчепитися.",
       "Encaustic cement tile": "Цементна плитка енкаустика",
       "Engineered I-joist": "Двотаврова клеєна балка",
+      "Engineered hardwood floor": "Інженерна паркетна дошка",
       "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Розраховані за TPIC 2019, з в'язями за кресленнями ферм, поздовжні в'язі закріплені щонайменше кожні 6,10 м",
       "Engineered wood flooring": "Інженерна дерев'яна підлога",
       "Engineered wood siding": "Обшивка з інженерної деревини",
@@ -27904,6 +28489,7 @@
       "Fix a squeaky floor": "Прибрати скрип підлоги",
       "Fix every leak and source of moisture before covering the wall.": "Усуньте кожне протікання й джерело вологи, перш ніж закривати стіну.",
       "Fix it into studs or with anchors rated for pulling loads.": "Кріпіть до стійок або дюбелями, розрахованими на навантаження на виривання.",
+      "Fix it with 32 mm tile backer screws or 38 mm galvanized roofing nails, 203 mm apart both ways and 10 to 16 mm from the edges.": "Кріпіть шурупами для цементної плити 32 мм або оцинкованими покрівельними цвяхами 38 мм через 203 мм в обидва боки й за 10–16 мм від країв.",
       "Fix its brackets into studs or blocking, at a height you can grip along the whole stair.": "Кріпіть кронштейни до стійок чи закладних, на висоті, за яку зручно триматися вздовж усіх сходів.",
       "Fix rotten wood behind it first; the aluminium only hides it.": "Спершу замініть гниле дерево під нею; алюміній лише ховає його.",
       "Fixed to a stud or joist; the wires end inside it, and a receptacle, switch or light fixture mounts on it.": "Кріпиться до стійки чи балки; у ній закінчуються дроти, а на неї ставлять розетку, вимикач чи світильник.",
@@ -27912,6 +28498,8 @@
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Спершу загерметизуйте віконний проріз стрічкою: підвіконня, потім боки, потім верх, щоб вода, яка пройде повз вікно, витікала назовні. Поставте вікно на клини, заповніть зазор піною з малим розширенням зсередини, а зверху накрийте відливом, заведеним під вітрозахисну мембрану. Де інструкція виробника вікна відрізняється, першою йде вона.",
       "Flashing over windows and doors, exterior sealant at the joints": "Відливи над вікнами й дверима, фасадний герметик у стиках",
       "Flat roof membrane": "Мембрана для плоского даху",
+      "Flat within 5 mm over 3 m for a glued or nailed floor, within 2 mm over 2 m for a floated one.": "Рівність у межах 5 мм на 3 м для приклеєної чи прибитої підлоги і 2 мм на 2 м для плаваючої.",
+      "Float it on the maker's underlay, taped at the seams; with cork underlay over concrete, lay 0.15 mm (6 mil) poly first.": "Кладіть плаваючим способом на підкладку виробника зі швами, проклеєними стрічкою; з корковою підкладкою на бетоні спершу постеліть плівку 0,15 мм (6 міл).",
       "Floating vinyl plank flooring": "Плаваюча вінілова підлога",
       "Floats on its underlay; most types swell if water stands on the seams.": "Плаває на своїй підкладці; більшість видів набухає, якщо вода стоїть на швах.",
       "Flood test required": "Потрібне випробування заливанням водою",
@@ -27934,6 +28522,7 @@
       "Flooring cleats and staples": "Скоби й цвяхи для паркету",
       "Floors": "Підлоги",
       "Floors and countertops; the sheet rates it for walls only.": "Підлоги й стільниці; аркуш дозволяє її тільки на стіни.",
+      "Floors with radiant heat.": "Підлоги з підігрівом.",
       "Floors, decks, and anything under water or wet for long.": "Підлоги, настили й усе, що під водою чи довго мокре.",
       "Foam backer rod": "Ущільнювальний шнур",
       "Foam board adhesive": "Клей для пінних плит",
@@ -28117,6 +28706,7 @@
       "Heavy boards nailed in rows on the outside walls; a durable outer skin that does not burn or rot.": "Важкі дошки, прибиті рядами на зовнішні стіни; міцна зовнішня обшивка, що не горить і не гниє.",
       "Heavy chemicals, high heat or pressure washing, and joints wider than 13 mm.": "Агресивної хімії, сильного нагріву чи миття під тиском і швів, ширших за 13 мм.",
       "Height compensation board": "Плита для вирівнювання висоти",
+      "Hickory over radiant heat.": "Гікорі над підігрівом.",
       "Hidden deck fasteners": "Приховане кріплення для тераси",
       "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head.": "Захований у стіні душу; до нього підходять труби гарячої і холодної води, а ручка задає температуру води в лійці.",
       "High-strength air-entrained concrete": "Високоміцний бетон із залученим повітрям",
@@ -28273,9 +28863,11 @@
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H, коли труба підходить збоку",
       "Keep PEX at least 15 cm (6 in) from a water heater's flue pipe, and connect it through a metal connector long enough that the PEX never gets hot.": "Тримайте PEX щонайменше за 15 см (6 дюймів) від димової труби водонагрівача і підключайте через металеву підводку такої довжини, щоб PEX ніколи не нагрівався.",
       "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Тримайте PEX подалі від сонця. Надворі його кладуть лише в землю або під захистом, а там, куди падає денне світло, як у неоздобленому підвалі, потрібен чохол чи ізоляція, схвалені виробником PEX.",
+      "Keep about 45% relative humidity; 25 to 80% for a glued or nailed floor, 30 to 60% for a floated one.": "Тримайте близько 45% відносної вологості; 25–80% для приклеєної чи прибитої підлоги, 30–60% для плаваючої.",
       "Keep floors free of heavy traffic for 72 hours. No sealer is needed.": "Не навантажуйте підлогу важким рухом 72 години. Просочення не потрібне.",
       "Keep it 51 mm from devices that give off heat.": "Тримайте її за 51 мм від приладів, що виділяють тепло.",
       "Keep it a hand's width away from the siding and the foundation so it doesn't hold moisture against the house.": "Тримайте її на долоню від сайдингу й фундаменту, щоб вона не тримала вологу біля будинку.",
+      "Keep it below 52 °C and away from repeated or constant moisture before, during and after it goes up.": "Тримайте його нижче 52 °C і подалі від повторної чи постійної вологи до, під час і після монтажу.",
       "Keep it damp or covered for at least 30 minutes, or 24 hours in heat or sun; paint only after about 28 days.": "Тримайте вологою чи накритою щонайменше 30 хвилин, у спеку чи на сонці 24 години; фарбуйте лише приблизно через 28 днів.",
       "Keep it damp or under plastic for 3 days and from freezing for 24 hours.": "Тримайте вологим чи під плівкою 3 дні й без морозу 24 години.",
       "Keep it inside the concrete with the cover the plans give, never touching the soil.": "Тримайте її всередині бетону з захисним шаром за кресленнями, щоб вона не торкалася ґрунту.",
@@ -28289,6 +28881,7 @@
       "Keep the building at 13 °C or warmer while you work, and the pail between 13 °C and 35 °C, away from frost and sun.": "Під час роботи тримайте в будинку 13 °C і тепліше, а відро від 13 °C до 35 °C, без морозу й сонця.",
       "Keep the building at 13 °C or warmer while you work; keep the pail at 13 °C to 35 °C for 24 hours before use.": "Під час роботи тримайте в будинку 13 °C і тепліше; відро тримайте при 13…35 °C 24 години перед роботою.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Тримайте відступ від землі й дахів, який вимагає виробник, і ґрунтуйте зрізи.",
+      "Keep the house near 45% relative humidity at all times, and at 22 °C for a week before you lay it.": "Тримайте в будинку близько 45% відносної вологості завжди, а 22 °C тиждень перед укладанням.",
       "Keep the insulation clear of chimneys and of any light not rated for contact.": "Тримайте утеплювач подалі від димарів і від світильників, не розрахованих на контакт з ним.",
       "Keep the mix and the base between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Суміш і основа мають бути від 5 °C до 30 °C від 24 годин до і до 48 годин після.",
       "Keep the mix and the ground between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Суміш і ґрунт мають бути від 5 °C до 30 °C від 24 годин до і до 48 годин після.",
@@ -28297,6 +28890,7 @@
       "Keep the mix and the wall between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Суміш і стіна мають бути від 5 °C до 30 °C від 24 годин до і до 48 годин після.",
       "Keep the new mortar damp and out of frost until it has cured.": "Тримайте новий розчин вологим і захищеним від морозу, доки він не затвердіє.",
       "Keep the room at 13 °C or warmer; the sheet gives -7 °C to 38 °C for applying and curing.": "Тримайте в кімнаті 13 °C і тепліше; паспорт дає від -7 °C до 38 °C для нанесення й твердіння.",
+      "Keep the room at 16 to 21 °C and 40 to 60% humidity.": "Тримайте в кімнаті 16–21 °C і вологість 40–60%.",
       "Keep the room between 16 °C and 21 °C; let the planks reach room temperature first.": "Тримайте в кімнаті від 16 °C до 21 °C; спершу дайте дошкам набрати кімнатну температуру.",
       "Keep the surface above 4 °C for 72 hours after it goes on.": "Тримайте поверхню теплішою за 4 °C протягом 72 годин після нанесення.",
       "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve.": "Тримайте в баку 60 °C проти легіонели, а температуру в кранах обмежуйте змішувальним клапаном.",
@@ -28332,6 +28926,7 @@
       "Laid over the subfloor, nailed, glued or floating, as the finished wood floor.": "Кладеться на чорнову підлогу, прибивається, клеїться чи плаває, як чистова дерев'яна підлога.",
       "Laid over the tops of the joists and beams before the boards go down, it keeps water out of the screw holes so the framing lasts longer.": "Її клеять на верх лаг і балок перед укладанням дошок: вона не пускає воду в отвори від шурупів, і каркас служить довше.",
       "Laminate flooring": "Ламінат",
+      "Laminated asphalt shingle": "Ламінована бітумна черепиця",
       "Laminated veneer lumber (LVL) beam": "Балка LVL з клеєного шпону",
       "Landscape edging": "Бордюр для доріжок і клумб",
       "Landscape fabric": "Геотекстиль",
@@ -28348,12 +28943,16 @@
       "Lay a floating floor": "Покласти плаваючу підлогу",
       "Lay it on a clean, dry, continuous deck.": "Кладіть її на чистий, сухий, суцільний настил.",
       "Lay it over ice and water membrane where two roof slopes meet.": "Кладуть поверх мембрани від льоду й води там, де сходяться два схили даху.",
+      "Lay it with a 149 mm (5 7/8 in) exposure; one bundle covers 3.1 m² (33.3 sq ft), three bundles 9.29 m² (100 sq ft).": "Кладіть із відкритою частиною 149 мм (5 7/8 дюйма); одна пачка покриває 3,1 м² (33,3 кв. фута), три пачки 9,29 м² (100 кв. футів).",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Укладіть або видуйте утеплювач рівним шаром, із мітками товщини для перевірки.",
       "Lay the underlayment, joints taped.": "Покладіть підкладку, проклеївши стики.",
       "Layers thinner than 5 cm.": "Шарів тонших за 5 см.",
       "Laying the subfloor": "Укладання чорнової підлоги",
       "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Тест на свинець у фарбі",
+      "Leave 13 mm on every side; in a bathroom, sealing that gap with flexible silicone is a must.": "Залиште 13 мм з усіх боків; у ванній цей зазор обов'язково заповнюють еластичним силіконом.",
+      "Leave 6 mm at the end of each row and 12 mm along the last wall.": "Залиште 6 мм у кінці кожного ряду і 12 мм уздовж останньої стіни.",
+      "Leave 6 mm at the walls when glued or nailed, and 13 mm around everything when floated.": "Залиште 6 мм біля стін для приклеєної чи прибитої підлоги і 13 мм навколо всього для плаваючої.",
       "Leave a 3.2 mm gap at every wall; in a bathroom, fill it with silicone.": "Залиште зазор 3,2 мм біля кожної стіни; у ванній заповніть його силіконом.",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Лишай зазор між дошками, щоб стікала вода, і кріпи їх шурупами для зовнішніх робіт.",
       "Leave every cleanout reachable; do not close it in behind a finished wall.": "Кожна ревізія має лишатися доступною; не зашивайте її за оздобленою стіною.",
@@ -28530,9 +29129,12 @@
       "Mortars that are not modified or only lightly modified.": "Розчини, які не модифіковані або модифіковані слабко.",
       "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers.": "Більшість плоских дахів у Монреалі робить покрівельник; запитайте, яка це система і що покриває гарантія.",
       "Most of the work is the compacted stone base under them.": "Основна робота — ущільнена щебенева основа під нею.",
+      "Most species can go over radiant heat; hickory cannot.": "Більшість порід можна класти на підігрів; гікорі не можна.",
       "Motion sensor light": "Світильник з датчиком руху",
       "Mould stays off only with regular cleaning; soap left on it lets mould grow.": "Пліснява не з'являється лише за регулярного прибирання: залишки мила дають їй рости.",
       "Mould-resistant and waterproof, but paint will not stick to it.": "Стійкий до плісняви й водонепроникний, але фарба на ньому не тримається.",
+      "Mould-resistant drywall": "Вологостійкий гіпсокартон проти плісняви",
+      "Mould-resistant drywall that will take tile must not go over a vapour barrier.": "Вологостійкий гіпсокартон під плитку не можна ставити поверх пароізоляції.",
       "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Стійкий до плісняви гіпсокартон підходить для ванних кімнат, але не для облицювання навколо ванни. Плитку навколо ванни чи в душі кладуть на цементну плиту або основу під плитку для мокрих зон.",
       "Mounted around the edges of a deck and along its stairs so nobody falls off.": "Кріпиться по краях тераси й уздовж її сходів, щоб ніхто не впав.",
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Кріпиться вгорі дверей і сам м'яко їх зачиняє, не даючи грюкати.",
@@ -28573,6 +29175,7 @@
       "NMD90 cable 14/3": "Кабель NMD90 14/3",
       "NMD90 cable 6/2": "Кабель NMD90 6/2",
       "Nail it loosely in the middle of the slots, so it can move as the temperature changes.": "Прибивай вільно, посередині прорізів, щоб він міг рухатися, коли змінюється температура.",
+      "Nail it with cleats or staples using a hardwood floor nailer, over at least 16 mm (5/8 in) plywood or 18 mm (23/32 in) OSB on joists 400 mm apart.": "Прибивайте шпильками чи скобами паркетним нейлером на фанеру щонайменше 16 мм (5/8 дюйма) або OSB 18 мм (23/32 дюйма) на балках через 400 мм.",
       "Nailed in overlapping rows over the underlayment; they are the top layer of the roof that sheds rain and snow.": "Прибивається рядами з нахлестом поверх підкладки; це верхній шар даху, що скидає дощ і сніг.",
       "Nailed over the frame of walls and roofs, or used where a panel must hold up to water better than OSB.": "Прибивається поверх каркаса стін і даху або йде туди, де панель має краще витримувати воду, ніж OSB.",
       "Nailed over the studs, rafters or joists to stiffen the frame and give a base for siding, roofing or flooring.": "Прибивається поверх стійок, крокв чи балок, щоб зробити каркас жорстким і дати основу під сайдинг, покрівлю чи підлогу.",
@@ -28593,6 +29196,8 @@
       "Never cut or notch the flanges; holes go only where the maker's chart allows.": "Ніколи не врізайте полиці; отвори робіть лише там, де дозволяє таблиця виробника.",
       "Never let insulation touch a chimney, a combustion vent, an exposed recessed light or old knob-and-tube wiring: each is a fire hazard. Mineral fibre, which doesn't burn, may suit the space around a masonry chimney; ask the building inspector.": "Ніколи не допускайте, щоб утеплювач торкався димаря, вентиляції від котла чи печі, відкритого вбудованого світильника або старої проводки на роликах: усе це небезпека пожежі. Навколо цегляного димаря може підійти мінеральна вата, бо вона не горить; запитайте будівельного інспектора.",
       "Never more than 125 mils wet; clean tools with water before it dries.": "Ніколи не більше 125 міл мокрого шару; мийте інструмент водою, поки не висохла.",
+      "Never on a slope under 2:12; from 2:12 to under 4:12, the maker's low-slope underlayment rules apply.": "Ніколи на схил менше 2:12; від 2:12 до менш ніж 4:12 діють правила виробника щодо підкладки для пологих дахів.",
+      "Never wet-mop it; clean it with a damp cloth.": "Ніколи не мийте мокрою шваброю; мийте вологою ганчіркою.",
       "New concrete must cure 28 days.": "Новий бетон має витримати 28 днів.",
       "New concrete must cure 28 days. Tape a 60 cm square of plastic to the floor for 24 hours; if drops form under it, the moisture must be treated first.": "Новий бетон має витримати 28 днів. Приклейте до підлоги квадрат плівки 60 см на 24 години; якщо під ним з'являться краплі, спершу треба усунути вологу.",
       "New pressure-treated wood must dry before staining; the can says how to check.": "Нову оброблену під тиском деревину фарбують лише після висихання; на банці сказано, як це перевірити.",
@@ -28630,6 +29235,7 @@
       "On a level floor that is walked on wet, the tile's wet DCOF must be 0.42 or more; outside and on pool decks 0.60 or more; on ramps 0.65 or more.": "На рівній підлозі, по якій ходять мокрою, мокрий DCOF плитки має бути 0,42 або більше; надворі й біля басейну 0,60 або більше; на пандусах 0,65 або більше.",
       "On countertops and wherever the grout must stand up to stains and chemicals.": "На стільницях і всюди, де затирка має витримувати плями й хімію.",
       "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box.": "На зовнішніх стінах і стелі верхнього поверху зберігає пароізоляцію цілою навколо коробки.",
+      "On grade or above only.": "Лише на рівні ґрунту або вище.",
       "On hard, non-porous surfaces, full grip and hardness can take 3 to 4 days.": "На твердих непористих поверхнях повне зчеплення й твердість можуть настати через 3–4 дні.",
       "On new cedar or redwood, let it dry 24 hours before the topcoat.": "На новому кедрі чи секвої дайте висохнути 24 години перед фінішним шаром.",
       "On new drywall it is its own primer, in 1 or 2 coats; new wood needs a primer first.": "На новому гіпсокартоні вона сама є ґрунтом, 1 або 2 шари; нове дерево спершу ґрунтують.",
@@ -28672,6 +29278,7 @@
       "Outdoor power, water and the garage": "Зовнішню електрику, воду й гараж",
       "Outdoor wood, where the maker names its spar urethane instead.": "Деревина надворі, для якої виробник радить свій яхтовий уретан.",
       "Outdoor wood; it is for interior use only.": "Деревина надворі; вона лише для робіт усередині.",
+      "Outdoor work.": "Зовнішні роботи.",
       "Outdoors.": "Надворі.",
       "Outlet 8 in from the channel end, to avoid obstacles such as joists.": "Вихід за 203 мм (8 дюймів) від краю каналу, щоб обійти перешкоди, як-от лаги.",
       "Outlet and switch gaskets": "Ущільнювачі для розеток і вимикачів",
@@ -28693,7 +29300,9 @@
       "Outside, use shellac primer only on knots and sap streaks, then prime the whole wall with a water- or oil-based primer before the paint.": "Надворі шелаковий ґрунт наносять лише на сучки й смоляні смуги, а всю стіну ґрунтують водним або олійним ґрунтом перед фарбою.",
       "Over an existing floating or glued-down floor.": "Поверх наявної плаваючої або приклеєної підлоги.",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Над островом чи столом вішайте його досить низько, щоб освітлювати поверхню, і досить високо, щоб не заважав бачити.",
+      "Over concrete, lay 0.15 mm (6 mil) poly before a cork underlay, then float the laminate on it.": "На бетоні спершу постеліть плівку 0,15 мм (6 міл), тоді коркову підкладку, а на неї плаваючий ламінат.",
       "Over drywall in a shower, the board's joints need no tape first.": "Поверх гіпсокартону в душі шви плит не треба спершу проклеювати стрічкою.",
+      "Over exterior-grade plywood or OSB at least 15.9 mm (5/8 in) thick, on framing at most 610 mm apart, with deflection no more than L/360.": "На фанеру чи OSB для зовнішніх робіт щонайменше 15,9 мм (5/8 дюйма) завтовшки, на каркас щонайбільше через 610 мм, з прогином не більше L/360.",
       "Over loose, painted or wood surfaces it needs galvanized diamond mesh, and building paper over wood.": "На неміцній, фарбованій чи дерев'яній поверхні потрібна оцинкована сітка, а на дереві ще будівельний папір.",
       "Over old caulk, or on damp or dirty surfaces.": "Поверх старого герметика чи на вологих або брудних поверхнях.",
       "Overhead, only with permanent fasteners as well.": "Над головою лише разом з постійним кріпленням.",
@@ -28852,6 +29461,7 @@
       "Poured on an uneven subfloor or slab; it spreads out flat before you lay tile or a floating floor.": "Заливається на нерівну основу чи плиту; розтікається рівно перед укладанням плитки чи плаваючої підлоги.",
       "Prefabricated shower ramp": "Готовий пандус для душової",
       "Prefabricated sloped shower tray": "Готовий піддон з ухилом",
+      "Prefinished hardwood made for every storey, nailed or stapled on plywood or OSB, glued on wood or concrete, or floated on an underlayment.": "Паркетна дошка з заводським покриттям для будь-якого поверху, прибита чи на скобах до фанери чи OSB, приклеєна до дерева чи бетону або плаваюча на підкладці.",
       "Prehung interior door": "Міжкімнатні двері з коробкою",
       "Premixed mastic or tile adhesive from a pail.": "Готова мастика чи плитковий клей з відра.",
       "Pressed into a hole or crack in a foundation wall where water is coming in; it sets in minutes, even wet.": "Втискається в отвір чи тріщину у фундаментній стіні, звідки йде вода; схоплюється за хвилини навіть мокрим.",
@@ -28986,6 +29596,8 @@
       "Roofing felt": "Покрівельний руберойд",
       "Roofing nails": "Покрівельні цвяхи",
       "Roofing nails, about four per shingle": "Покрівельні цвяхи, приблизно чотири на гонт",
+      "Roofs flatter than 2:12.": "Дахи пологіші за 2:12.",
+      "Rooms with constant high humidity, such as an indoor pool.": "Приміщення з постійно високою вологістю, як-от критий басейн.",
       "Rotted wood, which needs an epoxy filler.": "Гнилої деревини, для якої потрібна епоксидна шпаклівка.",
       "Rough in a new sink": "Підвести комунікації до нової мийки",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Віконний проріз у дерев'яному каркасі з похилим або загерметизованим низом",
@@ -29037,6 +29649,7 @@
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Затирка з піском, для плитки 30 × 30 см зі швом 3 мм",
       "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Затирка з піском, для мозаїки 5 × 5 см зі швом 3 мм",
       "Sandpaper or sanding sponge": "Шліфувальний папір чи губка",
+      "Saunas, floods and water left standing on it or trapped under it.": "Сауни, затоплення й вода, що стоїть на ній чи потрапила під неї.",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
       "Schluter DITRA or DITRA-PS": "Schluter DITRA або DITRA-PS",
@@ -29145,6 +29758,7 @@
       "Set it in a highly modified mortar approved for glass, with a 3/16 x 1/4 inch V-notch trowel, and back-butter for full coverage.": "Кладіть на сильно модифікований розчин, схвалений для скла, V-подібним шпателем 3/16 x 1/4 дюйма, і намащуйте тильний бік для повного покриття.",
       "Set it in a medium-bed thin-set mortar, with the back of each tile wetted with a sponge.": "Кладіть на середньошаровий тонкошаровий розчин, змочивши тильний бік кожної плитки губкою.",
       "Set it in a mortar its maker names for its size, and grout the joint width the maker gives.": "Кладіть на розчин, який називає виробник для її розміру, і затирайте шви тієї ширини, яку він дає.",
+      "Set it in latex-fortified mortar with a 6 mm square-notch trowel, its joints staggered from the subfloor's, leaving 3 mm at ends and edges.": "Кладіть на тонкошаровий розчин з латексом зубчастим шпателем 6 мм, зміщуючи шви відносно швів чорнової підлоги, із зазором 3 мм на кінцях і краях.",
       "Set it sloping away from the wall, right under the downspout's outlet.": "Кладіть його з ухилом від стіни прямо під вихід водостічної труби.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Верх фланця на рівні чистої підлоги, центр — на монтажній відстані унітаза від стіни.",
       "Set on backsplashes, bathroom walls and shower walls for a bright, wipe-clean finish.": "Кладуть на фартухи, стіни ванної та стіни душу для яскравої поверхні, яку легко витерти.",
@@ -29239,7 +29853,9 @@
       "Snaps into the electrical panel; each one feeds one circuit and trips to cut the power if the wire is overloaded.": "Защіпується в електрощиток; кожен живить одну лінію і вимикає струм, якщо дріт перевантажено.",
       "Snaps into the panel in place of a regular breaker for bedroom and living area circuits; it trips when it senses sparking in a wire.": "Ставиться в щиток замість звичайного автомата на лінії спалень і житлових кімнат; вимикається, коли відчуває іскріння в дроті.",
       "Solder the copper transition fitting first and let it cool before joining the PEX; the soldering heat can damage PEX. A push-fit fitting listed to ASSE 1061 can also join the two.": "Спершу припаяйте перехідник до міді й дайте йому охолонути, а тоді під'єднуйте PEX: жар паяння може пошкодити PEX. З'єднати їх можна й push-фітингом за стандартом ASSE 1061.",
+      "Solid hardwood floor": "Масивна паркетна дошка",
       "Solid hardwood flooring": "Масивна паркетна дошка",
+      "Solid prefinished hardwood boards nailed on a wood subfloor, on or above grade.": "Масивні дошки з заводським покриттям, прибиті до дерев'яної чорнової підлоги, на рівні ґрунту або вище.",
       "Soupy mixes, since extra water weakens it.": "Рідких сумішей, бо зайва вода її послаблює.",
       "Soupy mixes, which crack and lose strength.": "Рідких сумішей, які тріскаються й втрачають міцність.",
       "Soupy mixes, which crack.": "Рідких сумішей, які тріскаються.",
@@ -29369,6 +29985,7 @@
       "Tall pantry cabinet": "Висока шафа-пенал",
       "Tape every vertical seam with the maker's tape.": "Проклейте кожен вертикальний шов стрічкою виробника.",
       "Tape the joints and apply three thin coats of compound, sanding between coats.": "Проклейте шви стрічкою й нанесіть три тонкі шари шпаклівки, шліфуючи між шарами.",
+      "Tape the joints with tile backer tape and level them.": "Проклейте шви стрічкою для цементної плити й вирівняйте їх.",
       "Taping compound": "Стрічкова шпаклівка",
       "Taping knife": "Шпатель для швів",
       "Teflon-coated parts, polyethylene, polypropylene and acrylic sheet, which it hardly sticks to.": "Деталей із тефлоновим покриттям, поліетилену, поліпропілену й акрилового скла: до них майже не прилипає.",
@@ -29438,6 +30055,7 @@
       "The roof covering": "Покриття даху",
       "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles, with drip edge, a ridge vent and eavestroughs. Quantities are per square metre of roof slope, not of floor, or per metre of the roof's eaves, rake edges or ridge.": "Настил даху, вкритий самоклейною мембраною там, де утворюються крижані затори, синтетичною підкладкою в інших місцях, потім асфальтовою черепицею, з капельником, гребеневим вентилятором і ринвами. Кількості рахуються на квадратний метр схилу даху, а не підлоги, або на метр карнизів, фронтонних звисів чи гребеня даху.",
       "The round collar fixed to the trunk where a branch starts; its damper lets the installer balance the air to each room.": "Кругла врізка на магістралі, звідки починається гілка; заслінкою монтажник балансує повітря в кожну кімнату.",
+      "The sheet calls it water-durable, not waterproof.": "Паспорт називає її стійкою до води, а не водонепроникною.",
       "The sheet metal box on the furnace that every supply trunk leaves from, or that brings the return air down to the filter.": "Короб із листового металу на печі, від якого йдуть подавальні магістралі, або який опускає зворотне повітря до фільтра.",
       "The shower": "Душ",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "Основа душової — піддон KERDI-SHOWER або стяжка.",
@@ -29445,6 +30063,7 @@
       "The slab must have cured, usually at least 30 days.": "Стяжка має бути витримана, зазвичай щонайменше 30 днів.",
       "The springs hold great force: leave spring work to a technician.": "Пружини мають велике зусилля: роботу з ними лишайте технікові.",
       "The strip the door closes against; set it so the closed door sits evenly along the jamb.": "Планка, до якої зачиняються двері; ставте її так, щоб зачинені двері рівно прилягали по всій коробці.",
+      "The subfloor must be flat within 5 mm over 3 m, and its moisture under 12% and within 4% of the boards.": "Чорнова підлога має бути рівною в межах 5 мм на 3 м, а її вологість нижче 12% і не більше ніж на 4% вища за дошки.",
       "The subfloor must be plywood or OSB.": "Основа має бути з фанери або OSB.",
       "The subfloor must be plywood, OSB or concrete.": "Основа має бути з фанери, OSB або бетону.",
       "The surface must be between 5 °C and 30 °C; protect it from freezing until it sets.": "Поверхня має бути від 5 °C до 30 °C; бережіть від морозу, доки не схопиться.",
@@ -29570,6 +30189,7 @@
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Розділювальна й гідроізоляційна мембрана; стики підлоги зі стінами закривають KERDI-BAND",
       "Uncoupling membrane": "Розділювальна мембрана",
       "Uncoupling membrane, bonded with modified thin-set": "Розділювальна мембрана, приклеєна модифікованим розчином",
+      "Under a water-based ceiling texture, run it across framing at most 406 mm apart.": "Під водну фактурну фарбу на стелі кладіть лист упоперек каркаса щонайбільше через 406 мм.",
       "Under an epoxy coating, unless the epoxy maker approves.": "Під епоксидним покриттям, якщо виробник епоксидки не дозволяє.",
       "Under an insulated ceiling use an IC-rated, airtight model.": "Під утепленою стелею беріть модель з позначкою IC, герметичну.",
       "Under water only with ceramic or porcelain, after 28 days of curing; apply between 4 °C and 35 °C.": "Під воду лише з керамікою чи керамогранітом, після 28 днів твердіння; наносьте при 4…35 °C.",
@@ -29583,6 +30203,7 @@
       "Unplug everything on the circuit and reset the breaker.": "Вимкніть з розеток усе на цій лінії й увімкніть автомат.",
       "Unsanded cement grout": "Затирка без піску",
       "Up to 10 mm per coat; for more, roughen it, wait 24 hours and add another coat.": "До 10 мм за шар; для більшого зробіть поверхню шорсткою, зачекайте 24 години й нанесіть ще шар.",
+      "Up to 15 x 15 m (50 x 50 ft) with no transition at doorways.": "До 15 x 15 м (50 x 50 футів) без порогів у дверях.",
       "Up to 5 cm deep as it comes; for deeper repairs add 0.5 kg of fine gravel (12.5 mm or less) per 1 kg.": "До 5 см завглибшки як є; для глибших додайте 0,5 кг дрібного гравію (до 12,5 мм) на 1 кг.",
       "Use": "Призначення",
       "Use 0.15 mm (6 mil) sheet labelled to the CGSB standard.": "Беріть плівку 0,15 мм (6 міл) з маркуванням стандарту CGSB.",
@@ -29654,6 +30275,7 @@
       "Walls": "Стіни",
       "Walls and ceiling": "Стіни й стелю",
       "Walls and ceiling outside the shower": "Стіни й стелю поза душем",
+      "Walls and ceilings, which take the 12.7 or 15.9 mm board.": "Стіни й стелі, для яких беруть плиту 12,7 або 15,9 мм.",
       "Walls taller than the maker's limit need an engineer and geogrid.": "Стінки, вищі за межу виробника, потребують інженера й георешітки.",
       "Walls where type N mortar is specified.": "Стін, де вказано розчин типу N.",
       "Walls where type S mortar is specified.": "Стін, де вказано розчин типу S.",
@@ -29667,6 +30289,7 @@
       "Water supply": "Водопостачання",
       "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings.": "Водопровідна труба, часто в старих будинках; несе гарячу і холодну воду, з'єднується паянням або швидкими фітингами.",
       "Water-based epoxy garage floor coating": "Епоксидне покриття на водній основі для підлоги гаража",
+      "Water-resistant laminate floor": "Вологостійка ламінатна підлога",
       "Waterborne alkyd enamel for trim, doors and cabinets": "Водорозбавна алкідна емаль для лиштв, дверей і шаф",
       "Waterproof bathroom floor on wood": "Водонепроникна підлога ванної на дереві",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Гідроізольована підлога ванної на дереві, MAPEI Mapeguard UM",
@@ -29693,6 +30316,7 @@
       "When replacing pulls, match the hole spacing, centre to centre.": "Замінюючи ручки, звірте відстань між отворами (від центру до центру).",
       "When the roof is flatter than 2:12, where shingles must not go.": "Коли дах положистіший за 2:12, де черепицю класти не можна.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Де відгалуження 1/2 дюйма відходить від лінії 3/4 дюйма, потрібен перехідний трійник.",
+      "Where it will take tile, it must not go over a vapour barrier.": "Де на нього лягатиме плитка, його не можна ставити поверх пароізоляції.",
       "Where the material is used": "Де застосовується матеріал",
       "Where the tile also goes on the floor or outside; glazed wall tile is rated for walls only, and outdoors only where it never freezes.": "Де плитка йде й на підлогу або надвір; глазурована настінна плитка призначена тільки для стін, а надворі тільки там, де ніколи не мерзне.",
       "Where the wood has rotted, once the soft wood is cut out.": "Там, де деревина згнила, після вирізання м'якої деревини.",
@@ -29706,6 +30330,7 @@
       "Whole-house surge protector": "Захист від перенапруги для всього будинку",
       "Whole-house water filter": "Фільтр води на весь будинок",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Чи буде ця підлога намокати, як у ванній, передпокої чи пральні?",
+      "Wind tested to ASTM D3161 Class F and ASTM D7158 Class H.": "Випробувана на вітер за ASTM D3161 клас F і ASTM D7158 клас H.",
       "Window": "Вікно",
       "Window casing": "Віконна лиштва",
       "Window head flashing": "Відлив над вікном",
@@ -29816,9 +30441,12 @@
       "2x8, 38 x 184 mm": "2x8, 38 x 184 мм",
       "3 in (75 mm) waste pipe": "Канализационная труба 75 мм (3 дюйма)",
       "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 мм (2x6), не реже чем через 600 мм под крышей и одним этажом, высотой между опорами не более 3,0 м",
+      "4 nails per shingle; 6 on steep slopes and where the wind is high.": "4 гвоздя на гонт; 6 на крутых скатах и там, где сильный ветер.",
       "A 100 % silicone that does not harm fresh- or saltwater fish once cured, for building and repairing aquariums.": "Силикон 100 %, который после отверждения не вредит пресноводным и морским рыбам; для склейки и ремонта аквариумов.",
       "A 100% acrylic exterior latex for wood, fibre cement, hardboard, vinyl and aluminium siding, shakes, unglazed brick, concrete, stucco, block and primed metal.": "Наружная 100% акриловая латексная краска для дерева, фиброцемента, ДВП, винилового и алюминиевого сайдинга, гонта, неглазурованного кирпича, бетона, штукатурки, блоков и загрунтованного металла.",
       "A 100% acrylic semi-solid stain for decks, siding, fences, shakes and outdoor furniture of softwood such as cedar and pine, new pressure-treated wood included; the grain still shows.": "100% акриловая полукроющая морилка для настилов, сайдинга, заборов, гонта и садовой мебели из хвойных пород, например кедра и сосны, также новой пропитанной древесины; текстура остаётся видна.",
+      "A 12.7 mm (1/2 in) gypsum board with a moisture-resistant core and mould-resistant papers, for walls and ceilings where moisture and mould resistance are wanted, and as a tile base in dry spots.": "Гипсокартон 12,7 мм (1/2 дюйма) с влагостойким сердечником и стойкой к плесени бумагой, для стен и потолков, где нужна стойкость к влаге и плесени, и как основание под плитку в сухих местах.",
+      "A 6.4 mm (1/4 in) cement board made as a base for ceramic tile on floors and countertops inside the house; water-durable and mould-resistant.": "Цементная плита 6,4 мм (1/4 дюйма), сделанная как основание под керамическую плитку на полах и столешницах внутри дома; стойкая к воде и плесени.",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "Мембрану KERDI, вместе со швами, клеят раствором Schluter или немодифицированным плиточным клеем, подходящим к основанию. Перед покупкой проверьте, какой раствор называет производитель мембраны.",
       "A bagged mix of cement, sand and stone for new footings, walks, slabs, steps and patios, overlays and repairs 5 cm thick or more, and for setting posts.": "Сухая смесь цемента, песка и щебня для новых подошв фундамента, дорожек, плит, ступеней и патио, накладок и ремонта толщиной от 5 см, а также для установки столбов.",
       "A basement window": "Окно подвала",
@@ -29856,6 +30484,7 @@
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Отделанная стена фундамента: жёсткий пенопласт на бетоне, каркас 2x4 с минеральной ватой, затем окрашенный гипсокартон. Количество деталей каркаса — оценка для стен высотой до 2,4 м. Прежде чем закрывать стену, проверь, требуют ли нормы полиэтиленовую пароизоляцию с выбранным пенопластом.",
       "A finned coil in a box on top of the furnace; refrigerant from the outdoor unit warms or cools the air the furnace's fan blows through it.": "Оребрённый теплообменник в коробе на печи; хладагент от наружного блока греет или охлаждает воздух, который через него гонит вентилятор печи.",
       "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Плавающий пол над бетонной плитой: профилированная мембрана даёт плите просыхать, шпунтованные панели распределяют нагрузку, а виниловые доски завершают покрытие.",
+      "A floating laminate floor made for every room of a home, bathrooms included.": "Плавающий ламинатный пол для всех комнат дома, ванной тоже.",
       "A foam strip laid on the concrete before the wood sill plate goes down on it.": "Поролоновая лента, которую кладут на бетон перед тем, как на него ляжет деревянная обвязка.",
       "A galvanized steel angle set over a window or door opening in a brick wall carries the brick above the opening.": "Оцинкованный стальной уголок над окном или дверью в кирпичной стене держит кирпич над проёмом.",
       "A garage door": "Гаражные ворота",
@@ -29929,6 +30558,7 @@
       "A thin layer of glass-fibre batts or loose fill between the ceiling joists.": "Тонкий слой стекловолоконных матов или засыпки между потолочными балками.",
       "A thin polyethylene sheet with fleece on both sides, bonded under tile as waterproofing and a vapour retarder in showers, tub surrounds and home steam showers, on walls and floors.": "Тонкая полиэтиленовая плёнка с флизелином с обеих сторон, которую приклеивают под плитку как гидроизоляцию и пароизоляцию в душах, у ванн и в домашних паровых душах, на стенах и полах.",
       "A thin strip nailed along the inside of the door jamb; the door rests against it when closed.": "Тонкая планка, прибитая по внутренней стороне коробки; закрытая дверь упирается в неё.",
+      "A tile base in tubs and showers.": "Основание под плитку в ваннах и душах.",
       "A tiled bathroom floor over a wood subfloor, on cement board underlayment painted with a liquid waterproofing membrane.": "Плиточный пол ванной на деревянном основании, на цементной плите, покрытой жидкой гидроизоляцией.",
       "A tiled floor over a wood subfloor on an uncoupling membrane made waterproof by taping its seams and the floor-wall joints.": "Плитка на деревянном основании по разделительной мембране, которая становится гидроизоляцией, когда её швы и стыки пола со стенами проклеены лентой.",
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Стена душа или мокрой зоны из цементной плиты, покрытая приклеенной листовой гидроизоляционной мембраной, под плитку.",
@@ -29945,6 +30575,7 @@
       "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for.": "Двухкомпонентный набор герметизирует и утепляет обвязку за один раз; проветривай помещение и надень защиту, которую требует инструкция набора.",
       "A two-part water-based epoxy coating for sound concrete garage floors.": "Двухкомпонентное эпоксидное покрытие на водной основе для прочных бетонных полов гаража.",
       "A two-part, 100 % solids epoxy grout, also usable as a setting mortar, for joints from 1.6 to 13 mm on countertops, backsplashes, tubs, showers and pools that stay wet; it needs no sealer.": "Двухкомпонентная эпоксидная затирка со 100 % сухого остатка, которую можно использовать и как клей, для швов от 1,6 до 13 мм на столешницах, фартуках, у ванн, в душевых и бассейнах, которые постоянно мокрые; пропитки не требует.",
+      "A two-piece laminated asphalt shingle on a fibreglass mat for sloped roofs.": "Двухслойная ламинированная битумная черепица на стеклохолсте для скатных крыш.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Вертикальный стояк опирается на хомут у основания и далее не реже чем через каждые 7,5 м.",
       "A vinyl plank floor that floats or is glued down, made for every room of a home, bathrooms included.": "Виниловый пол из досок, который укладывают плавающим способом или на клей, для всех комнат дома, ванной тоже.",
       "A walkway or patio": "Дорожку или площадку",
@@ -30118,6 +30749,7 @@
       "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Прежде чем нанимать подрядчика, введите номер его лицензии в реестр владельцев лицензий RBQ: он показывает, действует ли лицензия, её категории и подкатегории и кто предоставляет подрядчику гарантийный залог. Наняв подрядчика с лицензией, вы получаете доступ к финансовой гарантии в случае спора.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Прежде чем копать, даже вручную под опоры террасы, столбы или посадки, закажите в Info-Excavation разметку подземных сетей; запрос бесплатный. Сети могут лежать близко к поверхности. Копайте только в пределах размеченного участка и не ближе 1,5 м от электроопоры или её растяжки.",
       "Below 5 °C, or to set a fence post by pouring the mix and the water into the hole together.": "Ниже 5 °C или чтобы установить столб, засыпая смесь и заливая воду в яму одновременно.",
+      "Below grade only where the foundation and the slab are fully leakproof.": "Ниже уровня грунта только там, где фундамент и плита полностью герметичны.",
       "Below grade.": "Ниже уровня земли.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
@@ -30126,12 +30758,14 @@
       "Blown cellulose or glass-fibre loose fill": "Выдувная целлюлоза или засыпка из стекловолокна",
       "Blown over the attic floor between and over the joists to keep heat in the rooms below.": "Выдувается на пол чердака между балками и поверх них, чтобы держать тепло в комнатах ниже.",
       "Board sheathing, planks often laid on the diagonal": "Дощатая обшивка, доски часто по диагонали",
+      "Boards are 1219 mm (4 ft) wide and 8 to 12 ft long; install them as GA-216 and ASTM C840 say.": "Листы 1219 мм (4 фута) шириной и 8–12 футов длиной; монтируйте по GA-216 и ASTM C840.",
       "Boards made of wood fibre and plastic, screwed or clipped to the deck joists as the walking surface.": "Доски из древесного волокна и пластика, прикрученные или закреплённые клипсами к лагам как поверхность для ходьбы.",
       "Boards nailed on the outside walls, painted or stained, as the outer skin of the house.": "Доски, прибитые на наружные стены, окрашенные или пропитанные, как наружная обшивка дома.",
       "Boards or panels nailed on the outside walls that look like wood and form the outer skin.": "Доски или панели, прибитые на наружные стены, выглядят как дерево и служат наружной обшивкой.",
       "Boards that line the rough opening and carry the hinges and the latch strike of a door.": "Доски, которые обрамляют проём и держат петли и ответную планку замка двери.",
       "Boards, about 19 mm, often on the diagonal": "Доски, около 19 мм, часто по диагонали",
       "Boards, about 19 mm, sometimes with gaps": "Доски, около 19 мм, иногда с промежутками",
+      "Boards, floors and roofing": "Плиты, полы и кровля",
       "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank.": "Крепится болтами к фланцу в полу ванной и сливает в канализационную трубу под полом; бачок наполняется шлангом от крана в стене.",
       "Bond it with the maker's mortar or an unmodified thin-set; no premixed mastic.": "Клейте на раствор производителя или немодифицированный тонкослойный; без готовой мастики.",
       "Bond it with the thin-set its maker names, never premixed mastic; overlap the seams 5 cm.": "Клейте на тонкослойный раствор, который называет производитель, никогда на готовую мастику; швы с нахлёстом 5 см.",
@@ -30223,6 +30857,7 @@
       "Cedar and redwood without a primer first, because they bleed.": "Кедр и секвойя без предварительного грунта, потому что они проступают.",
       "Ceiling": "Потолок",
       "Ceiling fan": "Потолочный вентилятор",
+      "Ceiling framing at most 406 mm (16 in) apart when the board runs along it, 610 mm (24 in) when across; walls 610 mm.": "Каркас потолка не реже чем через 406 мм (16 дюймов), когда лист идёт вдоль, и 610 мм (24 дюйма), когда поперёк; стены 610 мм.",
       "Ceiling joists": "Балки потолка",
       "Ceiling joists or strapping": "Балки перекрытия или обрешётка",
       "Ceiling joists, about 2x6 in": "Потолочные балки, примерно 2x6 дюйма",
@@ -30235,6 +30870,7 @@
       "Cement board floor with liquid waterproofing": "Пол на цементной плите с жидкой гидроизоляцией",
       "Cement board screws, 200 mm apart on floors": "Шурупы для цементной плиты, шаг 200 мм на полу",
       "Cement board screws, 200 mm apart on walls": "Шурупы для цементной плиты, шаг 200 мм на стенах",
+      "Cement board underlayment for tile floors": "Цементная плита-подложка под плиточный пол",
       "Cement board underlayment, 8 mm": "Цементная плита-подложка, 8 мм",
       "Cement board wall with MAPEI Mapeguard WP 200 sheet membrane": "Стена из цементной плиты с листовой мембраной MAPEI Mapeguard WP 200",
       "Cement board wall with liquid waterproofing": "Стена из цементной плиты с жидкой гидроизоляцией",
@@ -30338,10 +30974,12 @@
       "Concrete anchors": "Анкеры для бетона",
       "Concrete and masonry sealer": "Пропитка для бетона и кирпича",
       "Concrete and other cement surfaces, chimneys, stovepipes and fireplaces.": "Бетона и других цементных поверхностей, дымоходов, труб печей и каминов.",
+      "Concrete at no more than 80% relative humidity and plywood at 12% or less; flat within 4.8 mm over 3 m.": "Бетон с относительной влажностью не более 80%, а фанера 12% или меньше; ровность в пределах 4,8 мм на 3 м.",
       "Concrete block": "Бетонный блок",
       "Concrete form tube": "Опалубочная труба для бетонной опоры",
       "Concrete foundation wall": "Бетонная стена фундамента",
       "Concrete mix": "Сухая бетонная смесь",
+      "Concrete must be at least 30 days old, 3000 psi, and give off no more than 3 lbs of moisture per 1,000 sq ft in 24 hours.": "Бетону должно быть не менее 30 дней, прочность 3000 psi, и он должен выделять не более 3 фунтов влаги на 1000 кв. футов за 24 часа.",
       "Concrete must cure 28 days and a mortar bed 7 days before tiling.": "Бетон должен выдержать 28 дней, а растворная стяжка 7 дней перед укладкой плитки.",
       "Concrete piers poured in form tubes, below the frost line": "Бетонные опоры, залитые в опалубочные трубы, ниже глубины промерзания",
       "Concrete repair mortar": "Ремонтный раствор для бетона",
@@ -30450,6 +31088,7 @@
       "Drains of NPS 3 or less fall at least 1 in 50.": "Канализационные трубы NPS 3 и меньше имеют уклон не менее 1 к 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Канализация, вентиляционные стояки, водоснабжение и приборы подпадают под главу III (Сантехника) Строительного кодекса Квебека.",
       "Drawer slide": "Направляющие для ящиков",
+      "Drill or screw gun": "Дрель или шуруповёрт",
       "Drill the hole size printed on the box and keep the distance from the edge it asks for.": "Сверлите отверстие размера, указанного на коробке, и соблюдайте расстояние от края, которое там требуют.",
       "Drip edge": "Карнизная планка",
       "Drip edge along the eaves, under the membrane": "Капельник вдоль карнизов, под мембраной",
@@ -30502,6 +31141,7 @@
       "Embed paper tape in it; a layer thinner than 3 mm, or on a porous surface, may not set or bond.": "Вклеивайте в неё бумажную ленту; слой тоньше 3 мм или на пористой поверхности может не схватиться и не сцепиться.",
       "Encaustic cement tile": "Цементная плитка энкаустика",
       "Engineered I-joist": "Двутавровая клеёная балка",
+      "Engineered hardwood floor": "Инженерная паркетная доска",
       "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Рассчитаны по TPIC 2019, со связями по чертежам ферм, продольные связи закреплены не реже чем каждые 6,10 м",
       "Engineered wood flooring": "Инженерная деревянная доска",
       "Engineered wood siding": "Обшивка из инженерной древесины",
@@ -30633,6 +31273,7 @@
       "Fix a squeaky floor": "Убрать скрип пола",
       "Fix every leak and source of moisture before covering the wall.": "Устраните каждую протечку и источник влаги, прежде чем закрывать стену.",
       "Fix it into studs or with anchors rated for pulling loads.": "Крепите к стойкам или дюбелями, рассчитанными на нагрузку на вырыв.",
+      "Fix it with 32 mm tile backer screws or 38 mm galvanized roofing nails, 203 mm apart both ways and 10 to 16 mm from the edges.": "Крепите шурупами для цементной плиты 32 мм или оцинкованными кровельными гвоздями 38 мм через 203 мм в обе стороны и в 10–16 мм от краёв.",
       "Fix its brackets into studs or blocking, at a height you can grip along the whole stair.": "Крепите кронштейны к стойкам или закладным, на высоте, за которую удобно держаться вдоль всей лестницы.",
       "Fix rotten wood behind it first; the aluminium only hides it.": "Сначала замените гнилое дерево под ней; алюминий лишь прячет его.",
       "Fixed to a stud or joist; the wires end inside it, and a receptacle, switch or light fixture mounts on it.": "Крепится к стойке или балке; в ней заканчиваются провода, а на неё ставят розетку, выключатель или светильник.",
@@ -30641,6 +31282,8 @@
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Сначала загерметизируйте оконный проём лентой: подоконник, потом бока, потом верх, чтобы вода, прошедшая мимо окна, вытекала наружу. Поставьте окно на клинья, заполните зазор пеной с малым расширением изнутри, а сверху накройте отливом, заведённым под ветрозащитную мембрану. Где инструкция производителя окна отличается, первой идёт она.",
       "Flashing over windows and doors, exterior sealant at the joints": "Отливы над окнами и дверями, фасадный герметик в стыках",
       "Flat roof membrane": "Мембрана для плоской крыши",
+      "Flat within 5 mm over 3 m for a glued or nailed floor, within 2 mm over 2 m for a floated one.": "Ровность в пределах 5 мм на 3 м для приклеенного или прибитого пола и 2 мм на 2 м для плавающего.",
+      "Float it on the maker's underlay, taped at the seams; with cork underlay over concrete, lay 0.15 mm (6 mil) poly first.": "Кладите плавающим способом на подложку производителя со швами, проклеенными лентой; с пробковой подложкой на бетоне сначала постелите плёнку 0,15 мм (6 мил).",
       "Floating vinyl plank flooring": "Плавающий виниловый пол",
       "Floats on its underlay; most types swell if water stands on the seams.": "Плавает на своей подложке; большинство видов разбухает, если вода стоит на швах.",
       "Flood test required": "Требуется испытание заливом водой",
@@ -30663,6 +31306,7 @@
       "Flooring cleats and staples": "Скобы и гвозди для паркета",
       "Floors": "Полы",
       "Floors and countertops; the sheet rates it for walls only.": "Полы и столешницы; лист разрешает её только на стены.",
+      "Floors with radiant heat.": "Полы с подогревом.",
       "Floors, decks, and anything under water or wet for long.": "Полы, настилы и всё, что под водой или долго мокрое.",
       "Foam backer rod": "Уплотнительный шнур",
       "Foam board adhesive": "Клей для пенных плит",
@@ -30846,6 +31490,7 @@
       "Heavy boards nailed in rows on the outside walls; a durable outer skin that does not burn or rot.": "Тяжёлые доски, прибитые рядами на наружные стены; прочная наружная обшивка, которая не горит и не гниёт.",
       "Heavy chemicals, high heat or pressure washing, and joints wider than 13 mm.": "Агрессивной химии, сильного нагрева или мойки под давлением и швов шире 13 мм.",
       "Height compensation board": "Плита для выравнивания высоты",
+      "Hickory over radiant heat.": "Гикори над подогревом.",
       "Hidden deck fasteners": "Скрытый крепёж для террасы",
       "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head.": "Спрятан в стене душа; к нему подходят трубы горячей и холодной воды, а ручка задаёт температуру воды в лейке.",
       "High-strength air-entrained concrete": "Высокопрочный бетон с вовлечённым воздухом",
@@ -31002,9 +31647,11 @@
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H, когда труба подходит сбоку",
       "Keep PEX at least 15 cm (6 in) from a water heater's flue pipe, and connect it through a metal connector long enough that the PEX never gets hot.": "Держите PEX минимум в 15 см (6 дюймах) от дымовой трубы водонагревателя и подключайте через металлическую подводку такой длины, чтобы PEX никогда не нагревался.",
       "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Держите PEX подальше от солнца. Снаружи его кладут только в землю или под защитой, а там, куда падает дневной свет, как в неотделанном подвале, нужен чехол или изоляция, одобренные производителем PEX.",
+      "Keep about 45% relative humidity; 25 to 80% for a glued or nailed floor, 30 to 60% for a floated one.": "Держите около 45% относительной влажности; 25–80% для приклеенного или прибитого пола, 30–60% для плавающего.",
       "Keep floors free of heavy traffic for 72 hours. No sealer is needed.": "Не нагружайте пол тяжёлым движением 72 часа. Пропитка не нужна.",
       "Keep it 51 mm from devices that give off heat.": "Держите её в 51 мм от приборов, выделяющих тепло.",
       "Keep it a hand's width away from the siding and the foundation so it doesn't hold moisture against the house.": "Держите её на ладонь от сайдинга и фундамента, чтобы она не держала влагу у дома.",
+      "Keep it below 52 °C and away from repeated or constant moisture before, during and after it goes up.": "Держите его ниже 52 °C и подальше от повторной или постоянной влаги до, во время и после монтажа.",
       "Keep it damp or covered for at least 30 minutes, or 24 hours in heat or sun; paint only after about 28 days.": "Держите влажной или накрытой не меньше 30 минут, в жару или на солнце 24 часа; красьте только примерно через 28 дней.",
       "Keep it damp or under plastic for 3 days and from freezing for 24 hours.": "Держите влажным или под плёнкой 3 дня и без мороза 24 часа.",
       "Keep it inside the concrete with the cover the plans give, never touching the soil.": "Держите её внутри бетона с защитным слоем по чертежам, чтобы она не касалась грунта.",
@@ -31018,6 +31665,7 @@
       "Keep the building at 13 °C or warmer while you work, and the pail between 13 °C and 35 °C, away from frost and sun.": "Во время работы держите в доме 13 °C и теплее, а ведро от 13 °C до 35 °C, без мороза и солнца.",
       "Keep the building at 13 °C or warmer while you work; keep the pail at 13 °C to 35 °C for 24 hours before use.": "Во время работы держите в доме 13 °C и теплее; ведро держите при 13…35 °C 24 часа перед работой.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Соблюдайте отступ от земли и крыш, который требует производитель, и грунтуйте срезы.",
+      "Keep the house near 45% relative humidity at all times, and at 22 °C for a week before you lay it.": "Держите в доме около 45% относительной влажности всегда, а 22 °C неделю перед укладкой.",
       "Keep the insulation clear of chimneys and of any light not rated for contact.": "Держите утеплитель подальше от дымоходов и от светильников, не рассчитанных на контакт с ним.",
       "Keep the mix and the base between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Смесь и основание должны быть от 5 °C до 30 °C с 24 часов до и до 48 часов после.",
       "Keep the mix and the ground between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Смесь и грунт должны быть от 5 °C до 30 °C с 24 часов до и до 48 часов после.",
@@ -31026,6 +31674,7 @@
       "Keep the mix and the wall between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Смесь и стена должны быть от 5 °C до 30 °C с 24 часов до и до 48 часов после.",
       "Keep the new mortar damp and out of frost until it has cured.": "Держите новый раствор влажным и защищённым от мороза, пока он не затвердеет.",
       "Keep the room at 13 °C or warmer; the sheet gives -7 °C to 38 °C for applying and curing.": "Держите в комнате 13 °C и теплее; паспорт даёт от -7 °C до 38 °C для нанесения и твердения.",
+      "Keep the room at 16 to 21 °C and 40 to 60% humidity.": "Держите в комнате 16–21 °C и влажность 40–60%.",
       "Keep the room between 16 °C and 21 °C; let the planks reach room temperature first.": "Держите в комнате от 16 °C до 21 °C; сначала дайте доскам набрать комнатную температуру.",
       "Keep the surface above 4 °C for 72 hours after it goes on.": "Держите поверхность теплее 4 °C в течение 72 часов после нанесения.",
       "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve.": "Держите в баке 60 °C против легионеллы, а температуру в кранах ограничивайте смесительным клапаном.",
@@ -31061,6 +31710,7 @@
       "Laid over the subfloor, nailed, glued or floating, as the finished wood floor.": "Кладётся на черновой пол, прибивается, клеится или плавает, как чистовой деревянный пол.",
       "Laid over the tops of the joists and beams before the boards go down, it keeps water out of the screw holes so the framing lasts longer.": "Её клеят на верх лаг и балок перед укладкой досок: она не пускает воду в отверстия от шурупов, и каркас служит дольше.",
       "Laminate flooring": "Ламинат",
+      "Laminated asphalt shingle": "Ламинированная битумная черепица",
       "Laminated veneer lumber (LVL) beam": "Балка LVL из клеёного шпона",
       "Landscape edging": "Бордюр для дорожек и клумб",
       "Landscape fabric": "Геотекстиль",
@@ -31077,12 +31727,16 @@
       "Lay a floating floor": "Уложить плавающий пол",
       "Lay it on a clean, dry, continuous deck.": "Кладите её на чистый, сухой, сплошной настил.",
       "Lay it over ice and water membrane where two roof slopes meet.": "Кладут поверх мембраны от льда и воды там, где сходятся два ската крыши.",
+      "Lay it with a 149 mm (5 7/8 in) exposure; one bundle covers 3.1 m² (33.3 sq ft), three bundles 9.29 m² (100 sq ft).": "Кладите с открытой частью 149 мм (5 7/8 дюйма); одна пачка покрывает 3,1 м² (33,3 кв. фута), три пачки 9,29 м² (100 кв. футов).",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Уложите или выдуйте утеплитель ровным слоем, с метками толщины для проверки.",
       "Lay the underlayment, joints taped.": "Положите подложку, проклеив стыки.",
       "Layers thinner than 5 cm.": "Слоёв тоньше 5 см.",
       "Laying the subfloor": "Укладка чернового пола",
       "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Тест на свинец в краске",
+      "Leave 13 mm on every side; in a bathroom, sealing that gap with flexible silicone is a must.": "Оставьте 13 мм со всех сторон; в ванной этот зазор обязательно заполняют эластичным силиконом.",
+      "Leave 6 mm at the end of each row and 12 mm along the last wall.": "Оставьте 6 мм в конце каждого ряда и 12 мм вдоль последней стены.",
+      "Leave 6 mm at the walls when glued or nailed, and 13 mm around everything when floated.": "Оставьте 6 мм у стен для приклеенного или прибитого пола и 13 мм вокруг всего для плавающего.",
       "Leave a 3.2 mm gap at every wall; in a bathroom, fill it with silicone.": "Оставьте зазор 3,2 мм у каждой стены; в ванной заполните его силиконом.",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Оставляй зазор между досками, чтобы стекала вода, и крепи их шурупами для наружных работ.",
       "Leave every cleanout reachable; do not close it in behind a finished wall.": "Каждая ревизия должна оставаться доступной; не зашивайте её за отделанной стеной.",
@@ -31259,9 +31913,12 @@
       "Mortars that are not modified or only lightly modified.": "Растворы, которые не модифицированы или модифицированы слабо.",
       "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers.": "Большинство плоских крыш в Монреале делает кровельщик; спросите, какая это система и что покрывает гарантия.",
       "Most of the work is the compacted stone base under them.": "Основная работа — уплотнённое щебёночное основание под ней.",
+      "Most species can go over radiant heat; hickory cannot.": "Большинство пород можно класть на подогрев; гикори нельзя.",
       "Motion sensor light": "Светильник с датчиком движения",
       "Mould stays off only with regular cleaning; soap left on it lets mould grow.": "Плесень не появляется только при регулярной уборке: остатки мыла дают ей расти.",
       "Mould-resistant and waterproof, but paint will not stick to it.": "Устойчив к плесени и водонепроницаем, но краска на нём не держится.",
+      "Mould-resistant drywall": "Влагостойкий гипсокартон против плесени",
+      "Mould-resistant drywall that will take tile must not go over a vapour barrier.": "Влагостойкий гипсокартон под плитку нельзя ставить поверх пароизоляции.",
       "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Устойчивый к плесени гипсокартон подходит для ванных комнат, но не для облицовки вокруг ванны. Плитку вокруг ванны или в душе кладут на цементную плиту или основу под плитку для мокрых зон.",
       "Mounted around the edges of a deck and along its stairs so nobody falls off.": "Крепится по краям террасы и вдоль её лестницы, чтобы никто не упал.",
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Крепится вверху двери и сам мягко её закрывает, не давая хлопать.",
@@ -31302,6 +31959,7 @@
       "NMD90 cable 14/3": "Кабель NMD90 14/3",
       "NMD90 cable 6/2": "Кабель NMD90 6/2",
       "Nail it loosely in the middle of the slots, so it can move as the temperature changes.": "Прибивай свободно, посередине прорезей, чтобы он мог двигаться при изменении температуры.",
+      "Nail it with cleats or staples using a hardwood floor nailer, over at least 16 mm (5/8 in) plywood or 18 mm (23/32 in) OSB on joists 400 mm apart.": "Прибивайте шпильками или скобами паркетным нейлером на фанеру не менее 16 мм (5/8 дюйма) или OSB 18 мм (23/32 дюйма) на балках через 400 мм.",
       "Nailed in overlapping rows over the underlayment; they are the top layer of the roof that sheds rain and snow.": "Прибивается рядами внахлёст поверх подкладки; это верхний слой крыши, который сбрасывает дождь и снег.",
       "Nailed over the frame of walls and roofs, or used where a panel must hold up to water better than OSB.": "Прибивается поверх каркаса стен и крыши или идёт туда, где панель должна лучше выдерживать воду, чем OSB.",
       "Nailed over the studs, rafters or joists to stiffen the frame and give a base for siding, roofing or flooring.": "Прибивается поверх стоек, стропил или балок, чтобы сделать каркас жёстким и дать основу под сайдинг, кровлю или пол.",
@@ -31322,6 +31980,8 @@
       "Never cut or notch the flanges; holes go only where the maker's chart allows.": "Никогда не врезайте полки; отверстия делайте только там, где разрешает таблица производителя.",
       "Never let insulation touch a chimney, a combustion vent, an exposed recessed light or old knob-and-tube wiring: each is a fire hazard. Mineral fibre, which doesn't burn, may suit the space around a masonry chimney; ask the building inspector.": "Никогда не допускайте, чтобы утеплитель касался дымохода, вентиляции от котла или печи, открытого встроенного светильника или старой проводки на роликах: всё это опасность пожара. Вокруг кирпичного дымохода может подойти минеральная вата, так как она не горит; спросите строительного инспектора.",
       "Never more than 125 mils wet; clean tools with water before it dries.": "Никогда не более 125 мил мокрого слоя; мойте инструмент водой, пока не высохла.",
+      "Never on a slope under 2:12; from 2:12 to under 4:12, the maker's low-slope underlayment rules apply.": "Никогда на скат менее 2:12; от 2:12 до менее чем 4:12 действуют правила производителя для подкладки пологих крыш.",
+      "Never wet-mop it; clean it with a damp cloth.": "Никогда не мойте мокрой шваброй; мойте влажной тряпкой.",
       "New concrete must cure 28 days.": "Новый бетон должен выдержать 28 дней.",
       "New concrete must cure 28 days. Tape a 60 cm square of plastic to the floor for 24 hours; if drops form under it, the moisture must be treated first.": "Новый бетон должен выдержать 28 дней. Приклейте к полу квадрат плёнки 60 см на 24 часа; если под ним появятся капли, сначала нужно устранить влагу.",
       "New pressure-treated wood must dry before staining; the can says how to check.": "Новую обработанную под давлением древесину красят только после высыхания; на банке сказано, как это проверить.",
@@ -31359,6 +32019,7 @@
       "On a level floor that is walked on wet, the tile's wet DCOF must be 0.42 or more; outside and on pool decks 0.60 or more; on ramps 0.65 or more.": "На ровном полу, по которому ходят мокрыми, мокрый DCOF плитки должен быть 0,42 или больше; снаружи и у бассейна 0,60 или больше; на пандусах 0,65 или больше.",
       "On countertops and wherever the grout must stand up to stains and chemicals.": "На столешницах и везде, где затирка должна выдерживать пятна и химию.",
       "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box.": "На наружных стенах и потолке верхнего этажа сохраняет пароизоляцию целой вокруг коробки.",
+      "On grade or above only.": "Только на уровне грунта или выше.",
       "On hard, non-porous surfaces, full grip and hardness can take 3 to 4 days.": "На твёрдых непористых поверхностях полное сцепление и твёрдость могут наступить через 3–4 дня.",
       "On new cedar or redwood, let it dry 24 hours before the topcoat.": "На новом кедре или секвойе дайте высохнуть 24 часа перед финишным слоем.",
       "On new drywall it is its own primer, in 1 or 2 coats; new wood needs a primer first.": "На новом гипсокартоне она сама служит грунтом, 1 или 2 слоя; новое дерево сначала грунтуют.",
@@ -31401,6 +32062,7 @@
       "Outdoor power, water and the garage": "Наружное электричество, воду и гараж",
       "Outdoor wood, where the maker names its spar urethane instead.": "Древесина снаружи, для которой производитель советует свой яхтный уретан.",
       "Outdoor wood; it is for interior use only.": "Древесина снаружи; она только для работ внутри.",
+      "Outdoor work.": "Наружные работы.",
       "Outdoors.": "Снаружи.",
       "Outlet 8 in from the channel end, to avoid obstacles such as joists.": "Выход в 203 мм (8 дюймов) от края канала, чтобы обойти препятствия, например лаги.",
       "Outlet and switch gaskets": "Уплотнители для розеток и выключателей",
@@ -31422,7 +32084,9 @@
       "Outside, use shellac primer only on knots and sap streaks, then prime the whole wall with a water- or oil-based primer before the paint.": "Снаружи шеллачный грунт наносят только на сучки и смоляные полосы, а всю стену грунтуют водным или масляным грунтом перед краской.",
       "Over an existing floating or glued-down floor.": "Поверх существующего плавающего или приклеенного пола.",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Над островом или столом вешайте его достаточно низко, чтобы освещать поверхность, и достаточно высоко, чтобы не мешал обзору.",
+      "Over concrete, lay 0.15 mm (6 mil) poly before a cork underlay, then float the laminate on it.": "На бетоне сначала постелите плёнку 0,15 мм (6 мил), затем пробковую подложку, а на неё плавающий ламинат.",
       "Over drywall in a shower, the board's joints need no tape first.": "Поверх гипсокартона в душе швы плит не нужно сначала проклеивать лентой.",
+      "Over exterior-grade plywood or OSB at least 15.9 mm (5/8 in) thick, on framing at most 610 mm apart, with deflection no more than L/360.": "На фанеру или OSB для наружных работ не менее 15,9 мм (5/8 дюйма) толщиной, на каркас не реже чем через 610 мм, с прогибом не более L/360.",
       "Over loose, painted or wood surfaces it needs galvanized diamond mesh, and building paper over wood.": "На непрочной, окрашенной или деревянной поверхности нужна оцинкованная сетка, а на дереве ещё строительная бумага.",
       "Over old caulk, or on damp or dirty surfaces.": "Поверх старого герметика или на влажных либо грязных поверхностях.",
       "Overhead, only with permanent fasteners as well.": "Над головой только вместе с постоянным крепежом.",
@@ -31581,6 +32245,7 @@
       "Poured on an uneven subfloor or slab; it spreads out flat before you lay tile or a floating floor.": "Заливается на неровное основание или плиту; растекается ровно перед укладкой плитки или плавающего пола.",
       "Prefabricated shower ramp": "Готовый пандус для душевой",
       "Prefabricated sloped shower tray": "Готовый поддон с уклоном",
+      "Prefinished hardwood made for every storey, nailed or stapled on plywood or OSB, glued on wood or concrete, or floated on an underlayment.": "Паркетная доска с заводским покрытием для любого этажа, прибитая или на скобах к фанере или OSB, приклеенная к дереву или бетону или плавающая на подложке.",
       "Prehung interior door": "Межкомнатная дверь с коробкой",
       "Premixed mastic or tile adhesive from a pail.": "Готовая мастика или плиточный клей из ведра.",
       "Pressed into a hole or crack in a foundation wall where water is coming in; it sets in minutes, even wet.": "Вдавливается в отверстие или трещину в фундаментной стене, откуда идёт вода; схватывается за минуты даже мокрым.",
@@ -31715,6 +32380,8 @@
       "Roofing felt": "Кровельный рубероид",
       "Roofing nails": "Кровельные гвозди",
       "Roofing nails, about four per shingle": "Кровельные гвозди, примерно четыре на гонт",
+      "Roofs flatter than 2:12.": "Крыши положе 2:12.",
+      "Rooms with constant high humidity, such as an indoor pool.": "Помещения с постоянно высокой влажностью, например крытый бассейн.",
       "Rotted wood, which needs an epoxy filler.": "Гнилой древесины, для которой нужна эпоксидная шпаклёвка.",
       "Rough in a new sink": "Подвести коммуникации к новой мойке",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Оконный проём в деревянном каркасе с наклонным или загерметизированным низом",
@@ -31766,6 +32433,7 @@
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Затирка с песком, для плитки 30 × 30 см со швом 3 мм",
       "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Затирка с песком, для мозаики 5 × 5 см со швом 3 мм",
       "Sandpaper or sanding sponge": "Шлифовальная бумага или губка",
+      "Saunas, floods and water left standing on it or trapped under it.": "Сауны, затопления и вода, стоящая на нём или попавшая под него.",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
       "Schluter DITRA or DITRA-PS": "Schluter DITRA или DITRA-PS",
@@ -31874,6 +32542,7 @@
       "Set it in a highly modified mortar approved for glass, with a 3/16 x 1/4 inch V-notch trowel, and back-butter for full coverage.": "Кладите на сильно модифицированный раствор, одобренный для стекла, V-образным шпателем 3/16 x 1/4 дюйма, и намазывайте тыльную сторону для полного покрытия.",
       "Set it in a medium-bed thin-set mortar, with the back of each tile wetted with a sponge.": "Кладите на среднеслойный тонкослойный раствор, смочив тыльную сторону каждой плитки губкой.",
       "Set it in a mortar its maker names for its size, and grout the joint width the maker gives.": "Кладите на раствор, который называет производитель для её размера, и затирайте швы той ширины, которую он даёт.",
+      "Set it in latex-fortified mortar with a 6 mm square-notch trowel, its joints staggered from the subfloor's, leaving 3 mm at ends and edges.": "Кладите на тонкослойный раствор с латексом зубчатым шпателем 6 мм, смещая швы относительно швов чернового пола, с зазором 3 мм на концах и краях.",
       "Set it sloping away from the wall, right under the downspout's outlet.": "Кладите его с уклоном от стены прямо под выход водосточной трубы.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Верх фланца на уровне чистого пола, центр — на монтажном расстоянии унитаза от стены.",
       "Set on backsplashes, bathroom walls and shower walls for a bright, wipe-clean finish.": "Кладут на фартуки, стены ванной и стены душа для яркой поверхности, которую легко вытереть.",
@@ -31968,7 +32637,9 @@
       "Snaps into the electrical panel; each one feeds one circuit and trips to cut the power if the wire is overloaded.": "Защёлкивается в электрощиток; каждый питает одну линию и отключает ток, если провод перегружен.",
       "Snaps into the panel in place of a regular breaker for bedroom and living area circuits; it trips when it senses sparking in a wire.": "Ставится в щиток вместо обычного автомата на линии спален и жилых комнат; отключается, когда чувствует искрение в проводе.",
       "Solder the copper transition fitting first and let it cool before joining the PEX; the soldering heat can damage PEX. A push-fit fitting listed to ASSE 1061 can also join the two.": "Сначала припаяйте переходник к меди и дайте ему остыть, а потом подключайте PEX: жар пайки может повредить PEX. Соединить их можно и push-фитингом по стандарту ASSE 1061.",
+      "Solid hardwood floor": "Массивная паркетная доска",
       "Solid hardwood flooring": "Массивная паркетная доска",
+      "Solid prefinished hardwood boards nailed on a wood subfloor, on or above grade.": "Массивные доски с заводским покрытием, прибитые к деревянному черновому полу, на уровне грунта или выше.",
       "Soupy mixes, since extra water weakens it.": "Жидких смесей, потому что лишняя вода её ослабляет.",
       "Soupy mixes, which crack and lose strength.": "Жидких смесей, которые трескаются и теряют прочность.",
       "Soupy mixes, which crack.": "Жидких смесей, которые трескаются.",
@@ -32098,6 +32769,7 @@
       "Tall pantry cabinet": "Высокий шкаф-пенал",
       "Tape every vertical seam with the maker's tape.": "Проклейте каждый вертикальный шов лентой производителя.",
       "Tape the joints and apply three thin coats of compound, sanding between coats.": "Проклейте швы лентой и нанесите три тонких слоя шпаклёвки, шлифуя между слоями.",
+      "Tape the joints with tile backer tape and level them.": "Проклейте швы лентой для цементной плиты и выровняйте их.",
       "Taping compound": "Ленточная шпаклёвка",
       "Taping knife": "Шпатель для швов",
       "Teflon-coated parts, polyethylene, polypropylene and acrylic sheet, which it hardly sticks to.": "Деталей с тефлоновым покрытием, полиэтилена, полипропилена и акрилового стекла: к ним почти не прилипает.",
@@ -32167,6 +32839,7 @@
       "The roof covering": "Кровельное покрытие",
       "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles, with drip edge, a ridge vent and eavestroughs. Quantities are per square metre of roof slope, not of floor, or per metre of the roof's eaves, rake edges or ridge.": "Настил крыши, покрытый самоклеящейся мембраной там, где образуются ледяные заторы, синтетической подкладкой в остальных местах, затем асфальтовой черепицей, с капельником, коньковым вентилятором и желобами. Количества считаются на квадратный метр ската крыши, а не пола, или на метр карнизов, фронтонных свесов или конька крыши.",
       "The round collar fixed to the trunk where a branch starts; its damper lets the installer balance the air to each room.": "Круглая врезка на магистрали, откуда начинается ветка; заслонкой монтажник балансирует воздух в каждую комнату.",
+      "The sheet calls it water-durable, not waterproof.": "Паспорт называет её стойкой к воде, а не водонепроницаемой.",
       "The sheet metal box on the furnace that every supply trunk leaves from, or that brings the return air down to the filter.": "Короб из листового металла на печи, от которого идут подающие магистрали, или который опускает возвратный воздух к фильтру.",
       "The shower": "Душ",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "Основание душевой — поддон KERDI-SHOWER или стяжка.",
@@ -32174,6 +32847,7 @@
       "The slab must have cured, usually at least 30 days.": "Стяжка должна быть выдержана, обычно не менее 30 дней.",
       "The springs hold great force: leave spring work to a technician.": "Пружины имеют большое усилие: работу с ними оставляйте технику.",
       "The strip the door closes against; set it so the closed door sits evenly along the jamb.": "Планка, к которой закрывается дверь; ставьте её так, чтобы закрытая дверь ровно прилегала по всей коробке.",
+      "The subfloor must be flat within 5 mm over 3 m, and its moisture under 12% and within 4% of the boards.": "Черновой пол должен быть ровным в пределах 5 мм на 3 м, а его влажность ниже 12% и не более чем на 4% выше досок.",
       "The subfloor must be plywood or OSB.": "Основание должно быть из фанеры или OSB.",
       "The subfloor must be plywood, OSB or concrete.": "Основание должно быть из фанеры, OSB или бетона.",
       "The surface must be between 5 °C and 30 °C; protect it from freezing until it sets.": "Поверхность должна быть от 5 °C до 30 °C; берегите от мороза, пока не схватится.",
@@ -32299,6 +32973,7 @@
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Разделительная и гидроизоляционная мембрана; стыки пола со стенами закрывают KERDI-BAND",
       "Uncoupling membrane": "Разделительная мембрана",
       "Uncoupling membrane, bonded with modified thin-set": "Разделительная мембрана, приклеенная модифицированным клеем",
+      "Under a water-based ceiling texture, run it across framing at most 406 mm apart.": "Под водную фактурную краску на потолке кладите лист поперёк каркаса не реже чем через 406 мм.",
       "Under an epoxy coating, unless the epoxy maker approves.": "Под эпоксидным покрытием, если производитель эпоксидки не разрешает.",
       "Under an insulated ceiling use an IC-rated, airtight model.": "Под утеплённым потолком берите модель с отметкой IC, герметичную.",
       "Under water only with ceramic or porcelain, after 28 days of curing; apply between 4 °C and 35 °C.": "Под воду только с керамикой или керамогранитом, после 28 дней твердения; наносите при 4…35 °C.",
@@ -32312,6 +32987,7 @@
       "Unplug everything on the circuit and reset the breaker.": "Выключите из розеток всё на этой линии и включите автомат.",
       "Unsanded cement grout": "Затирка без песка",
       "Up to 10 mm per coat; for more, roughen it, wait 24 hours and add another coat.": "До 10 мм за слой; для большего сделайте поверхность шероховатой, подождите 24 часа и нанесите ещё слой.",
+      "Up to 15 x 15 m (50 x 50 ft) with no transition at doorways.": "До 15 x 15 м (50 x 50 футов) без порогов в дверях.",
       "Up to 5 cm deep as it comes; for deeper repairs add 0.5 kg of fine gravel (12.5 mm or less) per 1 kg.": "До 5 см глубиной как есть; для более глубоких добавьте 0,5 кг мелкого гравия (до 12,5 мм) на 1 кг.",
       "Use": "Назначение",
       "Use 0.15 mm (6 mil) sheet labelled to the CGSB standard.": "Берите плёнку 0,15 мм (6 мил) с маркировкой стандарта CGSB.",
@@ -32383,6 +33059,7 @@
       "Walls": "Стены",
       "Walls and ceiling": "Стены и потолок",
       "Walls and ceiling outside the shower": "Стены и потолок вне душа",
+      "Walls and ceilings, which take the 12.7 or 15.9 mm board.": "Стены и потолки, для которых берут плиту 12,7 или 15,9 мм.",
       "Walls taller than the maker's limit need an engineer and geogrid.": "Стенки выше предела производителя требуют инженера и георешётки.",
       "Walls where type N mortar is specified.": "Стен, где указан раствор типа N.",
       "Walls where type S mortar is specified.": "Стен, где указан раствор типа S.",
@@ -32396,6 +33073,7 @@
       "Water supply": "Водоснабжение",
       "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings.": "Водопроводная труба, часто в старых домах; несёт горячую и холодную воду, соединяется пайкой или быстрыми фитингами.",
       "Water-based epoxy garage floor coating": "Эпоксидное покрытие на водной основе для пола гаража",
+      "Water-resistant laminate floor": "Влагостойкий ламинатный пол",
       "Waterborne alkyd enamel for trim, doors and cabinets": "Водоразбавимая алкидная эмаль для наличников, дверей и шкафов",
       "Waterproof bathroom floor on wood": "Водонепроницаемый пол ванной на дереве",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Гидроизолированный пол ванной на дереве, MAPEI Mapeguard UM",
@@ -32422,6 +33100,7 @@
       "When replacing pulls, match the hole spacing, centre to centre.": "Заменяя ручки, сверьте расстояние между отверстиями (от центра до центра).",
       "When the roof is flatter than 2:12, where shingles must not go.": "Когда крыша более пологая, чем 2:12, где черепицу класть нельзя.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Где ответвление 1/2 дюйма отходит от линии 3/4 дюйма, нужен переходной тройник.",
+      "Where it will take tile, it must not go over a vapour barrier.": "Где на него ляжет плитка, его нельзя ставить поверх пароизоляции.",
       "Where the material is used": "Где применяется материал",
       "Where the tile also goes on the floor or outside; glazed wall tile is rated for walls only, and outdoors only where it never freezes.": "Где плитка идёт и на пол или наружу; глазурованная настенная плитка предназначена только для стен, а снаружи только там, где никогда не мёрзнет.",
       "Where the wood has rotted, once the soft wood is cut out.": "Там, где древесина сгнила, после вырезания мягкой древесины.",
@@ -32435,6 +33114,7 @@
       "Whole-house surge protector": "Защита от перенапряжения для всего дома",
       "Whole-house water filter": "Фильтр воды на весь дом",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Будет ли этот пол намокать, как в ванной, прихожей или прачечной?",
+      "Wind tested to ASTM D3161 Class F and ASTM D7158 Class H.": "Испытана на ветер по ASTM D3161 класс F и ASTM D7158 класс H.",
       "Window": "Окно",
       "Window casing": "Оконный наличник",
       "Window head flashing": "Отлив над окном",
@@ -32545,9 +33225,12 @@
       "2x8, 38 x 184 mm": "2x8, 38 x 184 mm",
       "3 in (75 mm) waste pipe": "Tuyau d'évacuation de 75 mm (3 po)",
       "38 x 140 mm (2x6), at most 600 mm apart under a roof and one floor, and at most 3.0 m tall between supports": "38 x 140 mm (2x6), espacés d'au plus 600 mm sous un toit et un étage, d'une hauteur d'au plus 3,0 m entre appuis",
+      "4 nails per shingle; 6 on steep slopes and where the wind is high.": "4 clous par bardeau; 6 sur les pentes raides et là où le vent est fort.",
       "A 100 % silicone that does not harm fresh- or saltwater fish once cured, for building and repairing aquariums.": "Silicone 100 % sans danger pour les poissons d'eau douce et d'eau salée une fois mûri, pour monter et réparer les aquariums.",
       "A 100% acrylic exterior latex for wood, fibre cement, hardboard, vinyl and aluminium siding, shakes, unglazed brick, concrete, stucco, block and primed metal.": "Un latex extérieur 100 % acrylique pour bois, fibrociment, panneau dur, revêtement de vinyle et d'aluminium, bardeaux, brique non émaillée, béton, stuc, blocs et métal apprêté.",
       "A 100% acrylic semi-solid stain for decks, siding, fences, shakes and outdoor furniture of softwood such as cedar and pine, new pressure-treated wood included; the grain still shows.": "Une teinture semi-opaque 100 % acrylique pour terrasses, revêtements, clôtures, bardeaux et meubles de jardin en résineux comme le cèdre et le pin, bois traité neuf compris; le grain reste visible.",
+      "A 12.7 mm (1/2 in) gypsum board with a moisture-resistant core and mould-resistant papers, for walls and ceilings where moisture and mould resistance are wanted, and as a tile base in dry spots.": "Un panneau de gypse de 12,7 mm (1/2 po) à âme résistante à l'humidité et papiers résistants à la moisissure, pour les murs et plafonds où l'on veut cette résistance, et comme support de céramique en zone sèche.",
+      "A 6.4 mm (1/4 in) cement board made as a base for ceramic tile on floors and countertops inside the house; water-durable and mould-resistant.": "Un panneau de ciment de 6,4 mm (1/4 po) fait comme support de céramique sur les planchers et comptoirs à l'intérieur; durable à l'eau et résistant à la moisissure.",
       "A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.": "La membrane KERDI, joints compris, se colle avec le mortier de Schluter ou un mortier-colle non modifié adapté au support. Vérifiez quel mortier le fabricant de la membrane indique avant d'acheter.",
       "A bagged mix of cement, sand and stone for new footings, walks, slabs, steps and patios, overlays and repairs 5 cm thick or more, and for setting posts.": "Mélange en sac de ciment, sable et pierre pour les nouvelles semelles, allées, dalles, marches et patios, les recouvrements et réparations de 5 cm ou plus, et pour poser des poteaux.",
       "A basement window": "Une fenêtre de sous-sol",
@@ -32585,6 +33268,7 @@
       "A finished foundation wall: rigid foam on the concrete, a 2x4 wall filled with mineral wool, then painted gypsum board. The framing counts are estimates for walls up to 2.4 m high. Before closing the wall, check whether the code asks for a polyethylene vapour barrier with the foam you pick.": "Un mur de fondation fini : mousse rigide sur le béton, un mur de 2x4 rempli de laine minérale, puis du gypse peint. Les quantités de charpente sont des estimations pour des murs d'au plus 2,4 m. Avant de fermer le mur, vérifiez si le code exige un pare-vapeur en polyéthylène avec la mousse choisie.",
       "A finned coil in a box on top of the furnace; refrigerant from the outdoor unit warms or cools the air the furnace's fan blows through it.": "Un serpentin à ailettes dans un caisson sur la fournaise; le frigorigène de l'unité extérieure réchauffe ou refroidit l'air que le ventilateur de la fournaise y pousse.",
       "A floating floor over the concrete slab: a dimpled membrane lets the slab dry, tongue-and-groove panels spread the load and vinyl planks finish it.": "Un plancher flottant sur la dalle : une membrane à crampons laisse sécher la dalle, des panneaux bouvetés répartissent la charge et des lattes de vinyle font la finition.",
+      "A floating laminate floor made for every room of a home, bathrooms included.": "Un plancher stratifié flottant fait pour toutes les pièces de la maison, salle de bain comprise.",
       "A foam strip laid on the concrete before the wood sill plate goes down on it.": "Une bande de mousse posée sur le béton avant d'y poser la lisse d'assise en bois.",
       "A galvanized steel angle set over a window or door opening in a brick wall carries the brick above the opening.": "Une cornière d'acier galvanisé posée au-dessus d'une fenêtre ou d'une porte dans un mur de brique porte la brique au-dessus.",
       "A garage door": "Une porte de garage",
@@ -32658,6 +33342,7 @@
       "A thin layer of glass-fibre batts or loose fill between the ceiling joists.": "Une mince couche de matelas de fibre de verre ou d'isolant en vrac entre les solives de plafond.",
       "A thin polyethylene sheet with fleece on both sides, bonded under tile as waterproofing and a vapour retarder in showers, tub surrounds and home steam showers, on walls and floors.": "Une mince feuille de polyéthylène avec un non-tissé sur les deux faces, collée sous la céramique comme imperméabilisation et pare-vapeur dans les douches, contours de bain et douches vapeur résidentielles, aux murs et au plancher.",
       "A thin strip nailed along the inside of the door jamb; the door rests against it when closed.": "Une mince baguette clouée à l'intérieur du chambranle; la porte fermée s'appuie contre elle.",
+      "A tile base in tubs and showers.": "Un support de céramique dans les baignoires et douches.",
       "A tiled bathroom floor over a wood subfloor, on cement board underlayment painted with a liquid waterproofing membrane.": "Plancher de salle de bain carrelé sur un sous-plancher de bois, sur une sous-couche de panneau de ciment enduite d'une membrane d'étanchéité liquide.",
       "A tiled floor over a wood subfloor on an uncoupling membrane made waterproof by taping its seams and the floor-wall joints.": "Carrelage sur support de bois posé sur une membrane de désolidarisation rendue étanche par le scellement de ses joints et des jonctions plancher-mur.",
       "A tiled shower or wet-area wall of cement board covered with a bonded sheet waterproofing membrane.": "Mur de douche ou de zone humide en panneau de ciment recouvert d'une membrane d'étanchéité en feuille collée, sous carrelage.",
@@ -32674,6 +33359,7 @@
       "A two-part kit seals and insulates the rim joists in one step; ventilate the space and wear the protection the kit's instructions ask for.": "Une trousse à deux composants scelle et isole les solives de rive d'un coup; aérez et portez la protection que demande le mode d'emploi.",
       "A two-part water-based epoxy coating for sound concrete garage floors.": "Un revêtement époxy à base d'eau en deux parties pour les planchers de garage en béton sain.",
       "A two-part, 100 % solids epoxy grout, also usable as a setting mortar, for joints from 1.6 to 13 mm on countertops, backsplashes, tubs, showers and pools that stay wet; it needs no sealer.": "Coulis époxyde à deux composants, 100 % solides, utilisable aussi comme mortier de pose, pour joints de 1,6 à 13 mm sur comptoirs, dosserets, baignoires, douches et piscines toujours mouillées; il ne demande pas de scellant.",
+      "A two-piece laminated asphalt shingle on a fibreglass mat for sloped roofs.": "Un bardeau d'asphalte laminé en deux pièces sur mat de fibre de verre pour les toits en pente.",
       "A vertical stack rests on a clamp at its base, and again at least every 7.5 m.": "Une colonne verticale repose sur un collier à sa base, puis au moins aux 7,5 m.",
       "A vinyl plank floor that floats or is glued down, made for every room of a home, bathrooms included.": "Un plancher de vinyle en lattes, flottant ou collé, fait pour toutes les pièces de la maison, salle de bain comprise.",
       "A walkway or patio": "Une allée ou un patio",
@@ -32847,6 +33533,7 @@
       "Before hiring a contractor, enter their licence number in the RBQ's register of licence holders: it shows whether the licence is valid, its categories and subcategories, and who provides the contractor's bond. Hiring a licensed contractor gives you access to a financial guarantee if there is a dispute.": "Avant d'embaucher un entrepreneur, saisissez son numéro de licence dans le Registre des détenteurs de licence de la RBQ : il indique si la licence est valide, ses catégories et sous-catégories, et qui fournit le cautionnement de l'entrepreneur. Faire affaire avec un entrepreneur titulaire d'une licence vous donne accès à une garantie financière en cas de litige.",
       "Before you dig, even by hand for deck piers, posts or planting, ask Info-Excavation to locate the buried lines; the request is free. Lines can be close to the surface. Dig only within the marked area, and keep 1.5 m from a utility pole or its guy wire.": "Avant de creuser, même à la main pour des pieux de terrasse, des poteaux ou des plantations, demandez à Info-Excavation de localiser les réseaux souterrains; la demande est gratuite. Les réseaux peuvent être près de la surface. Creusez seulement dans la zone marquée, et restez à 1,5 m d'un poteau ou de son hauban.",
       "Below 5 °C, or to set a fence post by pouring the mix and the water into the hole together.": "Sous 5 °C, ou pour poser un poteau en versant le mélange et l'eau dans le trou en même temps.",
+      "Below grade only where the foundation and the slab are fully leakproof.": "Sous le niveau du sol seulement là où la fondation et la dalle sont parfaitement étanches.",
       "Below grade.": "Sous le niveau du sol.",
       "Benjamin Moore Aura Bath & Spa Matte": "Benjamin Moore Aura Bath & Spa Matte",
       "Benjamin Moore Regal Select Eggshell": "Benjamin Moore Regal Select Eggshell",
@@ -32855,12 +33542,14 @@
       "Blown cellulose or glass-fibre loose fill": "Cellulose ou fibre de verre soufflée en vrac",
       "Blown over the attic floor between and over the joists to keep heat in the rooms below.": "Se souffle sur le plancher du comble entre et par-dessus les solives pour garder la chaleur en bas.",
       "Board sheathing, planks often laid on the diagonal": "Revêtement intermédiaire en planches, souvent posées en diagonale",
+      "Boards are 1219 mm (4 ft) wide and 8 to 12 ft long; install them as GA-216 and ASTM C840 say.": "Les panneaux font 1219 mm (4 pi) de large et 8 à 12 pi de long; posez-les selon GA-216 et ASTM C840.",
       "Boards made of wood fibre and plastic, screwed or clipped to the deck joists as the walking surface.": "Des planches de fibre de bois et plastique, vissées ou clipsées aux solives comme surface de marche.",
       "Boards nailed on the outside walls, painted or stained, as the outer skin of the house.": "Des planches clouées aux murs extérieurs, peintes ou teintes, comme peau extérieure de la maison.",
       "Boards or panels nailed on the outside walls that look like wood and form the outer skin.": "Planches ou panneaux cloués aux murs extérieurs, qui ont l'air du bois et forment la peau extérieure.",
       "Boards that line the rough opening and carry the hinges and the latch strike of a door.": "Planches qui garnissent l'ouverture brute et portent les pentures et la gâche de la porte.",
       "Boards, about 19 mm, often on the diagonal": "Planches, environ 19 mm, souvent en diagonale",
       "Boards, about 19 mm, sometimes with gaps": "Planches, environ 19 mm, parfois espacées",
+      "Boards, floors and roofing": "Panneaux, planchers et toiture",
       "Bolts to the toilet flange in the bathroom floor and drains into the 3 in drain pipe below; a supply line from the wall fills the tank.": "Se boulonne à la bride au plancher de la salle de bain et se vide dans le drain dessous; un tuyau d'alimentation depuis le mur remplit le réservoir.",
       "Bond it with the maker's mortar or an unmodified thin-set; no premixed mastic.": "Collez-la avec le mortier du fabricant ou un mortier-colle non modifié; pas de mastic prémélangé.",
       "Bond it with the thin-set its maker names, never premixed mastic; overlap the seams 5 cm.": "Collez-la avec le mortier-colle que nomme son fabricant, jamais avec un mastic prémélangé; chevauchez les joints de 5 cm.",
@@ -32952,6 +33641,7 @@
       "Cedar and redwood without a primer first, because they bleed.": "Le cèdre et le séquoia sans apprêt d'abord, car ils font ressortir des taches.",
       "Ceiling": "Plafond",
       "Ceiling fan": "Ventilateur de plafond",
+      "Ceiling framing at most 406 mm (16 in) apart when the board runs along it, 610 mm (24 in) when across; walls 610 mm.": "Charpente de plafond espacée d'au plus 406 mm (16 po) quand le panneau est parallèle, 610 mm (24 po) quand il est perpendiculaire; murs 610 mm.",
       "Ceiling joists": "Solives de plafond",
       "Ceiling joists or strapping": "Solives de plafond ou fourrures",
       "Ceiling joists, about 2x6 in": "Solives de plafond, environ 2x6 po",
@@ -32964,6 +33654,7 @@
       "Cement board floor with liquid waterproofing": "Plancher sur panneau de ciment avec étanchéité liquide",
       "Cement board screws, 200 mm apart on floors": "Vis pour panneau de ciment, aux 200 mm au plancher",
       "Cement board screws, 200 mm apart on walls": "Vis pour panneau de ciment, aux 200 mm aux murs",
+      "Cement board underlayment for tile floors": "Sous-couche en panneau de ciment pour planchers de céramique",
       "Cement board underlayment, 8 mm": "Sous-couche en panneau de ciment, 8 mm",
       "Cement board wall with MAPEI Mapeguard WP 200 sheet membrane": "Mur en panneau de ciment avec membrane en feuille MAPEI Mapeguard WP 200",
       "Cement board wall with liquid waterproofing": "Mur en panneau de ciment avec étanchéité liquide",
@@ -33067,10 +33758,12 @@
       "Concrete anchors": "Ancrages à béton",
       "Concrete and masonry sealer": "Scellant à béton et maçonnerie",
       "Concrete and other cement surfaces, chimneys, stovepipes and fireplaces.": "Le béton et les autres surfaces de ciment, les cheminées, les tuyaux de poêle et les foyers.",
+      "Concrete at no more than 80% relative humidity and plywood at 12% or less; flat within 4.8 mm over 3 m.": "Béton à au plus 80 % d'humidité relative et contreplaqué à 12 % ou moins; plat à 4,8 mm près sur 3 m.",
       "Concrete block": "Bloc de béton",
       "Concrete form tube": "Tube de coffrage à béton",
       "Concrete foundation wall": "Mur de fondation en béton",
       "Concrete mix": "Mélange à béton",
+      "Concrete must be at least 30 days old, 3000 psi, and give off no more than 3 lbs of moisture per 1,000 sq ft in 24 hours.": "Le béton doit avoir au moins 30 jours, 3000 psi, et dégager au plus 3 lb d'humidité par 1 000 pi² en 24 heures.",
       "Concrete must cure 28 days and a mortar bed 7 days before tiling.": "Le béton doit mûrir 28 jours et un lit de mortier 7 jours avant la pose.",
       "Concrete piers poured in form tubes, below the frost line": "Piliers de béton coulés dans des tubes de coffrage, sous la ligne de gel",
       "Concrete repair mortar": "Mortier de réparation du béton",
@@ -33179,6 +33872,7 @@
       "Drains of NPS 3 or less fall at least 1 in 50.": "Les drains de NPS 3 ou moins ont une pente d'au moins 1 sur 50.",
       "Drains, vents, water supply and fixtures follow Chapter III (Plumbing) of the Quebec Construction Code.": "Les drains, les évents, l'alimentation en eau et les appareils suivent le chapitre III (Plomberie) du Code de construction du Québec.",
       "Drawer slide": "Glissière de tiroir",
+      "Drill or screw gun": "Perceuse ou visseuse",
       "Drill the hole size printed on the box and keep the distance from the edge it asks for.": "Percez le diamètre indiqué sur la boîte et respectez la distance du bord demandée.",
       "Drip edge": "Larmier",
       "Drip edge along the eaves, under the membrane": "Larmier le long des avant-toits, sous la membrane",
@@ -33231,6 +33925,7 @@
       "Embed paper tape in it; a layer thinner than 3 mm, or on a porous surface, may not set or bond.": "Noyez-y le ruban de papier; une couche de moins de 3 mm ou sur une surface poreuse risque de ne pas prendre ni adhérer.",
       "Encaustic cement tile": "Carreau de ciment encaustique",
       "Engineered I-joist": "Poutrelle en I",
+      "Engineered hardwood floor": "Plancher de bois d'ingénierie",
       "Engineered to TPIC 2019, braced as their drawings show, with lateral bracing anchored at least every 6.10 m": "Calculées selon TPIC 2019, contreventées selon leurs dessins, entretoises latérales ancrées au moins tous les 6,10 m",
       "Engineered wood flooring": "Plancher en bois d'ingénierie",
       "Engineered wood siding": "Revêtement de bois d'ingénierie",
@@ -33362,6 +34057,7 @@
       "Fix a squeaky floor": "Réparer un plancher qui craque",
       "Fix every leak and source of moisture before covering the wall.": "Réglez chaque fuite et source d'humidité avant de recouvrir le mur.",
       "Fix it into studs or with anchors rated for pulling loads.": "Fixez-le dans les montants ou avec des ancrages adaptés à l'arrachement.",
+      "Fix it with 32 mm tile backer screws or 38 mm galvanized roofing nails, 203 mm apart both ways and 10 to 16 mm from the edges.": "Fixez-le avec des vis à panneau de ciment de 32 mm ou des clous à toiture galvanisés de 38 mm, à 203 mm dans les deux sens et à 10 à 16 mm des bords.",
       "Fix its brackets into studs or blocking, at a height you can grip along the whole stair.": "Fixez ses supports dans les montants ou un renfort, à une hauteur qu'on agrippe tout le long.",
       "Fix rotten wood behind it first; the aluminium only hides it.": "Réparez d'abord le bois pourri derrière; l'aluminium ne fait que le cacher.",
       "Fixed to a stud or joist; the wires end inside it, and a receptacle, switch or light fixture mounts on it.": "Se fixe à un montant ou une solive; les fils s'y terminent et une prise, un interrupteur ou un luminaire s'y monte.",
@@ -33370,6 +34066,8 @@
       "Flash the rough opening first, sill then sides then head, so water that gets past the window drains out. Set the window on shims, fill the gap with low-expansion foam from inside, and cover its top with head flashing tucked under the housewrap. The window maker's own instructions come first wherever they differ.": "Posez d'abord la membrane autour de l'ouverture brute, l'appui, puis les côtés, puis le haut, pour que l'eau qui passe la fenêtre s'écoule vers l'extérieur. Posez la fenêtre sur des cales, remplissez le jeu de mousse à faible expansion par l'intérieur et couvrez le haut d'un solin glissé sous la membrane pare-air. Les instructions du fabricant de la fenêtre priment là où elles diffèrent.",
       "Flashing over windows and doors, exterior sealant at the joints": "Solins au-dessus des fenêtres et des portes, scellant extérieur aux joints",
       "Flat roof membrane": "Membrane de toit plat",
+      "Flat within 5 mm over 3 m for a glued or nailed floor, within 2 mm over 2 m for a floated one.": "Plat à 5 mm près sur 3 m pour un plancher collé ou cloué, à 2 mm près sur 2 m pour un plancher flottant.",
+      "Float it on the maker's underlay, taped at the seams; with cork underlay over concrete, lay 0.15 mm (6 mil) poly first.": "Posez-le flottant sur la sous-couche du fabricant, joints rubanés; avec une sous-couche de liège sur béton, posez d'abord un polyéthylène de 0,15 mm (6 mils).",
       "Floating vinyl plank flooring": "Plancher flottant en lattes de vinyle",
       "Floats on its underlay; most types swell if water stands on the seams.": "Flotte sur sa sous-couche; la plupart gonflent si l'eau reste sur les joints.",
       "Flood test required": "Essai d'étanchéité par inondation requis",
@@ -33392,6 +34090,7 @@
       "Flooring cleats and staples": "Clous et agrafes à plancher",
       "Floors": "Planchers",
       "Floors and countertops; the sheet rates it for walls only.": "Planchers et comptoirs; la fiche la classe pour les murs seulement.",
+      "Floors with radiant heat.": "Les planchers chauffants.",
       "Floors, decks, and anything under water or wet for long.": "Les planchers, terrasses, et tout ce qui est sous l'eau ou mouillé longtemps.",
       "Foam backer rod": "Boudin de mousse",
       "Foam board adhesive": "Adhésif pour panneaux isolants",
@@ -33575,6 +34274,7 @@
       "Heavy boards nailed in rows on the outside walls; a durable outer skin that does not burn or rot.": "Des planches lourdes clouées en rangs sur les murs extérieurs; une peau durable qui ne brûle ni ne pourrit.",
       "Heavy chemicals, high heat or pressure washing, and joints wider than 13 mm.": "Les produits chimiques agressifs, la forte chaleur ou le lavage sous pression, et les joints de plus de 13 mm.",
       "Height compensation board": "Panneau de compensation de hauteur",
+      "Hickory over radiant heat.": "Le hickory sur plancher chauffant.",
       "Hidden deck fasteners": "Attaches de terrasse invisibles",
       "Hidden in the shower wall; the hot and cold pipes come into it, and its handle sets how hot the water is at the shower head.": "Caché dans le mur de la douche; l'eau chaude et froide y arrive, et sa poignée règle la température à la pomme de douche.",
       "High-strength air-entrained concrete": "Béton haute résistance à air entraîné",
@@ -33731,9 +34431,11 @@
       "KERDI-DRAIN-H when the pipe arrives from the side": "KERDI-DRAIN-H quand le tuyau arrive de côté",
       "Keep PEX at least 15 cm (6 in) from a water heater's flue pipe, and connect it through a metal connector long enough that the PEX never gets hot.": "Gardez le PEX à au moins 15 cm (6 po) du conduit de fumée d'un chauffe-eau, et raccordez-le par un raccord métallique assez long pour que le PEX ne chauffe jamais.",
       "Keep PEX out of sunlight. Outdoors it goes only buried or protected, and where daylight reaches it, as in an unfinished basement, it needs a sleeve or insulation the PEX maker approves.": "Gardez le PEX à l'abri du soleil. Dehors, il va seulement enterré ou protégé, et là où la lumière du jour l'atteint, comme dans un sous-sol non fini, il faut une gaine ou un isolant approuvé par le fabricant.",
+      "Keep about 45% relative humidity; 25 to 80% for a glued or nailed floor, 30 to 60% for a floated one.": "Gardez environ 45 % d'humidité relative; 25 à 80 % pour un plancher collé ou cloué, 30 à 60 % pour un plancher flottant.",
       "Keep floors free of heavy traffic for 72 hours. No sealer is needed.": "Évitez la circulation lourde sur les planchers pendant 72 heures. Aucun scellant n'est nécessaire.",
       "Keep it 51 mm from devices that give off heat.": "Gardez-le à 51 mm des appareils qui dégagent de la chaleur.",
       "Keep it a hand's width away from the siding and the foundation so it doesn't hold moisture against the house.": "Gardez-le à une main du revêtement et des fondations pour qu'il ne retienne pas l'humidité contre la maison.",
+      "Keep it below 52 °C and away from repeated or constant moisture before, during and after it goes up.": "Gardez-le sous 52 °C et loin de l'humidité répétée ou constante avant, pendant et après la pose.",
       "Keep it damp or covered for at least 30 minutes, or 24 hours in heat or sun; paint only after about 28 days.": "Gardez-le humide ou couvert au moins 30 minutes, ou 24 heures par chaleur ou au soleil; ne peignez qu'après 28 jours environ.",
       "Keep it damp or under plastic for 3 days and from freezing for 24 hours.": "Gardez-le humide ou sous plastique 3 jours et à l'abri du gel 24 heures.",
       "Keep it inside the concrete with the cover the plans give, never touching the soil.": "Gardez-la dans le béton avec le recouvrement des plans, jamais en contact avec le sol.",
@@ -33747,6 +34449,7 @@
       "Keep the building at 13 °C or warmer while you work, and the pail between 13 °C and 35 °C, away from frost and sun.": "Gardez le bâtiment à 13 °C ou plus pendant les travaux, et le seau entre 13 °C et 35 °C, à l'abri du gel et du soleil.",
       "Keep the building at 13 °C or warmer while you work; keep the pail at 13 °C to 35 °C for 24 hours before use.": "Gardez le bâtiment à 13 °C ou plus pendant les travaux; gardez le seau entre 13 °C et 35 °C pendant 24 heures avant l'usage.",
       "Keep the clearance above the ground and roofs the maker asks for, and prime cut ends.": "Gardez le dégagement du sol et des toits exigé par le fabricant et apprêtez les coupes.",
+      "Keep the house near 45% relative humidity at all times, and at 22 °C for a week before you lay it.": "Gardez la maison près de 45 % d'humidité relative en tout temps, et à 22 °C pendant une semaine avant la pose.",
       "Keep the insulation clear of chimneys and of any light not rated for contact.": "Gardez l'isolant à l'écart des cheminées et de tout luminaire non homologué pour le contact.",
       "Keep the mix and the base between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Le mélange et la base doivent rester entre 5 °C et 30 °C de 24 heures avant à 48 heures après.",
       "Keep the mix and the ground between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Le mélange et le sol doivent rester entre 5 °C et 30 °C de 24 heures avant à 48 heures après.",
@@ -33755,6 +34458,7 @@
       "Keep the mix and the wall between 5 °C and 30 °C from 24 hours before to 48 hours after.": "Le mélange et le mur doivent rester entre 5 °C et 30 °C de 24 heures avant à 48 heures après.",
       "Keep the new mortar damp and out of frost until it has cured.": "Gardez le mortier neuf humide et à l'abri du gel jusqu'à ce qu'il ait mûri.",
       "Keep the room at 13 °C or warmer; the sheet gives -7 °C to 38 °C for applying and curing.": "Gardez la pièce à 13 °C ou plus; la fiche donne de -7 °C à 38 °C pour l'application et le mûrissement.",
+      "Keep the room at 16 to 21 °C and 40 to 60% humidity.": "Gardez la pièce entre 16 et 21 °C et entre 40 et 60 % d'humidité.",
       "Keep the room between 16 °C and 21 °C; let the planks reach room temperature first.": "Gardez la pièce entre 16 °C et 21 °C; laissez d'abord les lattes prendre la température de la pièce.",
       "Keep the surface above 4 °C for 72 hours after it goes on.": "Gardez la surface au-dessus de 4 °C pendant 72 heures après l'application.",
       "Keep the tank at 60 °C to stop Legionella, and limit the faucets' temperature with a mixing valve.": "Gardez le réservoir à 60 °C contre la légionelle et limitez la température aux robinets par un mitigeur.",
@@ -33790,6 +34494,7 @@
       "Laid over the subfloor, nailed, glued or floating, as the finished wood floor.": "Se pose sur le sous-plancher, cloué, collé ou flottant, comme plancher de bois fini.",
       "Laid over the tops of the joists and beams before the boards go down, it keeps water out of the screw holes so the framing lasts longer.": "Posé sur le dessus des solives et des poutres avant les planches, il empêche l'eau d'entrer dans les trous de vis et prolonge la vie de la charpente.",
       "Laminate flooring": "Plancher stratifié",
+      "Laminated asphalt shingle": "Bardeau d'asphalte laminé",
       "Laminated veneer lumber (LVL) beam": "Poutre LVL",
       "Landscape edging": "Bordure de jardin",
       "Landscape fabric": "Membrane géotextile",
@@ -33806,12 +34511,16 @@
       "Lay a floating floor": "Poser un plancher flottant",
       "Lay it on a clean, dry, continuous deck.": "Posez-la sur un support propre, sec et continu.",
       "Lay it over ice and water membrane where two roof slopes meet.": "Se pose sur la membrane de protection contre la glace là où deux versants se rencontrent.",
+      "Lay it with a 149 mm (5 7/8 in) exposure; one bundle covers 3.1 m² (33.3 sq ft), three bundles 9.29 m² (100 sq ft).": "Posez-le avec une exposition de 149 mm (5 7/8 po); un paquet couvre 3,1 m² (33,3 pi²), trois paquets 9,29 m² (100 pi²).",
       "Lay or blow the insulation to an even depth, with depth markers to check it.": "Posez ou soufflez l'isolant sur une épaisseur égale, avec des repères de profondeur pour la vérifier.",
       "Lay the underlayment, joints taped.": "Posez la sous-couche, joints rubanés.",
       "Layers thinner than 5 cm.": "Les couches de moins de 5 cm.",
       "Laying the subfloor": "Pose du support de revêtement de sol",
       "LePage PL Premium": "LePage PL Premium",
       "Lead paint test kit": "Trousse de détection du plomb",
+      "Leave 13 mm on every side; in a bathroom, sealing that gap with flexible silicone is a must.": "Laissez 13 mm sur tous les côtés; dans une salle de bain, sceller ce jeu au silicone souple est obligatoire.",
+      "Leave 6 mm at the end of each row and 12 mm along the last wall.": "Laissez 6 mm au bout de chaque rang et 12 mm le long du dernier mur.",
+      "Leave 6 mm at the walls when glued or nailed, and 13 mm around everything when floated.": "Laissez 6 mm aux murs pour un plancher collé ou cloué, et 13 mm tout autour pour un plancher flottant.",
       "Leave a 3.2 mm gap at every wall; in a bathroom, fill it with silicone.": "Laissez un jeu de 3,2 mm le long de chaque mur; dans une salle de bain, remplissez-le de silicone.",
       "Leave a gap between boards so water drains, and fasten them with screws made for outdoor use.": "Laissez un espace entre les planches pour que l'eau s'écoule, et fixez-les avec des vis pour l'extérieur.",
       "Leave every cleanout reachable; do not close it in behind a finished wall.": "Gardez chaque regard accessible; ne l'enfermez pas derrière un mur fini.",
@@ -33988,9 +34697,12 @@
       "Mortars that are not modified or only lightly modified.": "Les mortiers non modifiés ou peu modifiés.",
       "Most flat roofs in Montreal are done by a roofer; ask which system it is and what its warranty covers.": "La plupart des toits plats à Montréal sont faits par un couvreur; demandez quel système et ce que couvre la garantie.",
       "Most of the work is the compacted stone base under them.": "L'essentiel du travail est la fondation de pierre compactée en dessous.",
+      "Most species can go over radiant heat; hickory cannot.": "La plupart des essences vont sur plancher chauffant; le hickory non.",
       "Motion sensor light": "Luminaire à détecteur de mouvement",
       "Mould stays off only with regular cleaning; soap left on it lets mould grow.": "La moisissure ne reste à l'écart qu'avec un nettoyage régulier; le savon laissé dessus la fait pousser.",
       "Mould-resistant and waterproof, but paint will not stick to it.": "Résiste à la moisissure et à l'eau, mais la peinture n'y adhère pas.",
+      "Mould-resistant drywall": "Gypse résistant à la moisissure",
+      "Mould-resistant drywall that will take tile must not go over a vapour barrier.": "Le gypse résistant à la moisissure qui recevra de la céramique ne doit pas être posé par-dessus un pare-vapeur.",
       "Mould-resistant gypsum board suits bathrooms but not tub surrounds. Tile around a tub or shower goes on cement board or a tile backer made for wet areas.": "Le gypse résistant à la moisissure convient aux salles de bain, mais pas au pourtour de baignoire. Le carrelage autour d'une baignoire ou dans une douche va sur un panneau de ciment ou un support fait pour les zones mouillées.",
       "Mounted around the edges of a deck and along its stairs so nobody falls off.": "Se fixe autour de la terrasse et le long de ses marches pour que personne ne tombe.",
       "Mounted at the top of a door, it closes it gently on its own and keeps it from slamming.": "Fixé en haut de la porte, il la referme doucement et l'empêche de claquer.",
@@ -34031,6 +34743,7 @@
       "NMD90 cable 14/3": "Câble NMD90 14/3",
       "NMD90 cable 6/2": "Câble NMD90 6/2",
       "Nail it loosely in the middle of the slots, so it can move as the temperature changes.": "Clouez sans serrer, au milieu des fentes, pour qu'il puisse bouger avec les changements de température.",
+      "Nail it with cleats or staples using a hardwood floor nailer, over at least 16 mm (5/8 in) plywood or 18 mm (23/32 in) OSB on joists 400 mm apart.": "Clouez-le avec des clous ou agrafes à l'aide d'une cloueuse à plancher, sur un contreplaqué d'au moins 16 mm (5/8 po) ou un OSB de 18 mm (23/32 po) sur solives à 400 mm.",
       "Nailed in overlapping rows over the underlayment; they are the top layer of the roof that sheds rain and snow.": "Se cloue en rangs qui se chevauchent sur la membrane; c'est la couche du dessus qui évacue pluie et neige.",
       "Nailed over the frame of walls and roofs, or used where a panel must hold up to water better than OSB.": "Se cloue sur la charpente des murs et toits, ou là où un panneau doit mieux résister à l'eau que l'OSB.",
       "Nailed over the studs, rafters or joists to stiffen the frame and give a base for siding, roofing or flooring.": "Se cloue sur les montants, chevrons ou solives pour raidir la charpente et porter parement, toiture ou plancher.",
@@ -34051,6 +34764,8 @@
       "Never cut or notch the flanges; holes go only where the maker's chart allows.": "Ne coupez jamais les membrures; les trous se font seulement où la charte du fabricant le permet.",
       "Never let insulation touch a chimney, a combustion vent, an exposed recessed light or old knob-and-tube wiring: each is a fire hazard. Mineral fibre, which doesn't burn, may suit the space around a masonry chimney; ask the building inspector.": "Ne laissez jamais l'isolant toucher une cheminée, un évent de combustion, un luminaire encastré exposé ou un vieux câblage à boutons et tubes : chacun présente un risque d'incendie. La fibre minérale, qui ne brûle pas, peut convenir autour d'une cheminée de maçonnerie; demandez à l'inspecteur en bâtiment.",
       "Never more than 125 mils wet; clean tools with water before it dries.": "Jamais plus de 125 mils mouillés; nettoyez les outils à l'eau avant qu'elle sèche.",
+      "Never on a slope under 2:12; from 2:12 to under 4:12, the maker's low-slope underlayment rules apply.": "Jamais sur une pente de moins de 2:12; de 2:12 à moins de 4:12, les règles du fabricant pour la sous-couche de faible pente s'appliquent.",
+      "Never wet-mop it; clean it with a damp cloth.": "Ne le lavez jamais à la vadrouille mouillée; nettoyez-le avec un linge humide.",
       "New concrete must cure 28 days.": "Le béton neuf doit mûrir 28 jours.",
       "New concrete must cure 28 days. Tape a 60 cm square of plastic to the floor for 24 hours; if drops form under it, the moisture must be treated first.": "Le béton neuf doit mûrir 28 jours. Collez un carré de plastique de 60 cm au plancher pendant 24 heures; si des gouttes se forment dessous, il faut d'abord régler l'humidité.",
       "New pressure-treated wood must dry before staining; the can says how to check.": "Le bois traité neuf doit sécher avant la teinture; le contenant explique comment le vérifier.",
@@ -34088,6 +34803,7 @@
       "On a level floor that is walked on wet, the tile's wet DCOF must be 0.42 or more; outside and on pool decks 0.60 or more; on ramps 0.65 or more.": "Sur un plancher de niveau où l'on marche mouillé, le DCOF humide de la tuile doit être d'au moins 0,42; dehors et autour des piscines au moins 0,60; sur les rampes au moins 0,65.",
       "On countertops and wherever the grout must stand up to stains and chemicals.": "Sur les comptoirs et partout où le coulis doit résister aux taches et aux produits chimiques.",
       "On exterior walls and top-floor ceilings it keeps the vapour barrier whole around the box.": "Sur les murs extérieurs et les plafonds du dernier étage, elle garde le pare-vapeur continu autour de la boîte.",
+      "On grade or above only.": "Au niveau du sol ou plus haut seulement.",
       "On hard, non-porous surfaces, full grip and hardness can take 3 to 4 days.": "Sur les surfaces dures et non poreuses, l'adhérence et la dureté complètes peuvent prendre 3 à 4 jours.",
       "On new cedar or redwood, let it dry 24 hours before the topcoat.": "Sur du cèdre ou du séquoia neuf, laissez sécher 24 heures avant la couche de finition.",
       "On new drywall it is its own primer, in 1 or 2 coats; new wood needs a primer first.": "Sur du gypse neuf, elle sert elle-même d'apprêt, en 1 ou 2 couches; le bois neuf prend d'abord un apprêt.",
@@ -34130,6 +34846,7 @@
       "Outdoor power, water and the garage": "L'électricité, l'eau extérieure et le garage",
       "Outdoor wood, where the maker names its spar urethane instead.": "Le bois extérieur, pour lequel le fabricant nomme plutôt son uréthane marin.",
       "Outdoor wood; it is for interior use only.": "Le bois extérieur; elle est pour l'intérieur seulement.",
+      "Outdoor work.": "Les travaux extérieurs.",
       "Outdoors.": "L'extérieur.",
       "Outlet 8 in from the channel end, to avoid obstacles such as joists.": "Sortie à 8 po de l'extrémité du canal, pour éviter des obstacles comme les solives.",
       "Outlet and switch gaskets": "Joints de prises et d'interrupteurs",
@@ -34151,7 +34868,9 @@
       "Outside, use shellac primer only on knots and sap streaks, then prime the whole wall with a water- or oil-based primer before the paint.": "Dehors, n'utilisez l'apprêt à la gomme-laque que sur les nœuds et coulées de sève, puis apprêtez tout le mur avec un apprêt à l'eau ou à l'huile avant la peinture.",
       "Over an existing floating or glued-down floor.": "Par-dessus un plancher flottant ou collé existant.",
       "Over an island or a table, hang it low enough to light the surface but high enough to see past.": "Au-dessus d'un îlot ou d'une table, suspendez-le assez bas pour éclairer la surface, mais assez haut pour voir par-dessus.",
+      "Over concrete, lay 0.15 mm (6 mil) poly before a cork underlay, then float the laminate on it.": "Sur béton, posez d'abord un polyéthylène de 0,15 mm (6 mils), puis la sous-couche de liège, et le stratifié flottant par-dessus.",
       "Over drywall in a shower, the board's joints need no tape first.": "Sur du gypse dans une douche, les joints des panneaux n'ont pas besoin de ruban d'abord.",
+      "Over exterior-grade plywood or OSB at least 15.9 mm (5/8 in) thick, on framing at most 610 mm apart, with deflection no more than L/360.": "Sur un contreplaqué ou OSB de qualité extérieure d'au moins 15,9 mm (5/8 po), sur une charpente espacée d'au plus 610 mm, avec une flèche d'au plus L/360.",
       "Over loose, painted or wood surfaces it needs galvanized diamond mesh, and building paper over wood.": "Sur une surface fragile, peinte ou en bois, il faut un treillis galvanisé, et du papier de construction sur le bois.",
       "Over old caulk, or on damp or dirty surfaces.": "Par-dessus un vieux calfeutrant, ou sur des surfaces humides ou sales.",
       "Overhead, only with permanent fasteners as well.": "Au plafond, seulement avec des fixations permanentes en plus.",
@@ -34310,6 +35029,7 @@
       "Poured on an uneven subfloor or slab; it spreads out flat before you lay tile or a floating floor.": "Se coule sur un sous-plancher ou une dalle inégale; il s'étale à plat avant la céramique ou un plancher flottant.",
       "Prefabricated shower ramp": "Rampe de douche préfabriquée",
       "Prefabricated sloped shower tray": "Receveur de douche préfabriqué en pente",
+      "Prefinished hardwood made for every storey, nailed or stapled on plywood or OSB, glued on wood or concrete, or floated on an underlayment.": "Bois préverni fait pour tous les étages, cloué ou agrafé sur contreplaqué ou OSB, collé sur bois ou béton, ou flottant sur une sous-couche.",
       "Prehung interior door": "Porte intérieure prémontée",
       "Premixed mastic or tile adhesive from a pail.": "Le mastic prémélangé ou l'adhésif à céramique en seau.",
       "Pressed into a hole or crack in a foundation wall where water is coming in; it sets in minutes, even wet.": "Se presse dans un trou ou une fissure du mur de fondation où l'eau entre; il prend en minutes, même mouillé.",
@@ -34444,6 +35164,8 @@
       "Roofing felt": "Feutre de toiture",
       "Roofing nails": "Clous à toiture",
       "Roofing nails, about four per shingle": "Clous à toiture, environ quatre par bardeau",
+      "Roofs flatter than 2:12.": "Les toits de pente inférieure à 2:12.",
+      "Rooms with constant high humidity, such as an indoor pool.": "Les pièces à humidité constamment élevée, comme une piscine intérieure.",
       "Rotted wood, which needs an epoxy filler.": "Le bois pourri, qui demande une pâte époxyde.",
       "Rough in a new sink": "Faire la plomberie brute d'un nouvel évier",
       "Rough opening in the wood frame, with a sloped or flashed sill": "Ouverture brute dans l'ossature de bois, avec un appui en pente ou protégé par une membrane",
@@ -34495,6 +35217,7 @@
       "Sanded grout, for 12 x 12 in tile with 1/8 in joints": "Coulis avec sable, pour carreaux de 12 x 12 po et joints de 1/8 po",
       "Sanded grout, for 2 x 2 in mosaic with 1/8 in joints": "Coulis avec sable, pour mosaïque de 2 x 2 po et joints de 1/8 po",
       "Sandpaper or sanding sponge": "Papier abrasif ou éponge à poncer",
+      "Saunas, floods and water left standing on it or trapped under it.": "Les saunas, les inondations, et l'eau qui stagne dessus ou reste prise dessous.",
       "Schluter ALL-SET": "Schluter ALL-SET",
       "Schluter DITRA": "Schluter DITRA",
       "Schluter DITRA or DITRA-PS": "Schluter DITRA ou DITRA-PS",
@@ -34603,6 +35326,7 @@
       "Set it in a highly modified mortar approved for glass, with a 3/16 x 1/4 inch V-notch trowel, and back-butter for full coverage.": "Posez-le dans un mortier très modifié approuvé pour le verre, avec une truelle à encoches en V de 3/16 x 1/4 po, et beurrez le dos pour une couverture complète.",
       "Set it in a medium-bed thin-set mortar, with the back of each tile wetted with a sponge.": "Posez-le dans un mortier-colle à lit moyen, en mouillant le dos de chaque carreau à l'éponge.",
       "Set it in a mortar its maker names for its size, and grout the joint width the maker gives.": "Posez-le dans un mortier que son fabricant nomme pour son format, et jointoyez à la largeur de joint qu'il donne.",
+      "Set it in latex-fortified mortar with a 6 mm square-notch trowel, its joints staggered from the subfloor's, leaving 3 mm at ends and edges.": "Posez-le dans un mortier-colle au latex avec une truelle à encoches carrées de 6 mm, joints décalés de ceux du sous-plancher, en laissant 3 mm aux bouts et aux bords.",
       "Set it sloping away from the wall, right under the downspout's outlet.": "Posez-le en pente vers l'extérieur, juste sous la sortie de la descente.",
       "Set its top level with the finished floor, centred at the toilet's rough-in distance from the wall.": "Posez-la au niveau du plancher fini, centrée à la distance de raccordement de la toilette.",
       "Set on backsplashes, bathroom walls and shower walls for a bright, wipe-clean finish.": "Posé sur les dosserets, murs de salle de bain et murs de douche pour une surface éclatante qui s'essuie facilement.",
@@ -34697,7 +35421,9 @@
       "Snaps into the electrical panel; each one feeds one circuit and trips to cut the power if the wire is overloaded.": "S'enclenche dans le panneau; chacun alimente un circuit et coupe le courant si le fil est surchargé.",
       "Snaps into the panel in place of a regular breaker for bedroom and living area circuits; it trips when it senses sparking in a wire.": "Remplace un disjoncteur ordinaire pour les chambres et pièces de séjour; il coupe s'il détecte des arcs dans un fil.",
       "Solder the copper transition fitting first and let it cool before joining the PEX; the soldering heat can damage PEX. A push-fit fitting listed to ASSE 1061 can also join the two.": "Soudez d'abord le raccord de transition sur le cuivre et laissez-le refroidir avant de raccorder le PEX; la chaleur du soudage peut l'abîmer. Un raccord à enfoncer homologué ASSE 1061 peut aussi les joindre.",
+      "Solid hardwood floor": "Plancher de bois franc massif",
       "Solid hardwood flooring": "Plancher de bois franc massif",
+      "Solid prefinished hardwood boards nailed on a wood subfloor, on or above grade.": "Lames de bois franc massif prévernies clouées sur un sous-plancher de bois, au niveau du sol ou plus haut.",
       "Soupy mixes, since extra water weakens it.": "Les mélanges trop liquides, car l'eau en trop l'affaiblit.",
       "Soupy mixes, which crack and lose strength.": "Les mélanges trop liquides, qui fissurent et perdent leur résistance.",
       "Soupy mixes, which crack.": "Les mélanges trop liquides, qui fissurent.",
@@ -34827,6 +35553,7 @@
       "Tall pantry cabinet": "Armoire garde-manger haute",
       "Tape every vertical seam with the maker's tape.": "Rubanez chaque joint vertical avec le ruban du fabricant.",
       "Tape the joints and apply three thin coats of compound, sanding between coats.": "Posez le ruban sur les joints et appliquez trois minces couches de composé, en sablant entre les couches.",
+      "Tape the joints with tile backer tape and level them.": "Rubanez les joints avec le ruban à panneau de ciment et nivelez-les.",
       "Taping compound": "Composé à joints pour bandes",
       "Taping knife": "Couteau à joints",
       "Teflon-coated parts, polyethylene, polypropylene and acrylic sheet, which it hardly sticks to.": "Les pièces revêtues de téflon, le polyéthylène, le polypropylène et les feuilles d'acrylique, auxquels il colle à peine.",
@@ -34896,6 +35623,7 @@
       "The roof covering": "Le revêtement du toit",
       "The roof deck covered with a self-adhering membrane where ice dams form, synthetic underlayment elsewhere, then asphalt shingles, with drip edge, a ridge vent and eavestroughs. Quantities are per square metre of roof slope, not of floor, or per metre of the roof's eaves, rake edges or ridge.": "Le pontage du toit couvert d'une membrane autocollante là où se forment les barrages de glace, d'une sous-couche synthétique ailleurs, puis de bardeaux d'asphalte, avec larmier, évent de faîte et gouttières. Les quantités sont par mètre carré de versant, pas de plancher, ou par mètre d'avant-toit, de rive ou de faîte.",
       "The round collar fixed to the trunk where a branch starts; its damper lets the installer balance the air to each room.": "Le collet rond fixé au conduit principal au départ d'une branche; son registre permet d'équilibrer l'air de chaque pièce.",
+      "The sheet calls it water-durable, not waterproof.": "La fiche le dit durable à l'eau, pas imperméable.",
       "The sheet metal box on the furnace that every supply trunk leaves from, or that brings the return air down to the filter.": "La boîte de tôle sur la fournaise d'où partent les conduits principaux d'alimentation, ou qui descend l'air de retour jusqu'au filtre.",
       "The shower": "La douche",
       "The shower base must be a KERDI-SHOWER tray or a mortar bed.": "La base de douche doit être un receveur KERDI-SHOWER ou un lit de mortier.",
@@ -34903,6 +35631,7 @@
       "The slab must have cured, usually at least 30 days.": "La dalle doit avoir mûri, en général au moins 30 jours.",
       "The springs hold great force: leave spring work to a technician.": "Les ressorts sont sous forte tension: confiez-les à un technicien.",
       "The strip the door closes against; set it so the closed door sits evenly along the jamb.": "La baguette contre laquelle la porte se ferme; posez-la pour que la porte fermée s'appuie également sur tout le montant.",
+      "The subfloor must be flat within 5 mm over 3 m, and its moisture under 12% and within 4% of the boards.": "Le sous-plancher doit être plat à 5 mm près sur 3 m, et son humidité sous 12 % et à moins de 4 % de celle des lames.",
       "The subfloor must be plywood or OSB.": "Le sous-plancher doit être en contreplaqué ou en OSB.",
       "The subfloor must be plywood, OSB or concrete.": "Le sous-plancher doit être en contreplaqué, en OSB ou en béton.",
       "The surface must be between 5 °C and 30 °C; protect it from freezing until it sets.": "La surface doit être entre 5 °C et 30 °C; protégez-le du gel jusqu'à la prise.",
@@ -35028,6 +35757,7 @@
       "Uncoupling and waterproofing membrane; floor and wall joints sealed with KERDI-BAND": "Membrane de désolidarisation et d'imperméabilisation; jonctions plancher/mur scellées avec KERDI-BAND",
       "Uncoupling membrane": "Membrane de désolidarisation",
       "Uncoupling membrane, bonded with modified thin-set": "Membrane de désolidarisation, collée au mortier-colle modifié",
+      "Under a water-based ceiling texture, run it across framing at most 406 mm apart.": "Sous une texture de plafond à base d'eau, posez-le perpendiculaire à une charpente espacée d'au plus 406 mm.",
       "Under an epoxy coating, unless the epoxy maker approves.": "Sous un revêtement époxyde, sauf accord du fabricant de l'époxyde.",
       "Under an insulated ceiling use an IC-rated, airtight model.": "Sous un plafond isolé, prenez un modèle classé IC et étanche à l'air.",
       "Under water only with ceramic or porcelain, after 28 days of curing; apply between 4 °C and 35 °C.": "Sous l'eau seulement avec céramique ou porcelaine, après 28 jours de mûrissement; appliquer entre 4 °C et 35 °C.",
@@ -35041,6 +35771,7 @@
       "Unplug everything on the circuit and reset the breaker.": "Débranchez tout sur le circuit et réenclenchez le disjoncteur.",
       "Unsanded cement grout": "Coulis de ciment sans sable",
       "Up to 10 mm per coat; for more, roughen it, wait 24 hours and add another coat.": "Jusqu'à 10 mm par couche; au-delà, rendez-la rugueuse, attendez 24 heures et ajoutez une couche.",
+      "Up to 15 x 15 m (50 x 50 ft) with no transition at doorways.": "Jusqu'à 15 x 15 m (50 x 50 pi) sans transition aux portes.",
       "Up to 5 cm deep as it comes; for deeper repairs add 0.5 kg of fine gravel (12.5 mm or less) per 1 kg.": "Jusqu'à 5 cm de profondeur tel quel; pour plus profond, ajoutez 0,5 kg de gravier fin (12,5 mm ou moins) par kg.",
       "Use": "Usage",
       "Use 0.15 mm (6 mil) sheet labelled to the CGSB standard.": "Utilisez une feuille de 0,15 mm (6 mils) étiquetée selon la norme de l'ONGC.",
@@ -35112,6 +35843,7 @@
       "Walls": "Murs",
       "Walls and ceiling": "Les murs et le plafond",
       "Walls and ceiling outside the shower": "Les murs et le plafond hors de la douche",
+      "Walls and ceilings, which take the 12.7 or 15.9 mm board.": "Les murs et plafonds, qui prennent le panneau de 12,7 ou 15,9 mm.",
       "Walls taller than the maker's limit need an engineer and geogrid.": "Un mur plus haut que la limite du fabricant demande un ingénieur et une géogrille.",
       "Walls where type N mortar is specified.": "Les murs où le mortier de type N est exigé.",
       "Walls where type S mortar is specified.": "Les murs où le mortier de type S est exigé.",
@@ -35125,6 +35857,7 @@
       "Water supply": "Alimentation en eau",
       "Water supply pipe, often found in older houses; it carries hot and cold water and is joined by soldering or push fittings.": "Tuyau d'alimentation, fréquent dans les vieilles maisons; il porte l'eau chaude et froide et se joint par soudure ou raccords à pousser.",
       "Water-based epoxy garage floor coating": "Revêtement époxy à base d'eau pour plancher de garage",
+      "Water-resistant laminate floor": "Plancher stratifié résistant à l'eau",
       "Waterborne alkyd enamel for trim, doors and cabinets": "Émail alkyde à l'eau pour moulures, portes et armoires",
       "Waterproof bathroom floor on wood": "Plancher de salle de bain étanche sur bois",
       "Waterproof bathroom floor on wood, MAPEI Mapeguard UM": "Plancher de salle de bain étanche sur bois, MAPEI Mapeguard UM",
@@ -35151,6 +35884,7 @@
       "When replacing pulls, match the hole spacing, centre to centre.": "Pour remplacer une poignée, respectez l'entraxe des trous.",
       "When the roof is flatter than 2:12, where shingles must not go.": "Quand le toit est moins pentu que 2:12, où les bardeaux ne doivent pas aller.",
       "Where a 1/2 in branch leaves a 3/4 in line, buy a reducing tee.": "Là où une dérivation de 1/2 po quitte une ligne de 3/4 po, prenez un té de réduction.",
+      "Where it will take tile, it must not go over a vapour barrier.": "Là où il recevra de la céramique, il ne doit pas être posé par-dessus un pare-vapeur.",
       "Where the material is used": "Où le matériau est utilisé",
       "Where the tile also goes on the floor or outside; glazed wall tile is rated for walls only, and outdoors only where it never freezes.": "Là où la tuile va aussi au plancher ou dehors; le carreau mural émaillé est classé pour les murs seulement, et dehors seulement là où il ne gèle jamais.",
       "Where the wood has rotted, once the soft wood is cut out.": "Là où le bois a pourri, une fois le bois mou enlevé.",
@@ -35164,6 +35898,7 @@
       "Whole-house surge protector": "Parafoudre pour toute la maison",
       "Whole-house water filter": "Filtre à eau pour toute la maison",
       "Will this floor get wet, as in a bathroom, an entry or a laundry room?": "Ce plancher sera-t-il mouillé, comme dans une salle de bain, une entrée ou une buanderie?",
+      "Wind tested to ASTM D3161 Class F and ASTM D7158 Class H.": "Testé au vent selon ASTM D3161 classe F et ASTM D7158 classe H.",
       "Window": "Fenêtre",
       "Window casing": "Cadrage de fenêtre",
       "Window head flashing": "Solin de tête de fenêtre",

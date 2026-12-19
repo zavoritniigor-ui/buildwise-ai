@@ -174,3 +174,12 @@ def test_membranes_keep_vapour_and_air_barriers_apart() -> None:
     assert any("vapour barrier" in text for text in kinds["house_wrap"].not_for)
     assert any("warm side" in text for text in kinds["poly_vapour_barrier"].limits)
     assert kinds["ice_water_underlayment"].placement == "exterior"
+
+
+def test_boards_floors_and_roofing_keep_their_limits() -> None:
+    groups = {g.id: g for g in load_applications(DATA_DIR).groups}
+    kinds = {t.id: t for t in groups["boards_floors_roofing"].types}
+    assert len(kinds) == 6
+    assert any("showers" in text for text in kinds["moisture_resistant_drywall"].not_for)
+    assert any("2:12" in text for text in kinds["laminated_asphalt_shingle"].not_for)
+    assert "basement" not in kinds["solid_hardwood_floor"].rooms
