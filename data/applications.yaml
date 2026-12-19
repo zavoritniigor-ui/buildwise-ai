@@ -595,6 +595,45 @@ references:
     url: https://www.iko.com/na/wp-content/uploads/2024/12/4220XXX_IKO_TDS_Cambridge_EN.pdf
     version: 11/2023
     retrieved_on: 2026-12-19
+  - id: wpc-specifier-lumber-2024
+    title: Specifier Guide WPC-04-2024, Lumber and Timber in Building Construction
+    publisher: Wood Preservation Canada
+    url: https://woodpreservation.ca/wp-content/uploads/2024/02/Specifier-Guide-Lumber-and-Timber-in-Building-Construction-2024.pdf
+    version: WPC-04-2024
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: strongtie-treated-wood-faq
+    title: Pressure-Treated Wood FAQ
+    publisher: Simpson Strong-Tie
+    url: https://www.strongtie.com/products/product-use-information/corrosion-information/pressure-treated-wood-faq
+    version: No date on the page
+    retrieved_on: 2026-12-19
+  - id: uponor-aquapex-white
+    title: Uponor AquaPEX White coils, submittal
+    publisher: Uponor North America
+    url: https://www.uponor.com/en-ca/getsubmittalpdf/22723/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Uponor%20AquaPEX%20white%20coils
+    version: Copyright 2026
+    pages: 2
+    retrieved_on: 2026-12-19
+  - id: ppfa-abs-spec
+    title: ABS Specification Sheet, PPFA-04-24
+    publisher: Plastic Pipe and Fittings Association
+    url: https://cdn.ymaws.com/www.ppfahome.org/resource/resmgr/pdf/PPFA-04-24_absspec_final_pub.pdf
+    version: PPFA-04-24
+    pages: 4
+    retrieved_on: 2026-12-19
+  - id: southwire-nmd90-22050
+    title: NMD90 Copper SIMpull Romex Brand, SPEC 22050 (Canada)
+    publisher: Southwire
+    url: https://cabletechsupport.southwire.com/tile/46/spec/22050/?country=CA
+    version: Revision 1.000.013, August 10, 2025
+    retrieved_on: 2026-12-19
+  - id: broan-688esl-install
+    title: Model 688ESL ceiling and wall fan, installation guide
+    publisher: Broan-NuTone
+    url: https://www.broan-nutone.com/getmedia/cf637c9b-46b6-47a9-b082-87068ef4b38b/Installation_Guide_688ESL_En.pdf
+    version: No date on the guide
+    retrieved_on: 2026-12-19
 
 groups:
   - id: sealants
@@ -3037,4 +3076,194 @@ groups:
           apply: [{ reference: iko-cambridge-tds }]
           not_for: [{ reference: iko-cambridge-tds }]
           label: [{ reference: iko-cambridge-tds }]
+        status: ai_extracted
+  - id: wood_pipes_cables
+    name: Wood, fasteners, pipes, cables and ventilation
+    types:
+      - id: treated_wood_above_ground
+        name: Treated wood above the ground
+        purpose: Pressure-treated wood to CSA O80 use category UC3.1 or UC3.2, for outdoor parts above the ground such as deck framing, rails and stairs.
+        rooms: [deck, exterior_walls]
+        zones: [floor, steps, trim]
+        placement: exterior
+        moisture: [splash]
+        substrates: [wood, concrete]
+        limits:
+          - UC3.1 is for wood kept from the weather by a coating or cladding and not wet for long; UC3.2 is for wood open to every kind of weather.
+        apply:
+          - Read the use category on the end tag before you buy, and match it to where the wood goes.
+        tools: [knife]
+        not_for:
+          - Contact with the ground or fresh water, which takes UC4.1 or UC4.2.
+        label: ["UC3.2", "CSA O80"]
+        items: [pressure_treated_lumber]
+        sources:
+          purpose: [{ reference: wpc-specifier-lumber-2024, pages: [2] }]
+          limits: [{ reference: wpc-specifier-lumber-2024, pages: [2] }]
+          not_for: [{ reference: wpc-specifier-lumber-2024, pages: [2, 3] }]
+          label: [{ reference: wpc-specifier-lumber-2024, pages: [2] }]
+        status: ai_extracted
+      - id: treated_wood_ground_contact
+        name: Treated wood for ground contact
+        purpose: Pressure-treated wood to CSA O80 use category UC4.1 or UC4.2, for posts and other parts in the ground or in fresh water.
+        rooms: [deck, foundation]
+        zones: [posts]
+        placement: exterior
+        moisture: [ground]
+        substrates: [concrete]
+        limits:
+          - UC4.1 is for ground contact or fresh water, and for critical parts above the ground.
+          - UC4.2 is for a high decay hazard, critical structural parts and parts hard to replace, such as a permanent wood foundation.
+        tools: [knife]
+        not_for:
+          - Wood graded only UC3.1 or UC3.2.
+        label: ["UC4.1", "UC4.2", "CSA O80"]
+        items: [pressure_treated_lumber]
+        sources:
+          purpose: [{ reference: wpc-specifier-lumber-2024, pages: [2, 3] }]
+          limits: [{ reference: wpc-specifier-lumber-2024, pages: [2, 3] }]
+          not_for: [{ reference: wpc-specifier-lumber-2024, pages: [2, 3] }]
+          label: [{ reference: wpc-specifier-lumber-2024, pages: [2, 3] }]
+        status: ai_extracted
+      - id: treated_wood_fasteners
+        name: Fasteners and connectors for treated wood
+        purpose: Hot-dip galvanized (ZMAX or HDG) or stainless steel screws, nails, hangers and post bases that stand up to the copper in treated wood.
+        rooms: [deck, exterior_walls, foundation]
+        zones: [floor, posts, steps, anchors]
+        placement: both
+        moisture: [dry, splash, ground]
+        substrates: [wood]
+        limits:
+          - In ground contact or with treated wood of high retention, use stainless steel, copper or silicon bronze.
+          - With ZMAX or hot-dip galvanized connectors, use hot-dip galvanized fasteners or fasteners approved for them; electro- and mechanically galvanized coatings are not hot-dip.
+          - Plain G90 connectors only where the treated wood went in dry, under 19% moisture, and stays dry; with MCQ, only for dry use indoors.
+        not_for:
+          - Hot-dip galvanized and stainless steel parts touching each other.
+        label: ["ZMAX / HDG", "Stainless steel / Acier inoxydable"]
+        items: [deck_screw, joist_hanger, post_base, framing_connector, carriage_bolt]
+        sources:
+          purpose: [{ reference: strongtie-treated-wood-faq }]
+          limits: [{ reference: strongtie-treated-wood-faq }]
+          not_for: [{ reference: strongtie-treated-wood-faq }]
+        status: ai_extracted
+      - id: pex_a_pipe
+        name: PEX-a water pipe
+        purpose: PEX-a pipe for hot and cold drinking water, home fire sprinklers, and radiant and hydronic heating.
+        rooms: [bathroom, kitchen, laundry, basement]
+        zones: [walls, floor, sink, shower, tub]
+        placement: interior
+        moisture: [dry]
+        substrates: [wood]
+        limits:
+          - Rated 160 psi at 23 °C, 100 psi at 82 °C and 80 psi at 93 °C.
+          - Certified to CSA B137.5 and NSF/ANSI/CAN 61 for drinking water.
+        apply:
+          - Join it with ProPEX expansion fittings, for pipe from 3/8 to 3 in.
+        tools: [knife]
+        not_for:
+          - Sunlight; keep the pipe in its box until it goes in, and covered after.
+        label: ["PEX-a", "CSA B137.5"]
+        items:
+          [pex_pipe_1_2, pex_pipe_3_4, pex_expansion_ring, pex_elbow_1_2, pex_elbow_3_4, pex_tee]
+        sources:
+          purpose: [{ reference: uponor-aquapex-white, pages: [1] }]
+          limits: [{ reference: uponor-aquapex-white, pages: [1] }]
+          apply: [{ reference: uponor-aquapex-white, pages: [1] }]
+          label: [{ reference: uponor-aquapex-white, pages: [1] }]
+        status: ai_extracted
+      - id: abs_dwv_pipe
+        name: ABS drain, waste and vent pipe
+        purpose: ABS pipe and fittings for drains, waste and vents and for storm drainage, joined by solvent cement.
+        rooms: [bathroom, kitchen, laundry, basement]
+        zones: [floor, walls, sink, shower, tub]
+        placement: interior
+        moisture: [dry]
+        substrates: [wood, concrete]
+        limits:
+          - For continuous drainage up to 60 °C (140 °F).
+          - Sunlight weakens plastics; long exposure is not advised.
+          - Where it passes through fire-rated walls, floors and ceilings, the opening must be protected.
+        apply:
+          - Join pipe and fittings with solvent cement to ASTM D2235, as local rules allow.
+          - Support horizontal pipe every 1.2 m (4 ft), or as the local code says.
+        tools: [knife]
+        not_for:
+          - Chemicals the pipe's maker has not listed as safe to drain through it.
+        label: ["ABS DWV", "CSA B181.1"]
+        items:
+          [abs_pipe_3, abs_pipe_2, abs_pipe_1_1_2, abs_sanitary_tee, abs_cement, abs_pipe_hanger]
+        sources:
+          purpose: [{ reference: ppfa-abs-spec, pages: [2] }]
+          limits: [{ reference: ppfa-abs-spec, pages: [2, 3] }]
+          apply: [{ reference: ppfa-abs-spec, pages: [3, 4] }]
+          not_for: [{ reference: ppfa-abs-spec, pages: [2] }]
+          label: [{ reference: ppfa-abs-spec, pages: [2] }]
+        status: ai_extracted
+      - id: nmd90_cable
+        name: NMD90 house wiring cable
+        purpose: Non-metallic sheathed copper cable for house wiring, exposed in dry places or hidden in dry or damp places.
+        rooms: [living, kitchen, bathroom, laundry, basement, attic, garage]
+        zones: [walls, ceiling]
+        placement: interior
+        moisture: [dry]
+        substrates: [wood]
+        limits:
+          - 300 V at most; the conductors are rated 90 °C.
+          - Install it no colder than -25 °C for two-conductor cable and -10 °C for three-conductor cable, after 24 hours stored above 0 °C.
+        apply:
+          - "Jacket colours: yellow is 12 AWG, orange 10 AWG, blue 14 AWG for arc-fault circuits, red two hot conductors for 240 V without a neutral."
+        tools: [knife]
+        not_for:
+          - Wet places, outdoors and underground.
+        label: ["NMD90", "CSA C22.2 No. 48"]
+        items:
+          [
+            nmd90_cable,
+            nmd90_cable_14_3,
+            nmd90_cable_12_2,
+            nmd90_cable_10_2,
+            nmd90_cable_6_2,
+            cable_staple,
+          ]
+        sources:
+          purpose: [{ reference: southwire-nmd90-22050 }]
+          limits: [{ reference: southwire-nmd90-22050 }]
+          apply: [{ reference: southwire-nmd90-22050 }]
+          label: [{ reference: southwire-nmd90-22050 }]
+        status: ai_extracted
+      - id: bath_exhaust_ducting
+        name: Bathroom exhaust fan and its duct
+        purpose: A ceiling or wall fan for general ventilation that must be ducted outdoors through a roof or wall cap with a damper.
+        rooms: [bathroom, laundry]
+        zones: [ceiling, shower, tub]
+        placement: interior
+        moisture: [splash, wet]
+        substrates: [drywall, wood]
+        limits:
+          - Over a tub or shower only on a GFCI-protected circuit, and never with a switch in reach of the tub or shower.
+          - Mount it at least 1.52 m (5 ft) above the floor.
+        apply:
+          - Keep the duct as short and straight as you can; stretch flexible duct straight for 60 cm (2 ft) at the fan and at the cap.
+          - The fan's outlet is 3 in; a 4 in duct needs a transition.
+          - Insulating the duct cuts heat loss and helps stop mould.
+        tools: [knife]
+        not_for:
+          - Ending the duct anywhere but outdoors.
+          - Hazardous or explosive fumes.
+        label: ["Exhaust fan / Ventilateur d'extraction", "CFM"]
+        items:
+          [
+            bathroom_exhaust_fan,
+            insulated_flex_duct_3,
+            insulated_flex_duct_4,
+            exhaust_wall_cap_3,
+            exhaust_wall_cap_4,
+            foil_duct_tape,
+            duct_clamp,
+          ]
+        sources:
+          purpose: [{ reference: broan-688esl-install }]
+          limits: [{ reference: broan-688esl-install }]
+          apply: [{ reference: broan-688esl-install }]
+          not_for: [{ reference: broan-688esl-install }]
         status: ai_extracted

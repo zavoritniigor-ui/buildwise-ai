@@ -168,3 +168,16 @@ describe("boards, floors and roofing by use", () => {
     expect(basement).toEqual(["engineered_hardwood_floor", "water_resistant_laminate"]);
   });
 });
+
+describe("wood, pipes, cables and ventilation by use", () => {
+  it("offers only ground-contact wood and fasteners for posts", () => {
+    expect(ids(typesFor("wood_pipes_cables", { zone: "posts" }))).toEqual([
+      "treated_wood_ground_contact",
+      "treated_wood_fasteners",
+    ]);
+  });
+
+  it("shows the bath fan type on the fan item", () => {
+    expect(ids(typesOfItem("bathroom_exhaust_fan"))).toEqual(["bath_exhaust_ducting"]);
+  });
+});
