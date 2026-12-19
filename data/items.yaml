@@ -606,6 +606,18 @@ items:
     summary: "Goes under any wood plate laid on concrete, to keep moisture and air out of the joint."
     use: "A foam strip laid on the concrete before the wood sill plate goes down on it."
     search: "sill gasket"
+  - id: shower_sheet_membrane
+    name: "Shower waterproofing membrane (sheet)"
+    category: membrane
+    summary: "Bond it with the thin-set its maker names, never premixed mastic; overlap the seams 5 cm."
+    use: "Bonded over the walls and floor of a tiled shower or tub surround, so water and vapour never reach the board behind."
+    search: "shower waterproofing membrane sheet"
+  - id: liquid_waterproofing
+    name: "Liquid waterproofing membrane"
+    category: membrane
+    summary: "Two coats, the second across the first; it turns from pink to dark red when dry."
+    use: "Rolled or brushed onto shower walls, floors and pans under tile, so water stays out of the backer."
+    search: "liquid waterproofing membrane tile"
   - id: poly_vapour_barrier
     name: "Polyethylene vapour barrier"
     category: membrane

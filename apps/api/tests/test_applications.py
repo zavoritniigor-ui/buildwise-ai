@@ -165,3 +165,12 @@ def test_paints_say_how_they_are_applied() -> None:
     assert any("psi" in text for text in kinds["shellac_primer"].apply)
     assert kinds["oil_wood_stain"].placement == "interior"
     assert any("fire" in text for text in kinds["oil_wood_stain"].limits)
+
+
+def test_membranes_keep_vapour_and_air_barriers_apart() -> None:
+    groups = {g.id: g for g in load_applications(DATA_DIR).groups}
+    kinds = {t.id: t for t in groups["membranes"].types}
+    assert len(kinds) == 9
+    assert any("vapour barrier" in text for text in kinds["house_wrap"].not_for)
+    assert any("warm side" in text for text in kinds["poly_vapour_barrier"].limits)
+    assert kinds["ice_water_underlayment"].placement == "exterior"
