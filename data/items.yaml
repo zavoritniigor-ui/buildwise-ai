@@ -2008,6 +2008,24 @@ items:
     summary: "Get hinges rated for the gate's weight, and a latch that a child can't open where the gate closes a pool."
     use: "Screwed to the gate and its post, the hinges carry the gate and the latch keeps it shut."
     search: "gate hinge latch kit"
+  - id: high_strength_concrete
+    name: "High-strength concrete mix"
+    category: concrete
+    summary: "Pick an air-entrained mix for steps and walks that take frost and de-icing salt."
+    use: "Poured for outdoor steps, walks, slabs and footings that face frost and salt."
+    search: "high strength concrete mix"
+  - id: sand_mix
+    name: "Sand mix"
+    category: concrete
+    summary: "Cement and sand without stone, for layers about 1.3 to 5 cm thick."
+    use: "Packed as the sloped mortar base of a tiled shower, or spread as a thin topping on concrete."
+    search: "sand mix"
+  - id: non_shrink_grout
+    name: "Non-shrink grout"
+    category: concrete
+    summary: "Choose dry pack, plastic or flowable by the water you add; it does not shrink as it cures."
+    use: "Sets anchor bolts and railing posts in concrete and fills under steel base plates."
+    search: "non shrink grout"
   - id: fast_setting_concrete
     name: "Fast-setting concrete"
     category: concrete

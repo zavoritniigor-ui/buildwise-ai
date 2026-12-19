@@ -332,6 +332,13 @@ pairings:
     text: "Fibreglass mesh tape must be embedded in a setting-type compound; ready-mixed all-purpose and taping compounds are for paper tape."
     sources: [cgc-all-purpose-compound, cgc-lite-weight-taping]
     status: ai_extracted
+  - id: mortar-type-s-or-n
+    kind: check
+    items:
+      - mortar_mix
+    text: "Use type S mortar for foundation, retaining and load-bearing walls and below grade, and type N above grade for walls that carry little load or none; never one where the other is specified."
+    sources: [sakrete-mortar-type-s, sakrete-mortar-type-n]
+    status: ai_extracted
 substitutes:
   - item: drywall_moisture
     instead: cement_board
@@ -377,4 +384,14 @@ substitutes:
     instead: epoxy_wood_filler
     when: Where the wood has rotted, once the soft wood is cut out.
     sources: [dap-plastic-wood-epoxy]
+    status: ai_extracted
+  - item: concrete_mix
+    instead: fast_setting_concrete
+    when: Below 5 °C, or to set a fence post by pouring the mix and the water into the hole together.
+    sources: [sakrete-concrete-mix, sakrete-fast-set]
+    status: ai_extracted
+  - item: concrete_mix
+    instead: high_strength_concrete
+    when: For outdoor steps, walks and slabs that take frost and de-icing salt, where an air-entrained mix resists scaling.
+    sources: [sakrete-psi-6000]
     status: ai_extracted
