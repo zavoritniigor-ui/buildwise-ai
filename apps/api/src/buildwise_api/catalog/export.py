@@ -275,6 +275,42 @@ def _materials(materials: schema.AreaMaterials) -> Json:
     return out
 
 
+def _applications(applications: schema.ApplicationFile) -> Json:
+    vocabulary: dict[str, Json] = {
+        name: dict(values) for name, values in applications.vocabulary.model_dump().items()
+    }
+    groups: list[Json] = []
+    for group in applications.groups:
+        types: list[Json] = []
+        for kind in group.types:
+            one: dict[str, Json] = {
+                "id": kind.id,
+                "name": kind.name,
+                "purpose": kind.purpose,
+                "rooms": list(kind.rooms),
+                "zones": list(kind.zones),
+                "placement": kind.placement,
+                "moisture": list(kind.moisture),
+                "substrates": list(kind.substrates),
+                "limits": list(kind.limits),
+                "apply": list(kind.apply),
+                "tools": list(kind.tools),
+                "notFor": list(kind.not_for),
+                "label": list(kind.label),
+                "items": list(kind.items),
+                "sources": {
+                    field: [{"reference": s.reference, "pages": list(s.pages)} for s in sources]
+                    for field, sources in kind.sources.items()
+                },
+                "status": kind.status.value,
+            }
+            if kind.paintable is not None:
+                one["paintable"] = kind.paintable
+            types.append(one)
+        groups.append({"id": group.id, "name": group.name, "types": types})
+    return {"vocabulary": vocabulary, "groups": groups}
+
+
 def _area(area: schema.Area) -> Json:
     facts: list[Json] = []
     for fact in area.facts:
@@ -490,7 +526,18 @@ def snapshot(data_dir: Path) -> Json:
     shared_refs = {r.id for r in areas.references} & {r.id for r in pairings.references}
     if shared_refs:
         raise ValueError(f"references named in both areas and pairings: {sorted(shared_refs)}")
-    known_sources = {r.id for r in [*areas.references, *pairings.references]} | documents.keys()
+    applications = schema.load_applications(data_dir)
+    app_refs = {r.id for r in applications.references}
+    elsewhere = {r.id for r in [*areas.references, *pairings.references]} | documents.keys()
+    clash = app_refs & elsewhere
+    if clash:
+        raise ValueError(f"application references named elsewhere too: {sorted(clash)}")
+    for group in applications.groups:
+        for kind in group.types:
+            for item_id in kind.items:
+                if item_id not in known_items:
+                    raise ValueError(f"type {kind.id!r} names unknown item {item_id!r}")
+    known_sources = elsewhere | app_refs
     for pairing in pairings.pairings:
         for item_id in pairing.items:
             if item_id not in known_items:
@@ -600,8 +647,9 @@ def snapshot(data_dir: Path) -> Json:
                 "url": str(r.url),
                 "retrievedOn": r.retrieved_on.isoformat(),
             }
-            for r in [*areas.references, *pairings.references]
+            for r in [*areas.references, *pairings.references, *applications.references]
         },
+        "applications": _applications(applications),
         "pairings": [
             {
                 "id": p.id,
@@ -750,6 +798,19 @@ def source_texts(snap: dict[str, Json]) -> set[str]:
         add(_dict(requirement)["text"])
     for pairing in _list(snap["pairings"]):
         add(_dict(pairing)["text"])
+    applications = _dict(snap["applications"])
+    for labels in _dict(applications["vocabulary"]).values():
+        for label in _dict(labels).values():
+            add(label)
+    for group in _list(applications["groups"]):
+        add(_dict(group)["name"])
+        for kind in _list(_dict(group)["types"]):
+            one = _dict(kind)
+            add(one["name"])
+            add(one["purpose"])
+            for field in ("limits", "apply", "notFor"):
+                for text in _list(one[field]):
+                    add(text)
     for sub in _list(snap["substitutes"]):
         add(_dict(sub)["when"])
     for kit in _list(snap["kits"]):

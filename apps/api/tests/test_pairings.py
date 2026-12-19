@@ -5,7 +5,12 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from buildwise_api.catalog.schema import PairingFile, load_items, load_pairings
+from buildwise_api.catalog.schema import (
+    PairingFile,
+    load_applications,
+    load_items,
+    load_pairings,
+)
 
 DATA_DIR = Path(__file__).resolve().parents[3] / "data"
 
@@ -21,7 +26,9 @@ REFERENCE = {
 def test_pairings_name_known_items_and_cite_their_sources() -> None:
     pairings = load_pairings(DATA_DIR)
     known = {item.id for item in load_items(DATA_DIR).items}
-    references = {r.id for r in pairings.references}
+    references = {r.id for r in pairings.references} | {
+        r.id for r in load_applications(DATA_DIR).references
+    }
     for pairing in pairings.pairings:
         assert set(pairing.items) <= known, pairing.id
         assert set(pairing.sources) <= references, pairing.id

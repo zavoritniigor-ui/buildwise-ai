@@ -364,11 +364,128 @@ export interface Knowledge {
   slots: Record<string, { name: string }>;
   products: Product[];
   itemProducts: ItemProduct[];
+  /** every type of material, by where and what for it is used (data/applications.yaml) */
+  applications: Applications;
   /** English text to its translation, per language. */
   translations: Record<string, Record<string, string>>;
 }
 
 export const KNOWLEDGE = snapshot as unknown as Knowledge;
+
+/** Inside, outside, or both. */
+export type Placement = "interior" | "exterior" | "both";
+
+/** The fields of a type of material a source can back; one without a source is an estimate. */
+export type ApplicationField =
+  | "purpose"
+  | "rooms"
+  | "zones"
+  | "placement"
+  | "moisture"
+  | "substrates"
+  | "limits"
+  | "apply"
+  | "tools"
+  | "not_for"
+  | "label"
+  | "paintable";
+
+/** A manufacturer's sheet and the pages a field was read from. */
+export interface FieldSource {
+  reference: string;
+  pages: number[];
+}
+
+/** One type of material, sorted by where and what for it is used, not by brand. */
+export interface ApplicationType {
+  id: string;
+  name: string;
+  purpose: string;
+  rooms: string[];
+  zones: string[];
+  placement: Placement;
+  moisture: string[];
+  substrates: string[];
+  limits: string[];
+  apply: string[];
+  tools: string[];
+  notFor: string[];
+  /** words printed on the package, kept as printed */
+  label: string[];
+  /** absent: no source says */
+  paintable?: boolean;
+  /** the items of this type */
+  items: string[];
+  sources: Partial<Record<ApplicationField, FieldSource[]>>;
+  status: Status;
+}
+
+/** A store department: silicones and sealants, fillers, tile, paints. */
+export interface ApplicationGroup {
+  id: string;
+  name: string;
+  types: ApplicationType[];
+}
+
+export interface Applications {
+  /** id -> English label, per list */
+  vocabulary: Record<
+    "rooms" | "zones" | "moisture" | "substrates" | "tools",
+    Record<string, string>
+  >;
+  groups: ApplicationGroup[];
+}
+
+/** The types of a group that suit a room and a zone; all of them when neither is given. */
+export function typesFor(
+  group: string,
+  where: { room?: string; zone?: string } = {},
+  knowledge: Knowledge = KNOWLEDGE,
+): ApplicationType[] {
+  const found = knowledge.applications.groups.find((g) => g.id === group);
+  if (!found) return [];
+  return found.types.filter(
+    (type) =>
+      (!where.room || type.rooms.includes(where.room)) &&
+      (!where.zone || type.zones.includes(where.zone)),
+  );
+}
+
+/** The types an item belongs to. */
+export function typesOfItem(item: string, knowledge: Knowledge = KNOWLEDGE): ApplicationType[] {
+  return knowledge.applications.groups.flatMap((g) =>
+    g.types.filter((t) => t.items.includes(item)),
+  );
+}
+
+/** The zones any type of a group is used in, so a filter offers only those. */
+export function zonesOf(group: string, room?: string, knowledge: Knowledge = KNOWLEDGE): string[] {
+  const zones = new Set(typesFor(group, { room }, knowledge).flatMap((t) => t.zones));
+  return Object.keys(knowledge.applications.vocabulary.zones).filter((z) => zones.has(z));
+}
+
+/** The rooms any type of a group is used in. */
+export function roomsOf(group: string, knowledge: Knowledge = KNOWLEDGE): string[] {
+  const rooms = new Set(typesFor(group, {}, knowledge).flatMap((t) => t.rooms));
+  return Object.keys(knowledge.applications.vocabulary.rooms).filter((r) => rooms.has(r));
+}
+
+/** The sheets and pages a field was read from; empty when the field is an estimate. */
+export function fieldCitations(
+  type: ApplicationType,
+  field: ApplicationField,
+  knowledge: Knowledge = KNOWLEDGE,
+): { publisher: string; pages: number[]; url: string }[] {
+  return (type.sources[field] ?? []).map((source) => {
+    const reference = knowledge.references[source.reference];
+    if (!reference) throw new Error(`Unknown reference ${source.reference}`);
+    return {
+      publisher: reference.publisher,
+      pages: source.pages,
+      url: `${reference.url}#page=${source.pages[0]}`,
+    };
+  });
+}
 
 /** A link to the cited page of a manufacturer document. */
 export function citationUrl(source: SourceRef, knowledge: Knowledge = KNOWLEDGE): string {

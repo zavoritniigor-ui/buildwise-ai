@@ -12,6 +12,7 @@ import { CalculatorSheet } from "./ui/CalculatorSheet";
 import { MyBathroomSheet } from "./ui/MyBathroomSheet";
 import { InventorySheet } from "./ui/InventorySheet";
 import { CartSheet } from "./ui/CartSheet";
+import { ApplicationsSheet } from "./ui/ApplicationsSheet";
 import { CartButton, CartProvider } from "./ui/CartContext";
 import { ItemSheet, type Selection } from "./ui/ItemSheet";
 import { SurfaceSheet } from "./ui/SurfaceSheet";
@@ -58,12 +59,14 @@ function House() {
   const [calculating, setCalculating] = useState(false);
   const [bathing, setBathing] = useState(false);
   const [carting, setCarting] = useState(false);
+  /** the materials-by-use panel is open */
+  const [byUse, setByUse] = useState(false);
   /** the "What are we renovating?" panel is open */
   const [exploring, setExploring] = useState(false);
   /** the beginner's step-by-step guide is open */
   const [guiding, setGuiding] = useState(false);
   /** another panel covers the room's sheets */
-  const covered = calculating || exploring || carting || guiding || bathing;
+  const covered = calculating || exploring || carting || guiding || bathing || byUse;
   /** tradesperson or beginner, chosen on the first visit; null until then */
   const [mode, setMode] = useSavedState<Mode | null>(MODE_KEY, null, isMode);
   const pro = mode === "pro";
@@ -155,6 +158,7 @@ function House() {
             onClick={() => {
               setBathing((open) => !open);
               setExploring(false);
+              setByUse(false);
               setCalculating(false);
               setCarting(false);
               setGuiding(false);
@@ -170,6 +174,7 @@ function House() {
               onClick={() => {
                 setGuiding((open) => !open);
                 setExploring(false);
+                setByUse(false);
                 setCalculating(false);
                 setCarting(false);
                 setBathing(false);
@@ -184,6 +189,7 @@ function House() {
             aria-expanded={exploring}
             onClick={() => {
               setExploring((open) => !open);
+              setByUse(false);
               setCalculating(false);
               setCarting(false);
               setGuiding(false);
@@ -195,10 +201,26 @@ function House() {
           <button
             type="button"
             className="calc-button"
+            aria-expanded={byUse}
+            onClick={() => {
+              setByUse((open) => !open);
+              setExploring(false);
+              setCalculating(false);
+              setCarting(false);
+              setGuiding(false);
+              setBathing(false);
+            }}
+          >
+            {t.byUse.button}
+          </button>
+          <button
+            type="button"
+            className="calc-button"
             aria-expanded={calculating}
             onClick={() => {
               setCalculating((open) => !open);
               setExploring(false);
+              setByUse(false);
               setCarting(false);
               setGuiding(false);
               setBathing(false);
@@ -211,6 +233,7 @@ function House() {
             onToggle={() => {
               setCarting((open) => !open);
               setExploring(false);
+              setByUse(false);
               setCalculating(false);
               setGuiding(false);
               setBathing(false);
@@ -441,6 +464,8 @@ function House() {
       {bathing && <MyBathroomSheet picks={picks} onPick={pick} onClose={() => setBathing(false)} />}
 
       {carting && <CartSheet onClose={() => setCarting(false)} />}
+
+      {byUse && <ApplicationsSheet onClose={() => setByUse(false)} />}
 
       {guiding && (
         <GuideSheet
