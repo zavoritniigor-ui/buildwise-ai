@@ -167,6 +167,9 @@ test("every object in the 3D model is an item of the knowledge base", () => {
   const sample = { length: 3, width: 2.5, height: 2.4, doors: 1, windows: 1 };
   for (const e of electrical("bathroom", sample)) used.add(e.item);
   for (const area of KNOWLEDGE.areas) for (const id of area.materials?.items ?? []) used.add(id);
+  // or offered in the materials-by-use panel
+  for (const group of KNOWLEDGE.applications.groups)
+    for (const type of group.types) for (const id of type.items) used.add(id);
   expect([...known].filter((id) => !used.has(id))).toEqual([]);
 });
 
