@@ -440,7 +440,7 @@ export interface Applications {
 /** The types of a group that suit a room and a zone; all of them when neither is given. */
 export function typesFor(
   group: string,
-  where: { room?: string; zone?: string } = {},
+  where: { room?: string; zone?: string; tool?: string } = {},
   knowledge: Knowledge = KNOWLEDGE,
 ): ApplicationType[] {
   const found = knowledge.applications.groups.find((g) => g.id === group);
@@ -448,8 +448,22 @@ export function typesFor(
   return found.types.filter(
     (type) =>
       (!where.room || type.rooms.includes(where.room)) &&
-      (!where.zone || type.zones.includes(where.zone)),
+      (!where.zone || type.zones.includes(where.zone)) &&
+      (!where.tool || type.tools.includes(where.tool)),
   );
+}
+
+/** The tools that put a coating on, for the "how you apply it" filter. */
+export const APPLY_METHODS = ["brush", "roller", "airless_sprayer", "hvlp"];
+
+/** The ways of applying that the types of a group, in a room and spot, list. */
+export function methodsOf(
+  group: string,
+  where: { room?: string; zone?: string } = {},
+  knowledge: Knowledge = KNOWLEDGE,
+): string[] {
+  const tools = new Set(typesFor(group, where, knowledge).flatMap((t) => t.tools));
+  return APPLY_METHODS.filter((m) => tools.has(m));
 }
 
 /** The types an item belongs to. */

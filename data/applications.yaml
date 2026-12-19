@@ -80,6 +80,7 @@ vocabulary:
     mixing_paddle: Bucket and mixing paddle
     grout_float: Grout float and sponge
     wet_saw: Wet tile saw with a diamond blade
+    rag: Clean cloth
 
 references:
   - id: ge-kb-silicone-2
@@ -441,6 +442,70 @@ references:
     url: https://torlys.com/wp-content/uploads/2025/09/InstallationInstructions_Vinyl_EverWoodVista_EN.pdf
     version: No date on the sheet
     pages: 5
+    retrieved_on: 2026-12-19
+  - id: bm-regal-select-k549
+    title: Regal Select Premium Interior Paint & Primer, Eggshell K549, product data sheet
+    publisher: Benjamin Moore & Co., Ltd.
+    url: https://media.benjaminmoore.com/WebServices/prod/assets/stage/datasheets/TDS_0549/20180507%20K549%20TDS%20CE%20OKF.pdf
+    version: M72 K549 CE 050718
+    retrieved_on: 2026-12-19
+  - id: bm-aura-bath-spa-k532
+    title: Aura Bath and Spa Waterborne Interior Paint, Matte K532, product data sheet
+    publisher: Benjamin Moore & Co., Ltd.
+    url: https://media.benjaminmoore.com/WebServices/prod/assets/stage/datasheets/TDS_0532/20200902%20K532%20TDS%20CE%20OKF.pdf
+    version: M72 K532 CE 090220
+    retrieved_on: 2026-12-19
+  - id: bm-advance-k792
+    title: ADVANCE Waterborne Interior Alkyd, Pearl K792, product data sheet
+    publisher: Benjamin Moore & Co., Ltd.
+    url: https://media.benjaminmoore.com/WebServices/prod/assets/stage/datasheets/TDS_0792/20181012%20K792%20TDS%20CE%20OKF.pdf
+    version: CE 101218
+    retrieved_on: 2026-12-19
+  - id: bm-fresh-start-k046
+    title: Fresh Start High-Hiding All Purpose Primer K046, product data sheet
+    publisher: Benjamin Moore & Co., Ltd.
+    url: https://media.benjaminmoore.com/WebServices/prod/assets/stage/datasheets/TDS_0046/20210713_K046_TDS_CE.pdf
+    version: Copyright 2010, 2021
+    retrieved_on: 2026-12-19
+  - id: zinsser-bin
+    title: Zinsser B-I-N Shellac Base Primer, Technical Data BIN-03
+    publisher: Rust-Oleum (Zinsser)
+    url: https://www.rustoleum.com/-/media/91DDD54FCA484A4B8FA9E7A26B9F5133.pdf
+    version: Rev. 111224
+    pages: 3
+    retrieved_on: 2026-12-19
+  - id: bm-aura-exterior-k634
+    title: Aura Waterborne Exterior Paint, Low Lustre K634, product data sheet
+    publisher: Benjamin Moore & Co., Ltd.
+    url: https://media.benjaminmoore.com/WebServices/prod/assets/stage/datasheets/TDS_0634/20201104%20K634%20TDS%20CE%20OKF.pdf
+    version: M72 K634 CE 110420
+    retrieved_on: 2026-12-19
+  - id: bm-arborcoat-k639
+    title: Arborcoat Waterborne Exterior Stain, Semi Solid K639, product data sheet
+    publisher: Benjamin Moore & Co., Ltd.
+    url: https://media.benjaminmoore.com/WebServices/prod/assets/stage/datasheets/TDS_0639/20200902%20K639%20TDS%20CE%20OKF.pdf
+    version: Copyright 2009, 2020 (090220)
+    retrieved_on: 2026-12-19
+  - id: minwax-wood-finish
+    title: Minwax Wood Finish, product data sheet
+    publisher: Minwax
+    url: https://cdn.shopify.com/s/files/1/0525/6478/7352/files/Minwax_Wood_Finish_Stain_TDS.pdf
+    version: Rev. 3/15
+    pages: 3
+    retrieved_on: 2026-12-19
+  - id: minwax-fast-drying-poly
+    title: Minwax Fast-Drying Polyurethane 550 VOC, technical data sheet
+    publisher: Minwax
+    url: https://cdn.shopify.com/s/files/1/0525/6478/7352/files/minwax_varnish_TDS.pdf
+    version: Rev. 4/10
+    pages: 3
+    retrieved_on: 2026-12-19
+  - id: rustoleum-epoxyshield
+    title: EpoxyShield Water-Based Epoxy Garage Floor Coating (Pouch Kits), TDS ESH-39
+    publisher: Rust-Oleum
+    url: https://www.rustoleum.com/-/media/DA74ED5C0FAC47AEAD3074F3522BA4CA.pdf
+    version: Rev. 072121
+    pages: 3
     retrieved_on: 2026-12-19
 
 groups:
@@ -2149,4 +2214,321 @@ groups:
           substrates: [{ reference: torlys-everwood-vista, pages: [2] }]
           limits: [{ reference: torlys-everwood-vista, pages: [1, 2] }]
           apply: [{ reference: torlys-everwood-vista, pages: [1] }]
+        status: ai_extracted
+  - id: paints
+    name: Paints, primers, varnishes and stains
+    types:
+      - id: interior_acrylic_paint
+        name: Interior acrylic wall paint
+        purpose: A waterborne 100% acrylic paint and primer in one for interior walls and ceilings, on drywall, plaster and masonry, and on primed wood or metal.
+        rooms: [living, kitchen, laundry, basement]
+        zones: [walls, ceiling]
+        placement: interior
+        moisture: [dry, splash]
+        substrates: [drywall, masonry, wood, metal, painted]
+        limits:
+          - Apply only when the air and the surface are between 10 °C and 32 °C.
+          - On new drywall it is its own primer, in 1 or 2 coats; new wood needs a primer first.
+        apply:
+          - One 3.79 L can covers 37 to 42 m² (400 to 450 sq ft).
+          - Touch-dry in about 1 hour; recoat after 1 to 2 hours at 25 °C.
+          - "Brush: nylon and polyester. Roller: 10 mm (3/8 in) nap. Airless: 1,500 to 2,500 psi with a .013 to .017 tip."
+          - Thin only with clean water; wash tools in warm soapy water.
+        tools: [brush, roller, airless_sprayer]
+        not_for:
+          - Bare new wood without a primer, and cedar or redwood without a stain-blocking primer.
+          - Outside surfaces; it is an interior paint.
+        label:
+          [
+            "Interior / Intérieur",
+            "Paint & Primer / Peinture et apprêt",
+            "Eggshell / Coquille d'œuf",
+          ]
+        items: [interior_paint]
+        sources:
+          purpose: [{ reference: bm-regal-select-k549 }]
+          placement: [{ reference: bm-regal-select-k549 }]
+          zones: [{ reference: bm-regal-select-k549 }]
+          substrates: [{ reference: bm-regal-select-k549 }]
+          limits: [{ reference: bm-regal-select-k549 }]
+          apply: [{ reference: bm-regal-select-k549 }]
+          tools: [{ reference: bm-regal-select-k549 }]
+          not_for: [{ reference: bm-regal-select-k549 }]
+        status: ai_extracted
+      - id: bathroom_paint
+        name: Bathroom paint for high humidity
+        purpose: A waterborne 100% acrylic matte paint made for high humidity, for bathrooms and saunas, on drywall, plaster and masonry, and on primed wood or metal.
+        rooms: [bathroom]
+        zones: [walls, ceiling]
+        placement: interior
+        moisture: [dry, splash]
+        substrates: [drywall, masonry, wood, metal, painted]
+        limits:
+          - Apply only when the air and the surface are between 10 °C and 32 °C.
+          - Let it stand 24 hours before the room is used as usual, and wash it only after two weeks.
+        apply:
+          - One 3.79 L can covers 32.5 to 41.8 m² (350 to 450 sq ft).
+          - On new drywall, spot-prime with the paint itself before and after filling holes, then give 2 coats; new wood takes a primer first.
+          - Touch-dry and ready to recoat after 1 hour at 25 °C.
+          - "Brush: extra firm nylon and polyester. Roller: 10 mm nap. Airless: 1,000 to 2,000 psi with a .013 to .017 tip."
+        tools: [brush, roller, airless_sprayer]
+        not_for:
+          - Bare new wood without a primer.
+        label: ["Bath & Spa / Bain et spa", "Matte / Mat"]
+        items: [bathroom_paint]
+        sources:
+          purpose: [{ reference: bm-aura-bath-spa-k532 }]
+          rooms: [{ reference: bm-aura-bath-spa-k532 }]
+          substrates: [{ reference: bm-aura-bath-spa-k532 }]
+          limits: [{ reference: bm-aura-bath-spa-k532 }]
+          apply: [{ reference: bm-aura-bath-spa-k532 }]
+          tools: [{ reference: bm-aura-bath-spa-k532 }]
+          not_for: [{ reference: bm-aura-bath-spa-k532 }]
+        status: ai_extracted
+      - id: waterborne_alkyd_enamel
+        name: Waterborne alkyd enamel for trim, doors and cabinets
+        purpose: A waterborne alkyd enamel that flows and levels like oil paint, for interior doors, trim, cabinets, walls and ceilings.
+        rooms: [living, kitchen, bathroom, laundry, basement]
+        zones: [trim, windows_doors, walls, ceiling]
+        placement: interior
+        moisture: [dry, splash]
+        substrates: [drywall, wood, metal, masonry, painted]
+        limits:
+          - Apply only when the surface is between 10 °C and 32 °C.
+          - Full hardness can take up to 30 days; keep shelves and tabletops out of use for 5 to 7 days.
+          - It yellows less than oil paint, but it can still yellow.
+        apply:
+          - One 3.79 L can covers 37 to 46 m² (400 to 500 sq ft).
+          - Touch-dry in 4 to 6 hours; recoat after 16 hours at 25 °C.
+          - Sand glossy oil paint before you paint over it; bare wood, MDF and drywall take the primer the sheet names.
+          - "Brush: nylon and polyester. Roller: microfibre. Airless: 1,500 to 2,500 psi with a .011 to .015 tip. HVLP: 20 psi with a 1.8 tip."
+          - No thinning needed; wash tools in warm soapy water, then rinse them in mineral spirits.
+        tools: [brush, roller, airless_sprayer, hvlp]
+        not_for:
+          - Glossy oil paint that has not been sanded.
+        label: ["Waterborne Alkyd / Alkyde à l'eau", "Pearl / Perle"]
+        items: [trim_paint]
+        sources:
+          purpose: [{ reference: bm-advance-k792 }]
+          zones: [{ reference: bm-advance-k792 }]
+          placement: [{ reference: bm-advance-k792 }]
+          substrates: [{ reference: bm-advance-k792 }]
+          limits: [{ reference: bm-advance-k792 }]
+          apply: [{ reference: bm-advance-k792 }]
+          tools: [{ reference: bm-advance-k792 }]
+          not_for: [{ reference: bm-advance-k792 }]
+        status: ai_extracted
+      - id: acrylic_primer
+        name: All-purpose acrylic primer
+        purpose: A high-hiding 100% acrylic primer for inside and out, on new or painted wood, plywood, drywall and ceiling tile, that also covers water stains, tannin bleed, smoke, marker and crayon.
+        rooms: [living, kitchen, bathroom, laundry, basement, exterior_walls]
+        zones: [walls, ceiling, trim, windows_doors]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [drywall, wood, plywood_osb, masonry, metal, painted]
+        limits:
+          - Apply only when the air and the surface are between 4.4 °C and 32 °C.
+          - On hard, non-porous surfaces, full grip and hardness can take 3 to 4 days.
+        apply:
+          - One 3.79 L can covers 37 to 42 m² (400 to 450 sq ft).
+          - Touch-dry in 1 hour; recoat after 2 hours at 25 °C.
+          - Dull glossy areas first; drywall must be free of sanding dust. Tint it close to the topcoat colour for the best hiding.
+          - "Brush or roller. Airless: 1,500 to 2,500 psi with a .013 to .017 tip."
+        tools: [brush, roller, airless_sprayer]
+        not_for:
+          - Knots and pine sap.
+          - Severe bleeding stains, which need a solvent-based primer.
+        label: ["Primer / Apprêt", "100% Acrylic / 100 % acrylique"]
+        items: [drywall_primer]
+        sources:
+          purpose: [{ reference: bm-fresh-start-k046 }]
+          placement: [{ reference: bm-fresh-start-k046 }]
+          substrates: [{ reference: bm-fresh-start-k046 }]
+          limits: [{ reference: bm-fresh-start-k046 }]
+          apply: [{ reference: bm-fresh-start-k046 }]
+          tools: [{ reference: bm-fresh-start-k046 }]
+          not_for: [{ reference: bm-fresh-start-k046 }]
+        status: ai_extracted
+      - id: shellac_primer
+        name: Shellac stain-blocking primer
+        purpose: A shellac primer and sealer that blocks stains and odours from water, smoke, nicotine, ink, marker, rust and animals, on drywall, plaster, wood, metal, vinyl, PVC, fibreglass and masonry.
+        rooms: [living, kitchen, bathroom, basement]
+        zones: [walls, ceiling, trim]
+        placement: both
+        moisture: [dry]
+        substrates: [drywall, wood, metal, plastic_pvc, fibreglass, masonry, painted]
+        limits:
+          - Apply when the air, the can and the surface are between -18 °C and 32 °C, below 70% humidity, on a surface with no more than 12% moisture.
+          - Touch-dry in 20 minutes, recoat after 45 minutes; full cure takes 1 to 3 days.
+          - On new cedar or redwood, let it dry 24 hours before the topcoat.
+        apply:
+          - About 12.3 m² per litre (500 sq ft per gallon).
+          - "Brush or roller. Airless: 800 to 1,200 psi with a .011 to .013 tip."
+          - Clean drips with denatured alcohol, an ammonia detergent or 99% isopropyl alcohol.
+        tools: [brush, roller, airless_sprayer]
+        not_for:
+          - Whole outside walls; outside, spot-prime knots and sap streaks only, then prime the wall with a water- or oil-based primer.
+          - Floors, decks, and anything under water or wet for long.
+        label: ["Shellac Base / À base de gomme-laque", "Stain Blocker / Bloque-taches"]
+        items: [stain_blocking_primer]
+        sources:
+          purpose: [{ reference: zinsser-bin, pages: [1] }]
+          placement: [{ reference: zinsser-bin, pages: [1, 2] }]
+          substrates: [{ reference: zinsser-bin, pages: [1] }]
+          limits: [{ reference: zinsser-bin, pages: [2] }]
+          apply: [{ reference: zinsser-bin, pages: [2, 3] }]
+          tools: [{ reference: zinsser-bin, pages: [2] }]
+          not_for: [{ reference: zinsser-bin, pages: [1, 2] }]
+        status: ai_extracted
+      - id: exterior_acrylic_paint
+        name: Exterior acrylic paint
+        purpose: A 100% acrylic exterior latex for wood, fibre cement, hardboard, vinyl and aluminium siding, shakes, unglazed brick, concrete, stucco, block and primed metal.
+        rooms: [exterior_walls]
+        zones: [walls, trim, windows_doors]
+        placement: exterior
+        moisture: [splash]
+        substrates: [wood, cement_board, plastic_pvc, metal, masonry, concrete, painted]
+        limits:
+          - Apply only when the air and the surface are at least 4.4 °C, and the surface no hotter than 37.7 °C.
+        apply:
+          - One 3.79 L can covers 23 to 32.5 m² (250 to 350 sq ft).
+          - Touch-dry in 1 hour; recoat after 4 hours at 25 °C.
+          - Bare wood takes two coats; weathered masonry takes a masonry sealer first.
+          - "Brush or roller. Airless: 2,000 to 3,000 psi with a .015 to .017 tip."
+          - Clean with soap and water.
+        tools: [brush, roller, airless_sprayer]
+        not_for:
+          - Cedar and redwood without a primer first, because they bleed.
+          - Vinyl siding in a colour darker than the original or with an LRV under 55, unless the colour is on the maker's vinyl list.
+        label: ["Exterior / Extérieur", "100% Acrylic / 100 % acrylique", "Low Lustre / Lustre bas"]
+        items: [exterior_paint]
+        sources:
+          purpose: [{ reference: bm-aura-exterior-k634 }]
+          placement: [{ reference: bm-aura-exterior-k634 }]
+          substrates: [{ reference: bm-aura-exterior-k634 }]
+          limits: [{ reference: bm-aura-exterior-k634 }]
+          apply: [{ reference: bm-aura-exterior-k634 }]
+          tools: [{ reference: bm-aura-exterior-k634 }]
+          not_for: [{ reference: bm-aura-exterior-k634 }]
+        status: ai_extracted
+      - id: semi_solid_deck_stain
+        name: Semi-solid deck and siding stain
+        purpose: A 100% acrylic semi-solid stain for decks, siding, fences, shakes and outdoor furniture of softwood such as cedar and pine, new pressure-treated wood included; the grain still shows.
+        rooms: [deck, exterior_walls]
+        zones: [floor, walls, steps]
+        placement: exterior
+        moisture: [splash]
+        substrates: [wood]
+        limits:
+          - Apply when the surface is between 4.4 °C and 32.2 °C, out of direct sun, on wood with less than 15% moisture.
+          - Wait 48 hours before walking on a deck.
+        apply:
+          - One 3.79 L can covers 28 to 37 m² (300 to 400 sq ft).
+          - Sand planed new wood or treat it with a brightener to remove mill glaze; a drop of water should soak in.
+          - 1 or 2 coats, at least 4 hours apart; do not put it on too thick.
+          - "Brush, roller, pad or airless (1,200 to 1,800 psi with a .011 to .015 tip); after a roller or sprayer, back-brush with the grain."
+          - Clean with soap and water.
+        tools: [brush, roller, airless_sprayer]
+        not_for:
+          - Hardwood.
+        label: ["Semi-Solid / Semi-opaque", "Deck & Siding / Terrasse et revêtement"]
+        items: [deck_stain]
+        sources:
+          purpose: [{ reference: bm-arborcoat-k639 }]
+          placement: [{ reference: bm-arborcoat-k639 }]
+          substrates: [{ reference: bm-arborcoat-k639 }]
+          limits: [{ reference: bm-arborcoat-k639 }]
+          apply: [{ reference: bm-arborcoat-k639 }]
+          tools: [{ reference: bm-arborcoat-k639 }]
+          not_for: [{ reference: bm-arborcoat-k639 }]
+        status: ai_extracted
+      - id: oil_wood_stain
+        name: Oil-based penetrating wood stain
+        purpose: A penetrating oil-based stain that colours bare interior wood such as furniture, cabinets, doors, trim and hardwood floors.
+        rooms: [living, kitchen, bathroom, basement]
+        zones: [trim, windows_doors, floor]
+        placement: interior
+        moisture: [dry]
+        substrates: [wood]
+        limits:
+          - Rags soaked with it can catch fire by themselves; keep them in a sealed metal container filled with water.
+          - A water-based clear finish goes over it only after 24 hours.
+        apply:
+          - About 14.7 m² per litre (600 sq ft per gallon).
+          - Pretreat with a pre-stain wood conditioner for an even colour.
+          - Brush or wipe it on with the grain, let it soak 5 to 15 minutes, then wipe off what has not soaked in.
+          - A second coat after 4 to 6 hours; a clear oil-based finish after at least 8 hours. Do not sand between coats of stain.
+          - Clean with mineral spirits.
+        tools: [brush, rag]
+        not_for:
+          - Outdoor wood; it is for interior use only.
+        label: ["Oil-Based / À base d'huile", "Interior / Intérieur"]
+        items: [wood_stain]
+        sources:
+          purpose: [{ reference: minwax-wood-finish, pages: [1] }]
+          placement: [{ reference: minwax-wood-finish, pages: [1] }]
+          limits: [{ reference: minwax-wood-finish, pages: [2] }]
+          apply: [{ reference: minwax-wood-finish, pages: [1, 2, 3] }]
+          tools: [{ reference: minwax-wood-finish, pages: [1, 3] }]
+          not_for: [{ reference: minwax-wood-finish, pages: [1] }]
+        status: ai_extracted
+      - id: oil_polyurethane
+        name: Oil-based polyurethane varnish
+        purpose: A clear oil-based polyurethane that protects interior wood such as furniture, cabinets, doors and floors.
+        rooms: [living, kitchen, bathroom, basement]
+        zones: [trim, windows_doors, floor]
+        placement: interior
+        moisture: [dry, splash]
+        substrates: [wood]
+        limits:
+          - It turns slightly amber over light wood; test a spot first.
+          - Light use 24 hours after the last coat, heavy use and furniture after 72 hours; no rugs or washing on a floor for 7 days.
+        apply:
+          - About 12.3 m² per litre (125 sq ft per quart).
+          - Thin coats with a natural-bristle or foam brush, or a lambswool pad; do not thin it.
+          - Recoat after 3 to 4 hours, sanding lightly with 220 grit; three coats wear the longest.
+          - Clean with mineral spirits.
+        tools: [brush]
+        not_for:
+          - Outdoor wood, where the maker names its spar urethane instead.
+        label: ["Oil-Based / À base d'huile", "Polyurethane / Polyuréthane"]
+        items: [polyurethane_varnish]
+        sources:
+          purpose: [{ reference: minwax-fast-drying-poly, pages: [1] }]
+          placement: [{ reference: minwax-fast-drying-poly, pages: [1] }]
+          limits: [{ reference: minwax-fast-drying-poly, pages: [1, 2] }]
+          apply: [{ reference: minwax-fast-drying-poly, pages: [1, 2, 3] }]
+          tools: [{ reference: minwax-fast-drying-poly, pages: [1, 3] }]
+          not_for: [{ reference: minwax-fast-drying-poly, pages: [1] }]
+        status: ai_extracted
+      - id: epoxy_floor_coating
+        name: Water-based epoxy garage floor coating
+        purpose: A two-part water-based epoxy coating for sound concrete garage floors.
+        rooms: [garage]
+        zones: [floor]
+        placement: interior
+        moisture: [dry]
+        substrates: [concrete]
+        limits:
+          - Apply when the air, the product and the floor are between 15 °C and 29 °C, the floor about 3 °C above the dew point, and the humidity no more than 85%.
+          - New concrete must cure 28 days. Tape a 60 cm square of plastic to the floor for 24 hours; if drops form under it, the moisture must be treated first.
+          - Use the mixed batch within 1 to 2 hours.
+        apply:
+          - Etch the floor first, never with muriatic acid; remove any sealer and loose paint.
+          - Roll it with a 13 mm (1/2 in) synthetic nap and cut in the edges with a brush.
+          - Light foot traffic after 12 to 16 hours; cars after 3 days.
+          - Wash tools at once in warm water with mild soap.
+        tools: [roller, brush]
+        not_for:
+          - Sealed concrete, floors with a moisture problem, and loose or poorly bonded old paint.
+        label: ["Water-Based Epoxy / Époxy à base d'eau", "Garage Floor / Plancher de garage"]
+        items: [garage_floor_epoxy]
+        sources:
+          purpose: [{ reference: rustoleum-epoxyshield, pages: [1] }]
+          rooms: [{ reference: rustoleum-epoxyshield, pages: [1] }]
+          substrates: [{ reference: rustoleum-epoxyshield, pages: [1] }]
+          limits: [{ reference: rustoleum-epoxyshield, pages: [1, 2, 3] }]
+          apply: [{ reference: rustoleum-epoxyshield, pages: [1, 2] }]
+          tools: [{ reference: rustoleum-epoxyshield, pages: [2] }]
+          not_for: [{ reference: rustoleum-epoxyshield, pages: [1, 2] }]
         status: ai_extracted

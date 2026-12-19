@@ -9,6 +9,7 @@ import {
   roomsOf,
   typesFor,
   zonesOf,
+  methodsOf,
 } from "../knowledge";
 import { StoreLinks } from "../StoreLinks";
 
@@ -137,9 +138,12 @@ export function ApplicationsSheet({ onClose }: { onClose: () => void }) {
   const [group, setGroup] = useState(groups[0]?.id ?? "");
   const [room, setRoom] = useState("");
   const [zone, setZone] = useState("");
+  const [method, setMethod] = useState("");
   const rooms = roomsOf(group);
   const zones = zonesOf(group, room || undefined);
-  const shown = typesFor(group, { room: room || undefined, zone: zone || undefined });
+  const where = { room: room || undefined, zone: zone || undefined };
+  const methods = methodsOf(group, where);
+  const shown = typesFor(group, { ...where, tool: method || undefined });
   return (
     <aside className="sheet" aria-labelledby="sheet-title">
       <header>
@@ -160,6 +164,7 @@ export function ApplicationsSheet({ onClose }: { onClose: () => void }) {
             setGroup(e.target.value);
             setRoom("");
             setZone("");
+            setMethod("");
           }}
         >
           {groups.map((g) => (
@@ -177,6 +182,7 @@ export function ApplicationsSheet({ onClose }: { onClose: () => void }) {
             onChange={(e) => {
               setRoom(e.target.value);
               setZone("");
+              setMethod("");
             }}
           >
             <option value="">{t.byUse.anyRoom}</option>
@@ -189,7 +195,13 @@ export function ApplicationsSheet({ onClose }: { onClose: () => void }) {
         </label>
         <label className="calc-field">
           <span>{t.byUse.zone}</span>
-          <select value={zone} onChange={(e) => setZone(e.target.value)}>
+          <select
+            value={zone}
+            onChange={(e) => {
+              setZone(e.target.value);
+              setMethod("");
+            }}
+          >
             <option value="">{t.byUse.anyZone}</option>
             {zones.map((z) => (
               <option key={z} value={z}>
@@ -198,6 +210,19 @@ export function ApplicationsSheet({ onClose }: { onClose: () => void }) {
             ))}
           </select>
         </label>
+        {methods.length > 0 && (
+          <label className="calc-field">
+            <span>{t.byUse.method}</span>
+            <select value={method} onChange={(e) => setMethod(e.target.value)}>
+              <option value="">{t.byUse.anyMethod}</option>
+              {methods.map((m) => (
+                <option key={m} value={m}>
+                  {d(words.tools[m] ?? m)}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
       </div>
       <p className="muted small" role="status">
         {t.byUse.count(shown.length)}

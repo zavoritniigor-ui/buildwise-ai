@@ -913,6 +913,30 @@ items:
     summary: "New pressure-treated wood must dry before staining; the can says how to check."
     use: "Brushed or rolled onto deck boards, railings and fences to protect the wood from water and sun."
     search: "deck stain"
+  - id: bathroom_paint
+    name: "Bathroom paint"
+    category: paint
+    summary: "Made for steam; let the room stand a day before showers, and wash the walls only after two weeks."
+    use: "Rolled onto bathroom walls and ceilings, where steam would blister or mildew ordinary paint."
+    search: "bathroom paint mildew resistant"
+  - id: wood_stain
+    name: "Interior wood stain"
+    category: paint
+    summary: "Wipe off what has not soaked in, and keep used rags in a sealed can of water: they can catch fire."
+    use: "Brushed or wiped onto bare wood trim, doors, cabinets and floors to change their colour before a clear finish."
+    search: "oil based wood stain interior"
+  - id: polyurethane_varnish
+    name: "Polyurethane varnish"
+    category: paint
+    summary: "Thin coats, sanded lightly between; oil-based turns slightly amber over light wood."
+    use: "Brushed over bare or stained wood floors, doors, cabinets and furniture as a clear hard coat."
+    search: "polyurethane varnish interior"
+  - id: garage_floor_epoxy
+    name: "Garage floor epoxy"
+    category: paint
+    summary: "Only on sound, unsealed concrete: test for moisture with a taped plastic sheet first."
+    use: "Rolled onto a concrete garage floor so oil and dirt wipe off and the dust stops."
+    search: "garage floor epoxy kit"
   - id: painters_tape
     name: "Painter's tape"
     category: paint
