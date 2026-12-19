@@ -39,6 +39,8 @@ vocabulary:
     heat: Hot appliances and pipes
     aquarium: Aquarium
     steps: Steps, walks and driveways
+    posts: Posts and footings
+    anchors: Anchor bolts and base plates
   moisture:
     dry: Dry
     splash: Splashes and rain
@@ -247,6 +249,68 @@ references:
     publisher: King Packaged Materials (Sika Canada)
     url: https://can.sika.com/dam/dms/ca01/o/Sakrete%20fast-patch_pds-en.pdf
     version: REV.0007, July 18, 2019
+    retrieved_on: 2026-12-19
+
+  - id: sakrete-concrete-mix
+    title: SAKRETE Concrete Mix, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/i/Sakrete%20Concrete%20Mix_pds-en.pdf
+    version: REV.0007, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-fast-set
+    title: SAKRETE Fast Set, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/2/Sakrete%20Fast%20Set_pds-en.pdf
+    version: REV.0006, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-psi-6000
+    title: SAKRETE PSI 6000, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/8/Sakrete%20Psi%206000_pds-en.pdf
+    version: REV.0006, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-sand-mix
+    title: SAKRETE Sand Mix, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/u/Sakrete-Sand-Mix-pds-en.pdf
+    version: REV.0006, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-mortar-type-s
+    title: SAKRETE Mortar Mix, Type S, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dms/getdocument.get/362236e1-5e81-4378-982c-09bc9a99afab/Sakrete%20Mortar%20Mix,%20Type%20S_pds-en.pdf
+    version: REV.0004, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-mortar-type-n
+    title: SAKRETE Mortar Mix, Type N, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/p/Sakrete-Mortar-Mix-Type-N-pds-en.pdf
+    version: REV.0005, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-parging-mix
+    title: SAKRETE Parging Mix, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/8/Sakrete%20Parging%20Mix_pds-en.pdf
+    version: REV.0006, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-non-shrink-grout
+    title: SAKRETE Non-Shrink Grout, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/b/Sakrete%20Non-Shrink%20Grout_pds-en.pdf
+    version: REV.0009, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sakrete-plug-tite
+    title: SAKRETE plug-tite, product data sheet
+    publisher: King Packaged Materials (Sika Canada)
+    url: https://can.sika.com/dam/dms/ca01/o/Sakrete%20plug-tite_pds-en.pdf
+    version: REV.0005, July 18, 2019
+    retrieved_on: 2026-12-19
+  - id: sika-level-125
+    title: Sika Level-125CA, product data sheet
+    publisher: Sika Canada
+    url: https://can.sika.com/dam/dms/ca01/3/SikaLevel125_pds.pdf
+    version: Edition 12.2018/v1
+    pages: 4
     retrieved_on: 2026-12-19
 
 groups:
@@ -1066,4 +1130,315 @@ groups:
           not_for: [{ reference: sakrete-fast-patch }]
           label: [{ reference: sakrete-fast-patch }]
           paintable: [{ reference: sakrete-fast-patch }]
+        status: ai_extracted
+
+  - id: concrete
+    name: Concrete, cement and masonry mixes
+    types:
+      - id: concrete_mix
+        name: Concrete mix
+        purpose: A bagged mix of cement, sand and stone for new footings, walks, slabs, steps and patios, overlays and repairs 5 cm thick or more, and for setting posts.
+        rooms: [foundation, deck, garage, basement]
+        zones: [floor, steps, posts]
+        placement: both
+        moisture: [dry, splash, ground]
+        substrates: [concrete]
+        limits:
+          - Reaches 27.5 MPa at 28 days (ASTM C387); place it 5 cm thick or more.
+          - The mix and the ground must stay between 5 °C and 30 °C from 24 hours before to 48 hours after; below 5 °C, the maker points to its fast-setting mix.
+          - It does not say it is air-entrained, so the sheet does not cover frost and de-icing salt.
+        apply:
+          - Mix about 2.7 L of water per 30 kg bag, which makes about 0.014 m³; a soupy mix cracks and loses strength.
+          - It sets in about 6 hours and takes foot traffic in about 24 hours; keep it damp or under plastic for 3 days and from freezing for 24 hours; paint after about 28 days.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Layers thinner than 5 cm.
+          - Finishing too early or overworking it, which leaves a dusty, weak surface.
+        label: ["Concrete mix / Mélange à béton", "27.5 MPa"]
+        paintable: true
+        items: [concrete_mix]
+        sources:
+          purpose: [{ reference: sakrete-concrete-mix }]
+          zones: [{ reference: sakrete-concrete-mix }]
+          substrates: [{ reference: sakrete-concrete-mix }]
+          limits: [{ reference: sakrete-concrete-mix }]
+          apply: [{ reference: sakrete-concrete-mix }]
+          not_for: [{ reference: sakrete-concrete-mix }]
+          label: [{ reference: sakrete-concrete-mix }]
+          paintable: [{ reference: sakrete-concrete-mix }]
+        status: ai_extracted
+      - id: fast_setting_concrete
+        name: Fast-setting concrete
+        purpose: A fast-setting, high-strength concrete for fence and deck posts, footings, walks, slabs, steps and repairs 5 cm thick or more, also in cool weather.
+        rooms: [deck, foundation, garage]
+        zones: [posts, steps, floor]
+        placement: both
+        moisture: [dry, splash, ground]
+        substrates: [concrete]
+        limits:
+          - Reaches 10 MPa in 1 day and 27.5 MPa at 28 days (ASTM C387).
+          - Keep the mix and the ground between 5 °C and 30 °C from 24 hours before to 48 hours after; never use it if it will drop below -5 °C within 24 hours.
+        apply:
+          - For a fence post, fill the hole with the mix and about 2.3 L of water per 30 kg bag at the same time; premix it for deck supports and anything else.
+          - It sets in about 20 to 40 minutes and takes foot traffic in about 3 hours; protect it from frost for 24 hours; paint after about 28 days.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Layers thinner than 5 cm.
+          - Soupy mixes, which crack and lose strength.
+        label: ["Fast Set / Prise rapide"]
+        paintable: true
+        items: [fast_setting_concrete]
+        sources:
+          purpose: [{ reference: sakrete-fast-set }]
+          zones: [{ reference: sakrete-fast-set }]
+          substrates: [{ reference: sakrete-fast-set }]
+          limits: [{ reference: sakrete-fast-set }]
+          apply: [{ reference: sakrete-fast-set }]
+          not_for: [{ reference: sakrete-fast-set }]
+          label: [{ reference: sakrete-fast-set }]
+          paintable: [{ reference: sakrete-fast-set }]
+        status: ai_extracted
+      - id: high_strength_concrete
+        name: High-strength air-entrained concrete
+        purpose: A fibre-reinforced, air-entrained concrete for footings, walks, slabs, steps and patios that face frost and salt, 5 cm thick or more.
+        rooms: [deck, foundation, garage]
+        zones: [steps, floor, posts]
+        placement: both
+        moisture: [dry, splash, ground]
+        substrates: [concrete]
+        limits:
+          - Reaches 35 MPa in 7 days and 42 MPa at 28 days (ASTM C387); the air in it resists frost and salt scaling.
+          - The fibres replace wire mesh only in non-critical work.
+          - Keep the mix and the ground between 5 °C and 30 °C from 24 hours before to 48 hours after.
+        apply:
+          - Mix about 2.2 L of water per 30 kg bag; warm water in cold weather, cold water in hot.
+          - It sets in about 6 hours and takes foot traffic in about 24 hours; keep it damp or under plastic for 3 days; paint after about 28 days.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Layers thinner than 5 cm.
+          - Work below 5 °C.
+        label: ["Air-entrained / À air entraîné", "Fibre-reinforced / Renforcé de fibres"]
+        paintable: true
+        items: [high_strength_concrete]
+        sources:
+          purpose: [{ reference: sakrete-psi-6000 }]
+          zones: [{ reference: sakrete-psi-6000 }]
+          substrates: [{ reference: sakrete-psi-6000 }]
+          limits: [{ reference: sakrete-psi-6000 }]
+          apply: [{ reference: sakrete-psi-6000 }]
+          not_for: [{ reference: sakrete-psi-6000 }]
+          label: [{ reference: sakrete-psi-6000 }]
+          paintable: [{ reference: sakrete-psi-6000 }]
+        status: ai_extracted
+      - id: sand_mix
+        name: Sand mix for toppings and shower bases
+        purpose: Cement and sand without stone, for thin toppings and repairs from 1.3 to 5 cm, a mortar base for shower stalls, and bedding or joints for flagstone, slate and brick paving.
+        rooms: [bathroom, basement, garage, deck]
+        zones: [shower, floor, steps]
+        placement: both
+        moisture: [dry, splash, wet]
+        substrates: [concrete, masonry]
+        limits:
+          - From about 1.3 cm to 5 cm thick; reaches 35 MPa at 28 days (ASTM C387).
+          - Cut control joints so cracks go where you want them.
+          - Keep the mix and the base between 5 °C and 30 °C from 24 hours before to 48 hours after.
+        apply:
+          - Mix about 4 L of water per 30 kg bag; it sets in about 6 hours and takes foot traffic after 24 hours.
+          - Keep it damp or under plastic for 3 days and from freezing for 24 hours.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Thick pours; it is made only for thin layers.
+          - Soupy mixes, which crack and lose strength.
+        label: ["Sand mix / Mélange de sable"]
+        paintable: true
+        items: [sand_mix]
+        sources:
+          purpose: [{ reference: sakrete-sand-mix }]
+          zones: [{ reference: sakrete-sand-mix }]
+          limits: [{ reference: sakrete-sand-mix }]
+          apply: [{ reference: sakrete-sand-mix }]
+          not_for: [{ reference: sakrete-sand-mix }]
+          label: [{ reference: sakrete-sand-mix }]
+          paintable: [{ reference: sakrete-sand-mix }]
+        status: ai_extracted
+      - id: mortar_type_s
+        name: Masonry mortar, type S
+        purpose: A strong mortar for load-bearing walls, foundation and retaining walls, chimneys, parapets and free-standing walls, above or below grade, and for repointing block.
+        rooms: [foundation, exterior_walls, basement, roof]
+        zones: [walls, joints]
+        placement: both
+        moisture: [dry, splash, ground]
+        substrates: [masonry, concrete]
+        limits:
+          - Type S under CSA A179-14; never where type N is specified.
+          - Keep the mix and the masonry between 5 °C and 30 °C from 24 hours before to 48 hours after.
+        apply:
+          - Mix about 4 L of water per 30 kg bag; never add water again once it stiffens.
+          - It starts to set in 4 hours and sets in 6; strike repointed joints when thumb-print hard, after about an hour; keep it from freezing for 48 hours.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Walls where type N mortar is specified.
+          - Re-tempered mix, which loses strength.
+        label: ["Type S", "CSA A179"]
+        items: [mortar_mix]
+        sources:
+          purpose: [{ reference: sakrete-mortar-type-s }]
+          placement: [{ reference: sakrete-mortar-type-s }]
+          zones: [{ reference: sakrete-mortar-type-s }]
+          limits: [{ reference: sakrete-mortar-type-s }]
+          apply: [{ reference: sakrete-mortar-type-s }]
+          not_for: [{ reference: sakrete-mortar-type-s }]
+          label: [{ reference: sakrete-mortar-type-s }]
+        status: ai_extracted
+      - id: mortar_type_n
+        name: Masonry mortar, type N
+        purpose: A general mortar for building and repairing walls, chimneys, planters and outdoor grills above grade, and for repointing brick joints.
+        rooms: [exterior_walls, deck, roof]
+        zones: [walls, joints]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [masonry]
+        limits:
+          - Type N under CSA A179-14, for walls that carry little load or none; never where type S is specified.
+          - Above grade only.
+          - Keep the mix and the masonry between 5 °C and 30 °C from 24 hours before to 48 hours after.
+        apply:
+          - Mix about 4 L of water per 30 kg bag and do not re-temper it.
+          - It starts to set in 4 hours and sets in 6; strike the joints when thumb-print hard, after about an hour; keep it from freezing for 48 hours.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Walls where type S mortar is specified.
+          - Below grade.
+        label: ["Type N", "CSA A179"]
+        items: [mortar_mix]
+        sources:
+          purpose: [{ reference: sakrete-mortar-type-n }]
+          placement: [{ reference: sakrete-mortar-type-n }]
+          zones: [{ reference: sakrete-mortar-type-n }]
+          limits: [{ reference: sakrete-mortar-type-n }]
+          apply: [{ reference: sakrete-mortar-type-n }]
+          not_for: [{ reference: sakrete-mortar-type-n }]
+          label: [{ reference: sakrete-mortar-type-n }]
+        status: ai_extracted
+      - id: parging_mix
+        name: Parging mix
+        purpose: A cement coat that smooths and levels block or poured concrete walls, above and below grade.
+        rooms: [foundation, basement]
+        zones: [walls]
+        placement: both
+        moisture: [dry, splash, ground]
+        substrates: [concrete, masonry]
+        limits:
+          - Up to 10 mm per coat; for more, roughen it, wait 24 hours and add another coat.
+          - Over loose, painted or wood surfaces it needs galvanized diamond mesh, and building paper over wood.
+          - Keep the mix and the wall between 5 °C and 30 °C from 24 hours before to 48 hours after.
+        apply:
+          - Mix about 4 L of water per 25 kg bag; it sets in about 6 hours. Keep it damp or under plastic for 3 days.
+          - Paint it only after about 28 days, once dry.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Dirty or unsound walls.
+          - Soupy mixes, which crack.
+        label: ["Parging / Crépi"]
+        paintable: true
+        items: [parging_mix]
+        sources:
+          purpose: [{ reference: sakrete-parging-mix }]
+          placement: [{ reference: sakrete-parging-mix }]
+          substrates: [{ reference: sakrete-parging-mix }]
+          limits: [{ reference: sakrete-parging-mix }]
+          apply: [{ reference: sakrete-parging-mix }]
+          not_for: [{ reference: sakrete-parging-mix }]
+          label: [{ reference: sakrete-parging-mix }]
+          paintable: [{ reference: sakrete-parging-mix }]
+        status: ai_extracted
+      - id: non_shrink_grout
+        name: Non-shrink anchoring grout
+        purpose: A cement grout that does not shrink, for setting anchor bolts, dowels and handrails, grouting machinery and column base plates, and filling sleeves.
+        rooms: [foundation, garage, basement, deck]
+        zones: [anchors, steps]
+        placement: both
+        moisture: [dry, splash]
+        substrates: [concrete, masonry, metal]
+        limits:
+          - Meets ASTM C1107; reaches 55 to 65 MPa at 28 days, depending on how much water it takes.
+          - The surface must be between 5 °C and 30 °C; protect it from freezing until it sets.
+        apply:
+          - Per 25 kg bag, mix about 3.2 L of water for dry pack, 4.2 L for plastic or 4.6 L for a flowable grout; you have 30 to 60 minutes to place it.
+          - Keep it moist for 7 days, or for 24 hours and then apply a curing compound.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Places with very strong vibration.
+        label: ["Non-shrink grout / Coulis sans retrait", "ASTM C1107"]
+        items: [non_shrink_grout]
+        sources:
+          purpose: [{ reference: sakrete-non-shrink-grout }]
+          zones: [{ reference: sakrete-non-shrink-grout }]
+          limits: [{ reference: sakrete-non-shrink-grout }]
+          apply: [{ reference: sakrete-non-shrink-grout }]
+          not_for: [{ reference: sakrete-non-shrink-grout }]
+          label: [{ reference: sakrete-non-shrink-grout }]
+        status: ai_extracted
+      - id: hydraulic_cement
+        name: Hydraulic cement for active leaks
+        purpose: A cement that sets in minutes and stops water running through breaks in concrete and masonry, such as basement walls and floors, tanks and pits.
+        rooms: [basement, foundation]
+        zones: [walls, floor, joints]
+        placement: both
+        moisture: [wet, immersed, ground]
+        substrates: [concrete, masonry]
+        limits:
+          - Sets in about 3 to 6 minutes; cold slows it and heat speeds it.
+          - Keep the mix and the wall between 5 °C and 30 °C from 24 hours before to 48 hours after.
+        apply:
+          - Cut the crack to a U shape deeper than wide and dampen it; with rubber gloves, mix about 1 part water to 2.5 parts powder into a ball, push it in and hold it for 3 to 5 minutes, then trim it flush.
+          - Mix only what you can place in 3 to 5 minutes; it cannot be reworked once set.
+        tools: [putty_knife, trowel]
+        not_for:
+          - Surfaces with dust, oil or grease.
+          - Reworking after it has set.
+        label: ["Hydraulic cement / Ciment hydraulique"]
+        paintable: true
+        items: [hydraulic_cement]
+        sources:
+          purpose: [{ reference: sakrete-plug-tite }]
+          zones: [{ reference: sakrete-plug-tite }]
+          moisture: [{ reference: sakrete-plug-tite }]
+          substrates: [{ reference: sakrete-plug-tite }]
+          limits: [{ reference: sakrete-plug-tite }]
+          apply: [{ reference: sakrete-plug-tite }]
+          not_for: [{ reference: sakrete-plug-tite }]
+          paintable: [{ reference: sakrete-plug-tite }]
+        status: ai_extracted
+      - id: self_levelling_underlayment
+        name: Self-levelling underlayment
+        purpose: A pourable cement that levels and smooths floors indoors before tile, stone, sheet flooring or wood bonded to it.
+        rooms: [bathroom, kitchen, basement, living, laundry]
+        zones: [floor]
+        placement: interior
+        moisture: [dry]
+        substrates: [concrete, plywood_osb, ceramic]
+        limits:
+          - From 1 mm to 38 mm thick, on floors sloping no more than 0.5 %.
+          - Prime the floor with the maker's primer first; plywood must be at least two layers of exterior plywood, 32 mm in all.
+          - The floor and the room must be between 10 °C and 35 °C; keep water and condensation off for 24 hours.
+        apply:
+          - Walk on it after 4 hours at 23 °C; lay tile or stone after 24 hours, and vinyl, carpet, rubber or engineered wood after 1 to 3 days.
+          - Let it cure in the air; do not wet-cure it.
+        tools: [mixing_paddle, trowel]
+        not_for:
+          - Outdoors.
+          - Chipboard, particleboard and hardboard.
+          - Use as the finished floor; it must be covered.
+        label: ["Self-levelling / Autonivelant", "Interior / Intérieur"]
+        items: [self_levelling_compound]
+        sources:
+          purpose: [{ reference: sika-level-125, pages: [1, 2] }]
+          placement: [{ reference: sika-level-125, pages: [3] }]
+          zones: [{ reference: sika-level-125, pages: [1] }]
+          substrates: [{ reference: sika-level-125, pages: [1, 2, 3] }]
+          limits: [{ reference: sika-level-125, pages: [1, 2, 3] }]
+          apply: [{ reference: sika-level-125, pages: [1, 2, 3] }]
+          not_for: [{ reference: sika-level-125, pages: [1, 2, 3] }]
+          label: [{ reference: sika-level-125, pages: [1, 3] }]
         status: ai_extracted

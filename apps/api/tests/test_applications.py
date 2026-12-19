@@ -126,3 +126,13 @@ def test_a_sheet_without_page_numbers_is_cited_whole() -> None:
     data["references"] = [unnumbered]
     with pytest.raises(ValidationError, match="unnumbered"):
         ApplicationFile.model_validate(data)
+
+
+def test_concrete_mixes_keep_type_s_and_type_n_apart() -> None:
+    groups = {g.id: g for g in load_applications(DATA_DIR).groups}
+    kinds = {t.id: t for t in groups["concrete"].types}
+    assert len(kinds) == 10
+    assert "ground" in kinds["mortar_type_s"].moisture
+    assert "ground" not in kinds["mortar_type_n"].moisture
+    assert kinds["self_levelling_underlayment"].placement == "interior"
+    assert "immersed" in kinds["hydraulic_cement"].moisture

@@ -85,3 +85,17 @@ describe("fillers by use", () => {
     expect(cited?.url).not.toMatch(/#page=/);
   });
 });
+
+describe("concrete mixes by use", () => {
+  it("offers type S mortar for the foundation and a fast mix for posts", () => {
+    const walls = ids(typesFor("concrete", { room: "foundation", zone: "walls" }));
+    expect(walls).toEqual(expect.arrayContaining(["mortar_type_s", "parging_mix"]));
+    expect(walls).not.toContain("mortar_type_n");
+    const posts = ids(typesFor("concrete", { room: "deck", zone: "posts" }));
+    expect(posts).toEqual(expect.arrayContaining(["fast_setting_concrete", "concrete_mix"]));
+  });
+
+  it("shows both mortar types on the mortar mix item", () => {
+    expect(ids(typesOfItem("mortar_mix"))).toEqual(["mortar_type_s", "mortar_type_n"]);
+  });
+});
