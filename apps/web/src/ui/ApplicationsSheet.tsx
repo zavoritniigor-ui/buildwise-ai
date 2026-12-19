@@ -10,6 +10,7 @@ import {
   typesFor,
   zonesOf,
   methodsOf,
+  typesForSpot,
 } from "../knowledge";
 import { StoreLinks } from "../StoreLinks";
 
@@ -233,5 +234,28 @@ export function ApplicationsSheet({ onClose }: { onClose: () => void }) {
       ))}
       <p className="muted small">{t.byUse.unchecked}</p>
     </aside>
+  );
+}
+
+/** The types of every group that suit one spot of a room, for the repair guide. */
+export function SpotTypes({ room, zone }: { room: string; zone: string }) {
+  const { t, d } = useI18n();
+  const found = typesForSpot(room, zone);
+  if (found.length === 0) return null;
+  return (
+    <section className="spot-types" aria-label={t.byUse.spotTitle}>
+      <h3>{t.byUse.spotTitle}</h3>
+      <p className="muted small">{t.byUse.spotIntro}</p>
+      {found.map(({ group, types }) => (
+        <details key={group.id}>
+          <summary>
+            {d(group.name)} ({types.length})
+          </summary>
+          {types.map((type) => (
+            <TypeCard key={type.id} type={type} compact />
+          ))}
+        </details>
+      ))}
+    </section>
   );
 }

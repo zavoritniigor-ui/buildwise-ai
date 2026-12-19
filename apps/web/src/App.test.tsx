@@ -995,6 +995,10 @@ test("a beginner is walked from the floor to what to buy", () => {
   fireEvent.click(within(guide).getByRole("button", { name: "Next" }));
   expect(within(guide).getByText("Step 5 of 5")).toBeDefined();
   expect(within(guide).getByRole("region", { name: "Shopping list", hidden: true })).toBeDefined();
+  const spot = within(guide).getByRole("region", { name: "Materials that suit this spot" });
+  expect(
+    within(spot).getByRole("heading", { name: "Solid hardwood floor", hidden: true }),
+  ).toBeDefined();
 });
 
 test("a beginner is walked from the kitchen walls to the paint", () => {

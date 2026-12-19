@@ -4,6 +4,7 @@ import {
   fieldCitations,
   findItem,
   methodsOf,
+  typesForSpot,
   roomsOf,
   typesFor,
   typesOfItem,
@@ -179,5 +180,26 @@ describe("wood, pipes, cables and ventilation by use", () => {
 
   it("shows the bath fan type on the fan item", () => {
     expect(ids(typesOfItem("bathroom_exhaust_fan"))).toEqual(["bath_exhaust_ducting"]);
+  });
+});
+
+describe("materials for a spot in the repair guide", () => {
+  const spot = (room: string, zone: string) =>
+    typesForSpot(room, zone).flatMap((found) => ids(found.types));
+
+  it("offers tile and laminate for a bathroom floor but no exterior paint", () => {
+    const floor = spot("bathroom", "floor");
+    expect(floor).toEqual(expect.arrayContaining(["porcelain_tile", "water_resistant_laminate"]));
+    expect(floor).not.toContain("exterior_acrylic_paint");
+  });
+
+  it("offers outside paint and housewrap for the facade walls", () => {
+    const walls = spot("facade", "walls");
+    expect(walls).toEqual(expect.arrayContaining(["exterior_acrylic_paint", "house_wrap"]));
+    expect(walls).not.toContain("bathroom_paint");
+  });
+
+  it("leaves out groups with nothing for the spot", () => {
+    expect(typesForSpot("nowhere", "floor")).toEqual([]);
   });
 });

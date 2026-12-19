@@ -1531,3 +1531,18 @@ select:focus-visible {
   font-size: 0.78rem;
   margin-left: 0.25rem;
 }
+
+/* The guide's last step: the types of each group that suit the spot. */
+.spot-types {
+  margin-top: 16px;
+}
+
+.spot-types details {
+  border-top: 1px solid var(--border);
+  padding: 6px 0;
+}
+
+.spot-types summary {
+  cursor: pointer;
+  font-weight: 600;
+}

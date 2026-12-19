@@ -453,6 +453,38 @@ export function typesFor(
   );
 }
 
+/** The rooms of the by-use lists that each room of the house stands for. */
+export const HOUSE_ROOM_USE: Record<string, readonly string[]> = {
+  living: ["living"],
+  kitchen: ["kitchen"],
+  bedroom: ["living"],
+  hallway: ["living"],
+  bathroom: ["bathroom"],
+  family: ["basement"],
+  utility: ["laundry", "basement"],
+  attic: ["attic"],
+  facade: ["exterior_walls"],
+  porch: ["deck"],
+  yard: ["deck", "foundation"],
+};
+
+/** Every group's types that suit a spot (a zone) in a room of the house, groups with none left out. */
+export function typesForSpot(
+  houseRoom: string,
+  zone: string,
+  knowledge: Knowledge = KNOWLEDGE,
+): { group: ApplicationGroup; types: ApplicationType[] }[] {
+  const rooms = HOUSE_ROOM_USE[houseRoom] ?? [];
+  return knowledge.applications.groups
+    .map((group) => ({
+      group,
+      types: group.types.filter(
+        (type) => type.zones.includes(zone) && rooms.some((room) => type.rooms.includes(room)),
+      ),
+    }))
+    .filter((found) => found.types.length > 0);
+}
+
 /** The tools that put a coating on, for the "how you apply it" filter. */
 export const APPLY_METHODS = ["brush", "roller", "airless_sprayer", "hvlp"];
 
