@@ -357,6 +357,9 @@ const en = {
     anyZone: "Any spot",
     method: "How you apply it",
     anyMethod: "Any way",
+    spotTitle: "Materials that suit this spot",
+    spotIntro:
+      "Sorted by use from the makers' sheets: open a group to see each type, where it must not go and how it is applied.",
     count: (n: number) => (n === 1 ? "1 type" : `${n} types`),
     none: "No type in this group is made for that spot yet.",
     rooms: "Rooms",
@@ -802,6 +805,9 @@ const uk: Messages = {
     anyZone: "Будь-яке місце",
     method: "Чим наносити",
     anyMethod: "Будь-як",
+    spotTitle: "Матеріали, що підходять для цього місця",
+    spotIntro:
+      "Розкладено за призначенням з паспортів виробників: відкрийте групу, щоб побачити кожен тип, куди його не можна і як його наносити.",
     count: (n) => `Типів: ${n}`,
     none: "У цій групі поки немає типу для цього місця.",
     rooms: "Кімнати",
@@ -1249,6 +1255,9 @@ const ru: Messages = {
     anyZone: "Любое место",
     method: "Чем наносить",
     anyMethod: "Любым способом",
+    spotTitle: "Материалы, подходящие для этого места",
+    spotIntro:
+      "Разложено по назначению из паспортов производителей: откройте группу, чтобы увидеть каждый тип, куда его нельзя и как его наносить.",
     count: (n) => `Типов: ${n}`,
     none: "В этой группе пока нет типа для этого места.",
     rooms: "Комнаты",
@@ -1718,6 +1727,9 @@ const fr: Messages = {
     anyZone: "Tout endroit",
     method: "Méthode d'application",
     anyMethod: "Toute méthode",
+    spotTitle: "Matériaux qui conviennent à cet endroit",
+    spotIntro:
+      "Classés par usage d'après les fiches des fabricants: ouvrez un groupe pour voir chaque type, où il ne doit pas aller et comment l'appliquer.",
     count: (n) => (n === 1 ? "1 type" : `${n} types`),
     none: "Aucun type de ce groupe n'est encore fait pour cet endroit.",
     rooms: "Pièces",

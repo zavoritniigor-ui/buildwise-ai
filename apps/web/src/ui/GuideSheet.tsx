@@ -12,6 +12,7 @@ import type { Measure } from "../quantities";
 import { ProductPicker } from "./ProductPicker";
 import { PurchaseList } from "./PurchaseList";
 import { ExistingSectionView } from "./ExistingSection";
+import { SpotTypes } from "./ApplicationsSheet";
 
 /** The jobs the guide walks through, each on one surface of a room. */
 export type Job = "floor" | "walls";
@@ -227,6 +228,7 @@ export function GuideSheet({
           {job === "walls" && <p className="guide-hint">{t.guidePaintNote}</p>}
           <ProductPicker buildups={[buildup]} picks={picks} onPick={onPick} />
           <PurchaseList buildup={buildup} measure={measure} />
+          <SpotTypes room={room} zone={job} />
         </section>
       )}
 
