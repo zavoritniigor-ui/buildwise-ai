@@ -294,6 +294,24 @@ items:
     summary: "Use one the tile's maker names for its size and material; large or heavy tiles need a stronger mortar."
     use: "Spread with a notched trowel on the floor or wall; the tiles are pressed into it and it holds them in place."
     search: "thinset mortar tile"
+  - id: large_tile_mortar
+    name: "Large and heavy tile mortar"
+    category: tile
+    summary: "For large-format and heavy tile and stone; the floor must already be flat."
+    use: "Spread with a large notched trowel under big porcelain tiles and stone slabs on floors and walls."
+    search: "large format tile mortar"
+  - id: glass_tile_mortar
+    name: "White mortar for glass tile"
+    category: tile
+    summary: "Bright white, so glass and light stone keep their colour; check it suits your glass's backing."
+    use: "Spread under glass tile, glass mosaics and white marble on backsplashes and shower walls."
+    search: "glass tile mortar white"
+  - id: ready_mixed_grout
+    name: "Ready-to-use grout"
+    category: tile
+    summary: "Comes premixed and needs no sealer; let the shower stand 7 days before using it."
+    use: "Pressed into the joints between tiles straight from the pail."
+    search: "premixed tile grout"
   - id: tile_grout
     name: "Tile grout"
     category: tile
@@ -937,6 +955,24 @@ items:
     summary: "For gaps along trim and casings indoors that will be painted."
     use: "Fills the small gaps where trim meets walls and where casings meet doors, before you paint."
     search: "paintable acrylic caulk"
+  - id: drywall_adhesive
+    name: "Drywall adhesive"
+    category: drywall
+    summary: "Glues drywall to studs so fewer screws are needed; it is not for cement board or foam."
+    use: "Run in a bead along the studs before the drywall goes up."
+    search: "drywall construction adhesive"
+  - id: foam_board_adhesive
+    name: "Foam board adhesive"
+    category: insulation
+    summary: "Use one made for foam: solvent-based glue can melt polystyrene."
+    use: "Glues rigid foam insulation to foundation walls and framing."
+    search: "foam board adhesive"
+  - id: subfloor_adhesive
+    name: "Subfloor adhesive"
+    category: framing
+    summary: "Glue the subfloor to the joists as well as screwing it, so the floor does not squeak."
+    use: "Run in a bead along each joist before the subfloor panel goes down."
+    search: "subfloor adhesive"
   - id: construction_adhesive
     name: "Construction adhesive"
     category: sealant

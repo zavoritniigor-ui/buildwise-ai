@@ -99,3 +99,21 @@ describe("concrete mixes by use", () => {
     expect(ids(typesOfItem("mortar_mix"))).toEqual(["mortar_type_s", "mortar_type_n"]);
   });
 });
+
+describe("adhesives and grouts by use", () => {
+  it("offers grouts and mortars for a shower but no drywall glue", () => {
+    const shower = ids(typesFor("adhesives", { room: "bathroom", zone: "shower" }));
+    expect(shower).toEqual(
+      expect.arrayContaining(["modified_thinset", "epoxy_grout", "unsanded_grout"]),
+    );
+    expect(shower).not.toContain("drywall_adhesive");
+  });
+
+  it("shows the three cement grouts on the tile grout item", () => {
+    expect(ids(typesOfItem("tile_grout"))).toEqual([
+      "sanded_grout",
+      "unsanded_grout",
+      "fast_setting_grout",
+    ]);
+  });
+});
