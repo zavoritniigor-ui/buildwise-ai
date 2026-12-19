@@ -3,6 +3,7 @@ import {
   KNOWLEDGE,
   fieldCitations,
   findItem,
+  methodsOf,
   roomsOf,
   typesFor,
   typesOfItem,
@@ -129,5 +130,23 @@ describe("bathroom tile by use", () => {
     const [glass] = typesOfItem("glass_tile");
     if (!glass) throw new Error("missing type");
     expect(fieldCitations(glass, "apply")[0]?.pages).toEqual([1, 2, 3]);
+  });
+});
+
+describe("paints by use", () => {
+  it("lists only the paints that can be sprayed when a sprayer is picked", () => {
+    const sprayed = ids(typesFor("paints", { tool: "hvlp" }));
+    expect(sprayed).toEqual(["waterborne_alkyd_enamel"]);
+    expect(methodsOf("paints", { room: "garage" })).toEqual(["brush", "roller"]);
+  });
+
+  it("offers a bathroom paint for bathroom walls but no exterior paint", () => {
+    const walls = ids(typesFor("paints", { room: "bathroom", zone: "walls" }));
+    expect(walls).toContain("bathroom_paint");
+    expect(walls).not.toContain("exterior_acrylic_paint");
+  });
+
+  it("has no way of applying for groups that list none", () => {
+    expect(methodsOf("concrete")).toEqual([]);
   });
 });

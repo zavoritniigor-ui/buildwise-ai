@@ -384,7 +384,36 @@ pairings:
     text: "Seal cement tile once the mortar has cured 48 hours, and grout only after the sealer has cured."
     sources: [zia-cement-guide]
     status: ai_extracted
+  - id: stain-before-clear-finish
+    kind: check
+    items:
+      - wood_stain
+      - polyurethane_varnish
+    text: "Put an oil-based clear finish over oil stain after at least 8 hours, and a water-based one only after 24 hours."
+    sources: [minwax-wood-finish]
+    status: ai_extracted
+  - id: shellac-only-spot-outside
+    kind: check
+    items:
+      - stain_blocking_primer
+      - exterior_paint
+    text: "Outside, use shellac primer only on knots and sap streaks, then prime the whole wall with a water- or oil-based primer before the paint."
+    sources: [zinsser-bin]
+    status: ai_extracted
+  - id: acrylic-primer-not-on-knots
+    kind: check
+    items:
+      - drywall_primer
+      - stain_blocking_primer
+    text: "An acrylic primer does not seal knots or pine sap, and a severe bleeding stain needs a solvent-based primer."
+    sources: [bm-fresh-start-k046]
+    status: ai_extracted
 substitutes:
+  - item: interior_paint
+    instead: bathroom_paint
+    when: In a bathroom or sauna, where the paint has to stand high humidity.
+    sources: [bm-aura-bath-spa-k532]
+    status: ai_extracted
   - item: ceramic_wall_tile
     instead: porcelain_floor_tile
     when: Where the tile also goes on the floor or outside; glazed wall tile is rated for walls only, and outdoors only where it never freezes.

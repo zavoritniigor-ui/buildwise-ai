@@ -155,3 +155,13 @@ def test_tile_types_keep_wall_tile_off_floors() -> None:
     assert "shower" not in kinds["rigid_vinyl_plank"].zones
     assert any("0.42" in text for text in kinds["porcelain_tile"].limits)
     assert kinds["glass_tile"].placement == "interior"
+
+
+def test_paints_say_how_they_are_applied() -> None:
+    groups = {g.id: g for g in load_applications(DATA_DIR).groups}
+    kinds = {t.id: t for t in groups["paints"].types}
+    assert len(kinds) == 10
+    assert "hvlp" in kinds["waterborne_alkyd_enamel"].tools
+    assert any("psi" in text for text in kinds["shellac_primer"].apply)
+    assert kinds["oil_wood_stain"].placement == "interior"
+    assert any("fire" in text for text in kinds["oil_wood_stain"].limits)
