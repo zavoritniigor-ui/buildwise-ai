@@ -5,9 +5,12 @@ import {
   type Cart,
   type CartLine,
   PRICES_KEY,
+  PRICE_DATES_KEY,
+  type PriceDates,
   type Prices,
   addToCart,
   isCart,
+  isPriceDates,
   isPrices,
   isStore,
   priceKey,
@@ -19,6 +22,8 @@ import { useI18n } from "../i18n";
 export interface CartState {
   cart: Cart;
   prices: Prices;
+  /** when each price was typed */
+  priceDates: PriceDates;
   /** the store the lines are bought at unless a line names another */
   store: string;
   add: (lines: readonly (readonly [string, CartLine])[]) => void;
@@ -37,6 +42,7 @@ const CartContext = createContext<CartState | null>(null);
 export function CartProvider({ children }: { children: ReactNode }) {
   const [cart, setCart] = useSavedState<Cart>(CART_KEY, {}, isCart);
   const [prices, setPrices] = useSavedState<Prices>(PRICES_KEY, {}, isPrices);
+  const [priceDates, setPriceDates] = useSavedState<PriceDates>(PRICE_DATES_KEY, {}, isPriceDates);
   const [store, setStore] = useSavedState<string>(
     CART_STORE_KEY,
     RETAILERS[0]?.id ?? "rona",
@@ -46,6 +52,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     () => ({
       cart,
       prices,
+      priceDates,
       store,
       add: (lines) => setCart((c) => addToCart(c, lines)),
       setAmount: (key, amount) =>
@@ -59,19 +66,20 @@ export function CartProvider({ children }: { children: ReactNode }) {
           return line ? { ...c, [key]: { ...line, store: next } } : c;
         }),
       setStore,
-      setPrice: (at, key, price) =>
-        setPrices((p) => {
-          const id = priceKey(at, key);
-          const rest = Object.fromEntries(Object.entries(p).filter(([k]) => k !== id));
-          return price === null || !Number.isFinite(price) || price < 0
-            ? rest
-            : { ...rest, [id]: price };
-        }),
+      setPrice: (at, key, price) => {
+        const id = priceKey(at, key);
+        const value = price !== null && Number.isFinite(price) && price >= 0 ? price : null;
+        const without = <T,>(r: Record<string, T>) =>
+          Object.fromEntries(Object.entries(r).filter(([k]) => k !== id));
+        const typedAt = new Date().toISOString();
+        setPrices((p) => (value === null ? without(p) : { ...without(p), [id]: value }));
+        setPriceDates((d) => (value === null ? without(d) : { ...without(d), [id]: typedAt }));
+      },
       remove: (key) =>
         setCart((c) => Object.fromEntries(Object.entries(c).filter(([k]) => k !== key))),
       clear: () => setCart({}),
     }),
-    [cart, prices, store, setCart, setPrices, setStore],
+    [cart, prices, priceDates, store, setCart, setPrices, setPriceDates, setStore],
   );
   return <CartContext.Provider value={state}>{children}</CartContext.Provider>;
 }

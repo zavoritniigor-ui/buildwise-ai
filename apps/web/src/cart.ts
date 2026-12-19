@@ -53,6 +53,9 @@ export type Prices = Record<string, number>;
 export const CART_KEY = "buildwise:cart";
 export const PRICES_KEY = "buildwise:cart-prices";
 export const CART_STORE_KEY = "buildwise:cart-store";
+/** When each price was typed, by the same "store|line key": ISO time. */
+export type PriceDates = Record<string, string>;
+export const PRICE_DATES_KEY = "buildwise:cart-price-dates";
 
 /** A line of a surface's shopping list, as the cart keeps it. */
 export function lineFromPurchase(line: PurchaseLine): [string, CartLine] {
@@ -187,6 +190,10 @@ export const isCart = (value: unknown): value is Cart =>
 export const isPrices = (value: unknown): value is Prices =>
   isRecord(value) &&
   Object.values(value).every((p) => typeof p === "number" && Number.isFinite(p) && p >= 0);
+
+export const isPriceDates = (value: unknown): value is PriceDates =>
+  isRecord(value) &&
+  Object.values(value).every((d) => typeof d === "string" && Number.isFinite(Date.parse(d)));
 
 export const isStore = (value: unknown): value is string =>
   typeof value === "string" && STORES.has(value);
