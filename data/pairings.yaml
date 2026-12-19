@@ -359,7 +359,37 @@ pairings:
     text: "Pick the grout by the joint width: unsanded for 1.5 to 3 mm, sanded for 3 to 16 mm, and check the range on the bag of any other grout."
     sources: [mapei-keracolor-s, mapei-keracolor-u]
     status: ai_extracted
+  - id: glass-tile-in-glass-mortar
+    kind: works-with
+    items:
+      - glass_tile
+      - glass_tile_mortar
+    text: "Set glass tile in a highly modified mortar approved for glass, and back-butter the tiles so the mortar covers their whole back."
+    sources: [lbt-glass-guide]
+    status: ai_extracted
+  - id: seal-stone-with-impregnator
+    kind: check
+    items:
+      - natural_stone_tile
+      - stone_sealer
+    text: "An impregnating sealer makes stone resist stains, not stain-proof; clean it with a neutral cleaner, and keep acids off marble, limestone and travertine."
+    sources: [nsi-stone-care]
+    status: ai_extracted
+  - id: seal-cement-tile-before-grout
+    kind: check
+    items:
+      - cement_tile
+      - stone_sealer
+      - tile_grout
+    text: "Seal cement tile once the mortar has cured 48 hours, and grout only after the sealer has cured."
+    sources: [zia-cement-guide]
+    status: ai_extracted
 substitutes:
+  - item: ceramic_wall_tile
+    instead: porcelain_floor_tile
+    when: Where the tile also goes on the floor or outside; glazed wall tile is rated for walls only, and outdoors only where it never freezes.
+    sources: [daltile-empire]
+    status: ai_extracted
   - item: drywall_moisture
     instead: cement_board
     when: Around a tub or in a shower, where tile goes.

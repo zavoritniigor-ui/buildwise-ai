@@ -306,6 +306,30 @@ items:
     summary: "Bright white, so glass and light stone keep their colour; check it suits your glass's backing."
     use: "Spread under glass tile, glass mosaics and white marble on backsplashes and shower walls."
     search: "glass tile mortar white"
+  - id: natural_stone_tile
+    name: "Natural stone tile"
+    category: tile
+    summary: "Ask whether it is marble, limestone or travertine, which acids etch, or granite, slate or quartzite, which resist them."
+    use: "Set in mortar on bathroom floors, shower walls and vanity backsplashes."
+    search: "natural stone tile"
+  - id: stone_sealer
+    name: "Penetrating stone and tile sealer"
+    category: tile
+    summary: "It soaks in and repels stains; it makes stone stain-resistant, not stain-proof."
+    use: "Wiped onto natural stone and cement tile so spills and grout do not soak in."
+    search: "penetrating stone sealer"
+  - id: glass_tile
+    name: "Glass tile"
+    category: tile
+    summary: "Needs a highly modified mortar approved for glass, and is cut only wet."
+    use: "Set on backsplashes, bathroom walls and shower walls for a bright, wipe-clean finish."
+    search: "glass mosaic tile"
+  - id: cement_tile
+    name: "Encaustic cement tile"
+    category: tile
+    summary: "Seal it before you grout, and clean it only with pH-neutral cleaners."
+    use: "Patterned tile laid on bathroom and kitchen floors or as a backsplash."
+    search: "encaustic cement tile"
   - id: ready_mixed_grout
     name: "Ready-to-use grout"
     category: tile
