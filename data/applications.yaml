@@ -34,6 +34,7 @@ vocabulary:
     windows_doors: Windows and doors
     penetrations: Holes for pipes, cables and ducts
     roof_flashing: Roof flashing and vents
+    roof_deck: Roof deck, eaves and valleys
     gutters: Gutters and downspouts
     joints: Joints in concrete and masonry
     heat: Hot appliances and pipes
@@ -506,6 +507,55 @@ references:
     url: https://www.rustoleum.com/-/media/DA74ED5C0FAC47AEAD3074F3522BA4CA.pdf
     version: Rev. 072121
     pages: 3
+    retrieved_on: 2026-12-19
+  - id: schluter-kerdi
+    title: Schluter-KERDI, product page and FAQ
+    publisher: Schluter Systems
+    url: https://www.schluter.com/schluter-us/en_US/Membranes/%C3%89tanch%C3%A9it%C3%A9-(KERDI)/Schluter-KERDI/p/KERDI200200
+    version: No date on the page
+    retrieved_on: 2026-12-19
+  - id: custom-redgard
+    title: RedGard Waterproofing and Crack Prevention Membrane, TDS-104
+    publisher: Custom Building Products
+    url: https://www.custombuildingproducts.com/product-pdf?id=656
+    version: Published November 3, 2026
+    retrieved_on: 2026-12-19
+  - id: nrcan-keeping-heat-3
+    title: "Keeping the Heat In, Section 3: Materials: insulation, house wrap, barriers and weatherstripping"
+    publisher: Natural Resources Canada
+    url: https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-3-materials-insulation-house-wrap-barriers-weatherstripping
+    version: No date on the page
+    retrieved_on: 2026-12-19
+  - id: tyvek-homewrap-install
+    title: DuPont Tyvek HomeWrap Installation Guidelines
+    publisher: DuPont
+    url: https://www.orepac.com/media/1323/dupont-tyvek-homewrap-installation_082918.pdf
+    version: 08-29-18 (copy hosted by a distributor)
+    retrieved_on: 2026-12-19
+  - id: grace-ice-water-shield
+    title: Grace Ice & Water Shield, product data sheet
+    publisher: GCP Applied Technologies
+    url: https://gcpat.com/sites/gcpat.com/files/pdf/current/resource/GCPAT_grace_ice_water_shield_us_5226_1782215772.pdf
+    version: Last updated 2026-06-23
+    pages: 7
+    retrieved_on: 2026-12-19
+  - id: rockwool-comfortbatt-ca
+    title: ROCKWOOL Comfortbatt, technical data sheet (Canada)
+    publisher: ROCKWOOL
+    url: https://www.rockwool.com/siteassets/o2-rockwool/documentation/technical-data-sheets/residential/comfortbatt-exterior-wood-and-steel-stud-thermal-batt-insulation-techdata-ca.pdf
+    version: Issued 09-2026
+    retrieved_on: 2026-12-19
+  - id: oc-pink-next-gen-ca
+    title: PINK NEXT GEN FIBERGLAS Insulation, product data sheet 501224G
+    publisher: Owens Corning Canada
+    url: https://www.owenscorning.com/dms/501224CA
+    version: Current edition 2025-11-30
+    retrieved_on: 2026-12-19
+  - id: oc-foamular-codebord-ca
+    title: FOAMULAR NGX CodeBord Air Barrier System, product data sheet 501118G
+    publisher: Owens Corning Canada
+    url: https://www.owenscorning.com/dms/501118CA
+    version: Current edition 2025-11-01
     retrieved_on: 2026-12-19
 
 groups:
@@ -2531,4 +2581,251 @@ groups:
           apply: [{ reference: rustoleum-epoxyshield, pages: [1, 2] }]
           tools: [{ reference: rustoleum-epoxyshield, pages: [2] }]
           not_for: [{ reference: rustoleum-epoxyshield, pages: [1, 2] }]
+        status: ai_extracted
+  - id: membranes
+    name: Membranes, barriers and insulation
+    types:
+      - id: sheet_shower_membrane
+        name: Bonded sheet waterproofing membrane
+        purpose: A thin polyethylene sheet with fleece on both sides, bonded under tile as waterproofing and a vapour retarder in showers, tub surrounds and home steam showers, on walls and floors.
+        rooms: [bathroom]
+        zones: [shower, tub, walls, floor]
+        placement: interior
+        moisture: [wet]
+        substrates: [drywall, cement_board, concrete, plywood_osb]
+        limits:
+          - It bridges cracks only a little; it must be cut at expansion, structural and flexible edge joints.
+          - It suits a home steam shower used now and then; a steam room in constant use needs the maker's low-perm version.
+          - Over drywall in a shower, the board's joints need no tape first.
+        apply:
+          - Bond it with the maker's mortar or an unmodified thin-set; no premixed mastic.
+          - Overlap seams 5 cm (2 in), or butt them and cover them with the maker's seam band.
+          - Wait 24 hours before a flood test; tile once every seam, corner and connection is bonded.
+        tools: [notched_trowel]
+        not_for:
+          - Premixed mastic or tile adhesive from a pail.
+          - Steam rooms in constant use.
+          - Across expansion and structural joints.
+        label: ["Waterproofing membrane / Membrane d'étanchéité", "Vapour retarder / Pare-vapeur"]
+        items: [shower_sheet_membrane]
+        sources:
+          purpose: [{ reference: schluter-kerdi }]
+          zones: [{ reference: schluter-kerdi }]
+          limits: [{ reference: schluter-kerdi }]
+          apply: [{ reference: schluter-kerdi }]
+          not_for: [{ reference: schluter-kerdi }]
+        status: ai_extracted
+      - id: liquid_waterproofing
+        name: Liquid waterproofing membrane
+        purpose: A ready-to-use elastomeric liquid membrane that waterproofs and stops cracks under tile and stone, inside and out, rated for showers, steam showers and pools, and as a shower pan liner.
+        rooms: [bathroom, laundry, basement, deck]
+        zones: [shower, tub, floor, walls]
+        placement: both
+        moisture: [wet, immersed]
+        substrates: [concrete, masonry, cement_board, ceramic, plywood_osb]
+        limits:
+          - Plywood and OSB only in dry areas inside.
+          - Keep the surface above 4 °C for 72 hours after it goes on.
+          - New concrete must cure 28 days.
+        apply:
+          - Two coats, the second at right angles to the first, at about 110 sq ft (10 m²) per gallon each coat for waterproofing.
+          - Embed 15 cm (6 in) fibreglass mesh at changes of plane and over gaps of 3 mm (1/8 in) or more.
+          - Pink when wet, dark red when dry, usually after 1 to 1.5 hours and up to 12; flood test only after both coats cure.
+          - Never more than 125 mils wet; clean tools with water before it dries.
+        tools: [roller, brush]
+        not_for:
+          - Wet surfaces, water pushing from behind, and slabs on ground with humidity over 85%.
+          - Movement, control and saw-cut joints, which must carry through the tile.
+          - Use as an adhesive or a wear surface; tile or flooring must cover it.
+        label: ["Waterproofing membrane / Membrane imperméabilisante", "ANSI A118.10"]
+        items: [liquid_waterproofing]
+        sources:
+          purpose: [{ reference: custom-redgard }]
+          placement: [{ reference: custom-redgard }]
+          moisture: [{ reference: custom-redgard }]
+          substrates: [{ reference: custom-redgard }]
+          limits: [{ reference: custom-redgard }]
+          apply: [{ reference: custom-redgard }]
+          not_for: [{ reference: custom-redgard }]
+        status: ai_extracted
+      - id: poly_vapour_barrier
+        name: Polyethylene vapour barrier
+        purpose: A polyethylene sheet on the warm side of the insulation that keeps the moisture of the house out of the insulation and the framing.
+        rooms: [living, basement, attic, exterior_walls]
+        zones: [walls, ceiling]
+        placement: interior
+        moisture: [dry]
+        substrates: [wood]
+        limits:
+          - It goes on the warm side of the insulation; at most a third of the wall's insulating value may sit on its warm side, a quarter or less in a very cold climate.
+          - Use 0.15 mm (6 mil) sheet labelled to the CGSB standard.
+        apply:
+          - Overlap the joints, seal them with acoustical sealant and staples, and back each seam on both sides.
+        tools: [caulking_gun, knife]
+        not_for:
+          - The cold side of the insulation.
+        label: ["Vapour barrier / Pare-vapeur", "CAN/CGSB-51.34"]
+        items: [poly_vapour_barrier, acoustic_sealant, vapour_barrier_tape]
+        sources:
+          purpose: [{ reference: nrcan-keeping-heat-3 }]
+          limits: [{ reference: nrcan-keeping-heat-3 }]
+          apply: [{ reference: nrcan-keeping-heat-3 }]
+          not_for: [{ reference: nrcan-keeping-heat-3 }]
+        status: ai_extracted
+      - id: house_wrap
+        name: Housewrap
+        purpose: A wind and air barrier on the outside of the wall that sheds water and lets the wall dry; it is not a vapour barrier.
+        rooms: [exterior_walls]
+        zones: [walls]
+        placement: exterior
+        moisture: [splash]
+        substrates: [wood, plywood_osb]
+        limits:
+          - Keep it out of long sunlight and away from direct contact with cedar.
+        apply:
+          - Start at the bottom so each upper layer laps over the one below; overlap 15 to 30 cm at corners and at least 15 cm at openings.
+          - Fasten 15 to 45 cm apart on the stud lines, and not within 23 cm of the top of a rough opening.
+          - Tape every vertical seam with the maker's tape.
+        tools: [knife]
+        not_for:
+          - Use as a vapour barrier.
+        label: ["Housewrap / Membrane pare-air", "Water-resistive barrier / Pare-intempéries"]
+        items: [housewrap, housewrap_tape]
+        sources:
+          purpose: [{ reference: nrcan-keeping-heat-3 }]
+          limits: [{ reference: nrcan-keeping-heat-3 }]
+          apply: [{ reference: tyvek-homewrap-install }]
+          not_for: [{ reference: nrcan-keeping-heat-3 }]
+        status: ai_extracted
+      - id: ice_water_underlayment
+        name: Self-adhered ice and water roof underlayment
+        purpose: A self-adhered underlayment of rubberized asphalt and polyethylene under shingles or metal on sloped roofs, against leaks at the eaves, in valleys, at skylights and around flashings.
+        rooms: [roof]
+        zones: [roof_deck, roof_flashing]
+        placement: exterior
+        moisture: [splash]
+        substrates: [plywood_osb, wood, metal, concrete]
+        limits:
+          - Install it when the air, the deck and the membrane are at 5 °C or warmer.
+          - Cover it within 90 days; it is not made to stay in the sun.
+          - Not under copper, COR-TEN or zinc roofing at high altitude, which gets very hot.
+        apply:
+          - Lay it on a clean, dry, continuous deck.
+          - Side laps at least 90 mm and end laps at least 150 mm; a double layer helps at the eaves and in valleys.
+        tools: [knife]
+        not_for:
+          - EPDM, TPO, polysulfides, flexible PVC and pitch, which it does not suit.
+          - Spots open to the living space, because of its slight asphalt smell.
+        label: ["Self-adhered / Autocollante", "ASTM D1970"]
+        items: [ice_water_membrane]
+        sources:
+          purpose: [{ reference: grace-ice-water-shield, pages: [1, 2] }]
+          substrates: [{ reference: grace-ice-water-shield, pages: [3] }]
+          limits: [{ reference: grace-ice-water-shield, pages: [4, 5] }]
+          apply: [{ reference: grace-ice-water-shield, pages: [3, 4] }]
+          not_for: [{ reference: grace-ice-water-shield, pages: [5] }]
+          label: [{ reference: grace-ice-water-shield, pages: [6] }]
+        status: ai_extracted
+      - id: mineral_wool_batt
+        name: Stone wool batt
+        purpose: A stone wool batt for wood and steel stud walls, new or renovated; non-combustible, water-resistant and sound-absorbing.
+        rooms: [living, basement, attic, exterior_walls]
+        zones: [walls]
+        placement: interior
+        moisture: [dry]
+        substrates: [wood, metal]
+        limits:
+          - "Non-combustible: flame spread 0 and smoke developed 0."
+          - For wood studs, R12 or R14 at 89 mm (3.5 in) and R20 to R24 at 140 mm (5.5 in).
+        apply:
+          - It compresses as you push it between the studs, then springs back to fill the cavity; cut it to fit around pipes, boxes and ducts.
+        tools: [knife]
+        not_for:
+          - Places where it would stay wet, such as against the ground outside.
+        label: ["Stone wool / Laine de roche", "CAN/ULC S702"]
+        items: [mineral_wool_batt]
+        sources:
+          purpose: [{ reference: rockwool-comfortbatt-ca }]
+          substrates: [{ reference: rockwool-comfortbatt-ca }]
+          limits: [{ reference: rockwool-comfortbatt-ca }]
+          apply: [{ reference: rockwool-comfortbatt-ca }]
+          label: [{ reference: rockwool-comfortbatt-ca }]
+        status: ai_extracted
+      - id: fibreglass_batt
+        name: Glass fibre batt
+        purpose: An unfaced glass fibre batt that fits by friction in wood and steel framed walls, floors and roof or ceiling cavities, and on the inside of basement and unvented crawl space walls.
+        rooms: [living, basement, attic, exterior_walls]
+        zones: [walls, floor, ceiling]
+        placement: interior
+        moisture: [dry]
+        substrates: [wood, metal, concrete]
+        limits:
+          - From RSI 2.1 (R-12) to RSI 9.5 (R-54); for example R-14 at 89 mm and R-22 at 140 mm in wood framing.
+          - Non-combustible to CAN/ULC-S114.
+          - Keep it 51 mm from devices that give off heat.
+        apply:
+          - Pick the thickness that matches the depth of the framing, and keep the insulation in line with the air barrier.
+          - The local building code decides whether a vapour retarder is needed and where.
+        tools: [knife]
+        not_for:
+          - Insulated ceilings with recessed lights that are not made for it.
+        label: ["Fiberglas / Fibre de verre", "Unfaced / Non revêtu"]
+        items: [fibreglass_batt]
+        sources:
+          purpose: [{ reference: oc-pink-next-gen-ca }]
+          zones: [{ reference: oc-pink-next-gen-ca }]
+          limits: [{ reference: oc-pink-next-gen-ca }]
+          apply: [{ reference: oc-pink-next-gen-ca }]
+          not_for: [{ reference: oc-pink-next-gen-ca }]
+        status: ai_extracted
+      - id: xps_exterior_board
+        name: Extruded polystyrene board outside the sheathing
+        purpose: A closed-cell, moisture-resistant XPS board that, with its joints sealed, serves as the outside air barrier of above-grade stud walls.
+        rooms: [exterior_walls]
+        zones: [walls]
+        placement: exterior
+        moisture: [splash]
+        substrates: [wood, plywood_osb]
+        limits:
+          - RSI 0.87 per 25.4 mm (about R-5 per inch); highest service temperature 74 °C.
+          - For stud walls framed 610 mm apart or closer, up to 12 m tall.
+          - Cover it within 60 days so the sun does not degrade it.
+        apply:
+          - Check with each adhesive's and sealant's maker that it suits the board.
+        tools: [knife]
+        not_for:
+          - Bare inside a living space; the code requires a thermal barrier between it and the rooms.
+        label: ["XPS / Polystyrène extrudé", "CAN/ULC-S701.1 Type 3"]
+        items: [exterior_insulation_board, rigid_foam_board]
+        sources:
+          purpose: [{ reference: oc-foamular-codebord-ca }]
+          limits: [{ reference: oc-foamular-codebord-ca }]
+          apply: [{ reference: oc-foamular-codebord-ca }]
+          not_for: [{ reference: oc-foamular-codebord-ca }]
+          label: [{ reference: oc-foamular-codebord-ca }]
+        status: ai_extracted
+      - id: polyiso_board
+        name: Foil-faced polyisocyanurate board
+        purpose: A rigid board with the highest insulating value per thickness of the common boards, for places where space is tight.
+        rooms: [basement, attic, exterior_walls]
+        zones: [walls, ceiling]
+        placement: interior
+        moisture: [dry]
+        substrates: [concrete, wood]
+        limits:
+          - Its insulating value can drop in the cold, so use it as an inside layer unless its maker gives a cold rating.
+          - Keep it out of long sunlight and away from water.
+          - Indoors, it must be covered with a fire-resistant layer, usually 13 mm drywall fastened to the framing.
+        apply:
+          - About RSI 1.06 per 25.4 mm (R-6 per inch) as a design value.
+        tools: [knife]
+        not_for:
+          - Bare inside a living space.
+        label: ["Polyiso / Polyisocyanurate", "Foil-faced / Revêtement d'aluminium"]
+        items: [polyiso_board]
+        sources:
+          purpose: [{ reference: nrcan-keeping-heat-3 }]
+          limits: [{ reference: nrcan-keeping-heat-3 }]
+          apply: [{ reference: nrcan-keeping-heat-3 }]
+          not_for: [{ reference: nrcan-keeping-heat-3 }]
         status: ai_extracted

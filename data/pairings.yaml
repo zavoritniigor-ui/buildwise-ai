@@ -205,6 +205,7 @@ pairings:
     kind: check
     items:
       - tile_adhesive
+      - shower_sheet_membrane
     text: A KERDI membrane is bonded, seams included, with Schluter's own mortar or an unmodified thin-set suited to the substrate. Check which mortar a membrane's maker names before buying.
     sources: [schluter-kerdi-thinset]
     status: ai_extracted
@@ -407,6 +408,31 @@ pairings:
       - stain_blocking_primer
     text: "An acrylic primer does not seal knots or pine sap, and a severe bleeding stain needs a solvent-based primer."
     sources: [bm-fresh-start-k046]
+    status: ai_extracted
+  - id: ice-water-not-on-single-ply
+    kind: keep-apart
+    items:
+      - ice_water_membrane
+      - flat_roof_membrane
+    text: "A self-adhered ice and water underlayment does not suit EPDM or TPO; for a tie-in to a flat roof, use the underlayment its maker names for that."
+    sources: [grace-ice-water-shield]
+    status: ai_extracted
+  - id: foam-board-behind-drywall
+    kind: check
+    items:
+      - rigid_foam_board
+      - polyiso_board
+      - drywall_regular
+    text: "Indoors, foam board must be covered with a fire-resistant layer, usually 13 mm drywall fastened to the framing."
+    sources: [nrcan-keeping-heat-3]
+    status: ai_extracted
+  - id: housewrap-is-not-vapour-barrier
+    kind: check
+    items:
+      - housewrap
+      - poly_vapour_barrier
+    text: "Housewrap is an air and wind barrier on the outside of the wall; the vapour barrier is a separate sheet on the warm side of the insulation."
+    sources: [nrcan-keeping-heat-3]
     status: ai_extracted
 substitutes:
   - item: interior_paint

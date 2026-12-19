@@ -150,3 +150,14 @@ describe("paints by use", () => {
     expect(methodsOf("concrete")).toEqual([]);
   });
 });
+
+describe("membranes and insulation by use", () => {
+  it("offers the shower membranes for a shower but no housewrap", () => {
+    const shower = ids(typesFor("membranes", { room: "bathroom", zone: "shower" }));
+    expect(shower).toEqual(["sheet_shower_membrane", "liquid_waterproofing"]);
+  });
+
+  it("lists the roof underlayment on the roof deck", () => {
+    expect(ids(typesFor("membranes", { zone: "roof_deck" }))).toEqual(["ice_water_underlayment"]);
+  });
+});
